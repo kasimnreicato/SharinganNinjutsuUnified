@@ -15,7 +15,9 @@ Reborn in RimWorld: Rise of the Strongest Shinobi
 
 新增完整木遁血继限界：水、土与柱间细胞解锁，24个独立忍术及顶上化佛，包含战斗召唤、查克拉压制、房屋和木制品创造、森林与生产辅助。
 
-支持 RimWorld 1.6 和 1.7。需要 Harmony 与 Royalty；血统异种人功能需要 Biotech。版本变更见游戏内更新记录。</description>
+支持 RimWorld 1.6 和 1.7。需要 Harmony 与 Royalty；血统与血统融合功能需要 Biotech。内置 Combat Extended (CE) 兼容补丁。
+
+开源仓库 (GitHub / 代码与配置 MIT 协议)：https://github.com/kasimnreicato/SharinganNinjutsuUnified</description>
   <loadAfter>
     <li>brrainz.harmony</li>
     <li>erdelf.HumanoidAlienRaces</li>
