@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <JoyGiverDef>
+    <defName>NS_ChakraTrainingRecreation</defName>
+    <giverClass>NinjutsuSystem.JoyGiver_NinjaTraining</giverClass>
+    <baseChance>2</baseChance>
+    <jobDef>NS_ChakraTraining</jobDef>
+    <joyKind>Meditative</joyKind>
+    <thingDefs>
+      <li>NS_ChakraTrainingSpot</li>
+    </thingDefs>
+  </JoyGiverDef>
+  <JoyGiverDef>
+    <defName>NS_TaijutsuTrainingRecreation</defName>
+    <giverClass>NinjutsuSystem.JoyGiver_NinjaTraining</giverClass>
+    <baseChance>2</baseChance>
+    <jobDef>NS_TaijutsuTraining</jobDef>
+    <joyKind>Gaming_Dexterity</joyKind>
+    <thingDefs>
+      <li>NS_TaijutsuTrainingSpot</li>
+    </thingDefs>
+  </JoyGiverDef>
+</Defs>

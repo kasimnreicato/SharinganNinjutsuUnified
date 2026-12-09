@@ -1,0 +1,603 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ResearchTabDef>
+    <defName>NS_NinjaScience</defName>
+    <label>Ninja technology</label>
+  </ResearchTabDef>
+  <ResearchProjectDef>
+    <defName>NSR_Basics</defName>
+    <label>Ninja basic training</label>
+    <description>Unlock chakra training spots and taijutsu training posts.</description>
+    <baseCost>300</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>0</researchViewX>
+    <researchViewY>2.1</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NSR_Commissions</defName>
+    <label>Ninja commission system</label>
+    <description>Unlock bounty boards and ninja caravan contacts.</description>
+    <baseCost>500</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>1</researchViewX>
+    <researchViewY>1.8</researchViewY>
+    <prerequisites>
+      <li>NSR_Basics</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NSR_ChakraTheory1</defName>
+    <label>Chakra theory 1</label>
+    <description>Chakra facility training speed +15%.</description>
+    <baseCost>800</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>8</researchViewX>
+    <researchViewY>3.6</researchViewY>
+    <prerequisites>
+      <li>NSR_Commissions</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NSR_ChakraTheory2</defName>
+    <label>Chakra theory 2</label>
+    <description>Chakra facility training speed +30% total.</description>
+    <baseCost>1600</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>9</researchViewX>
+    <researchViewY>3.6</researchViewY>
+    <prerequisites>
+      <li>NSR_ChakraTheory1</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NSR_ChakraTheory3</defName>
+    <label>Chakra theory 3</label>
+    <description>Chakra facility training speed +50% total.</description>
+    <baseCost>3200</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>10</researchViewX>
+    <researchViewY>3.6</researchViewY>
+    <prerequisites>
+      <li>NSR_ChakraTheory2</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NSR_DeepTraining1</defName>
+    <label>Advanced chakra training 1</label>
+    <description>Daily chakra training allowance +2, earned by facility training.</description>
+    <baseCost>1000</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>7</researchViewX>
+    <researchViewY>4.2</researchViewY>
+    <prerequisites>
+      <li>NSR_ChakraTheory1</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NSR_DeepTraining2</defName>
+    <label>Advanced chakra training 2</label>
+    <description>Daily chakra training allowance +4 total.</description>
+    <baseCost>2200</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>8</researchViewX>
+    <researchViewY>4.2</researchViewY>
+    <prerequisites>
+      <li>NSR_DeepTraining1</li>
+      <li>NSR_ChakraTheory2</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NSR_DeepTraining3</defName>
+    <label>Advanced chakra training 3</label>
+    <description>Daily chakra training allowance +6 total.</description>
+    <baseCost>4000</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>9</researchViewX>
+    <researchViewY>4.2</researchViewY>
+    <prerequisites>
+      <li>NSR_DeepTraining2</li>
+      <li>NSR_ChakraTheory3</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NSR_Taijutsu1</defName>
+    <label>Taijutsu course 1</label>
+    <description>Post training speed +15%; daily body allowance +1.</description>
+    <baseCost>800</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>7</researchViewX>
+    <researchViewY>2.4</researchViewY>
+    <prerequisites>
+      <li>NSR_ChakraTheory1</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NSR_Taijutsu2</defName>
+    <label>Taijutsu course 2</label>
+    <description>Post training speed +30%; daily body allowance +2 total.</description>
+    <baseCost>1800</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>8</researchViewX>
+    <researchViewY>2.4</researchViewY>
+    <prerequisites>
+      <li>NSR_Taijutsu1</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NSR_Taijutsu3</defName>
+    <label>Taijutsu course 3</label>
+    <description>Post training speed +50%; daily body allowance +3 total.</description>
+    <baseCost>3600</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>9</researchViewX>
+    <researchViewY>2.4</researchViewY>
+    <prerequisites>
+      <li>NSR_Taijutsu2</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NSR_Medical1</defName>
+    <label>Chakra medicine 1</label>
+    <description>Understanding: Mystic Palm restores up to 18 on one ordinary injury; 9 without this research.</description>
+    <baseCost>1200</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>7</researchViewX>
+    <researchViewY>3</researchViewY>
+    <prerequisites>
+      <li>NSR_ChakraTheory1</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NSR_Medical2</defName>
+    <label>Chakra medicine 2</label>
+    <description>Mastery: treat up to three ordinary injuries, up to 18 each.</description>
+    <baseCost>2800</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>8</researchViewX>
+    <researchViewY>3</researchViewY>
+    <prerequisites>
+      <li>NSR_Medical1</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NSR_Medical3</defName>
+    <label>Chakra medicine 3</label>
+    <description>Perfection: fully heal ordinary injuries, paying additional chakra by healing amount. No limb regrowth, permanent scars or diseases.</description>
+    <baseCost>6000</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>9</researchViewX>
+    <researchViewY>3</researchViewY>
+    <prerequisites>
+      <li>NSR_Medical2</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>SC_SharinganCybernetics</defName>
+    <label>Sharingan mechanism analysis</label>
+    <description>Unlock harvesting and implant surgery for this eye tier. Requires a physical eye.</description>
+    <baseCost>800</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>1</researchViewX>
+    <researchViewY>4.2</researchViewY>
+    <prerequisites>
+      <li>NSR_Basics</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NSR_DoubleTomoe</defName>
+    <label>Double-tomoe technology</label>
+    <description>Unlock harvesting and implant surgery for this eye tier. Requires a physical eye.</description>
+    <baseCost>1200</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>2</researchViewX>
+    <researchViewY>4.2</researchViewY>
+    <prerequisites>
+      <li>SC_SharinganCybernetics</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NSR_TripleTomoe</defName>
+    <label>Triple-tomoe technology</label>
+    <description>Unlock harvesting and implant surgery for this eye tier. Requires a physical eye.</description>
+    <baseCost>1800</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>3</researchViewX>
+    <researchViewY>4.2</researchViewY>
+    <prerequisites>
+      <li>NSR_DoubleTomoe</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>SC_MangekyoCybernetics</defName>
+    <label>Mangekyo ocular architecture</label>
+    <description>Unlock harvesting and implant surgery for this eye tier. Requires a physical eye.</description>
+    <baseCost>2500</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>4</researchViewX>
+    <researchViewY>4.2</researchViewY>
+    <prerequisites>
+      <li>NSR_TripleTomoe</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>SC_IzanagiCellTransplant</defName>
+    <label>移植细胞</label>
+    <description>解锁在躯干反复植入三勾玉写轮眼的手术。躯干眼只作为伊邪那岐的备用眼，复活成功时优先消耗一只并使其失明。</description>
+    <baseCost>3200</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>6</researchViewX>
+    <researchViewY>2.4</researchViewY>
+    <prerequisites><li>SC_MangekyoCybernetics</li></prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NSR_EternalMangekyo</defName>
+    <label>Eternal Mangekyo fusion</label>
+    <description>Unlock harvesting and implant surgery for this eye tier. Requires a physical eye.</description>
+    <baseCost>5000</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>5</researchViewX>
+    <researchViewY>4.2</researchViewY>
+    <prerequisites>
+      <li>SC_MangekyoCybernetics</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NSR_Rinnegan</defName>
+    <label>Rinnegan mechanism analysis</label>
+    <description>Unlock harvesting and implant surgery for this eye tier. Requires a physical eye.</description>
+    <baseCost>8000</baseCost>
+    <techLevel>Spacer</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>6</researchViewX>
+    <researchViewY>4.2</researchViewY>
+    <prerequisites>
+      <li>NSR_EternalMangekyo</li>
+      <li>SC_HashiramaCellsResearch</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NSR_OcularCapacity1</defName>
+    <label>Ocular reserve research 1</label>
+    <description>Ocular capacity +10%.</description>
+    <baseCost>1200</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>4</researchViewX>
+    <researchViewY>3.6</researchViewY>
+    <prerequisites>
+      <li>NSR_TripleTomoe</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NSR_OcularCapacity2</defName>
+    <label>Ocular reserve research 2</label>
+    <description>Ocular capacity +20% total.</description>
+    <baseCost>2800</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>5</researchViewX>
+    <researchViewY>3.6</researchViewY>
+    <prerequisites>
+      <li>NSR_OcularCapacity1</li>
+      <li>SC_MangekyoCybernetics</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NSR_OcularCapacity3</defName>
+    <label>Ocular reserve research 3</label>
+    <description>Ocular capacity +30% total.</description>
+    <baseCost>5000</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>6</researchViewX>
+    <researchViewY>3.6</researchViewY>
+    <prerequisites>
+      <li>NSR_OcularCapacity2</li>
+      <li>NSR_EternalMangekyo</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NSR_Bookkeeping1</defName>
+    <label>Ninja bookkeeping 1</label>
+    <description>Task gross cash +2% total before the 20% wage. Deposits and captive hand-ins excluded.</description>
+    <baseCost>600</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>3</researchViewX>
+    <researchViewY>0</researchViewY>
+    <prerequisites>
+      <li>NSR_Commissions</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NSR_Bookkeeping2</defName>
+    <label>Ninja bookkeeping 2</label>
+    <description>Task gross cash +4% total before the 20% wage. Deposits and captive hand-ins excluded.</description>
+    <baseCost>1000</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>4</researchViewX>
+    <researchViewY>0</researchViewY>
+    <prerequisites>
+      <li>NSR_Bookkeeping1</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NSR_Bookkeeping3</defName>
+    <label>Ninja bookkeeping 3</label>
+    <description>Task gross cash +6% total before the 20% wage. Deposits and captive hand-ins excluded.</description>
+    <baseCost>1600</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>5</researchViewX>
+    <researchViewY>0</researchViewY>
+    <prerequisites>
+      <li>NSR_Bookkeeping2</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NSR_Bookkeeping4</defName>
+    <label>Ninja bookkeeping 4</label>
+    <description>Task gross cash +8% total before the 20% wage. Deposits and captive hand-ins excluded.</description>
+    <baseCost>2400</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>6</researchViewX>
+    <researchViewY>0</researchViewY>
+    <prerequisites>
+      <li>NSR_Bookkeeping3</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NSR_Bookkeeping5</defName>
+    <label>Ninja bookkeeping 5</label>
+    <description>Task gross cash +10% total before the 20% wage. Deposits and captive hand-ins excluded.</description>
+    <baseCost>3600</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>7</researchViewX>
+    <researchViewY>0</researchViewY>
+    <prerequisites>
+      <li>NSR_Bookkeeping4</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NSR_Negotiation1</defName>
+    <label>Negotiation research 1</label>
+    <description>Task goodwill +20%; goods purchased in ryo cost 3% less. Exchange rate unchanged.</description>
+    <baseCost>1200</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>3</researchViewX>
+    <researchViewY>0.6</researchViewY>
+    <prerequisites>
+      <li>NSR_Commissions</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NSR_Negotiation2</defName>
+    <label>Negotiation research 2</label>
+    <description>Task goodwill +40%; ryo goods discount 5% total. Exchange rate unchanged.</description>
+    <baseCost>2600</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>4</researchViewX>
+    <researchViewY>0.6</researchViewY>
+    <prerequisites>
+      <li>NSR_Negotiation1</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NSR_Intelligence1</defName>
+    <label>Intelligence gathering 1</label>
+    <description>Unlocked high-tier extra-offer weight +10%; reveal headcount and weapon composition.</description>
+    <baseCost>1200</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>3</researchViewX>
+    <researchViewY>1.2</researchViewY>
+    <prerequisites>
+      <li>NSR_Commissions</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NSR_Intelligence2</defName>
+    <label>Intelligence gathering 2</label>
+    <description>High-tier extra-offer weight +20% total; also reveal technique and advanced-eye intelligence.</description>
+    <baseCost>2800</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>4</researchViewX>
+    <researchViewY>1.2</researchViewY>
+    <prerequisites>
+      <li>NSR_Intelligence1</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NSR_BountySystem1</defName>
+    <label>Bounty system understanding 1</label>
+    <description>Independent rogue captive hand-in reward +10%. Once per captive.</description>
+    <baseCost>1000</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>3</researchViewX>
+    <researchViewY>1.8</researchViewY>
+    <prerequisites>
+      <li>NSR_Commissions</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NSR_BountySystem2</defName>
+    <label>Bounty system understanding 2</label>
+    <description>Independent rogue captive reward +20% total. Kill tasks still require kills.</description>
+    <baseCost>2200</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>4</researchViewX>
+    <researchViewY>1.8</researchViewY>
+    <prerequisites>
+      <li>NSR_BountySystem1</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NSR_AwayLogistics1</defName>
+    <label>Squad logistics 1</label>
+    <description>Gathering, delivery, escort and work duration -5%. Team score remains additive.</description>
+    <baseCost>1200</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>3</researchViewX>
+    <researchViewY>2.4</researchViewY>
+    <prerequisites>
+      <li>NSR_Commissions</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NSR_AwayLogistics2</defName>
+    <label>Squad logistics 2</label>
+    <description>Away task duration -10% total. Team score remains additive.</description>
+    <baseCost>2600</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>4</researchViewX>
+    <researchViewY>2.4</researchViewY>
+    <prerequisites>
+      <li>NSR_AwayLogistics1</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NSR_ToolImprovement1</defName>
+    <label>Tactical tool improvement 1</label>
+    <description>Smoke duration +25%; flash blindness duration +20%. Stun unchanged.</description>
+    <baseCost>800</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>3</researchViewX>
+    <researchViewY>3</researchViewY>
+    <prerequisites>
+      <li>NSR_Commissions</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NSR_ToolImprovement2</defName>
+    <label>Tactical tool improvement 2</label>
+    <description>Smoke duration +40%; blindness duration +40% total. Stun unchanged.</description>
+    <baseCost>1800</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>4</researchViewX>
+    <researchViewY>3</researchViewY>
+    <prerequisites>
+      <li>NSR_ToolImprovement1</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NSR_Recovery1</defName>
+    <label>Chakra recuperation 1</label>
+    <description>Out-of-combat chakra recovery +10%.</description>
+    <baseCost>1000</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>7</researchViewX>
+    <researchViewY>1.8</researchViewY>
+    <prerequisites>
+      <li>NSR_ChakraTheory1</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NSR_Recovery2</defName>
+    <label>Chakra recuperation 2</label>
+    <description>Out-of-combat chakra recovery +20% total.</description>
+    <baseCost>2200</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>8</researchViewX>
+    <researchViewY>1.8</researchViewY>
+    <prerequisites>
+      <li>NSR_Recovery1</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NSR_OcularTolerance1</defName>
+    <label>Ocular tolerance 1</label>
+    <description>Mangekyo blindness accumulation -10%; blindness remains possible.</description>
+    <baseCost>1800</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>5</researchViewX>
+    <researchViewY>3</researchViewY>
+    <prerequisites>
+      <li>SC_MangekyoCybernetics</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NSR_OcularTolerance2</defName>
+    <label>Ocular tolerance 2</label>
+    <description>Mangekyo blindness accumulation -20% total; blindness remains possible.</description>
+    <baseCost>3200</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>6</researchViewX>
+    <researchViewY>3</researchViewY>
+    <prerequisites>
+      <li>NSR_OcularTolerance1</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>SC_HashiramaCellsResearch</defName>
+    <label>柱间细胞培育</label>
+    <description>研究超高活性再生细胞的稳定化、培育和人体植入技术。</description>
+    <baseCost>20000</baseCost>
+    <techLevel>Archotech</techLevel>
+    <prerequisites>
+      <li>SC_MangekyoCybernetics</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+    <researchViewX>5</researchViewX>
+    <researchViewY>2.4</researchViewY>
+    <tab>NS_NinjaScience</tab>
+  </ResearchProjectDef>
+</Defs>

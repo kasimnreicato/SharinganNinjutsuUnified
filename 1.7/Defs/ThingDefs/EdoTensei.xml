@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="NS_ScrollBase">
+    <defName>NS_ScrollEdoTensei</defName>
+    <label>卷轴：秽土转生</label>
+    <description>用人形遗体和祭品复活死者。可直接复活，也可准备棺材后召唤。耗 150 查克拉。</description>
+    <statBases>
+      <MarketValue>4200</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Book">
+        <nameMaker>Namer_Schematic</nameMaker>
+        <descriptionMaker>Description_Schematic</descriptionMaker>
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_EdoTensei</abilityDef>
+            <learningRequired>8000</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef>
+    <defName>NS_EdoCoffin</defName>
+    <label>秽土木棺</label>
+    <description>仪式完成后升起的木棺。内部保存着秽土体；升起完成后选中棺材，点击“打开棺材”让其现身。封闭棺材及内部秽土体会随存档保存。</description>
+    <thingClass>NinjutsuSystem.Thing_EdoCoffin</thingClass>
+    <category>Item</category>
+    <useHitPoints>false</useHitPoints>
+    <neverMultiSelect>true</neverMultiSelect>
+    <graphicData>
+      <texPath>Things/Effects/EdoCoffin</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.7</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>0</MarketValue>
+      <Mass>40</Mass>
+      <DeteriorationRate>0</DeteriorationRate>
+      <Flammability>0</Flammability>
+    </statBases>
+    <pathCost>0</pathCost>
+    <selectable>true</selectable>
+    <drawerType>RealtimeOnly</drawerType>
+  </ThingDef>
+  <ThingDef>
+    <defName>NS_EdoRitualAnchor</defName>
+    <label>秽土准备</label>
+    <description>准备中的术式。</description>
+    <thingClass>NinjutsuSystem.Thing_EdoCoffin</thingClass>
+    <category>Item</category>
+    <useHitPoints>false</useHitPoints>
+    <neverMultiSelect>true</neverMultiSelect>
+    <graphicData>
+      <texPath>Things/Effects/EdoCoffin</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.7</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>0</MarketValue>
+      <Mass>40</Mass>
+      <DeteriorationRate>0</DeteriorationRate>
+      <Flammability>0</Flammability>
+    </statBases>
+    <pathCost>0</pathCost>
+    <selectable>false</selectable>
+    <drawerType>RealtimeOnly</drawerType>
+  </ThingDef>
+</Defs>

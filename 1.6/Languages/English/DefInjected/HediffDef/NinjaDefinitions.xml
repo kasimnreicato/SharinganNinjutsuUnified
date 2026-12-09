@@ -1,0 +1,125 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NS_ChakraAffinity.description>Chakra constitution and primary affinity fixed at birth. Acquiring other natures does not change innate affinities.</NS_ChakraAffinity.description>
+  <NS_ChakraAffinity.label>Innate Chakra Constitution</NS_ChakraAffinity.label>
+  <NS_ChakraExhaustion.description>Whole-body exhaustion caused by excessive chakra expenditure or overdraft.</NS_ChakraExhaustion.description>
+  <NS_ChakraExhaustion.label>Chakra Exhaustion</NS_ChakraExhaustion.label>
+  <NS_ChakraSystem.description>Stores and circulates chakra for ninjutsu.</NS_ChakraSystem.description>
+  <NS_ChakraSystem.label>Chakra Network</NS_ChakraSystem.label>
+  <NS_CircuitShutdown.description>Lightning disrupts circuits, temporarily preventing movement and attacks.</NS_CircuitShutdown.description>
+  <NS_CircuitShutdown.label>Circuit Shutdown</NS_CircuitShutdown.label>
+  <NS_EarthFistArmor.description>Stone-coated arms add heavy Earth Release melee damage and can break light walls. Lasts 30 seconds.</NS_EarthFistArmor.description>
+  <NS_EarthFistArmor.label>Earth Fist: Stone Arms</NS_EarthFistArmor.label>
+  <NS_EarthPrison.description>A rock cage prevents movement, attacks and casting, dealing blunt damage each second. Intense Fire Release can break it.</NS_EarthPrison.description>
+  <NS_EarthPrison.label>Earth Prison Restraint</NS_EarthPrison.label>
+  <NS_EightGatesActive.description>An explosive state that removes bodily limits. Higher gates bring greater bonuses and recoil.</NS_EightGatesActive.description>
+  <NS_EightGatesActive.label>Eight Gates</NS_EightGatesActive.label>
+  <NS_EightGatesAuraBlue.description>Seventh-gate blue-white steam follows the dressed body silhouette, rises from its edges and gradually fades.</NS_EightGatesAuraBlue.description>
+  <NS_EightGatesAuraBlue.label>Blue Gates Aura</NS_EightGatesAuraBlue.label>
+  <NS_EightGatesAuraGreen.description>Green aura follows the dressed body silhouette. Steam rises from its exterior edge and gradually fades.</NS_EightGatesAuraGreen.description>
+  <NS_EightGatesAuraGreen.label>Green Gates Aura</NS_EightGatesAuraGreen.label>
+  <NS_EightGatesAuraRed.description>Eighth-gate red vapor follows the dressed body silhouette, rises from its edges and gradually fades.</NS_EightGatesAuraRed.description>
+  <NS_EightGatesAuraRed.label>Red Gates Aura</NS_EightGatesAuraRed.label>
+  <NS_EightGatesTraining.description>Permanently stores gate unlocks, cumulative Asakujaku and Hirudora training, remaining uses and recovery time, independently of chakra and current gate state.</NS_EightGatesTraining.description>
+  <NS_EightGatesTraining.label>Eight Gates Training Record</NS_EightGatesTraining.label>
+  <NS_ElementalBleeding.description>Ongoing bleeding caused by wind blades or high-pressure water.</NS_ElementalBleeding.description>
+  <NS_ElementalBleeding.label>Wind Laceration</NS_ElementalBleeding.label>
+  <NS_ElementalBurn.description>Stacking Fire Release burns deal flame damage each second. Water Release removes them; rain gradually weakens them.</NS_ElementalBurn.description>
+  <NS_ElementalBurn.label>Elemental Burn</NS_ElementalBurn.label>
+  <NS_ElementalParalysis.description>Lightning disrupts nerves and muscles, reducing movement speed by 70% and slowing melee attacks.</NS_ElementalParalysis.description>
+  <NS_ElementalParalysis.label>Paralysis</NS_ElementalParalysis.label>
+  <NS_FireDragonClawEnchant.description>The next melee hit within 30 seconds triggers a three-cell fire burst, burning creatures other than the caster.</NS_FireDragonClawEnchant.description>
+  <NS_FireDragonClawEnchant.label>Fire Dragon Claw Ready</NS_FireDragonClawEnchant.label>
+  <NS_FireStrikeEnchant.description>For 30 seconds, melee hits trigger small flame shots. In combat it also attacks enemies within three cells each second, stacking elemental burns.</NS_FireStrikeEnchant.description>
+  <NS_FireStrikeEnchant.label>Great Fire Strike Enchantment</NS_FireStrikeEnchant.label>
+  <NS_LightningChakraModeActive.description>A fast-flowing lightning chakra cloak. Damage remaining after armor drains chakra first.</NS_LightningChakraModeActive.description>
+  <NS_LightningChakraModeActive.label>Lightning Chakra Mode</NS_LightningChakraModeActive.label>
+  <NS_LightningFangsActive.description>Lightning chakra enhances melee for 30 seconds, adding shocks, paralysis and conductive arcs extending seven cells ahead.</NS_LightningFangsActive.description>
+  <NS_LightningFangsActive.label>Lightning Fangs Enchantment</NS_LightningFangsActive.label>
+  <NS_RasenganBuff.description>A rotating Rasengan is ready beside the caster. The next successful melee hit gains 80% attack damage and consumes the orb.</NS_RasenganBuff.description>
+  <NS_RasenganBuff.label>Rasengan Ready</NS_RasenganBuff.label>
+  <NS_SageModeActive.description>A sage state balancing chakra and natural energy.</NS_SageModeActive.description>
+  <NS_SageModeActive.label>Sage Mode</NS_SageModeActive.label>
+  <NS_ShadowCloneMarker.description>A physical chakra clone copying appearance, background, traits, skills, learned techniques and training progress, excluding implants. It takes normal injuries and disperses upon lethal damage. Its disappearance is not treated as a normal colonist death.</NS_ShadowCloneMarker.description>
+  <NS_ShadowCloneMarker.label>Shadow Clone</NS_ShadowCloneMarker.label>
+  <NS_SoldierPillAftereffects.description>Overuse causes agitation, insomnia, fatigue and irritability. Severe exposure causes sluggish nerves, reduced sight and hearing, and possible cardiac crisis or shock. Another pill does not remove existing effects.</NS_SoldierPillAftereffects.description>
+  <NS_SoldierPillAftereffects.label>Soldier Pill Withdrawal</NS_SoldierPillAftereffects.label>
+  <NS_SoldierPillAftereffects.stages.0.label>Agitation, insomnia, irritability</NS_SoldierPillAftereffects.stages.0.label>
+  <NS_SoldierPillAftereffects.stages.1.label>Sluggish nerves, impaired perception</NS_SoldierPillAftereffects.stages.1.label>
+  <NS_SoldierPillAftereffects.stages.2.label>Severe neurological disruption</NS_SoldierPillAftereffects.stages.2.label>
+  <NS_SoldierPillShock.description>Acute shock prevents action for about two hours. Associated cardiac crises still need treatment.</NS_SoldierPillShock.description>
+  <NS_SoldierPillShock.label>Soldier Pill Overdose: Shock</NS_SoldierPillShock.label>
+  <NS_SoldierPillSustenance.description>Provides energy for 24 hours without hunger depletion. Repeated doses refresh the duration rather than stacking it.</NS_SoldierPillSustenance.description>
+  <NS_SoldierPillSustenance.label>Soldier Pill Sustenance</NS_SoldierPillSustenance.label>
+  <NS_SoldierPillTolerance.description>Counts doses over the last three days. Each repeat restores only 40% as much chakra and rest as the previous dose. Individual records expire after three days. Overuse triggers withdrawal when the effect ends.</NS_SoldierPillTolerance.description>
+  <NS_SoldierPillTolerance.label>Soldier Pill Tolerance</NS_SoldierPillTolerance.label>
+  <NS_SwampSlow.description>Sticky mud reduces movement speed by 90%. The slowing effect briefly lingers after leaving the swamp.</NS_SwampSlow.description>
+  <NS_SwampSlow.label>Swamp Entrapment</NS_SwampSlow.label>
+  <NS_TransformationHediff.description>Chakra copies the target's appearance and faction identity. Attacking ends the disguise immediately.</NS_TransformationHediff.description>
+  <NS_TransformationHediff.label>Transformation</NS_TransformationHediff.label>
+  <NS_WaterPrison.description>Prevents movement, attacks and seals while dealing suffocation damage. Lightning piercing the prison causes an extra shock.</NS_WaterPrison.description>
+  <NS_WaterPrison.label>Water Prison Suffocation</NS_WaterPrison.label>
+  <NS_WaterVortexSlow.description>Water Vortex reduces movement speed by 50%; fades quickly after leaving the field.</NS_WaterVortexSlow.description>
+  <NS_WaterVortexSlow.label>Water Vortex Drag</NS_WaterVortexSlow.label>
+  <NS_Wet.description>Soaked by Water Release. Reduces Fire Release damage but increases lightning damage and chaining.</NS_Wet.description>
+  <NS_Wet.label>Wet</NS_Wet.label>
+  <NS_WindBladeEnchant.description>For 30 seconds, melee hits add piercing wind cuts and ongoing bleeding.</NS_WindBladeEnchant.description>
+  <NS_WindBladeEnchant.label>Wind Hand Blade</NS_WindBladeEnchant.label>
+  <SC_AsakujakuChannel.description>Rapid punches continuously release flame shots over the target area.</SC_AsakujakuChannel.description>
+  <SC_AsakujakuChannel.label>Asakujaku Volley</SC_AsakujakuChannel.label>
+  <SC_BlindMangekyoHediff.description>Permanently blinded by ocular overuse. Provides no bonuses or techniques; can only be removed as a discarded artificial eye.</SC_BlindMangekyoHediff.description>
+  <SC_BlindMangekyoHediff.label>Blind Mangekyo Sharingan</SC_BlindMangekyoHediff.label>
+  <SC_DustReleaseStrain.description>Legacy Dust Release strain. Repeated casts worsen pain and movement for a day, potentially damaging organs or causing heart failure.</SC_DustReleaseStrain.description>
+  <SC_DustReleaseStrain.label>Dust Release Strain</SC_DustReleaseStrain.label>
+  <SC_DustReleaseStrain.stages.0.label>Single cast</SC_DustReleaseStrain.stages.0.label>
+  <SC_DustReleaseStrain.stages.1.label>Repeated casts</SC_DustReleaseStrain.stages.1.label>
+  <SC_DustReleaseStrain.stages.2.label>Organ damage</SC_DustReleaseStrain.stages.2.label>
+  <SC_DustReleaseStrain.stages.3.label>Heart failure</SC_DustReleaseStrain.stages.3.label>
+  <SC_FlyingRaijinMarkHediff.description>A teleportation seal is inscribed on the target. Its owner can instantly teleport beside them.</SC_FlyingRaijinMarkHediff.description>
+  <SC_FlyingRaijinMarkHediff.label>Flying Raijin Mark</SC_FlyingRaijinMarkHediff.label>
+  <SC_HashiramaCellsHediff.description>Maximum chakra +70%, recovery +50%, natural injury healing +200%. Preserves regeneration and the existing 80% damage resistance. Water and Earth are separately required for Wood Release. Cannot stack duplicate implants.</SC_HashiramaCellsHediff.description>
+  <SC_HashiramaCellsHediff.label>Hashirama cells</SC_HashiramaCellsHediff.label>
+  <SC_HypnosisControlled.description>Sharingan genjutsu altered the target's judgment; they temporarily regard the caster's faction as allies.</SC_HypnosisControlled.description>
+  <SC_HypnosisControlled.label>Hypnosis Eye Control</SC_HypnosisControlled.label>
+  <SC_InsightModeBuff.description>The Sharingan rapidly reads movement, distance and attack trajectories.</SC_InsightModeBuff.description>
+  <SC_InsightModeBuff.label>Sharingan Insight</SC_InsightModeBuff.label>
+  <SC_InsightModeDualBuff.description>Both Sharingan eyes read almost every surrounding attack trajectory.</SC_InsightModeDualBuff.description>
+  <SC_InsightModeDualBuff.label>Dual-Eye Sharingan Insight</SC_InsightModeDualBuff.label>
+  <SC_IzanagiActive.description>Reality is briefly rewritten. Fatal injuries during the effect become an illusion.</SC_IzanagiActive.description>
+  <SC_IzanagiActive.label>Izanagi</SC_IzanagiActive.label>
+  <SC_KamuiIntangible.description>Most of the body is in another dimension; ordinary attacks cannot harm it.</SC_KamuiIntangible.description>
+  <SC_KamuiIntangible.label>Kamui Intangibility</SC_KamuiIntangible.label>
+  <SC_MangekyoEyestrain.description>Irreversible vision loss from excessive ocular techniques. Further use eventually blinds the corresponding eye.</SC_MangekyoEyestrain.description>
+  <SC_MangekyoEyestrain.label>Mangekyo Eyestrain</SC_MangekyoEyestrain.label>
+  <SC_MangekyoEyestrain.stages.0.label>Mild</SC_MangekyoEyestrain.stages.0.label>
+  <SC_MangekyoEyestrain.stages.1.label>Severe</SC_MangekyoEyestrain.stages.1.label>
+  <SC_MangekyoEyestrain.stages.2.label>Nearly blind</SC_MangekyoEyestrain.stages.2.label>
+  <SC_NightGuyDash.description>Convert remaining life into a red dragon-shaped dash that distorts space. Almost impossible to hit during the dash.</SC_NightGuyDash.description>
+  <SC_NightGuyDash.label>Night Guy: Crimson Beast</SC_NightGuyDash.label>
+  <SC_NightGuyLock.description>Space distorted by Night Guy completely prevents movement.</SC_NightGuyLock.description>
+  <SC_NightGuyLock.label>Night Guy: Spatial Lock</SC_NightGuyLock.label>
+  <SC_NightGuyRecoil.description>Severe recoil after the final kick: both legs are badly injured, the body collapses and cannot move.</SC_NightGuyRecoil.description>
+  <SC_NightGuyRecoil.label>Night Guy Recoil</SC_NightGuyRecoil.label>
+  <SC_OcularPowerReserve.description>An independent energy reserve used by Sharingan and Rinnegan techniques.</SC_OcularPowerReserve.description>
+  <SC_OcularPowerReserve.label>Ocular Energy Reserve</SC_OcularPowerReserve.label>
+  <SC_RinneganHediff.description>An advanced ocular implant controlling repulsion, gravity, space, life and death, enhancing almost every capability.</SC_RinneganHediff.description>
+  <SC_RinneganHediff.label>Rinnegan</SC_RinneganHediff.label>
+  <SC_SageCharging.description>Gather natural energy while standing still. Movement or being downed interrupts gathering. Click Sage Mode again to finish and enter the mode.</SC_SageCharging.description>
+  <SC_SageCharging.label>Gathering Natural Energy</SC_SageCharging.label>
+  <SC_SekizoChannel.description>Launch increasingly fast air attacks, rapidly repositioning after each strike.</SC_SekizoChannel.description>
+  <SC_SekizoChannel.label>Sekizo: Five-Step Combo</SC_SekizoChannel.label>
+  <SC_ShriRaGuardActive.description>Automatically release a small repulsion burst when a hostile attack is about to land. Mere proximity does not trigger it.</SC_ShriRaGuardActive.description>
+  <SC_ShriRaGuardActive.label>Shinra Tensei: Automatic Defense</SC_ShriRaGuardActive.label>
+  <SC_TsukuyomiDown.description>An endless mental world shattered consciousness, leaving the target downed.</SC_TsukuyomiDown.description>
+  <SC_TsukuyomiDown.label>Tsukuyomi: Mental Collapse</SC_TsukuyomiDown.label>
+  <SC_TsukuyomiSlow.description>Mental pressure from Tsukuyomi greatly slows action.</SC_TsukuyomiSlow.description>
+  <SC_TsukuyomiSlow.label>Tsukuyomi: Mental Slowdown</SC_TsukuyomiSlow.label>
+  <SC_WoodCloneHediff.description>A physical clone copying background, skills, personality and appearance. It survives damage but dissolves on death or dismissal, leaving no corpse.</SC_WoodCloneHediff.description>
+  <SC_WoodCloneHediff.label>Wood Clone</SC_WoodCloneHediff.label>
+  <SC_WoodReleaseBind.description>Forest branches tightly bind the target, almost preventing movement.</SC_WoodReleaseBind.description>
+  <SC_WoodReleaseBind.label>Wood Restraint</SC_WoodReleaseBind.label>
+  <SC_WoodReleaseSlow.description>Roots in the Wood Release forest greatly slow movement.</SC_WoodReleaseSlow.description>
+  <SC_WoodReleaseSlow.label>Wood Entanglement</SC_WoodReleaseSlow.label>
+  <NS_OdamaRasenganBuff.label>Odama Rasengan Ready</NS_OdamaRasenganBuff.label>
+  <NS_OdamaRasenganBuff.description>A larger rotating Rasengan is ready beside the caster. The next successful melee hit releases it; it has twice the base impact damage of Rasengan.</NS_OdamaRasenganBuff.description>
+</LanguageData>

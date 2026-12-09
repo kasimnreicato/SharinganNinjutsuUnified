@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SC_MolecularDisintegration.deathMessage>{0} was molecularly disintegrated by Dust Release, leaving no remains.</SC_MolecularDisintegration.deathMessage>
+  <SC_MolecularDisintegration.label>Molecular Disintegration</SC_MolecularDisintegration.label>
+</LanguageData>

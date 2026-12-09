@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NBT_Title>Gentle Beast Transfer · Advanced Sealing Transfer</NBT_Title>
+  <NBT_Intro>Prepare a medical-bed sealing ritual. Choose the beast to transfer, its current host, a new host, and a sealer who knows Eight Trigrams Seal. All three roles require different people.</NBT_Intro>
+  <NBT_Donor>Original jinchuriki</NBT_Donor>
+  <NBT_Vessel>New host</NBT_Vessel>
+  <NBT_Sealer>Sealer (Eight Trigrams Seal)</NBT_Sealer>
+  <NBT_Select>Select…</NBT_Select>
+  <NBT_NoneAvailable>No eligible participants</NBT_NoneAvailable>
+  <NBT_Bed>Medical bed</NBT_Bed>
+  <NBT_NoMedicalBed>No usable medical bed</NBT_NoMedicalBed>
+  <NBT_Beast>Tailed beast: {0}</NBT_Beast>
+  <NBT_Estimate>Estimated success: {0}
+Sealer personal chakra cost: {1}
+Channeling duration: {2}</NBT_Estimate>
+  <NBT_Factors>Knowledge: {0}/20
+Ninjutsu: {1}/20
+Both improve success (maximum 99%).</NBT_Factors>
+  <NBT_Consequences>Success: the original host is weakened for 5 days. The new host suffers no mental shock, negative memory or random mental break and starts a new bond. Failure or interruption still causes trauma.</NBT_Consequences>
+  <NBT_Ready>Participants, medical bed and chakra requirements are met.</NBT_Ready>
+  <NBT_Warning>Once channeling starts, interruption, injury or failure releases an enraged beast. Cancelling preparation is harmless.</NBT_Warning>
+  <NBT_Begin>Prepare transfer</NBT_Begin>
+  <NBT_Cancel>Interrupt beast transfer</NBT_Cancel>
+  <NBT_DonorInvalid>Select a living jinchuriki and one of their transferable beasts.</NBT_DonorInvalid>
+  <NBT_VesselInvalid>Select a different living human on the same map as the new host.</NBT_VesselInvalid>
+  <NBT_SealerInvalid>Select a different conscious allied real human who knows Eight Trigrams Seal and is not seal-blocked.</NBT_SealerInvalid>
+  <NBT_ParticipantsUnfit>A participant is stunned or in a mental state.</NBT_ParticipantsUnfit>
+  <NBT_Busy>A participant is already assigned to a beast transfer.</NBT_Busy>
+  <NBT_BedInvalid>Select an unoccupied medical bed suitable for the original host. Ordinary beds marked medical are supported.</NBT_BedInvalid>
+  <NBT_MoveDonor>Rescue the downed original host to the selected medical bed first.</NBT_MoveDonor>
+  <NBT_Unreachable>The bed is unreachable or there is no space beside it. A downed new host must already be in a bed within 3 cells.</NBT_Unreachable>
+  <NBT_NotEnoughChakra>The sealer needs at least {0} personal chakra. Beast reserves and bodily overdraft are not used.</NBT_NotEnoughChakra>
+  <NBT_Gathering>Preparing a gentle beast transfer; participants are gathering at the medical bed.</NBT_Gathering>
+  <NBT_ChannelStarted>Advanced sealing transfer has begun. Interrupting now will unleash the tailed beast!</NBT_ChannelStarted>
+  <NBT_Success>Gentle transfer succeeded: the beast moved from {0} into {1}. The original host survives but needs rest.</NBT_Success>
+  <NBT_FailedTitle>Sealing transfer interrupted: enraged beast</NBT_FailedTitle>
+  <NBT_FailedText>Advanced sealing transfer failed or was interrupted. {0} has escaped its seal and gone berserk. Both participants suffer the transfer shock. Contain the beast!</NBT_FailedText>
+</LanguageData>

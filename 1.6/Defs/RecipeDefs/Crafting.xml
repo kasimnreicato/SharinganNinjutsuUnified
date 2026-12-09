@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RecipeDef>
+    <defName>SC_MakeSingleTomoeEye</defName>
+    <label>make single-tomoe sharingan eye</label>
+    <description>Retired recipe retained for old save compatibility. Sharingan eyes must be recovered and cannot be fabricated.</description>
+    <jobString>Fabricating a single-tomoe sharingan eye.</jobString>
+    <workAmount>12000</workAmount>
+    <workSkill>Crafting</workSkill>
+    <effectWorking>Smith</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <researchPrerequisite>SC_SharinganCybernetics</researchPrerequisite>
+    <skillRequirements><Crafting>8</Crafting></skillRequirements>
+    <ingredients>
+      <li><filter><thingDefs><li>Plasteel</li></thingDefs></filter><count>20</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>4</count></li>
+    </ingredients>
+    <products><SC_SingleTomoeEye>1</SC_SingleTomoeEye></products>
+    <recipeUsers />
+  </RecipeDef>
+  <RecipeDef>
+    <defName>SC_MakeHashiramaCells</defName><label>培育柱间细胞义体</label>
+    <description>使用先进材料培育并稳定柱间细胞。支持保留未完成品，工作中断后可继续培育。</description>
+    <jobString>正在培育柱间细胞义体。</jobString>
+    <workAmount>12000</workAmount><unfinishedThingDef>UnfinishedComponent</unfinishedThingDef><ingredientValueGetterClass>SharinganCybernetics.IngredientValueGetter_Unit210</ingredientValueGetterClass><workSkill>Crafting</workSkill>
+    <effectWorking>Smith</effectWorking><soundWorking>Recipe_Machining</soundWorking>
+    <researchPrerequisite>SC_HashiramaCellsResearch</researchPrerequisite>
+    <skillRequirements><Crafting>15</Crafting></skillRequirements>
+    <ingredients>
+      <li><filter><thingDefs><li>Plasteel</li></thingDefs></filter><count>150</count></li>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>100</count></li>
+      <li><filter><thingDefs><li>Hyperweave</li></thingDefs></filter><count>50</count></li>
+      <li><filter><thingDefs><li>ComponentSpacer</li></thingDefs></filter><count>8</count></li>
+      <li><filter><thingDefs><li>MedicineUltratech</li></thingDefs></filter><count>10</count></li>
+    </ingredients>
+    <products><SC_HashiramaCells>1</SC_HashiramaCells></products>
+    <recipeUsers><li>FabricationBench</li></recipeUsers>
+  </RecipeDef>
+</Defs>
+
+

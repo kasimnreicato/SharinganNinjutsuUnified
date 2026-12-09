@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <FleckDef>
+    <defName>SC_SuperShinraDust</defName>
+    <fleckSystemClass>FleckSystemStatic</fleckSystemClass>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <graphicData>
+      <texPath>Things/Mote/DustPuff</texPath>
+      <graphicClass>Graphic_Fleck</graphicClass>
+      <shaderType>Transparent</shaderType>
+      <color>(210,197,177,235)</color>
+    </graphicData>
+    <fadeInTime>0.01</fadeInTime>
+    <solidTime>0.07</solidTime>
+    <fadeOutTime>0.23</fadeOutTime>
+  </FleckDef>
+  <FleckDef>
+    <defName>SC_SuperShinraHeavyDust</defName>
+    <fleckSystemClass>FleckSystemStatic</fleckSystemClass>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <graphicData>
+      <texPath>Things/Mote/DustPuff</texPath>
+      <graphicClass>Graphic_Fleck</graphicClass>
+      <shaderType>Transparent</shaderType>
+      <color>(130,121,108,250)</color>
+    </graphicData>
+    <fadeInTime>0</fadeInTime>
+    <solidTime>0.1</solidTime>
+    <fadeOutTime>0.31</fadeOutTime>
+  </FleckDef>
+  <FleckDef>
+    <defName>SC_SuperShinraPressure</defName>
+    <fleckSystemClass>FleckSystemStatic</fleckSystemClass>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <graphicData>
+      <texPath>Things/Mote/AirPuff</texPath>
+      <graphicClass>Graphic_Fleck</graphicClass>
+      <shaderType>Transparent</shaderType>
+      <color>(230,225,255,175)</color>
+    </graphicData>
+    <fadeInTime>0</fadeInTime>
+    <solidTime>0.03</solidTime>
+    <fadeOutTime>0.18</fadeOutTime>
+  </FleckDef>
+</Defs>

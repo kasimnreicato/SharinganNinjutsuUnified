@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <NinjutsuSystem.NinjaGuideEntryDef>
+    <defName>NG_BasicEyes</defName>
+    <group>Eyes</group>
+    <order>10</order>
+    <label>从一勾玉到三勾玉</label>
+    <description>不开击杀进化时，让一名好感至少 80 的同伴在持眼者 20 格内受重伤可触发一勾玉升二勾玉。同一关系条件下，同伴倒地可触发二勾玉升三勾玉。已经发生的重伤和倒地事件各按当时眼睛阶段判定。去健康栏核对左右眼当前阶段。</description>
+  </NinjutsuSystem.NinjaGuideEntryDef>
+  <NinjutsuSystem.NinjaGuideEntryDef>
+    <defName>NG_Mangekyo</defName>
+    <group>Eyes</group>
+    <order>20</order>
+    <label>万花筒觉醒和技能</label>
+    <description>三勾玉持有者自身倒地、精神异常等事件可触发万花筒进化。若设置开启击杀进化，也可以检查该设置的说明。升阶后用健康栏看每只眼觉醒的能力。月读、别天神、神威、天照的目标与使用方式各异，按对应术式使用。</description>
+  </NinjutsuSystem.NinjaGuideEntryDef>
+  <NinjutsuSystem.NinjaGuideEntryDef>
+    <defName>NG_Izanagi</defName>
+    <group>Eyes</group>
+    <order>30</order>
+    <label>伊邪那岐与备用写轮眼</label>
+    <description>首次升为三勾玉时每个小人只抽一次，概率 25%。双眼同次觉醒时共享结果。继续升到万花筒会继承已经觉醒的伊邪那岐。用健康栏及瞳术提示核对。
+
+研究细胞移植后，可在健康的手术账单植入备用三勾玉写轮眼。它们只提供伊邪那岐次数。触发时优先消耗躯干的备用眼，将其变为失明写轮眼。</description>
+  </NinjutsuSystem.NinjaGuideEntryDef>
+  <NinjutsuSystem.NinjaGuideEntryDef>
+    <defName>NG_Transplant</defName>
+    <group>Eyes</group>
+    <order>40</order>
+    <label>采眼、移植和义体</label>
+    <description>查看眼部植入物信息卡，确认阶段、供体和老化状态。研究对应义体技术，选中病人，在健康栏加入合适的植入手术。确认库存里材料可达、品质和供体符合要求，再安排医生。备用眼安装只接受三勾玉写轮眼。</description>
+  </NinjutsuSystem.NinjaGuideEntryDef>
+  <NinjutsuSystem.NinjaGuideEntryDef>
+    <defName>NG_HigherEyes</defName>
+    <group>Eyes</group>
+    <order>50</order>
+    <label>永恒万花筒和轮回眼</label>
+    <description>升级前查看眼睛义体、手术和研究条目。永恒万花筒融合需要匹配的万花筒眼和亲属供体，记得看供体说明。轮回眼路线再查柱间细胞与研究条件；准备好以后在健康手术中检查是不是满足。</description>
+  </NinjutsuSystem.NinjaGuideEntryDef>
+  <NinjutsuSystem.NinjaGuideEntryDef>
+    <defName>NG_Amaterasu</defName>
+    <group>Eyes</group>
+    <order>60</order>
+    <label>天照和别天神</label>
+    <description>对目标用天照可施加黑炎；对已经被天照点燃的目标再次施放，可熄灭黑炎。别天神的冷却按眼计算，每眼 10 天。双眼都觉醒别天神时两次使用分别计冷却。</description>
+  </NinjutsuSystem.NinjaGuideEntryDef>
+  <NinjutsuSystem.NinjaGuideEntryDef>
+    <defName>NG_Kamui</defName>
+    <group>Eyes</group>
+    <order>70</order>
+    <label>神威空间与虚化</label>
+    <description>有对应神威的眼才能使用相应能力。虚化开启后最多持续游戏内五分钟，可提前关闭，期间每游戏小时消耗 10 点瞳力。神威空间可以通过神威出入。需要接收事件或联系氏族时，使用现实地图。</description>
+  </NinjutsuSystem.NinjaGuideEntryDef>
+  <NinjutsuSystem.NinjaGuideEntryDef>
+    <defName>NG_Susanoo</defName>
+    <group>Eyes</group>
+    <order>80</order>
+    <label>须佐能乎与瞳力</label>
+    <description>满足觉醒条件后，在瞳术指令中找须佐能乎。先确认当前阶段、瞳力和续航。进阶形态及不同眼睛支持的能力在术式索引和小人的瞳术提示中查看。</description>
+  </NinjutsuSystem.NinjaGuideEntryDef>
+  <NinjutsuSystem.NinjaGuideEntryDef>
+    <defName>NG_RinneganTools</defName>
+    <group>Eyes</group>
+    <order>90</order>
+    <label>轮回眼的战场能力</label>
+    <description>获得轮回眼后，用瞳术指令和术式索引核对各道能力、引力术、换位和陨石类技能的目标与范围。先巡视着落区和友军位置，再选用范围术式。</description>
+  </NinjutsuSystem.NinjaGuideEntryDef>
+</Defs>

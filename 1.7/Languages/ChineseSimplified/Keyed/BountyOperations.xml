@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NBC_Task_Delivery>物资送货</NBC_Task_Delivery>
+  <NBC_Task_Gather>野外采集</NBC_Task_Gather>
+  <NBC_Task_Work>外派帮工</NBC_Task_Work>
+  <NBC_Task_Beasts>野兽清剿</NBC_Task_Beasts>
+  <NBC_Task_Bandits>剿灭盗匪</NBC_Task_Bandits>
+  <NBC_Task_Ninja>忍者讨伐</NBC_Task_Ninja>
+  <NBC_Task_Escort>护送商队</NBC_Task_Escort>
+  <NBC_Task_Capture>抓捕逃犯</NBC_Task_Capture>
+  <NBC_Task_Rescue>营救人员</NBC_Task_Rescue>
+  <NBC_MixedReward>基础报酬：{0} 两 ＋ {1}（评级奖金另计，完成后退还押金）</NBC_MixedReward>
+  <NBC_GatherObjective>派出小队前往委托地图，实际采收 {0} 株已标记的成熟莓丛。带去的现成物资不计采集进度。</NBC_GatherObjective>
+  <NBC_WorkObjective>派小人前往委托地图，在委托工棚累计帮工 {0}。抵达后右键工棚开始工作；可中断再继续。</NBC_WorkObjective>
+  <NBC_EscortObjective>护送两名商队成员到地图上的撤离点，双方都必须存活。遭遇 {0} 名盗匪；有小队成员在身旁且附近安全时，商队才会移动。</NBC_EscortObjective>
+  <NBC_CaptureObjective>活捉首要逃犯（目标名单中的第一人），带回殖民地并在悬赏榜交接。击倒后右键“抓捕（随队押送）”，自动携带且途中暂停健康变化，无需囚犯床。目标死亡则失败；现场共 {0} 名敌方人员。</NBC_CaptureObjective>
+  <NBC_RescueObjective>从 {0} 名强敌看守中救出受伤人员，搬运或护送到撤离点，至少一名登记小队成员随行。营救目标死亡则失败。</NBC_RescueObjective>
+  <NBC_FightObjective>击杀 {1} 名目标。</NBC_FightObjective>
+  <NBC_Issuer>委托派系：{0}</NBC_Issuer>
+  <NBC_SquadNames>队伍：{0}</NBC_SquadNames>
+  <NBC_SquadUnavailable>请从当前地图选择可行动的殖民者，不能选择分身、倒地或精神失常者。</NBC_SquadUnavailable>
+  <NBC_SquadBusy>选中的小人已登记在另一项进行中的委托中。</NBC_SquadBusy>
+  <NBC_RequiresTwo>A/S 级任务必须选择至少两名拥有查克拉经络的忍者；首次抵达时两人必须在场。</NBC_RequiresTwo>
+  <NBC_UnlockA>本派系 A 级尚未解锁：完成至少 6 次 D/C 级委托，委托信誉至少 6，派系好感至少 10。</NBC_UnlockA>
+  <NBC_UnlockS>本派系 S 级尚未解锁：完成至少 12 次 B/A 级委托，委托信誉至少 12，派系好感至少 25。</NBC_UnlockS>
+  <NBC_IssuerUnavailable>委托派系不存在、已灭亡或目前敌对。</NBC_IssuerUnavailable>
+  <NBC_DepositMissing>当前地图和在线数字网络库存中的两不足以支付本任务押金。</NBC_DepositMissing>
+  <NBC_FailureCost>{0} 失败或放弃：损失押金 {1} 两、派系好感及委托信誉，不发放奖励。</NBC_FailureCost>
+  <NBC_CaptiveDelivery>请把本委托需要交接的全部活捉目标带到当前悬赏榜所在地图，可随队携带或作为殖民地俘虏交接。</NBC_CaptiveDelivery>
+  <NBC_GatherProgress>采收进度：{0}/{1} 株</NBC_GatherProgress>
+  <NBC_WorkProgress>帮工进度：{0}/{1}</NBC_WorkProgress>
+  <NBC_DispatchHelp>接取只登记小队。请用原版远行队带他们前往任务地点；高级任务首次抵达需至少两名登记忍者。</NBC_DispatchHelp>
+  <NBC_GradeResult>完成评级：{0}；额外铜钱及物资：+{1}%。</NBC_GradeResult>
+  <NBC_RatingHelp>队伍评分逐人相加；不足按比例减奖。铜钱实得80%，押金全退。</NBC_RatingHelp>
+  <NBC_DoWork>开始委托帮工</NBC_DoWork>
+  <NBC_SelectSquad>选择登记小队</NBC_SelectSquad>
+  <NBC_DispatchTerms>本任务至少需要 {0} 名忍者，接取押金 {1} 两。选中的小人在本任务结束前不能再登记其他任务。</NBC_DispatchTerms>
+  <NBC_Ninja>忍者</NBC_Ninja>
+  <NBC_Worker>殖民者</NBC_Worker>
+  <NBC_AcceptDispatch>登记小队并接取委托</NBC_AcceptDispatch>
+  <NBC_NewOperationRules>每日刷新未接取任务；已接受任务保留到期限。只对成功完成并领奖的委托增加好感与信誉；失败、过期、放弃均有代价。</NBC_NewOperationRules>
+  <NBC_Publish>发布悬赏 · 请求支援</NBC_Publish>
+  <NBC_PublishDesc>消耗两雇佣忍者支援：5000 两支援小队（2天），8000 两医疗队（1天），12000 两高级上忍护卫（4天）。成功到场后扣款；同类支援全局3天冷却，仅普通非真空地图可用。</NBC_PublishDesc>
+  <NBC_Support_0>支援忍者小队</NBC_Support_0>
+  <NBC_Support_1>医疗忍者救援</NBC_Support_1>
+  <NBC_Support_2>高级上忍护卫</NBC_Support_2>
+  <NBC_SupportUnavailable>支援无法在这里安全到达，没有扣款。请使用普通非真空殖民地地图，并保持派系非敌对。</NBC_SupportUnavailable>
+  <NBC_SupportCooldown>同类支援全局冷却 3 天，当前还不能重复发布。</NBC_SupportCooldown>
+  <NBC_SupportArrived>{0} 已到场，服务期 {1} 天。护卫会迎击敌人；医疗忍者优先处理流血和重伤，期满离开。</NBC_SupportArrived>
+  <NBC_FactionProgress>本派系进度：D/C成功 {0} 次；委托信誉 {1}；当前好感 {2}。</NBC_FactionProgress>
+  <NBC_FailureTerms>失败或放弃：押金 {0} 两不退、派系好感 -{1}、委托信誉 -{2}。</NBC_FailureTerms>
+  <NBC_AbandonOperation>确认放弃？押金 {0} 两不退，还会损失派系好感与委托信誉。</NBC_AbandonOperation>
+  <NBC_CaptureTarget>必须活捉并带回的逃犯：{0}</NBC_CaptureTarget>
+  <NBC_ProtectedNames>需要保护/营救的人员：{0}</NBC_ProtectedNames>
+  <NBC_TargetProgress>目标：{0}/{1}</NBC_TargetProgress>
+  <NBC_UnlockAHidden>需为该隐藏派系完成至少6份D/C委托，且悬赏榜信誉达到6，才能解锁A级。</NBC_UnlockAHidden>
+  <NBC_UnlockSHidden>需为该隐藏派系完成至少12份B/A委托，且悬赏榜信誉达到12，才能解锁S级。</NBC_UnlockSHidden>
+  <NBC_AwayWorkObjective>选定小人离开地图，为委托方帮工 {0} 天后自动返回。无需前往任务地图。</NBC_AwayWorkObjective>
+  <NBC_AwayEscortObjective>选定小人离开地图，随委托商队护送 {0} 天后自动返回。无需操作沿途战斗。</NBC_AwayEscortObjective>
+  <NBC_AwayHelp>所选小人走到地图边缘出发；全员离图后开始计时。原人物连同装备、物品一同保存，外派期间无法操作。到期自动返回出发殖民地，返回后可领奖；放弃则提前召回。若殖民地地图暂不可用，将保留人员并等待安全返回。</NBC_AwayHelp>
+  <NBC_AwayDeparting>正在出发：已离图 {0}/{1} 人。请保持出口可通行。</NBC_AwayDeparting>
+  <NBC_AwayRemaining>外派中，预计返回还需：{0}</NBC_AwayRemaining>
+  <NBC_AwayWaiting>外派已结束，正在等待可安全返回的殖民地地图。</NBC_AwayWaiting>
+  <NBC_AwayDone>外派人员已返回，可领取报酬。</NBC_AwayDone>
+  <NBC_AwayReturned>{0}：外派人员已经返回，可到悬赏榜领取报酬。</NBC_AwayReturned>
+  <NBC_AwayCarryingPawn>外派前请先放下正在抱持的人物。</NBC_AwayCarryingPawn>
+</LanguageData>

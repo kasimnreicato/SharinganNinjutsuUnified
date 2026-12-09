@@ -1,0 +1,2161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <NinjutsuSystem.NinjaUpdateDef194><defName>NS_Update_211</defName><version>2.0.211</version><sections><li><title>网络库存补给与通用赶路</title><body>忍术装备栏可以从AE硬盘补充兵粮丸、飞雷神苦无及自定义物品，小人到在线终端操作后直接装入背包。飞雷神自动赶路不再限制工作类型，移动时选择更近的共享术式，最低保留20%查克拉；战斗连招仍由战斗控制器接管。AE 0.1.15将终端接入原版供货容器接口，兼容遵循该接口的原版及模组库存查询。</body><titleEnglish>Network restocking and general travel</titleEnglish><bodyEnglish>Restock command-deck items directly from AE disks through a timed terminal job. Automatic Flying Raijin travel supports moving jobs without a job-name whitelist and preserves 20% chakra; active combat combinations retain control of their own teleports. AE 0.1.15 exposes online network stock through the native haul-source container interface.</bodyEnglish></li></sections></NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_210</defName><version>2.0.210</version>
+    <sections><li><title>柱间细胞制作进度</title>
+      <body>柱间细胞培养工时60000→12000，材料改为按件数计算，修正100黄金实际被要求1000的问题；产量保持不变。支持保留未完成品，中断后可继续制作。AE存储网络0.1.14另行修复联合全息打印机读取硬盘材料、竖放硬盘贴图和存取终端堆叠限制。</body>
+      <titleEnglish>Hashirama cell production progress</titleEnglish>
+      <bodyEnglish>Reduce cultivation work from 60000 to 12000 and retain unfinished items so interrupted fabrication can resume. Ingredients use physical unit counts, fixing a hidden 100-to-1000 gold multiplier. Output is unchanged. AE Storage Network 0.1.14 separately fixes UF printer disk access, rotated disk graphics and terminal floor-stack limits.</bodyEnglish>
+    </li></sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_209</defName><version>2.0.209</version>
+    <sections><li><title>飞雷神连招与自动就医</title>
+      <body>飞雷神战斗进入前检查实际落点，无法进入时暂缓该目标，避免反复原地凝聚。已凝聚的螺旋丸继续保留使用，近战未命中不会错误清空持球状态。追击不再被普通攻击恢复阶段阻止。自动赶路支持去床上休养、休息和进食，保留原任务及半池查克拉储备。</body>
+      <titleEnglish>Flying Raijin combat and medical travel</titleEnglish>
+      <bodyEnglish>Check actual entry positions before charging and temporarily defer blocked targets. Reuse charged Rasengan and retain it after a melee miss. Reposition toward moving targets during ordinary weapon recovery. Automatic travel now supports bed rest and eating while preserving the original job and half-pool chakra reserve.</bodyEnglish>
+    </li></sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_208</defName><version>2.0.208</version>
+    <sections><li><title>修正闪避看似原地瞬移</title>
+      <body>双20受击闪避检查术式周围的全部合法落点，成功时必须实际移动至少2格。同帧多段伤害优先避开最初受击位置，避免来回闪后落回起点。闪避后自动接敌稍停30游戏刻，避免下一帧即飞回；再次闪避和手动瞬移仍无冷却。未产生实际位移时不抵消伤害，并退还该次瞬移消耗。</body>
+      <titleEnglish>Visible displacement for pre-hit evasion</titleEnglish>
+      <bodyEnglish>Dual-20 evasion checks every legal landing around existing formulas and must physically move at least two cells. Repeated damage packets prefer landings away from the original attacked position. Automatic re-entry waits 30 ticks after evasion; defensive and manual blinks remain cooldown-free. Failed or effect-only teleports do not negate damage and refund their own cost.</bodyEnglish>
+    </li></sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_207</defName><version>2.0.207</version>
+    <sections><li><title>飞雷神闪避后继续接敌</title>
+      <body>受击闪避后保留原战斗目标，优先瞬移回目标附近的已有术式；若苦无已经回收，会先飞回可投掷的战场术式，再投出实体苦无接敌。修正远距离闪避后步行追击和32格范围拦截。缺少安全落点或查克拉时等待，保留50%查克拉；玩家新命令仍优先。飞雷神苦无飞行速度翻倍。命中后不再固定撤回，安全时留在近身连续攻击；被至少3名敌人包围、身处火焰、健康低于45%或近身受控时才撤离，并避免再次飞入危险落点。</body>
+      <titleEnglish>Resume combat after Flying Raijin evasion</titleEnglish>
+      <bodyEnglish>Evasion retains its combat target. Blink to an existing target-side mark, or relay through a battlefield formula before throwing another real carried kunai. Fixes walking back after long-distance evasion and the 32-tile limit on already marked targets. Wait for a safe landing or chakra while preserving the 50% reserve; new player orders retain priority. Flying Raijin kunai fly twice as fast. Remain in melee after a hit while safe; retreat when surrounded by at least three enemies, in fire, below 45% health or controlled in melee, and avoid unsafe re-entry.</bodyEnglish>
+    </li></sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_206</defName>
+    <version>2.0.206</version>
+    <sections><li>
+      <title>飞雷神瞬发与普攻衔接</title>
+      <body>飞雷神瞬移无冷却、无读条，不受眩晕、束缚或踉跄中断。战斗模式不再等待螺旋丸冷却：可用时凝聚螺旋丸突击，冷却或无法凝聚时改用瞬移加普通近战攻击，随后撤回。保留武器自身攻击间隔、实体苦无消耗和自动消耗至少保留50%查克拉的规则。</body>
+      <titleEnglish>Instant Flying Raijin and melee fallback</titleEnglish>
+      <bodyEnglish>Flying Raijin blinks instantly without cooldown or a queued cast, including while stunned, restrained or staggered. Combat mode charges Rasengan when ready; otherwise it blinks in for a normal melee attack and retreats. Native weapon recovery, physical kunai consumption and the 50% automatic chakra reserve remain in effect.</bodyEnglish>
+    </li></sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_205</defName>
+    <version>2.0.205</version>
+    <sections>
+      <li>
+        <title>飞雷神日常与战斗优化</title>
+        <body>学会飞雷神后，非征召时也显示刻式与瞬移。选择远处刻式位置会先自动走近再刻写。飞雷神苦无支持连续选点并统一投掷，命中生物后留下可回收苦无和随身术式。右键瞬移可独立开关战斗模式：自动布点、凝聚螺旋丸或大玉螺旋丸、瞬移突击、撤回标记并轮换目标。连招沿用原本蓄力、命中、查克拉消耗与特效，自动消耗保留50%查克拉。便捷传送开关仍可单独设置。</body>
+        <titleEnglish>Flying Raijin utility and combat improvements</titleEnglish>
+        <bodyEnglish>Learned marking and blink skills remain visible while undrafted. Distant marking orders approach the target first. Select multiple kunai destinations and launch them together; a hit leaves a recoverable physical kunai and a mark on the victim. Right-click Blink to toggle a separate combat mode that throws kunai, charges Rasengan or Giant Rasengan, blinks in to strike, retreats to a mark and cycles targets. Existing warmup, hits, effects and chakra costs remain in use. Automatic costs preserve 50% chakra. Convenience travel keeps its independent switch.</bodyEnglish>
+      </li>
+      <li>
+        <title>螺旋丸冲击与忍具回收</title>
+        <body>飞雷神抵达后自动回收附近地面和目标身上的实体苦无，手动永久术式保留。螺旋丸与大玉命中后会缴械并击晕；大玉以3级为基准，随施放等级调整球体大小和冲击范围，击退区域内生物、物品与尸体，碰到障碍停止。螺旋手里剑飞行速度翻倍，蓄力时间不变。</body>
+        <titleEnglish>Rasengan impact and kunai retrieval</titleEnglish>
+        <bodyEnglish>Teleport arrival automatically retrieves nearby physical kunai from the ground and marked victims, preserving hand-inscribed permanent formulas. Rasengan and Giant Rasengan disarm and stun on damaging hits. Giant Rasengan scales its sphere and impact area around the level-three reference and repels creatures, items and corpses without moving through walls. Rasenshuriken flight speed doubles while charge time stays unchanged.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_204</defName>
+    <version>2.0.204</version>
+    <sections>
+      <li>
+        <title>手动卷轴学习与隔墙施术</title>
+        <body>卷轴使用专门的手动学习任务，保留原版取书和阅读动作，不再因娱乐阅读的工作切换或固定时限提前结束。饥饿、疲劳或玩家命令仍可中断，学习进度保留。所有本模组忍术不再要求目标视线；攻击伤害先由路径上的墙和岩石承受，未击破时不能伤到后方目标，击破后才继续传播。学习等级和原有射程仍然有效。</body>
+        <titleEnglish>Manual scroll study and casting through cover</titleEnglish>
+        <bodyEnglish>Scrolls use a dedicated ordered study job with native book handling. Recreational work overrides and the fixed reading timer no longer end study early. Low food, fatigue and player orders can interrupt it without losing progress. Mod abilities no longer require target line of sight. Attack damage must break intervening walls or rock before reaching targets behind them. Existing learning levels and ranges still apply.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_203</defName>
+    <version>2.0.203</version>
+    <sections>
+      <li>
+        <title>查克拉控制容量与无限成长兼容</title>
+        <body>查克拉控制每级额外增加50点查克拉容量上限，界面显示实际等级和容量加成。启用EndlessGrowth后，超过20级的等级同样计入容量；不额外截断技能等级。原有忍术伤害、射程与自动飞雷神的减耗曲线保持不变。兼容旧档，升级提高上限但不会凭空补满当前查克拉。力量、敏捷、耐力修炼仍不增加查克拉控制经验。</body>
+        <titleEnglish>Chakra capacity and EndlessGrowth support</titleEnglish>
+        <bodyEnglish>Each Chakra Control level adds 50 chakra capacity, including levels above 20 with EndlessGrowth enabled. Tooltips show the real level and bonus. Existing combat scaling and automatic Flying Raijin discounts retain their previous curves. Works in existing saves; capacity growth does not refill current chakra. Physical training grants no Chakra Control XP.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_202</defName>
+    <version>2.0.202</version>
+    <sections>
+      <li>
+        <title>区分查克拉与体术修炼经验</title>
+        <body>仅印法掌控、忍术控制、性质精通三项修炼增加查克拉控制技能经验，每完成1点固定获得500经验。力量、敏捷、耐力修炼仍正常提高体术属性，但不再增加查克拉控制经验；师徒修炼按相同分类结算。混合分配只计算查克拉三项实际练成的点数。旧档直接生效，已有技能经验保留。</body>
+        <titleEnglish>Separate chakra and physical training XP</titleEnglish>
+        <bodyEnglish>Only hand-seal control, ninjutsu control and nature mastery training grant Chakra Control XP, at 500 per completed point. Strength, agility and endurance still improve their physical attributes but grant no Chakra Control XP, including mentor practice. Mixed plans award XP only for actual chakra training progress. Existing saves and earned XP are preserved.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_201</defName>
+    <version>2.0.201</version>
+    <sections>
+      <li>
+        <title>修炼获得查克拉控制经验</title>
+        <body>印法掌控、忍术控制、性质精通、力量、敏捷、耐力六项实际修炼统一提供查克拉控制技能经验：每完成1点修炼固定获得500经验，默认每日10点全练完共5000经验。师徒修炼同样计入；按实际进度结算，耗尽当日额度不再获得，印法不重复计奖。无查克拉者与分身不获此经验；原有委托、卷轴和施术经验保留。旧档直接生效，不追补过去的修炼。</body>
+        <titleEnglish>Chakra Control experience from all training</titleEnglish>
+        <bodyEnglish>All six training branches grant a fixed 500 Chakra Control XP per completed training point, including mentor practice. A standard full 10-point day awards 5000 XP. XP follows actual progress and the daily quota, with no duplicate hand-seal award. Chakra-less pawns and clones are excluded. Existing commission, scroll and casting XP remains. Works in existing saves without retroactive rewards.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_200</defName>
+    <version>2.0.200</version>
+    <sections>
+      <li>
+        <title>委托统筹研究</title>
+        <body>忍者委托制度后新增三级“委托统筹”研究，最大同时委托数从3份逐步提高至5、7、10份。进行中与待领奖委托共同占用名额，界面显示当前实际上限。</body>
+        <titleEnglish>Commission coordination research</titleEnglish>
+        <bodyEnglish>Three new research stages raise the simultaneous commission limit from 3 to 5, 7 and 10. Active and unclaimed commissions share the limit, shown in the board UI.</bodyEnglish>
+      </li>
+      <li>
+        <title>登记人员筛选</title>
+        <body>登记新任务时隐藏已被其他委托占用的小人，包括尚未离图、已外派及取消后等待返回的人员；接取时再次检查，避免重复派遣。</body>
+        <titleEnglish>Available squad members</titleEnglish>
+        <bodyEnglish>Squad selection excludes pawns assigned to other commissions, including departing, away and pending-return members. Acceptance rechecks availability.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_199</defName>
+    <version>2.0.199</version>
+    <sections>
+      <li>
+        <title>独立服装轮廓修正</title>
+        <body>修正独立种族贴身衣物缩放后，侧面与下摆露出身体的问题。按各方向原身体轮廓绘制服装，不改变身体、头部和头发规则；继续保留独立种族物品。</body>
+        <titleEnglish>Uniform silhouette correction</titleEnglish>
+        <bodyEnglish>Independent race uniforms follow the native body outline in each direction, correcting exposed sides and hems without changing body, head or hair rendering.</bodyEnglish>
+      </li>
+      <li>
+        <title>更新说明按系列归档</title>
+        <body>按2.0、1.9等系列分组，系列内包含全部已记录的版本更新，可滚动查看，取消只能查看最近三个版本的限制。补入原有模组介绍中保存的历史更新摘要。每个安装版本仍只自动提醒一次。</body>
+        <titleEnglish>Release-series update archives</titleEnglish>
+        <bodyEnglish>Browse all recorded updates within release series such as 2.0 or 1.9. Removed the three-release limit and restored historical summaries from the existing mod description. Automatic notices still appear once per installed version.</bodyEnglish>
+      </li>
+      <li>
+        <title>无袖口服饰与互斥规则</title>
+        <body>重绘十种服装的正面、侧面和背面，去掉袖口、臂孔与臂甲结构，独立种族款按原身体轮廓贴合。服装与其他模组的躯干、裙裤衣物互斥，护额和腰带配件可搭配；旧档叠穿的多余服装保留到背包。修炼服的实际修炼加成显示在物品信息中，战术马甲的10千克加成同时作用于背包及远行队负重。</body>
+        <titleEnglish>Armless apparel and exclusive outfits</titleEnglish>
+        <bodyEnglish>Redrawn ten outfits without sleeves or armholes. Race-specific clothes follow native body contours. Ninja garments are mutually exclusive; forehead protectors remain compatible. Legacy overlapping items are preserved in inventory. Training bonuses are shown in the info card, and the vest adds 10 kg of real inventory/caravan capacity.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_198</defName>
+    <version>2.0.198</version>
+    <sections>
+      <li>
+        <title>独立种族服装与护额</title>
+        <body>新增鼠族、绮罗、萌螈、沃芬各11件独立装备，例如鼠族护额、鼠族修炼服。各自有名称、配方、专用穿戴轮廓与种族要求；保留原有通用物品。修炼服等原有效果继续生效。只调整服装，不改变小人的身体、头部和头发显示规则。</body>
+        <titleEnglish>Separate race apparel</titleEnglish>
+        <bodyEnglish>Added 11 separate equipment items each for Ratkin, Kiiro, MoeLotl and Wolfein, with individual names, recipes, fitted graphics and wearer restrictions. Original training effects are retained. Generic items and pawn body, head and hair settings remain unchanged.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_197</defName>
+    <version>2.0.197</version>
+    <sections>
+      <li>
+        <title>护额贴合修正</title>
+        <body>修正护额背面与侧面贴图，去掉错误横穿后脑的远侧布带，并调整各方向比例和位置。头发显示规则交由原有模组处理，本更新不修改。</body>
+        <titleEnglish>Headband fit</titleEnglish>
+        <bodyEnglish>Corrected rear and side sprites to remove the far strap crossing the head, with directional sizing and offsets. Existing hair-display rules are unchanged.</bodyEnglish>
+      </li>
+      <li>
+        <title>氏族忍者服饰</title>
+        <body>新生成的氏族忍者优先穿戴本模组的修炼服、侦察服、医疗服、暗部服、战术马甲与护额，商人穿日常装及氏族袍。叛忍约5%概率穿火云袍。不改写已存在的小人装备。</body>
+        <titleEnglish>Clan ninja clothing</titleEnglish>
+        <bodyEnglish>New clan ninjas prefer mod uniforms and headbands; traders use casual clothes and clan robes. Renegades have an approximately 5% chance to wear the fire-cloud robe. Existing pawns retain their equipment.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_196</defName>
+    <version>2.0.196</version>
+    <sections>
+      <li>
+        <title>长袍背面遮挡修正</title>
+        <body>修正叛忍长袍、氏族长袍与野外斗篷背面盖住后脑和头发的问题。使用原版头部后方绘制设置，撤销上版北向缩放及下移补丁，保留HAR种族自己的衣物比例。</body>
+        <titleEnglish>Rear apparel occlusion</titleEnglish>
+        <bodyEnglish>Rogue robes, clan robes and field cloaks now render behind the head in rear views. Removed the previous north-facing scale and position overrides, preserving HAR apparel proportions.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_195</defName>
+    <version>2.0.195</version>
+    <sections>
+      <li>
+        <title>忍术卷轴货池</title>
+        <body>补齐全部57种现役忍术卷轴的氏族商队来源，包括封印术、飞雷神、仙术及遗漏的五属性和高级忍术。保留已停用的斩斩舞，不出售失效卷轴。</body>
+        <titleEnglish>Scroll stock pools</titleEnglish>
+        <bodyEnglish>All 57 active ninjutsu scrolls now have clan caravan sources. Retired Slashing Dance stays disabled and is not sold.</bodyEnglish>
+      </li>
+      <li>
+        <title>氏族与商品</title>
+        <body>悬赏榜和委托列表新增入口，集中查看各氏族好感、信任、A/S任务解锁进度及实际商品货池。支持分类、搜索和联络商队。</body>
+        <titleEnglish>Clans and goods</titleEnglish>
+        <bodyEnglish>New bounty-board and commission-list entries show goodwill, trust, A/S mission progress and real stock pools. Includes product categories, search and caravan contact.</bodyEnglish>
+      </li>
+      <li>
+        <title>背面穿戴适配</title>
+        <body>调整鼠族等HAR类人种族长袍、斗篷的北向衣领位置，保留正面及原种族绘制设置。</body>
+        <titleEnglish>Rear apparel fit</titleEnglish>
+        <bodyEnglish>Adjusted north-facing robe and cloak collar placement for HAR humanoids. Front views and race rendering settings are preserved.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_194</defName>
+    <version>2.0.194</version>
+    <sections>
+      <li>
+        <title>波子汽水</title>
+        <body>每瓶恢复最大查克拉的10%，取消最多20点的限制。仍保留6游戏小时间隔。</body>
+        <titleEnglish>Chakra ramune</titleEnglish>
+        <bodyEnglish>Restores 10% of maximum chakra without a flat 20-point cap. The six-hour interval remains.</bodyEnglish>
+      </li>
+      <li>
+        <title>通灵兽日常行为</title>
+        <body>饥饿、疲劳或娱乐不足时，暂停自动跟随和协助攻击，让通灵兽按原模组规则进食、休息和娱乐。恢复后继续协助。</body>
+        <titleEnglish>Summoned companions</titleEnglish>
+        <bodyEnglish>Automatic following and combat assistance yield to hunger, rest and recreation. Companions use their original mod's need behaviors and resume assistance after recovering.</bodyEnglish>
+      </li>
+      <li>
+        <title>更新说明</title>
+        <body>进图后自动显示本次更新，每个版本只提醒一次。关闭后会记住，可在模组设置中点击“查看更新说明”重新打开。</body>
+        <titleEnglish>Update notes</titleEnglish>
+        <bodyEnglish>Update notes appear after entering a map, once per version. Close this window to acknowledge it. Reopen anytime from mod settings.</bodyEnglish>
+      </li>
+      <li>
+        <title>分身工作兼容</title>
+        <body>修复分身复制萌螈等种族专属工作优先级时的红字。只继承分身可执行的工作，保留种族及身体限制。</body>
+        <titleEnglish>Clone work compatibility</titleEnglish>
+        <bodyEnglish>Clones inherit only available work priorities, preserving race and physical restrictions. Fixes disabled-work errors with race-specific jobs.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_193</defName>
+    <version>2.0.193</version>
+    <sections>
+      <li>
+        <title>启动兼容修复</title>
+        <body>修复1.6抓捕补丁目标错误引起的启动中断、忍术指令栏缺失及人柱力开局尾兽注册失败。单项补丁异常不再中断其他系统注册。</body>
+        <titleEnglish>Startup compatibility</titleEnglish>
+        <bodyEnglish>Fixed an invalid 1.6 capture patch target that interrupted initialization, hid the command deck and prevented starting tailed-beast registration. Patch failures are isolated.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_192</defName>
+    <version>2.0.192</version>
+    <sections>
+      <li>
+        <title>日常用品与忍者服装</title>
+        <body>新增任务便当、波子汽水、医疗绷带包、忍者护额、野外斗篷及九套忍者服装，支持制作、氏族商队和随身携带。新增HAR服装白名单及体型贴图回退。</body>
+        <titleEnglish>Daily supplies and outfits</titleEnglish>
+        <bodyEnglish>Added mission bento, chakra ramune, bandage packs, forehead protectors, field cloaks and nine outfits. Includes crafting, clan-trader stock, carry loadouts and HAR apparel support.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_191</defName>
+    <version>2.0.191</version>
+    <sections>
+      <li>
+        <title>历史更新记录</title>
+        <body>签订通灵契约和从忍术指令栏召唤契约动物均增加3秒读条，接入共用结印音效；完成后才转移动物并扣费，中断取消施法且不扣费。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>签订通灵契约和从忍术指令栏召唤契约动物均增加3秒读条，接入共用结印音效；完成后才转移动物并扣费，中断取消施法且不扣费。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_190</defName>
+    <version>2.0.190</version>
+    <sections>
+      <li>
+        <title>历史更新记录</title>
+        <body>修正氏族商队生成铜钱时被原版剔除的问题，保持氏族限定兑换；在保存世界人物前登记忍者引用但未归档的真实亲属；补充七件近战忍具的Melee Animation适配。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>修正氏族商队生成铜钱时被原版剔除的问题，保持氏族限定兑换；在保存世界人物前登记忍者引用但未归档的真实亲属；补充七件近战忍具的Melee Animation适配。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_189</defName>
+    <version>2.0.189</version>
+    <sections>
+      <li>
+        <title>历史更新记录</title>
+        <body>修复木分身等临时分身通过手术产出复制义体和器官；万花筒单眼失明阈值默认40，可在设置中调整10至100，耐受研究继续减损；新增稀有S级永恒万花筒追踪任务，含双眼永恒首领与两名万花筒护卫，可按相应研究摘眼移植。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>修复木分身等临时分身通过手术产出复制义体和器官；万花筒单眼失明阈值默认40，可在设置中调整10至100，耐受研究继续减损；新增稀有S级永恒万花筒追踪任务，含双眼永恒首领与两名万花筒护卫，可按相应研究摘眼移植。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_186</defName>
+    <version>2.0.186</version>
+    <sections>
+      <li>
+        <title>历史更新记录</title>
+        <body>修复白银与铜钱双向兑换，保持1白银兑换1.8两，以5银9两整组结算；旧忍者商队缺少兑换本金时只补一次。忍者商队价格显示两，商队剩余铜钱明确显示（包括0），原版商队继续使用白银。新增右键开关的自动飞雷神赶路，默认关闭；学会飞雷神的己方忍者共享永久术式与插地苦无坐标，保留日常工作及携带物，同段路防止重复瞬移。飞雷神学习要求控制16、智识10、研习12000；控制16/17/18/19/20及以上的自动基础消耗依次为15/12.5/10/7.5/5，低于16的已学旧档基础成本保持15，全局倍率后最终最低5。扣费后自身查克拉仍达到50%才自动使用，不自动透支，当前已低于半池时不借尾兽绕过。手动飞雷神与二段不在本次自动规则范围内。已接委托从悬赏榜可接列表隐藏，不补刷，原任务页记录保留。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>修复白银与铜钱双向兑换，保持1白银兑换1.8两，以5银9两整组结算；旧忍者商队缺少兑换本金时只补一次。忍者商队价格显示两，商队剩余铜钱明确显示（包括0），原版商队继续使用白银。新增右键开关的自动飞雷神赶路，默认关闭；学会飞雷神的己方忍者共享永久术式与插地苦无坐标，保留日常工作及携带物，同段路防止重复瞬移。飞雷神学习要求控制16、智识10、研习12000；控制16/17/18/19/20及以上的自动基础消耗依次为15/12.5/10/7.5/5，低于16的已学旧档基础成本保持15，全局倍率后最终最低5。扣费后自身查克拉仍达到50%才自动使用，不自动透支，当前已低于半池时不借尾兽绕过。手动飞雷神与二段不在本次自动规则范围内。已接委托从悬赏榜可接列表隐藏，不补刷，原任务页记录保留。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_185</defName>
+    <version>2.0.185</version>
+    <sections>
+      <li>
+        <title>历史更新记录</title>
+        <body>修炼接入原版工作优先级，工作页新增忍者修炼。查克拉和体术修炼按六项分配执行，遵守工作日程、食物休息门槛和每日上限；关闭工作不再闲时自动修炼，保留右键手动修炼。忍术指令栏的资源条可逐项右键固定到主指令栏或取消，按每名小人保存；多选时隐藏，单选时按个人设置显示。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>修炼接入原版工作优先级，工作页新增忍者修炼。查克拉和体术修炼按六项分配执行，遵守工作日程、食物休息门槛和每日上限；关闭工作不再闲时自动修炼，保留右键手动修炼。忍术指令栏的资源条可逐项右键固定到主指令栏或取消，按每名小人保存；多选时隐藏，单选时按个人设置显示。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_184</defName>
+    <version>2.0.184</version>
+    <sections>
+      <li>
+        <title>历史更新记录</title>
+        <body>悬赏任务铜钱奖励与查克拉控制经验翻倍，保留20%工资、80%殖民地实得；同步任务列表、详情与选人预估，尚未领取的旧任务同样生效，押金和物资奖励不变。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>悬赏任务铜钱奖励与查克拉控制经验翻倍，保留20%工资、80%殖民地实得；同步任务列表、详情与选人预估，尚未领取的旧任务同样生效，押金和物资奖励不变。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_183</defName>
+    <version>2.0.183</version>
+    <sections>
+      <li>
+        <title>历史更新记录</title>
+        <body>修复旧忍术卷轴缺少名称与说明、交易中只显示品质的问题；旧物品加载时补齐文字，保留编号、品质与忍术内容。防止鼠标提示返回空文本时触发ActiveTip.FinalText空引用并使整个UI消失。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>修复旧忍术卷轴缺少名称与说明、交易中只显示品质的问题；旧物品加载时补齐文字，保留编号、品质与忍术内容。防止鼠标提示返回空文本时触发ActiveTip.FinalText空引用并使整个UI消失。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_182</defName>
+    <version>2.0.182</version>
+    <sections>
+      <li>
+        <title>历史更新记录</title>
+        <body>明确区分“俘虏并送往牢床”与“俘虏并装入背包”，保留原版抓捕动作和其他右键选项；背包俘虏可选择送床或无床取出，并在取出前修复旧包缺失的俘虏身份。此次不包含新的瞳术贴图改动。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>明确区分“俘虏并送往牢床”与“俘虏并装入背包”，保留原版抓捕动作和其他右键选项；背包俘虏可选择送床或无床取出，并在取出前修复旧包缺失的俘虏身份。此次不包含新的瞳术贴图改动。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_181</defName>
+    <version>2.0.181</version>
+    <sections>
+      <li>
+        <title>历史更新记录</title>
+        <body>修正瞳术眼睛的圆形贴纸感。沿用动态表情原虹膜轮廓，去除独立圆片外圈，按原眼型映射瞳孔和勾玉，保留虹膜阴影与闭眼处理。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>修正瞳术眼睛的圆形贴纸感。沿用动态表情原虹膜轮廓，去除独立圆片外圈，按原眼型映射瞳孔和勾玉，保留虹膜阴影与闭眼处理。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_180</defName>
+    <version>2.0.180</version>
+    <sections>
+      <li>
+        <title>历史更新记录</title>
+        <body>瞳术外观接入NL动态表情与HAR类人种族。按原眼球图层匹配虹膜位置与大小，保留普通眼睛、眨眼、闭眼和种族头部设置；处理单眼高光遮挡，并将新增贴图工作移至主线程。无动态表情时使用种族眼睛锚点并缩小叠加图。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>瞳术外观接入NL动态表情与HAR类人种族。按原眼球图层匹配虹膜位置与大小，保留普通眼睛、眨眼、闭眼和种族头部设置；处理单眼高光遮挡，并将新增贴图工作移至主线程。无动态表情时使用种族眼睛锚点并缩小叠加图。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_179</defName>
+    <version>2.0.179</version>
+    <sections>
+      <li>
+        <title>历史更新记录</title>
+        <body>装备页新增每名小人独立的自定义随身携带清单，可搜索添加原版或模组物品、输入数量、删除项目，并从现有库存自动补齐。旧忍具数量自动迁移，指定数量免于原版自动卸货，忍具与武器使用按钮保留。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>装备页新增每名小人独立的自定义随身携带清单，可搜索添加原版或模组物品、输入数量、删除项目，并从现有库存自动补齐。旧忍具数量自动迁移，指定数量免于原版自动卸货，忍具与武器使用按钮保留。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_178</defName>
+    <version>2.0.178</version>
+    <sections>
+      <li>
+        <title>历史更新记录</title>
+        <body>飞雷神重制。学习后由普通苦无制作飞雷神苦无，在指令栏装备页手动投掷；落地建立可回收瞬移落点。永久术式改为近身刻写，苦无与地面术式采用官方展示图的字形。保留旧学习进度与旧标记。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>飞雷神重制。学习后由普通苦无制作飞雷神苦无，在指令栏装备页手动投掷；落地建立可回收瞬移落点。永久术式改为近身刻写，苦无与地面术式采用官方展示图的字形。保留旧学习进度与旧标记。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_177</defName>
+    <version>2.0.177</version>
+    <sections>
+      <li>
+        <title>历史更新记录</title>
+        <body>须佐护盾承受火焰、灼烧与缺失攻击者的外部伤害；阻挡物理定身、击退和风遁搬运，防止本体着火。护盾有限且保留已有伤口及幻术控制规则。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>须佐护盾承受火焰、灼烧与缺失攻击者的外部伤害；阻挡物理定身、击退和风遁搬运，防止本体着火。护盾有限且保留已有伤口及幻术控制规则。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_176</defName>
+    <version>2.0.176</version>
+    <sections>
+      <li>
+        <title>历史更新记录</title>
+        <body>修复普通和多重影分身出现时漏播已配置音效，首次实际生成时播放一次；取消不误播，未配置阶段保留原音效。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>修复普通和多重影分身出现时漏播已配置音效，首次实际生成时播放一次；取消不误播，未配置阶段保留原音效。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_174</defName>
+    <version>2.0.174</version>
+    <sections>
+      <li>
+        <title>历史更新记录</title>
+        <body>恢复原版抓捕并送入监狱床；临时收纳押送只作为野外独立选项。携带旧版押送俘虏时新增安置按钮，保留原角色并恢复正常囚禁与招募。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>恢复原版抓捕并送入监狱床；临时收纳押送只作为野外独立选项。携带旧版押送俘虏时新增安置按钮，保留原角色并恢复正常囚禁与招募。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_173</defName>
+    <version>2.0.173</version>
+    <sections>
+      <li>
+        <title>历史更新记录</title>
+        <body>按自定义四阶段编排更新忍术音效；空白阶段保留原音效，循环首尾交叉淡化，蓄力、飞行与收尾随实际动作切换。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>按自定义四阶段编排更新忍术音效；空白阶段保留原音效，循环首尾交叉淡化，蓄力、飞行与收尾随实际动作切换。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_172</defName>
+    <version>2.0.172</version>
+    <sections>
+      <li>
+        <title>历史更新记录</title>
+        <body>校正螺旋手里剑飞行阶段的旋转方向，残影、内部风纹与光点同步反向。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>校正螺旋手里剑飞行阶段的旋转方向，残影、内部风纹与光点同步反向。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_171</defName>
+    <version>2.0.171</version>
+    <sections>
+      <li>
+        <title>历史更新记录</title>
+        <body>螺旋手里剑采用环形旋转风刃与实心淡蓝核心；核心内部细风刃分层转动，外围气流、光晕和光点持续变化。原有伤害、范围和持续时间保持。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>螺旋手里剑采用环形旋转风刃与实心淡蓝核心；核心内部细风刃分层转动，外围气流、光晕和光点持续变化。原有伤害、范围和持续时间保持。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_170</defName>
+    <version>2.0.170</version>
+    <sections>
+      <li>
+        <title>历史更新记录</title>
+        <body>螺旋手里剑核心改为不透明亮白，蓄力加入持续闪烁、流动风纹及脉冲光晕；反转风盘与外圈风刃方向，去除角度取模造成的跳动。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>螺旋手里剑核心改为不透明亮白，蓄力加入持续闪烁、流动风纹及脉冲光晕；反转风盘与外圈风刃方向，去除角度取模造成的跳动。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_168</defName>
+    <version>2.0.168</version>
+    <sections>
+      <li>
+        <title>历史更新记录</title>
+        <body>98项现有技能及7项人柱力独立指令配备105张独立定制图标，统一透明背景256×256；同时覆盖忍术指令栏与原版技能按钮，保留原技能与旧档身份。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>98项现有技能及7项人柱力独立指令配备105张独立定制图标，统一透明背景256×256；同时覆盖忍术指令栏与原版技能按钮，保留原技能与旧档身份。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_167</defName>
+    <version>2.0.167</version>
+    <sections>
+      <li>
+        <title>历史更新记录</title>
+        <body>本模组鼠标提示过滤空文本，瞳力状态条防护失效引用并恢复绘制状态；加固菜单提示。已收到提示绘制空引用堆栈；尚缺完整原始日志与当时程序集，未确认空文本来源。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>本模组鼠标提示过滤空文本，瞳力状态条防护失效引用并恢复绘制状态；加固菜单提示。已收到提示绘制空引用堆栈；尚缺完整原始日志与当时程序集，未确认空文本来源。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_166</defName>
+    <version>2.0.166</version>
+    <sections>
+      <li>
+        <title>历史更新记录</title>
+        <body>新增可移动、缩放的忍术指令栏，收纳资源、忍术、体术、瞳术、开关和忍具；支持角色切换、收藏、主栏固定及自定义文件夹。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>新增可移动、缩放的忍术指令栏，收纳资源、忍术、体术、瞳术、开关和忍具；支持角色切换、收藏、主栏固定及自定义文件夹。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_162</defName>
+    <version>2.0.162</version>
+    <sections>
+      <li>
+        <title>历史更新记录</title>
+        <body>精英事件改为两人正常突袭，取消专属束缚、绑架与后续营救；新增战斗 AI 设置，可调整敌方攻击忍术、范围忍术、换位、治疗和施法间隔。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>精英事件改为两人正常突袭，取消专属束缚、绑架与后续营救；新增战斗 AI 设置，可调整敌方攻击忍术、范围忍术、换位、治疗和施法间隔。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_157</defName>
+    <version>2.0.157</version>
+    <sections>
+      <li>
+        <title>历史更新记录</title>
+        <body>写轮眼进阶、瞳力、耐受与柱间细胞研究移至科技页左下方，保持原版横向画布；研究费用与前置条件保留。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>写轮眼进阶、瞳力、耐受与柱间细胞研究移至科技页左下方，保持原版横向画布；研究费用与前置条件保留。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_156</defName>
+    <version>2.0.156</version>
+    <sections>
+      <li>
+        <title>历史更新记录</title>
+        <body>新增“忍者科技”研究页，42项新规划研究覆盖训练、医疗、瞳术、悬赏与忍具；保留柱间细胞研究及旧研究身份。科研加成逐级生效，赏金先加成再扣20%工资，白银兑换仍为5银↔9铜。投掷忍具射程和攻击频率翻倍；烟雾弹、闪光弹默认放入背包，保留主武器。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>新增“忍者科技”研究页，42项新规划研究覆盖训练、医疗、瞳术、悬赏与忍具；保留柱间细胞研究及旧研究身份。科研加成逐级生效，赏金先加成再扣20%工资，白银兑换仍为5银↔9铜。投掷忍具射程和攻击频率翻倍；烟雾弹、闪光弹默认放入背包，保留主武器。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_155</defName>
+    <version>2.0.155</version>
+    <sections>
+      <li>
+        <title>历史更新记录</title>
+        <body>变身术扩大至40格、允许隔墙施放；玩家伪装清除敌方旧攻击锁定；两类忍者AI统一优先潜入，并增加攻击忍术起手等待、施法间隔及范围忍术错峰。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>变身术扩大至40格、允许隔墙施放；玩家伪装清除敌方旧攻击锁定；两类忍者AI统一优先潜入，并增加攻击忍术起手等待、施法间隔及范围忍术错峰。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_154</defName>
+    <version>2.0.154</version>
+    <sections>
+      <li>
+        <title>历史更新记录</title>
+        <body>敌方忍者可伪装殖民者潜入，白色姓名、不能操控；近身攻击解除伪装，三勾玉及以上可视线识破，炮塔恢复识别。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>敌方忍者可伪装殖民者潜入，白色姓名、不能操控；近身攻击解除伪装，三勾玉及以上可视线识破，炮塔恢复识别。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_153</defName>
+    <version>2.0.153</version>
+    <sections>
+      <li>
+        <title>历史更新记录</title>
+        <body>任务远行队标亮指定成员；修复变身术人物身体消失；资源面板默认单选显示、多选隐藏，可在设置中关闭。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>任务远行队标亮指定成员；修复变身术人物身体消失；资源面板默认单选显示、多选隐藏，可在设置中关闭。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_152</defName>
+    <version>2.0.152</version>
+    <sections>
+      <li>
+        <title>历史更新记录</title>
+        <body>修复忍者着火后右键移动只排队的问题；火海包围时优先逃向可达安全位置，正确区分身上的火与地面火。苦无直飞不旋转，保留手里剑旋转。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>修复忍者着火后右键移动只排队的问题；火海包围时优先逃向可达安全位置，正确区分身上的火与地面火。苦无直飞不旋转，保留手里剑旋转。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_151</defName>
+    <version>2.0.151</version>
+    <sections>
+      <li>
+        <title>历史更新记录</title>
+        <body>修复火遁击退后行走任务卡住；小人着火且仍站在地面火场中时，优先寻找可达的火场外落脚点，避免反复原地灭火。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>修复火遁击退后行走任务卡住；小人着火且仍站在地面火场中时，优先寻找可达的火场外落脚点，避免反复原地灭火。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_144</defName>
+    <version>2.0.144</version>
+    <sections>
+      <li>
+        <title>历史更新记录</title>
+        <body>队伍评分逐人相加，任务按D0–20/C20–40/B40–60/A60–90/S100–400固定需求分；不足仍可执行、铜钱与物资按比例减少；移除评分悬停提示，直接显示需求、总分和预计净奖励。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>队伍评分逐人相加，任务按D0–20/C20–40/B40–60/A60–90/S100–400固定需求分；不足仍可执行、铜钱与物资按比例减少；移除评分悬停提示，直接显示需求、总分和预计净奖励。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_143</defName>
+    <version>2.0.143</version>
+    <sections>
+      <li>
+        <title>历史更新记录</title>
+        <body>修复接取战斗悬赏时在任务解析上下文外写入名称/描述规则的五条红字；地点改用原版SiteMaker创建，现有奖励、目标、离图任务与存档继续保留。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>修复接取战斗悬赏时在任务解析上下文外写入名称/描述规则的五条红字；地点改用原版SiteMaker创建，现有奖励、目标、离图任务与存档继续保留。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_142</defName>
+    <version>2.0.142</version>
+    <sections>
+      <li>
+        <title>历史更新记录</title>
+        <body>采集、送货、护送、帮工均选人离图、到期自动返回；六项修炼与智识、查克拉控制综合评分，选人时可预览；商队5银↔9铜双向兑换；忍术卷轴仅右键学习、等级不足禁学、学会消耗一份；任务列表自动换行；禁用本模组心灵训练器、旧物品兼容失效、眼术强制对应眼睛条件；修复烟雾弹和闪光弹的投掷配置红字。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>采集、送货、护送、帮工均选人离图、到期自动返回；六项修炼与智识、查克拉控制综合评分，选人时可预览；商队5银↔9铜双向兑换；忍术卷轴仅右键学习、等级不足禁学、学会消耗一份；任务列表自动换行；禁用本模组心灵训练器、旧物品兼容失效、眼术强制对应眼睛条件；修复烟雾弹和闪光弹的投掷配置红字。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_141</defName>
+    <version>2.0.141</version>
+    <sections>
+      <li>
+        <title>历史更新记录</title>
+        <body>尾兽死亡15天后重新凝聚并自动出现对应任务；旧档死亡尾兽自动恢复重生流程；任务代次与旧躯体限制确保每只尾兽全世界唯一。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>尾兽死亡15天后重新凝聚并自动出现对应任务；旧档死亡尾兽自动恢复重生流程；任务代次与旧躯体限制确保每只尾兽全世界唯一。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_140</defName>
+    <version>2.0.140</version>
+    <sections>
+      <li>
+        <title>历史更新记录</title>
+        <body>取消营救委托；铜钱赏金按20%工资、30%悬赏榜分成、50%殖民地实领结算；旧营救任务自动取消并退还押金。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>取消营救委托；铜钱赏金按20%工资、30%悬赏榜分成、50%殖民地实领结算；旧营救任务自动取消并退还押金。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_139</defName>
+    <version>2.0.139</version>
+    <sections>
+      <li>
+        <title>历史更新记录</title>
+        <body>忍者商队统一原版交易、铜钱2000堆叠、忍具重新平衡、三把顶级忍刀实装特效、背包战术道具单次消耗。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>忍者商队统一原版交易、铜钱2000堆叠、忍具重新平衡、三把顶级忍刀实装特效、背包战术道具单次消耗。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_90</defName>
+    <version>2.0.90</version>
+    <sections>
+      <li>
+        <title>地爆天星尾兽归还修复</title>
+        <body>修复地爆天星先清空封印名单、再尝试还原角色的顺序：只有确认原角色已在地图出现或由世界角色系统接收后，才移除对应引用。释放被拒绝或抛出异常时保留角色，允许重试；防止生成过程重入核心销毁回调导致重复释放。
+被吸入的角色交给原版 WorldPawns 保留，核心只存引用；读取旧版 chibakuSealedPawns 深层数据后迁移到新引用格式，避免与尾兽唯一身份记录发生深层副本冲突。地图生成后补齐核心地图/坐标关联。
+九种尾兽新增地爆天星持有者、释放地图、坐标和待重试状态记录。取消时还原同一个尾兽实例，不生成替代品，不重置尾兽种类、身份或储备。地爆天星普通离图不会提前释放，核心销毁后可由唯一性登记组件按秒继续尝试归还。
+释放位置避开建筑和其他角色，不再直接在核心占用格强行生成。落地后若暂时无位置，保留核心与封印记录，每秒重试；落石与建筑还原阶段仅执行一次。尾兽被其他地爆天星持有时，重进任务地图不会把它从封印中抢回。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Captive references are removed only after the original pawn is confirmed present or safely accepted by world-pawn storage. Rejected/throwing releases retain ownership for retry; recursive destruction callbacks cannot release the same pawn twice.
+Captives are retained by vanilla WorldPawns while cores save references. Legacy deep chibakuSealedPawns data is read and migrated, avoiding duplicate pawn bodies conflicting with save-wide beast identities. Map/position links are refreshed when the core spawns.
+All nine beasts retain their core, return map/cell and pending release state. Cancellation restores the original instance, retaining identity and reserves. Ordinary core despawn retains captivity; destruction can trigger persistent registry retries once per second.
+Landing cells avoid buildings and other pawns. If blocked, the core and records survive for retry; rubble/building restoration runs only once. Re-entering a beast quest map cannot pull a beast out of a different active core.
+The built-in isolated save diagnostic now writes one pawn body plus the core reference. Ability definitions, damage, fire presentation and other combat code retain 2.0.89 behavior.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_105</defName>
+    <version>2.0.105</version>
+    <sections>
+      <li>
+        <title>分身墙体调试与检查</title>
+        <body>修复手动框选范围忍术只让少数角色释放：明确的群体指令逐个验证所有选中成员，不套用自动范围术轮换门禁；有足够资源、合法射程、目标及状态的成员都会获得施法任务。
+修复自动范围术在固定更新顺序下可能长期只由两名分身交替释放：从上一名之后继续轮转，跳过不能施法或没有合法覆盖目标的成员。协同模式允许轮到的小队成员共同释放，整队结束后游标前进到队尾；后续小队也能轮到。自动战斗保留避免同组范围效果堆叠的协调规则，候选目标最多16个并短时缓存，不改写手动任务。
+土流壁按实际施法等级生成实体厚度：1～5级分别为1～5层，保留原有宽度和耐久成长。以目标为前沿向远离施法者的方向加厚，斜向使用填充矩形格点；越界、已有建筑或小人的格子跳过。
+所有临时分身禁止再使用影分身、多重影分身、水分身、木分身。新分身不继承这些制造技能；现有分身也在技能可用性、启动和实际生成入口被拦截；失去本体引用但仍有分身标记的旧分身仍受限制。普通忍术与本体召唤保持可用，群选共同技能不包含被禁用的制造技能。
+开发者模式→调试动作→Ninjutsu，先选中角色：新增13个入口，含忍者参数面板、全部资源回满、查克拉/自然能量回满、体力回满、瞳力回满、尾兽查克拉回满、查克拉上限+1000、力量/敏捷/耐力各+100、已学忍术满级、学习全部忍术、尾兽好感/羁绊拉满、冷却清零、解锁五种性质。直接指令作用于所有符合条件的已选小人；面板可选单个人精确调节。
+参数面板可输入永久额外修炼查克拉上限、当前查克拉/自然能量、体术三项、查克拉控制和智识等级。输入拒绝负数、NaN及无穷值，资源限制在实际上限；只改体术且查克拉项全为0时，不强行改变无查克拉体质。明确增加查克拉或学习全部忍术可赋予查克拉资格。秽土体的查克拉上限调试同步其保存的原容量，既有秽土等级限制继续保留。
+学习全部忍术包括五行、封印、秽土转生等普通忍术，不制造写轮眼或轮回眼器官；满级指令将已学技能熟练度提升到满并选择最高5级，秽土体仍受其3级限制。增加查克拉和满级熟练度使用现有存档字段保存，满级后继续施法不会计数溢出。清冷却不取消正在进行的引导。
+尾兽好感指令只作用于体内真实存在的原尾兽，补足45天、100认可和30次交流，解锁尾兽模式并取消认可后的狂暴；不新造尾兽、不替换宿主。回满尾兽查克拉另有独立指令，按当前解锁阶段容量恢复。瞳力恢复使用实际瞳术器官对应的储备。
+宇智波、漩涡、千手改为相互排斥：原版基因编辑器已选一种时，点击另一种不会加入，需要先取消已有血统。原生互斥标签也用于基因包、遗传与基因覆盖；旧的异常多血统数据不再叠加查克拉或生命值，备用选择只取当前有效血统中最稀有的一种。三者原有单独加成、稀有度和价值顺序保留。本条覆盖旧版允许混血叠加的说明。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Manual selected-group area casts validate and queue every eligible member without using the automatic squad throttle. Automatic area turns now advance through the squad instead of alternating between two early-updated clones; cooperative turns include the whole selected team and advance beyond its last member. Automatic effect coordination remains, with bounded anchors and short eligibility caching.
+Earth Wall has 1–5 physical layers at cast levels 1–5. Existing width/durability scaling remains. Depth extends away from the caster with filled oriented cell footprints; occupied and invalid cells are skipped.
+Temporary clones cannot create shadow, multi-shadow, water or wood clones. New clones do not inherit those creation techniques; live ability checks and actual creation paths reject old and orphan clones too. Ordinary jutsu and original-pawn summoning remain available.
+Developer mode → Debug actions → Ninjutsu: thirteen entries provide a numeric panel, all-resource refill, personal chakra/natural energy, stamina, ocular and beast refills, +1000 chakra capacity, +100 to each body attribute, learning all ordinary ninjutsu, mastering known jutsu, maximum beast bond, resetting cooldowns and unlocking all five natures. Direct commands affect eligible selected pawns; the panel edits one chosen pawn.
+The panel edits permanent trained capacity, stored chakra/natural energy, strength/agility/endurance, Chakra Control and Intellectual levels. Invalid numbers are rejected and stored energy is bounded. Body-only edits with zero chakra fields preserve a chakra-less constitution. Explicit chakra grants or learn-all can enable chakra. Edo capacity edits also update its stored original capacity; Edo casting restrictions remain.
+Learn-all covers elemental, sealing and Edo techniques without inventing ocular organs. Mastering known techniques selects up to level 5, respecting the Edo level-3 limit. Existing save fields persist capacity/mastery, and saturated mastery counters cannot overflow. Cooldown reset does not cancel active channels.
+Maximum bond requires the same actually sealed beast and supplies the 45-day, 100-trust, 30-conversation conditions. It does not create a beast or replace its owner. Beast-energy refill is separate and uses the current unlocked capacity; ocular refill uses the actual eye-dependent reserve.
+Uchiha, Uzumaki and Senju are mutually exclusive. The vanilla xenotype editor keeps the already selected bloodline and rejects a second until the first is removed. Native exclusion tags cover generation/inheritance/overrides; legacy mixed data cannot stack chakra or body-health bonuses. Individual bonuses, rarity and value order remain. This supersedes the old mixed-bloodline release note.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_80</defName>
+    <version>2.0.80</version>
+    <sections>
+      <li>
+        <title>封印术与水遁优化</title>
+        <body>新增尸鬼封尽、尸鬼封尽・解、四象封印、八卦封印、解尾法印、五行封印、契约封印的七种卷轴、独立图标、中英文说明和封印术收纳菜单，均需先学习，手动施放。
+尸鬼封尽以本体生命为代价封印目标与自身灵魂，阻止原版复活及轮回天生使用的复活流程；解术解除保存的全部灵魂封印，但不直接复活死者，施术者同样付出生命。封印记录随存档保存。分身不能代付这两种禁术的代价。
+四象封印将目标可保有的查克拉压至35%，持续2.4个游戏小时；再次施加升级为八卦封印。八卦封印压至10%并封锁忍术和瞳术，持续6个游戏小时。五行封印封锁忍术与瞳术6个游戏小时。普通攻击和体术保留，相关查克拉强化状态被解除。
+契约封印切断影分身、水分身与木分身联系，取消尚未完成的召唤，并禁止重新召唤12个游戏小时。木分身消散前清理复制装备并掉落后来收集的真实物品。
+解尾法印按“强制解除人柱力体内封印、剥离尾兽”预留宿主验证与剥离事务接口。尾兽系统尚未加入，因此当前明确禁用，不对普通角色伪造剥离效果。
+水弹、水冲波、水遁喷流、水雾、泡沫、水分身水花等粒子按地图位置与视觉层合并，保留较大尺寸，每层每6个游戏刻最多补发一次。水阵壁、大瀑布、奔流、水涡、水牢的重叠水面贴片也加入批次合并；保留原朝向、不同位置覆盖及渐隐。
+水遁伤害、灭火、潮湿、导电、击退、水火碰撞、积水生成与恢复不因视觉合并而合并。封印状态的施术资格检查按角色缓存一个游戏刻，避免每个技能反复扫描状态。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>新增尸鬼封尽、尸鬼封尽・解、四象封印、八卦封印、解尾法印、五行封印、契约封印的七种卷轴、独立图标、中英文说明和封印术收纳菜单，均需先学习，手动施放。
+尸鬼封尽以本体生命为代价封印目标与自身灵魂，阻止原版复活及轮回天生使用的复活流程；解术解除保存的全部灵魂封印，但不直接复活死者，施术者同样付出生命。封印记录随存档保存。分身不能代付这两种禁术的代价。
+四象封印将目标可保有的查克拉压至35%，持续2.4个游戏小时；再次施加升级为八卦封印。八卦封印压至10%并封锁忍术和瞳术，持续6个游戏小时。五行封印封锁忍术与瞳术6个游戏小时。普通攻击和体术保留，相关查克拉强化状态被解除。
+契约封印切断影分身、水分身与木分身联系，取消尚未完成的召唤，并禁止重新召唤12个游戏小时。木分身消散前清理复制装备并掉落后来收集的真实物品。
+解尾法印按“强制解除人柱力体内封印、剥离尾兽”预留宿主验证与剥离事务接口。尾兽系统尚未加入，因此当前明确禁用，不对普通角色伪造剥离效果。
+水弹、水冲波、水遁喷流、水雾、泡沫、水分身水花等粒子按地图位置与视觉层合并，保留较大尺寸，每层每6个游戏刻最多补发一次。水阵壁、大瀑布、奔流、水涡、水牢的重叠水面贴片也加入批次合并；保留原朝向、不同位置覆盖及渐隐。
+水遁伤害、灭火、潮湿、导电、击退、水火碰撞、积水生成与恢复不因视觉合并而合并。封印状态的施术资格检查按角色缓存一个游戏刻，避免每个技能反复扫描状态。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_94</defName>
+    <version>2.0.94</version>
+    <sections>
+      <li>
+        <title>豪火灭失范围调整</title>
+        <body>豪火灭失的基础火海半径从10格降为5格；点火、首次范围伤害与落地火焰特效共用缩小后的覆盖区域，修炼成长和雨天削弱继续生效。
+分身的范围覆盖预估同步使用5格基础半径，按缩小后的范围选择群体目标。技能和卷轴的中英文说明同步更新。
+合并尚待安装的2.0.93尾兽居中定位修正，尾兽不摇晃与尾兽玉最低距离限制继续保留。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Reduce the base fire-field radius from 10 to 5 cells. Ignition, initial area damage and ground-impact flame visuals use the same smaller footprint; growth and rain modifiers still apply.
+Clone targeting uses the same 5-cell base radius to estimate area coverage. English and Chinese ability/scroll descriptions are updated.
+Includes the pending 2.0.93 centered beast placement fix, retaining steady sprites and the longer Beast Ball minimum distance.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_109</defName>
+    <version>2.0.109</version>
+    <sections>
+      <li>
+        <title>红发基因与家族立绘</title>
+        <body>青岚改为漩涡一族的深红长发形象，保留修行导师的面容、卷轴与绿白服装；浮云改为千手一族的古代日式服装，使用小袖、羽织、腰带与袴。赤烬立绘不变，叙事者事件节奏不变。
+新增独立的“漩涡红发”基因，使用原生发色机制呈现深红色，与其他基因发色互斥；可遗传，复杂度/代谢/超凡数值为0，不改变战斗和查克拉加成。随机生成权重为0，不将红发加入无关角色的随机基因池。
+漩涡一族异种人预设现在同时包含漩涡血统与漩涡红发，没落家族开局使用这一预设。宇智波与千手预设不添加红发，三大血统互斥规则保留。
+新建或重新应用漩涡一族预设时带有该发色基因。已有存档中的角色基因列表由存档保存，不强行追加、移除或替换其他发色；需要时可在基因编辑中添加漩涡红发。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Qinglan now has distinctive deep-crimson Uzumaki hair while retaining her face, scroll and green/cream outfit. Fuyun now wears classical Japanese Senju-inspired kosode, haori, obi and hakama. Chijin and all storyteller pacing remain unchanged.
+Added an independent inheritable Uzumaki Red Hair gene using native hair-color rules. It conflicts with other genetic hair colors and has zero complexity, metabolism and archite cost. It adds no combat/chakra bonuses and has no random-generation weight.
+The Uzumaki Clan preset now includes both the bloodline and red-hair genes, including the Fallen Clan origin. Uchiha and Senju presets receive no forced red hair. Bloodline exclusion remains intact.
+New or reapplied Uzumaki presets receive the gene. Existing pawn gene lists are saved in the game and are not forcibly migrated; the new gene can be added through gene editing when desired.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_97</defName>
+    <version>2.0.97</version>
+    <sections>
+      <li>
+        <title>秽土模式与灵魂纸片</title>
+        <body>取消必须贴邻的限制。复活遗体和载体处于不同格子、相隔12格内即可；仪式选取范围16格。活人形载体与另一具人形遗体均可使用，仍排除动物、本人及另一具秽土体。
+点击秽土转生打开模式菜单。“直接秽土”在4秒凝聚及纸片覆盖后直接从载体位置现身，不显示棺材；“等待秽土”将准备好的同一个角色保存到施术者名下，暂不生成活动角色，也不占活动控制名额。
+凝聚时，柔边蓝色灵魂从复活遗体升起，沿弧线飘入载体，后半段有大小、角度不同的灰白纸片自外围收拢并覆盖身体。视觉使用缓存网格，结束/取消后清理临时纸片网格。
+再次点击技能，菜单显示自己的待召唤角色名字；选择名字后，可在30格内的空地放置升起的棺材，点击打开释放秽土体。无需再次献祭，也不重复扣准备费用。实际保存的角色从全局原生容器转移进棺材，成功才撤掉记录，避免复制或取消后丢失。
+移除原来大块纯棕矩形棺盖，改为带收腰轮廓、外框、分块木板、木纹与金属束带的一体棺材绘制。
+待召唤身体由游戏级ThingOwner深存档，名字记录引用同一身体；跨地图和读档后仍可由原施术者选取。旧版正在进行的仪式若没有模式字段，按直接秽土继续，旧版已生成的棺材仍可打开。
+中英文技能、模式、名字菜单、距离及召唤提示同步更新。不死、无限查克拉及按原有查克拉容量判定控制的规则保留。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Bodies no longer need to touch: use different cells within 12 cells of each other. Ritual selection range is 16 cells. Living humanlike vessels and other humanlike corpses work; animals, the caster and existing reanimations remain excluded.
+Clicking Edo Tensei opens a mode menu. Direct reanimation produces the body at the vessel position after the four-second channel and paper reconstruction, without showing a coffin. Prepare for later stores the same prepared person under the caster without occupying an active control slot.
+During condensation a soft blue soul rises from the identity corpse and follows an arc into the vessel. Irregular gray-white paper sheets gather over the body in the latter phase. Cached meshes are used and temporary paper meshes are cleared after completion/cancellation.
+Click the ability again to see prepared names belonging to the caster. Select a name, then an empty cell within 30 cells to raise a coffin; open it to release the person. No additional sacrifice or preparation payment is needed. Deployment transfers the stored body into the coffin and removes its record only after success, avoiding duplicates and loss after cancellation.
+Replace the oversized flat brown lid rectangle with a shaped coffin mesh, rim, separate planks, grain and metal straps.
+Prepared bodies are held deeply by a game-level native ThingOwner and name records reference the same bodies. They persist across maps/saves. Older saved channel jobs without a mode default to direct reanimation; previously created coffins still open normally.
+English/Chinese menus, mode and name labels, range and deployment prompts are updated. Existing immortality, unlimited chakra payment and original-capacity control rules remain.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_98</defName>
+    <version>2.0.98</version>
+    <sections>
+      <li>
+        <title>秽土限制与技能收纳</title>
+        <body>秽土体的所有已有需求保持满值并停止需求周期消耗，包括食物、休息、娱乐、心情、舒适、美观、户外等；所穿衣物耐久锁定并恢复到上限，衣物脱下或解除秽土后恢复正常损耗。
+普通忍术施法等级最高为3级，4、5级不可用于秽土体，保存的高等级选择也会在实际范围/规模计算时限制为3级。普通攻击忍术伤害为生前同能力的×0.6，不重复叠乘；瞳术与体术保留正常等级、伤害和原有解锁条件。
+新增“秽土转生·解”，学会秽土转生者和秽土体自动获得，归入封印术。菜单提供两种用法：对其他秽土体使用时让灵魂归天，调用原生死亡流程留下此人的尸体和装备；秽土体对自己使用时解除控制、恢复为普通活人，失去无限查克拉、不死、需求和衣物锁定，恢复正常忍术等级与伤害。
+在秽土转生菜单中按名字收纳自己控制的、30格内的秽土体。保存的是同一个身体和装备，可再次从待召唤名字列表放出棺材。不复制角色；转入容器成功后才取消活动控制和维系记录。失控者无法通过收纳绕过控制条件。
+基础与辅助忍术、时空间忍术、体术、封印术、尾兽能力改为折叠菜单；秽土转生及其解术与其他封印术合并为一个入口。保留原有五遁、写轮眼、万花筒、轮回眼分类和分身共同技能规则。尾兽菜单保留查克拉调用开关状态和技能禁用提示。
+秽土体继承生前的永久眼部能力及其独立进度，保留瞳术的器官与解锁要求；自身原生眼睛的来源引用指向新的持久身体，移植眼仍保留原捐献者来源。秽土准备与解术均只能手动施放。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Reanimated people keep every existing need full and skip need interval effects, including food, rest, recreation, mood and comfort. Worn apparel stays at maximum durability; ordinary wear returns when dropped or after liberation.
+Ordinary ninjutsu is capped at cast level 3, including previously saved higher selections. Damage is multiplied once by 0.6. Ocular techniques and taijutsu retain their usual levels, damage and unlock requirements.
+Add Edo Tensei Release, automatically available to reanimations and people who know Edo Tensei under Sealing arts. Target another reanimation to release its soul through native death, leaving its corpse and equipment. Cast on yourself as a reanimation to break control and return to ordinary life, losing immortality, unlimited chakra, frozen needs and apparel durability protection; normal ninjutsu levels and damage return.
+Recall controlled reanimations within 30 cells by name from the Edo Tensei menu. The original body and equipment enter the saved archive and can be summoned through a coffin again. Control/upkeep tracking is removed only after successful storage. Uncontrolled bodies cannot be recalled to bypass control requirements.
+Collapse basic/support, space-time, taijutsu, sealing and tailed beast skills into menus. Edo and its release share the existing seals folder. Existing elemental/ocular folders and shared clone abilities are preserved; beast borrowing toggle and disabled skill states remain visible in the menu.
+Inherit permanent eyes and their independent progress while retaining ocular organ/unlock requirements. Native-eye provenance follows the persistent reanimated body and transplanted eyes retain their original donor. Edo preparation and release are manual commands.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_95</defName>
+    <version>2.0.95</version>
+    <sections>
+      <li>
+        <title>秽土转生</title>
+        <body>新增 S 级禁术**秽土转生**，以两具遗体重塑出不死之躯。这是在现有五行、分身、瞳术之外新增的一套独立玩法，不改动任何已有术的数值。
+施放条件（两步选取）**
+第一步：选择一具**人形遗体**作为复活对象。
+第二步：再选择**另一具人形遗体**作为肉体载体。**不再要求两具遗体相邻**，任选两具即可。
+载体遗体随即**沉入地下**；一具**敞口木棺**自地面升起，棺内躺着由尘土重塑的秽土体。
+约 3 秒后棺木崩解，其中的身体自行起身。
+木棺为物品层（绘制低于人物），因此秽土体看上去正是躺在敞口棺内。
+消耗 150 点查克拉，冷却 30 秒。**任一选取失败会立即清空冷却**，不会白白消耗一次施放。
+通过 S 级卷轴学习（查克拉控制 16 级、智识 10 级）。
+秽土体特性**
+继承死者的姓名、外貌、性别、年龄、技能等级、查克拉性质与已学忍术；**不复制装备**，避免物品重复。
+查克拉始终充盈**，无需进食、睡眠，不受心情影响。
+不死不灭**：拦截致死结算，躯体崩解为尘土，约 3 秒后自行复原并重新站起。
+躯体会持续剥落尘土，提示这具身体正在腐朽。
+查克拉压制与失控**
+施术者必须以**查克拉上限**压制秽土体。悬停秽土体可看到双方上限对比。
+若施术者上限不高于对方，压制开始衰减，约 **15 秒后失控**：黑色查克拉外泄，转为狂暴并无差别攻击附近一切目标。失控后无法重新压制。
+施术者死亡、离图、倒地或无法支付维系消耗时，秽土体化为尘土消失。
+同时控制数上限基础 2 个，随熟练度最高提升至 6 个；每个秽土体每秒消耗查克拉维系，熟练度可降低开销。
+特效**
+载体下沉：泥土向内塌陷，遗体被地面吞没。
+木棺升起：敞口木棺自地面出现，秽土体静卧其中。
+开棺起身：木棺崩解为木屑与尘土，身体随之现身。
+常驻：每隔数秒从体表剥落少量尘土。
+崩解 / 解除：散作大团尘土与骨灰。
+失控：黑色查克拉自体内涌出。
+三款新粒子均使用 TransparentPostLight，黑色不使用加法辉光着色器，避免被提亮成灰色。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>C# 引用的 8 个 Def（含复用的 NS_ShadowClonePuff、SC_ShinraTenseiSound）均存在。
+Adds the S-rank forbidden technique **Impure World Reincarnation**, reshaping an immortal body from two corpses. It is a standalone system alongside the existing five elements, clones and ocular techniques, and changes no existing technique values.
+Casting requirements (two-step selection)**
+Step one: select one **humanlike corpse** as the revival target.
+Step two: select **another humanlike corpse** as the flesh vessel. **The two corpses no longer need to be adjacent**; any two will do.
+The vessel corpse **sinks into the ground**; an **open wooden coffin** rises with the dust-reshaped reanimated body lying inside.
+About 3 seconds later the coffin breaks apart and the body rises on its own.
+The coffin is an item-layer thing (drawn below pawns), so the body reads as lying inside the open coffin.
+Costs 150 chakra, 30 second cooldown. **A failed selection clears the cooldown immediately**, so a missed pick does not waste the cast.
+Learned from an S-rank scroll (chakra control 16, intellectual 10).
+Reanimated body**
+Inherits the deceased's name, appearance, gender, age, skill levels, chakra nature and learned ninjutsu. **Gear is not copied**, avoiding item duplication.
+Chakra is always full**; no food, sleep or mood needs.
+Immortal**: lethal resolution is intercepted, the body scatters into dust and reforms about 3 seconds later.
+The body keeps shedding dust, hinting at its decay.
+Chakra suppression and loss of control**
+The caster must suppress the body with greater **chakra capacity**. Hovering the body shows both capacities.
+If the caster's capacity is not higher, suppression decays and after about **15 seconds** control is lost: dark chakra erupts, the body turns berserk and attacks everything nearby. Suppression cannot be restored.
+When the caster dies, leaves the map, is downed, or cannot pay the upkeep, the body crumbles into dust.
+Base limit is 2 simultaneous bodies, up to 6 with mastery. Each body drains chakra upkeep every second, reduced by mastery.
+Visuals**
+Vessel sinks: soil collapses inward and the corpse is swallowed by the ground.
+Coffin rises: an open wooden coffin appears with the reanimated body lying inside.
+Coffin opens: the coffin breaks into splinters and dust as the body rises.
+Emerge: ash swirls up from the ground and converges into a human shape, followed by a burst of dust.
+Idle: a few soil particles shed from the body every few seconds.
+Collapse / release: scatters into large dust and ash clouds.
+Loss of control: dark chakra pours out of the body.
+All three new flecks use TransparentPostLight; the dark one avoids the additive glow shader so it is not brightened into grey.
+Verification**</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_96</defName>
+    <version>2.0.96</version>
+    <sections>
+      <li>
+        <title>秽土转生修复</title>
+        <body>第一阶段明确只接受人形遗体，第二阶段可选相邻活人形载体或另一具人形遗体；目标必须在不同的相邻格子，不能选择施术者本人、复活遗体本身、动物或另一具秽土体。移除仪式目标上的攻击性物品筛选，第二次选取延迟到第一阶段结束后的界面更新，暂停时也能继续选取。
+第二目标确认后，施术者走近并凝聚4秒。中断、取消或目标移位不消耗原对象、查克拉及冷却；完成时支付原有150查克拉并启动冷却。载体用原本的角色/遗体绘制逐步下沉45 tick，随后木棺升起90 tick，禁止在升起结束前开棺。
+木棺变为可选中的实体容器，选中后点击“打开棺材”释放秽土体。内部角色由原生ThingOwner持有并深存档，升棺时间和正在下沉的载体引用也保存；外部移除棺材会先释放内部角色，避免直接遗失。
+秽土体查克拉改为不扣除支付，忍术、直接扣查克拉与瞳术精神力换算支付均能持续使用，保留原本容量用于成长和控制比较。致死拦截仍交由约3秒重构处理，普通角色不受此规则影响。
+记录复活对象原有查克拉容量。施术者容量必须严格大于它才能控制；相等或更低在开棺时立即脱离玩家阵营并失控，后续压制丢失同样处理。施术者死亡、离图或无法维系时也改为失控，保留不死身体。控制名额和维系消耗继续保留。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Step one explicitly selects a humanlike corpse. Step two accepts an adjacent living humanlike vessel or a different humanlike corpse in a different cell. The caster, original corpse, animals and other reanimations are rejected. Ritual targets bypass attackable-item filtering. The second cursor starts on the following UI update after the first targeter finishes, including while paused.
+The caster approaches and channels for four seconds after choosing both targets. Cancellation, interruption or displaced targets spend no original bodies, chakra or cooldown. Completion spends the existing 150 chakra and starts cooldown. The original vessel drawing sinks for 45 ticks, then the coffin rises for 90 ticks; opening is disabled until fully raised.
+The selectable coffin is a real native ThingOwner container with an Open coffin command. The held pawn is deeply saved with the coffin; rise timing and the sinking-vessel reference persist. External coffin removal releases its contents first.
+Reanimated chakra payments no longer deplete the reservoir, covering ninjutsu, direct chakra costs and ocular focus conversion. Original capacity remains finite for growth/control comparisons. Lethal settlement is still intercepted for roughly three-second reconstruction, without granting immunity or free costs to ordinary pawns.
+Record the original revived target capacity. The caster must be strictly above it: equal or weaker casters immediately lose control when the coffin opens, removing the body from the player faction. Later loss of suppression, the caster or upkeep also ends control without deleting the immortal body. Existing control limits and upkeep remain.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_81</defName>
+    <version>2.0.81</version>
+    <sections>
+      <li>
+        <title>火遁动画修复</title>
+        <body>修复豪火灭却只有一截移动火带：已通过碰撞判定的火焰格持续显示至整次喷流结束，末尾逐渐消退，形成从施术方向向外铺开的连贯火海。伤害仍由原移动前缘和原版地面火焰执行，不增加重复伤害。
+修复特效优化遗漏原版ThrowFireGlow约4至6倍的尺寸换算，导致火光缩成格点。恢复火光覆盖，并用连续补发、尺寸能相互衔接的火苗覆盖格间空隙；采用暖色低透明度辉光，避免大面积纯白遮挡。
+豪火灭失、豪火球和火焰弹落点分别补回约2秒、1.2秒、1.5秒的爆燃动画。飞行拖尾、连续火海和命中爆燃分别使用视觉通道，飞行拖尾不能再挤掉落点火苗。
+同一地图格、同类视觉通道仍共享特效记录，15个分身重叠施放不会生成15份相同火海。水遁成功灭火会同步清除对应持续特效，持续火海的元素接触记录保留至本次喷流结束。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>修复豪火灭却只有一截移动火带：已通过碰撞判定的火焰格持续显示至整次喷流结束，末尾逐渐消退，形成从施术方向向外铺开的连贯火海。伤害仍由原移动前缘和原版地面火焰执行，不增加重复伤害。
+修复特效优化遗漏原版ThrowFireGlow约4至6倍的尺寸换算，导致火光缩成格点。恢复火光覆盖，并用连续补发、尺寸能相互衔接的火苗覆盖格间空隙；采用暖色低透明度辉光，避免大面积纯白遮挡。
+豪火灭失、豪火球和火焰弹落点分别补回约2秒、1.2秒、1.5秒的爆燃动画。飞行拖尾、连续火海和命中爆燃分别使用视觉通道，飞行拖尾不能再挤掉落点火苗。
+同一地图格、同类视觉通道仍共享特效记录，15个分身重叠施放不会生成15份相同火海。水遁成功灭火会同步清除对应持续特效，持续火海的元素接触记录保留至本次喷流结束。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_89</defName>
+    <version>2.0.89</version>
+    <sections>
+      <li>
+        <title>火遁动画修复</title>
+        <body>根据玩家56秒录像核对：豪火灭却出现成片亮方块，豪火灭失、豪火球及火焰弹命中后主要剩下零散亮点，缺少连续火焰。
+共用火焰主体改用有明确轮廓的动态网格火舌，橙红外焰、金黄核心和透明渐隐边缘直接由顶点颜色绘制；不再使用重复的 BlastFlame 方形粒子铺满火海，也不靠继续叠加粒子来遮盖接缝。
+豪火灭却沿用现有施放范围、推进和持续火海记录；飞行火焰、火海与命中火焰共用同一绘制管线，同格最多绘制一层合并主体，避免多名分身在同一位置重复堆叠。
+只对忍术已点燃并被现有灰烬记录追踪的原版 Fire 补充持续火焰外观。原版火仍独立管理燃料、扩散、热量、雨水与消防；真实火焰消失后主体自然消散，不重新点燃已被扑灭的地面。读档复用既有火焰记录。
+火焰按256格分批合并网格，每3游戏刻更新轮廓，复用缓冲和材质；屏幕外火焰不生成网格，暂停时移动镜头仍可刷新可见区域。水遁清除该格各层主体，移除地图时释放网格。
+本次只修改三个火焰显示相关源文件；两版本全部技能定义以及伤害、碰撞、水火相克、分身决策、封印与尾兽代码与已安装的2.0.88逐字节核对一致。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Reviewed the player's 56-second recording: Great Fire Annihilation formed bright tiled squares, while several impact areas mainly showed isolated sparks instead of continuous flames.
+Shared flame bodies now use animated, explicit flame-shaped geometry with orange-red borders, golden cores and transparent vertex-color edges. Repeated BlastFlame quads are no longer used to fill the fire sea.
+Flight, stream and impact samples merge into one visible surface per cell regardless of clone count. Existing stream footprint, progression and duration remain intact.
+Existing tracked, living vanilla fires receive a visible flame body for as long as they actually burn. Vanilla Fire still controls fuel, spread, heat, rain and firefighting; extinguished ground is never reignited by this renderer. Existing fire records also work after loading.
+Reusable meshes group up to 256 cells and update contours every three game ticks. Off-screen surfaces are culled; moving the camera while paused refreshes the visible area. Water clears all visual channels for its cell, and map removal releases meshes.
+Only three fire presentation source files changed. Both versions' ability definitions and all damage, collision, elemental interactions, clone decisions, sealing and beast source remain byte-identical to installed 2.0.88.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_79</defName>
+    <version>2.0.79</version>
+    <sections>
+      <li>
+        <title>火遁重叠优化检查</title>
+        <body>豪火灭却、火龙炎弹、豪火灭失、炎弹、凤仙火与豪火球的火遁粒子接入地图共享层。同一格的火光、火苗分别合并，保留较大尺寸，各层每6个游戏刻最多补发一次；不同分身、不同施放时间也共享限制。
+连续火焰改用已有的短寿命火光与火苗，避免原版长寿命火光在覆盖区持续堆积。未重叠区域继续显示；结束后的视觉缓存自动清理，不写入存档。
+仅调整视觉粒子。各次施法的伤害、命中、点火、水火碰撞与蒸汽判定仍分别执行；投射物实体保留。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>豪火灭却、火龙炎弹、豪火灭失、炎弹、凤仙火与豪火球的火遁粒子接入地图共享层。同一格的火光、火苗分别合并，保留较大尺寸，各层每6个游戏刻最多补发一次；不同分身、不同施放时间也共享限制。
+连续火焰改用已有的短寿命火光与火苗，避免原版长寿命火光在覆盖区持续堆积。未重叠区域继续显示；结束后的视觉缓存自动清理，不写入存档。
+仅调整视觉粒子。各次施法的伤害、命中、点火、水火碰撞与蒸汽判定仍分别执行；投射物实体保留。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_99</defName>
+    <version>2.0.99</version>
+    <sections>
+      <li>
+        <title>金色九尾贴图与提示词</title>
+        <body>使用内置 image_gen 生成，透明RGBA，2172×724，正面/侧面/背面各一格。游戏按UV直接取样，无裁切或改色处理。原版九尾贴图保留。
+文件：</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>使用内置 image_gen 生成，透明RGBA，2172×724，正面/侧面/背面各一格。游戏按UV直接取样，无裁切或改色处理。原版九尾贴图保留。
+文件：</bodyEnglish>
+      </li>
+      <li>
+        <title>尾兽控制与羁绊</title>
+        <body>新增与体内尾兽的长期关系：封印相处至少15天、完整交流10次、认可35可解锁初期查克拉模式；相处至少45天、交流30次、认可90建立羁绊并解锁尾兽模式。一次交流需要2500刻（游戏内约1小时），完成后需间隔1天；中断无交流奖励。仅等待不能替代交流，换宿主重新建立关系，同一宿主重新封印保留已有关系。
+所有入口收在原“尾兽能力”菜单：与尾兽交流、初期查克拉模式、尾兽模式、战衣、完全尾兽化、解除模式及认可进度。资源沿用查克拉/体力联合面板，显示当前模式的真实容量；没有新增独立大面板。默认自动战斗设置保留。
+初期模式使用有限储备：基础容量的30%，最高1200，九尾为1200。每秒持续消耗10；还有任何剩余时绝不恢复，关闭模式也不会恢复。耗尽会强制解除并锁定调用，然后用1个游戏日慢慢积累到满，充满后才能进入下一轮。此循环即使达成羁绊后选择初期模式，也继续生效。初期模式强化近战/体术×1.65、普通攻击忍术×1.4、移动×1.25，九尾可感知敌意。
+进阶尾兽模式：基础容量×2、恢复×3，使用中也会恢复；模式消耗6/秒。九尾上限10000、恢复75/秒。近战/体术×2.3、普通攻击忍术×1.8、移动×1.5；建立羁绊并开启本模式后可主动发射尾兽玉，九尾单发/三连发保留。未受控的原有狂暴攻击机制保留，模式中狂暴积累大幅降低。
+尾兽战衣可切换：消耗12/秒，近战/体术×3.3、普通攻击忍术×2.5、移动×2；受到伤害系数0.4。完全尾兽化消耗30/秒，近战/体术×5、普通攻击忍术×3、移动×2.2，受到伤害系数0.15，并有近战范围冲击。
+完全尾兽化由当前角色直接显现尾兽外形，可继续框选、征召、移动和下达近战命令，也可发射尾兽玉。普通攻击选取近战，装备/身份/技能保留；不生成第二只尾兽，不改动全局种族定义和唯一尾兽登记。原尾兽仍留在封印中，变回人形恢复原角色绘制。
+九尾完全尾兽化使用新的金色身体、橙色外缘和黑色查克拉纹样三方向贴图；其他八只沿用原贴图。贴图不摇晃，方向使用缓存网格从三联图直接取样；战衣周围为缓存的细小查克拉粒子。原有九只尾兽贴图均未替换。
+认可、交流冷却、模式、战衣、完全尾兽化和耗尽恢复阶段随存档保存；解除封印立即失去相关资源和加成，并清理模式。失控、倒地、离图及封印压制会结束模式；死亡停止模式和关系计时。旧存档从未建立关系状态开始，无需改存档。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Build a relationship with the sealed beast. Recognition requires 15 sealed days, 10 completed talks and 35 trust. Full bonding requires 45 days, 30 talks and 90 trust. Each talk takes 2500 ticks (about one game hour) and has a one-day cooldown after completion; interruptions do not grant trust. Waiting alone is insufficient. A different host starts a new relationship; resealing into the same host preserves it.
+All controls stay in the existing Tailed beast abilities menu and use the combined resource panel with the current capacity. Existing automatic combat defaults remain unchanged.
+Early Chakra Mode: a pool of 30% base capacity, capped at 1200. Drain is 10/second. No regeneration while any remains, including with the mode off. Exhaustion forces deactivation and locks borrowing until a one-game-day recharge completes. This also applies when selecting early mode after full bonding. Melee/taijutsu ×1.65, offensive ninjutsu ×1.4 and movement ×1.25; Kurama senses hostile intent.
+Advanced Beast Mode: twice base capacity and triple regeneration, including during use; drain 6/second. Kurama has 10000 capacity and recovers 75/second. Melee/taijutsu ×2.3, offensive ninjutsu ×1.8 and movement ×1.5. Voluntary Beast Balls require this mode and bonding; Kurama single shots and three-shot volleys remain. Existing uncontrolled rampage attacks remain; mode use greatly reduces rage gain.
+Toggleable cloak: drain 12/second, melee/taijutsu ×3.3, ninjutsu ×2.5, movement ×2 and incoming damage ×0.4. Full manifestation: drain 30/second, melee/taijutsu ×5, ninjutsu ×3, movement ×2.2 and incoming damage ×0.15, with melee area shock damage.
+The current controlled pawn manifests the beast appearance and keeps movement, drafting, selection, melee orders, skills and equipment. No second unique beast or global race mutation is created; the original remains sealed. Leaving manifestation restores the normal human draw.
+Kurama uses a new golden body, orange edge and dark chakra markings with three directional views. The other eight retain their original textures. Cached meshes sample the sprite sheet directly with no wobble; cached small particles surround the cloak. Existing wild beast textures are unchanged.
+Relationship, talk cooldown, modes, cloak, manifestation and recharge latch persist through Scribe. Unsealing revokes them; suppression, mental states, incapacitation or leaving the map ends the mode. Death stops modes and relationship time. Old saves start with no relationship progress.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_107</defName>
+    <version>2.0.107</version>
+    <sections>
+      <li>
+        <title>金色战衣轮廓与分身检查</title>
+        <body>尾兽查克拉/战衣模式中的服装会临时渲染为金色，包括原图烘焙的红色、灰色、蓝色细节以及服装子节点；保留黑色描边、明暗褶皱和原透明度。原贴图、衣服染色数据不改动，模式解除后恢复原样；肖像、缓存和雕像不写入特效。临时贴图按原纹理及16档变身强度共享缓存，最多96项/64MiB，切换游戏释放缓存；读取失败使用普通金色染色回退。
+穿尾兽战衣制造的影分身继承当时的战衣/查克拉模式外观、金身染色和轮廓气焰。外观快照随分身标记保存，旧分身加载时可根据本体当时的模式迁移；不会生成新尾兽、复制尾兽唯一身份、绑定分身为人柱力或给分身一份尾兽储备。分身结束按原规则消失，战衣外观不会把真人衣服永久染色。
+调用尾兽查克拉时，普通忍术和瞳术的公共支付流程优先扣尾兽储备，再扣个人查克拉；补齐“尾兽剩余+个人剩余+允许透支”的组合门槛与实际扣款。雷遁查克拉模式的持续消耗/吸收伤害、秽土控制维持消耗也使用相同优先顺序。普通个人修炼容量、分身原有查克拉分配和温和转移使用个人查克拉的规则保留；分身外观不构成尾兽支付资格。
+八门遁甲气焰沿穿衣后小人的实际外轮廓显示，随朝向、头发和服装变化。第一至第六门绿色，第七门蓝白，第八门红色。蒸汽直接从外轮廓采样出生，缩小粒子并主要向上升腾、慢慢消散，替换旧的宽泪滴环；不在眼睛或衣服内部透明洞口生成边缘火焰。与尾兽战衣复用轮廓缓存，每帧最多一次捕获，缓存上限64项。夜凯冲刺沿用专用效果。
+成功转移尾兽时，新宿主不再承受精神冲击状态、-30尾兽意志冲击心情或5%随机精神暴走；原人柱力5天衰弱保留。失败/中断的冲击及尾兽暴走保留。首次加载本版时，仅对仍有真实尾兽封印关系的存活宿主清除旧版转移冲击及对应心情记忆；不清理其他负面心情，也不重置无关精神状态。
+土流壁耐久在2.0.106基础上再减半：原1219变609；相对2.0.105及更早版本为四分之一，最少1点。加载旧墙时根据已保存的迁移版本计算，保留受损比例，只迁移一次；宽度和1～5层厚度不变。
+兼容已安装的Level Up!（Krafs.LevelUp）：克隆生成及身份/等级复制期间暂停该模组的学习和基因资质升级提示，包含生成时的临时随机名字；普通练习真实升级仍正常提示。不修改Level Up!文件或设置，作用域在异常后也会恢复；不装该模组仍可加载。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Active human beast-chakra/cloak forms render apparel in gold, including baked red/blue/grey pixels and nested apparel nodes, preserving ink, shading and alpha. The original texture and saved dye remain unchanged. Mode exit restores normal rendering; portraits, cache captures and statues are excluded. Temporary textures share a bounded 96-entry/64MiB cache with 16 transition levels and tint fallback.
+Shadow clones inherit the source's current cloak appearance, gold tint and contour flame through persisted marker data. No extra beast, identity, host registration or usable beast reservoir is created. Legacy clone visuals can migrate from the source's active mode on load.
+Enabled beast borrowing pays normal ninjutsu/ocular costs before personal chakra. Mixed beast/personal/permitted-overdraw affordability and payment now agree. Lightning-mode upkeep/shields and Edo-control upkeep also pay the beast reserve first. Clone energy allocation and the gentle-transfer personal-energy rule remain.
+Eight Gates aura follows the actual dressed silhouette and facing: green through gate 6, blue-white at 7 and red at 8. Steam spawns on exterior alpha edges, rises close to the body and fades, replacing the wide teardrop ring. Interior transparent holes are ignored. Capture is limited to once per rendered frame with 64 cached entries; Night Guy keeps its special dash effect.
+Successful transfers keep original-host weakness but remove new-host shock, the -30 will-shock memory and random mental-break roll. Failure/interruption penalties remain. First loading this version clears legacy transfer shock only for living genuinely sealed hosts; unrelated moods and mental states remain.
+Earth-wall HP is halved again: 1219 becomes 609, or one quarter of the pre-106 value. Versioned migration retains proportional damage and runs once. Width/layer scaling is unchanged.
+Optional compatibility with the installed Krafs.LevelUp suppresses its real learning/aptitude notification callbacks during clone generation and identity copying. Normal learning resumes immediately, including after errors. Level Up files/settings are unchanged.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_101</defName>
+    <version>2.0.101</version>
+    <sections>
+      <li>
+        <title>金身九尾修正与提示词</title>
+        <body>通过内置 image_gen 编辑，保留透明RGBA及三联图布局。原普通尾兽贴图不变。修正金色九尾的尾巴轮廓、中心尾巴及兽足/后脚朝向，游戏直接按三等分UV取样，不做图像裁剪或改色。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>通过内置 image_gen 编辑，保留透明RGBA及三联图布局。原普通尾兽贴图不变。修正金色九尾的尾巴轮廓、中心尾巴及兽足/后脚朝向，游戏直接按三等分UV取样，不做图像裁剪或改色。</bodyEnglish>
+      </li>
+      <li>
+        <title>尾兽变身与连发调整</title>
+        <body>尾兽模式与尾兽战衣合并为同一形态，开启尾兽模式即进入战衣，不再额外提供战衣开关；采用原战衣的强化与消耗：近战/体术×3.3、普通攻击忍术×2.5、受到伤害×0.4、消耗12尾兽查克拉/秒。完全尾兽化的强化与30/秒消耗保留。
+查克拉模式/尾兽战衣开启需3秒，金色火焰升起、强光覆盖身体后再切换形态并消散；完全尾兽化与恢复人形需4秒，扩张的查克拉先遮住角色，60%进度时才更换身体。遮蔽平台期暂时隐藏原角色绘制，避免人物与尾兽瞬间同时露出。过渡与进度随存档保存，中断、倒地、精神状态、压制、死亡或耗尽会清理变身。
+特效使用缓存的程序网格：密集的上升火焰、外扩光束与不透明金白色核心，不生成海量独立粒子。过渡缓存最多64帧网格，世界位置跟随角色；不对整个屏幕做白屏覆盖。
+移速模式倍率：查克拉模式×3，尾兽模式（战衣）×6，完全尾兽化×1，恢复人形后重新获得战衣移速。倍率叠加在角色正常属性与原有尾兽宿主被动上。
+九尾查克拉支援需先解锁九尾查克拉模式（初步认可阶段1起），界面与实际施放回调均检查门槛；变身期间不可支援。获得认可后永久取消狂暴值的2.0.100规则保留。
+完全尾兽化首颗尾兽玉凝聚时间缩为六分之一：九尾12秒降为2秒，八尾10秒降为约1.67秒；后续连发每颗约0.33秒，普通形态仍为1秒。
+三连发每颗尾兽玉的基础伤害与爆炸半径均为单发的三分之一，最后一颗也保持缩减，存档读取后不恢复成单发威力。为八尾、九尾使用独立连发弹体定义，不修改共享的单发定义。九尾单发10000伤害、28.8格半径；连发每颗3333伤害（原生整数取整）、9.6格半径。每发查克拉消耗、120格射程、原单发安全距离与发射音效保留。
+重绘金身九尾三方向图：尾根改为臀部/骨盆后端；背面尾扇位于身体后方、画面前景，遮住臀部与部分后腿。背面只露耳背与后脑，移除正脸内耳、眼睛和脸侧条纹；修正后脚为兽足与后跟朝向。透明RGBA三联图直接按UV取样，不裁剪、不改色；普通九尾及其他八只尾兽贴图不变。完整内置image_gen编辑提示词另附。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Beast Mode is now the cloak, with no separate toggle. It uses cloak factors: melee/taijutsu x3.3, offensive ninjutsu x2.5, incoming damage x0.4, drain 12 beast chakra/second. Full manifestation retains its bonuses and 30/second drain.
+Chakra/cloak activation takes 3 seconds, rising gold flames and white-gold light hide the body before the switch. Full manifestation and return take 4 seconds; the body changes at 60% while fully covered. Transition state persists. Incapacitation, mental states, suppression, death, exhaustion or explicit stop cancel it.
+Cached procedural meshes provide rising flame ribbons, expanding rays and an opaque core, with at most 64 transition mesh frames, following the pawn without a screen-wide flash or large numbers of independent particles.
+Mode movement factors: Chakra x3, cloak x6, full manifestation x1, returning to human cloak restores x6. These multiply existing normal stats and innate host passives.
+Kurama chakra support unlocks at early recognition, checked in both UI and action. It is unavailable during transformations. Recognition continues to permanently disable rage.
+Full manifestation charges the first Beast Ball six times faster: Kurama 12 to 2 seconds; Gyuki 10 to about 1.67 seconds. Follow-up charges take about 0.33 seconds, versus 1 second normally.
+Every three-shot volley projectile, including the final shot after reload, has one third of single-shot damage and blast radius. Dedicated Gyuki/Kurama volley definitions preserve shared single-shot definitions. Kurama single: 10000 damage, radius 28.8; volley: 3333 integer-rounded damage per shot, radius 9.6. Costs, 120-cell range, original single-shot safety distance and launch sound remain.
+Golden Kurama directional art revised with tail roots at the rear pelvis. The rear-view tail fan overlaps the rump and upper hind legs in the foreground. Rear head and ears have no front-facing inner-ear cavities, eyes or cheek stripes. Paws use compact animal proportions and rear-facing hocks. The transparent 3:1 sheet is sampled directly without cropping or recoloring. Wild Kurama and all other beasts retain their textures. Built-in image_gen prompts are included.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_119</defName>
+    <version>2.0.119</version>
+    <sections>
+      <li>
+        <title>近距离自动接近与须佐满级调试</title>
+        <body>近距离忍术、体术、封印术及千鸟、雷切、夜凯这类接触突进，在范围外点击有效目标后，先沿可通行路线跑到能够命中的位置，再交给原有施法流程。
+使用当前实际射程和视线判断选择落脚位置；目标移动时重新计算，目标消失或无路可走时终止。到达后重查目标、资源与施法条件。接近阶段不启动蓄力、不扣施法资源、不启动技能冷却；自我强化仍按原方式使用。
+开发者动作菜单 Ninjutsu 和“忍者参数面板”新增“须佐能乎进入满级阶段”。选中已有永恒万花筒或轮回眼的角色后使用，可直接进入完全体、替换低阶段外壳、回满瞳力并保存满级阶段记录；正常玩法成长规则保留。
+保留2.0.118全部新立绘，未修改玩家存档，未上传工坊。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Selecting an out-of-range target for close ninjutsu, taijutsu, seals or contact rushes such as Chidori, Raikiri and Night Guy now orders movement into effective casting range before the original cast job.
+Uses current native range and line of sight, recalculates for moving targets and stops when targets disappear or no path exists. Arrival rechecks target, resources and casting conditions. Approach starts no warmup, cast payment or cooldown.
+Developer actions &gt; Ninjutsu and the Ninja parameter panel now include Enter complete Susanoo. Select a pawn with Eternal Mangekyo or Rinnegan to enter the complete form, replace lesser active shells, refill ocular power and retain maximum growth across saves.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_102</defName>
+    <version>2.0.102</version>
+    <sections>
+      <li>
+        <title>轮廓火焰与动画变身</title>
+        <body>参考 BV1FD421s758 的26:04–26:23战衣片段与27:24–27:29完全尾兽化片段。战衣以6秒连续表现贴身金焰升起、身体逐渐变亮、白金光遮蔽后显形；完全尾兽化与恢复人形调整为5秒，光幕迅速膨胀，遮住身体后完成切换，再逐渐退去。视频中的镜头切换和旁人反应不加入游戏。保留60%进度、完全遮蔽时才切换形态的逻辑。
+新增真实外轮廓特效：通过原版小人缓存渲染器生成128×128透明图，包含当前衣服、头发、帽子及朝向；从外部透明区域洪泛提取外缘，让金色描边和向上卷曲的火焰贴在轮廓上。衣服/眼睛内的封闭透明孔洞不冒火。完全尾兽化后读取实际尾兽贴图的透明轮廓，金身九尾按三联图方向及西向镜像匹配。
+人形查克拉模式和尾兽战衣新增渐进金白色发光，采用材质属性块，不改写人物贴图。发光人形在远视角使用原生直接绘制，避免把临时发光烘入共享小人图集或头像。关闭模式恢复正常外观。
+重做变身光幕为连续的白金色核心、金色中层、橙色柔边与弯曲上升火焰，去除原放射状长光束；大型变身附少量被气流抬起的暗色碎屑。特效跟随角色位置，不遮白整屏。
+性能约束：外观变化时使轮廓缓存失效，同一视角重采样最多每秒一次；每渲染帧最多一次离屏读取。最多24个角色/朝向/形态缓存项，每项16个运动网格，单项最多80条火舌、4096段边缘；变身光幕最多192个共享网格。不生成海量独立粒子对象。缓存采用弱引用，淘汰时销毁网格。读取失败时安全退回原有缓存火焰，并限频重试。
+保留2.0.101的金身九尾贴图及所有贴图字节不变，保留模式移速×3/×6/×1、九尾支援门槛、完全尾兽化加快凝聚、三连发每颗三分之一伤害及爆炸半径等既有规则。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Reference: BV1FD421s758, 26:04–26:23 and 27:24–27:29. Human chakra/cloak activation takes 6 continuous seconds: close gold flames rise, the body brightens, a white-gold curtain hides the switch, then fades. Full manifestation/return takes 5 seconds. Cinematic cuts/reaction shots are omitted. The form still changes at 60% under opaque cover.
+Actual silhouette extraction: the native pawn cache renderer captures a 128×128 transparent image including apparel, hair, headgear and facing. Exterior flood fill excludes enclosed transparent holes. Gold outlines and curling upward flames originate at its outer edges. Full forms use their actual beast texture alpha; golden Kurama uses directional sheet panels and mirrored west UVs.
+Human modes gain progressive white-gold material tint without changing texture assets. Active human hosts use native direct drawing at distant zoom to avoid baking temporary glow into the shared atlas or portraits. Stopping restores normal appearance.
+The old long radial rays are replaced by a continuous white-gold veil, gold middle layer, soft orange edges, curved rising flames and a few lifted dark fragments during large eruptions. Effects follow the pawn without a full-screen flash.
+Appearance changes invalidate cached contours. Readbacks are limited to one per rendered frame and one refresh per second per existing view. At most 24 pawn/view/form entries, 16 motion frames each, 80 flame tongues and 4096 contour edges per entry; at most 192 shared transition meshes. No swarms of particle Things. Weak references avoid retaining old games; evictions destroy meshes. Capture failure safely falls back to the prior cached aura with rate-limited retries.
+All texture bytes, including the corrected 2.0.101 golden Kurama art, remain unchanged. Existing movement factors, support unlocks, faster manifested charging and one-third volley damage/blast radius are preserved.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_87</defName>
+    <version>2.0.87</version>
+    <sections>
+      <li>
+        <title>人柱力与尾兽查克拉</title>
+        <body>四象封印完成后，人柱力获得对应尾兽的永久封印增益、独立尾兽查克拉条和狂暴条。新增“调用尾兽查克拉”开关：开启后普通忍术/瞳术优先使用尾兽储备，再用自身查克拉。修炼容量不被改写；分身不复制尾兽池。
+一至九尾的额外查克拉严格为600、500、400、700、650、450、350、1800、5000。独立储备自动恢复，分别为每秒2、6、0.8、3.5、3、1.8、2.5、10、25。
+守鹤：利器/钝器防御额外45/35个百分点。又旅：移速+30%，近战每秒最多追加一次8点灼烧。矶抚：防御额外85/70个百分点，移速-20%。孙悟空：近战伤害+70%，每2秒最多追加一次35点钝击爆发。
+穆王：新增沸遁冲锋，消耗60尾兽查克拉，4秒内移速加倍，向30格内目标近战突进，首次命中压制周围2.5格敌人，追加50钝击和1.5秒眩晕，冷却10秒。使用正常寻路，不能穿墙。
+犀犬：450小型储备，额外毒素抗性。重明：最小350储备，移速+20%，暂时掌握风属性并使风遁性质威力+30%，新增35尾兽查克拉的风弹，射程32格、冷却3秒。
+牛鬼：1800储备，近战伤害+50%；断尾再生消耗160尾兽查克拉与一条查克拉尾巴，恢复最多80点非永久伤势，冷却10秒，尾巴每20秒恢复一条、最多8条。不会切除宿主身体部位。
+九喇嘛：5000储备、每秒恢复25，阴阳查克拉提供感知加成与每秒2点伤势恢复。可向12格内友方转移最多150查克拉并轻微治疗，扣除实际转移的尾兽查克拉。感知善恶列出32格内敌对或暴走目标并可跳转；基于敌意和狂暴状态判断。
+所有人柱力获得尾兽玉：凝聚1秒后发射原版物理飞行/拦截/爆炸投射物，最大射程50格，目标需距自身大于爆炸半径再加3格。普通尾兽按强弱使用不同伤害/范围，牛鬼与九喇嘛最多三连发，每发分别消耗查克拉，间隔约0.33秒，每轮后冷却3秒。牛鬼900伤害/半径10格，九喇嘛2500伤害/半径16格；爆炸会波及友方。
+调用消耗积累狂暴值：消耗量/尾兽容量×80 + 消耗量×0.01。5秒未调用后每秒降低0.5。达到100后停止正常指令，进入原版狂暴AI，周身浓厚红色粒子蒸汽并随机发射尾兽玉，不分敌我。失控期间每秒降低2.5，至少20秒且降至25以下后恢复；持续发射不会反复抬高狂暴值造成永久失控。
+五行封印、八卦封印与尸鬼灵魂封印可压制尾兽查克拉及尾兽玉。死亡、倒地、睡眠、眩晕、离图等会阻止发射或取消蓄力。尾兽仍在原封印内，失控不生成第二只实体。
+储备、狂暴、开关、连发蓄力、冷却与断尾次数都存档。旧人柱力封印标记会迁移到新增益类型；解封立即移除增益/权限，但储备留在原尾兽唯一记录中，重新封印不会白嫖补满。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Sealing grants species-specific host bonuses, a separate beast chakra bar and rage bar. Enable Draw beast chakra to spend the reserve before personal chakra for ordinary ninjutsu and ocular costs. Trained capacity is unchanged; clones cannot copy the reserve.
+Capacities for tails 1-9: 600, 500, 400, 700, 650, 450, 350, 1800, 5000. Automatic recovery per second: 2, 6, 0.8, 3.5, 3, 1.8, 2.5, 10, 25.
+Shukaku has high armor; Matatabi has +30% movement and melee burning; Isobu has very high armor and -20% movement; Son Goku has +70% melee damage and a periodic burst. Kokuo gains a path-based Boil Release charge with an area impact and stun. Saiken has a small reserve and toxic resistance. Chomei has the smallest reserve, movement/Wind bonuses and an air shot.
+Gyuki supports sustained combat and can sacrifice a manifested chakra tail plus 160 beast chakra to heal up to 80 injury severity. Ten-second cooldown; one chakra tail regrows every 20 seconds, up to eight. No host limb is removed.
+Kurama grants 5000 reserve, 25/second recovery, Yin-Yang perception/vitality bonuses, 2 injury healing/second, up to 150 chakra transferred to a same-faction ally within 12 cells, and hostile-intent sensing within 32 cells. Transfers conserve energy and build rage.
+All hosts gain Tailed Beast Balls with a one-second charge and native projectile flight, interception and explosions. Range 50; minimum safe target distance is blast radius plus three cells. Gyuki and Kurama can fire up to three shots 0.33 seconds apart, paying per shot, with a three-second post-volley cooldown. Gyuki: 900 damage/radius 10; Kurama: 2500 damage/radius 16. Blasts can hit allies.
+Drawing chakra raises rage by amount/capacity x 80 plus amount x 0.01. After five seconds without drawing, rage decays by 0.5/second. At 100 the host loses control, runs native berserk AI, emits dense red chakra steam and fires random balls. Rage decays by 2.5/second during rampage, allowing recovery after at least 20 seconds and rage at or below 25. Random shots do not trap the host in endless rage.
+Strong seals suppress the reserve and ball skills. Dead, downed, sleeping, stunned or unspawned hosts cannot fire. Rampage retains the original sealed beast without generating a second entity.
+Resource, rage, toggles, charge/volley timing, cooldowns and chakra tails persist through Scribe. Old host markers migrate; extraction removes host bonuses/access while retaining the original beast's remaining reserve, preventing free refills on resealing.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_135</defName>
+    <version>2.0.135</version>
+    <sections>
+      <li>
+        <title>忍具与派系使用说明</title>
+        <body>在“杂项”建造忍者悬赏榜：浏览每日委托、在办委托、联络派系商队、发布支援悬赏。
+接取新版任务时选择登记小队，再用原版远行队前往世界地图上的委托地点。登记不会自动传送小人。
+采集：实际收获标记的成熟莓丛，带去现成物资不计进度。
+帮工：小人到委托地图，右键“委托工棚”开始工作；累计12000刻，可中断继续。
+护送：商队在远离敌营的边缘集结区等待；队员离开或前方有近敌时暂停移动。保护两名商队成员，跟随他们到“委托撤离点”；附近安全且有登记队员随行时才移动。
+任务说明会显示逃犯/被保护人员姓名与敌人进度，任务定位可跳转到目标和撤离点。
+抓捕：活捉首要逃犯，带到悬赏榜地图交接。仅击倒不算抓捕，目标死亡则失败。
+营救：搬运或护送受伤人员到撤离点，登记小队随行；人质死亡则失败。
+讨伐：只计算本次登记目标，可击杀或捕获；无关敌人不算进度。完成后返回任意榜领奖。
+每日刷新12个未接取的委托；旧未接任务消失，过期窗口不能接取。已接受任务按原期限继续。最多同时3份进行中，登记成员不能同时加入其他委托。
+| 级别 | 任务 | 基础两 | 基础物资 | 押金 |
+|---|---|---:|---|---:|
+| D | 送货：120布料或300钢铁，每日轮换 | 60 | 草药5 | 0 |
+| D | 野外采集8株标记莓丛 | 75 | 饭团3 | 0 |
+| D | 外派帮工12000刻 | 100 | 钢铁80 | 0 |
+| C | 3只野兽 | 180 | 草药10 | 0 |
+| C | 3名盗匪 | 220 | 工业零部件3 | 0 |
+| C | 2名新手忍者 | 260 | 起爆符3 | 0 |
+| B | 剿灭6名盗匪 | 700 | 工业零部件8 | 100 |
+| B | 护送商队，现场5名盗匪 | 850 | 工业药品10 | 100 |
+| B | 抓捕逃犯，现场5名敌人 | 1000 | 起爆符8 | 100 |
+| A | 对抗8名精锐叛忍 | 2600 | 塑钢90 | 400 |
+| A | 从8名强敌中营救人员 | 3000 | 高级药品5 | 400 |
+| S | 对抗18名多忍术精锐忍者 | 8000 | 高级零部件8 | 1200 |</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>D级采集和帮工地图没有委托敌人。高危忍者拥有实际忍术和查克拉，并非只提高名字或标记。S级强化储备、战斗能力并配多种忍术；风险高，不能保证无伤或生还。
+A/S至少登记并首次派到现场2名真实忍者（有查克拉经络，排除分身）。小队抵达后即使发生伤亡，幸存成员仍可继续完成，但评级下降。
+A：对同一发布派系完成至少6次D/C委托，委托信誉至少6，当前好感至少10。接取后该等级全局冷却7天。
+S：同派系至少12次D/C成功，信誉至少12，好感至少25。接取后全局冷却15天。
+冷却和信誉按存档全局保存，重建看板、换地图、放弃任务都不能重置。
+成功领奖才记入完成次数并增加信誉和好感；低阶任务逐步解锁对应派系的高级委托。
+评级S/A/B/C：铜钱及物资额外40%/20%/5%/0%，数量向上取整。完成速度、任务期间是否受伤、是否活捉目标共同评分。
+任一登记队员死亡，最高C。评级在任务达成时固定，晚领奖或重复打开窗口不能刷评级。
+成功退还原押金，押金不参与奖金计算。全部奖励与提交物资整笔处理，奖励放置失败不扣物资。
+失败、到期、放弃均不发奖励，押金没收；派系好感降低3+2×级别、信誉降低2+级别（D=0至S=4）。同一任务只罚一次，不重置高级冷却。
+技术原因导致任务地图生成失败时不扣好感/信誉，押金列为待退款；有有效看板和放置空间后自动返还。
+老存档已经接受的旧版委托保持原条件与奖励，不追补新押金。
+| 费用 | 到场队伍 | 服务期 |
+|---:|---|---|
+| 5000两 | 4名支援忍者，含2名精锐 | 2天 |
+| 8000两 | 2名医疗忍者、1名护卫，携24工业药品 | 1天 |
+| 12000两 | 3名多忍术高级上忍护卫 | 4天 |
+选择非敌对忍者派系发布。成功到场后扣款；同类服务全局3天冷却。护卫迎击敌人，医疗队优先处理流血和重伤，尊重小人的“不治疗”设置；服务期满离开，不加入殖民地。仅普通非真空地图可用，口袋空间和真空地图不能呼叫步行支援。
+| 食物 | 烹饪等级 | 主要原料 |
+|---|---:|---|
+| 一乐·味噌叉烧拉面 | 6 | 米、肉类、植物食材 |
+| 一乐·豚骨叉烧拉面 | 7 | 米、肉类、植物食材 |
+| 一乐·酱油鸡肉拉面 | 5 | 米、肉类、植物食材 |
+| 一乐·海鲜盐味拉面 | 6 | 米、鱼、植物食材 |
+| 三色团子：粉、白、绿 | 3 | 米、植物食材 |
+| 饭团 | 2 | 米 |
+| 麻薯大福 | 4 | 米、莓果 |
+| 红豆汤 | 3 | 莓果 |
+| 红豆年糕 | 4 | 米、莓果 |
+全部9种可在燃料炉灶/电炉制作，也由不同忍者商队出售。海鲜配方使用奥德赛鱼类，需要奥德赛；其他食物不用DLC食材。
+红豆风味默认用原版莓果替代，不新增红豆植物或红豆原料。
+拉面提供一天+6心情；点心提供一天+3。同类美食记忆不重复叠加。食物有保质期，冷藏/冷冻沿用原版规则。
+食物、忍具及按钮使用独立透明贴图；生成提示和文件校验值保存在同目录JSON素材清单。
+商队到达后派小人与商人正常交互，忍者商队的交易窗口使用实体“两”。支持输入批量购买数量。其他阵营继续按原交易机制；部分忍者商队售原版矿料、零部件、药品、食物等。
+新增手里剑、苦无、忍刀、忍者短刀、太刀、斩首大刀、鲛肌、查克拉刀、草薙剑、四刃风魔手里剑、起爆符、烟雾弹、光玉和通灵书。
+普通忍具可制造；鲛肌、草薙剑等稀有兵器主要由商队或通灵书获得。投掷武器使用原版可反复使用的武器套装机制。
+鲛肌：有效近战命中吞噬目标实际查克拉，上限40；转给持有者且受容量限制。无查克拉目标不产能。
+查克拉刀：有效命中可消耗4查克拉追加8点穿甲斩击；没查克拉仍可普通近战。
+安全→起爆符陷阱：消耗一张起爆符，触碰引信后半径3.2格、70伤害；存在友军误伤。
+烟雾弹：真实原版遮蔽浓烟；光玉：5.5格、视线内短暂眩晕及致盲，墙体阻挡，影响友军。
+通灵书存放实际武器或服装，含可兼容的已加载mod物品；保留材质、品质与状态。右键解封，安全空位不足不消耗，成功后消耗书。
+随机封印池排除不可获取、不可交易、丢弃销毁、无价值或基础价值超过20000的特殊物品；不能保证任意第三方自定义装备均兼容。
+8种传承：宇智波、漩涡、千手、镰仓、汐见、椿、风卷、砥石。
+另有宇智波·焰羽部族、宇智波·赤月叛忍、漩涡·涡潮遗族、风卷·裂风叛忍，共12个派系。共享血统/忍术传承的派系仍有独立外交和聚落；叛忍支系初始敌对。
+镰仓偏忍具；汐见偏水遁；椿偏医疗、草药、点心；风卷偏风遁、陷阱与烟雾；砥石偏兵器和矿料。敌对派系不接商队/支援请求。
+NPC会使用学会的实际忍术，部分宇智波有写轮眼。训练记录隐藏但仍保存。叛忍保留个人姓名。
+旧档补齐缺失派系，不重复生成、不复活覆灭派系、不重置已有外交。商队成功到场后收50两，同地图同传承冷却3天。
+一/二/三勾玉→万花筒→永恒万花筒：低阶不能控制更高阶。轮回眼免疫写轮眼幻术、催眠眼、月读、别天神控制。
+第一次成功受控后，目标完整一天（60000刻）内不能被任何施术者再次同系控制或续控；存读档保留计时。
+普通幻术/催眠单次最多10秒。月读仍按心灵敏感度分级。旧持续催眠/月读也会登记免控；旧普通眩晕无法从原生存档反查来源，因此不修改其他眩晕。
+地爆天星释放记录原目标派系，敌对人类恢复作战，无派系敌对尾兽/动物恢复攻击；不变成招募或驯服。若玩家期间正常议和，尊重当前外交。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_104</defName>
+    <version>2.0.104</version>
+    <sections>
+      <li>
+        <title>三大血统基因与检查</title>
+        <body>新增“忍者血统”基因分类：漩涡血统、宇智波血统、千手血统。基因功能需要生物科技（Biotech）DLC；没有该DLC时跳过这些基因定义，模组其余功能可继续使用。可在原版自定义异种人/开发者基因界面选择，内源基因遵循原版遗传规则。
+漩涡血统：查克拉上限额外+1000，恢复速度×4，活动中也能持续恢复；身体部位生命值×2.5、自然伤口恢复×4、免疫增长×2.5、受到伤害×0.8。
+千手血统：查克拉上限额外+3000，恢复速度×6，活动中也能持续恢复；身体部位生命值×4、自然伤口恢复×12、免疫增长×4、受到伤害×0.5。每秒为最多6处最重伤口各治疗2点，可治疗旧伤；每个游戏日最多再生一处缺失部位，首次也需等一天，保留义体，不复活死人。
+宇智波血统：生物年龄达到6岁后，在下一次基因检查时自动觉醒双眼单勾玉写轮眼。仅对仍存在的自然眼生效，不替换义眼或降级高阶瞳术；已有瞳术按原系统继续进化。已经成年的携带者也会触发首次觉醒。觉醒状态随存档保存，避免重复加眼。
+稀有度和价值：千手 &gt; 漩涡 &gt; 宇智波。基因池选择权重依次为0.02、0.10、0.25；原版基因包价值系数依次为6、3、1.5。新生成的普通非玩家基线人自然概率依次约0.2%、0.8%、2%。不重掷现有角色，不修改存档，不给新生儿覆盖原版遗传，不向玩家指定的自定义基因组合插入血统。
+血统可混合：额外查克拉容量相加，恢复使用最高倍率（千手+漩涡为×6，不重复相乘）；生命力和原版基因属性按各自规则叠加。添加或周期检查不会反复补满已有查克拉。移除/抑制基因后容量加成消失；移除时当前能量限制在新上限。
+无查克拉体质可由激活的血统获得查克拉资格；保留原始存档标记，移除血统后恢复原有资格判断。临时分身跟随本体的血统查克拉上限与恢复倍率，不获得遗传基因、千手自愈、血统生命值或额外觉醒眼睛。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Adds the hereditary Uzumaki, Uchiha and Senju genes under Ninja bloodlines. Requires Biotech for genes; other mod features remain available without it. Use the vanilla custom xenotype or developer gene interfaces; endogenes follow native inheritance.
+Uzumaki: +1000 chakra capacity, recovery ×4 including while active, body-part health ×2.5, natural healing ×4, immunity gain ×2.5, incoming damage ×0.8.
+Senju: +3000 chakra capacity, recovery ×6 including while active, body-part health ×4, natural healing ×12, immunity gain ×4, incoming damage ×0.5. Heals up to six worst injuries by 2 HP per second including scars. Regrows at most one missing part per game day, with an initial one-day delay; preserves prostheses and cannot resurrect the dead.
+Uchiha: awakens single-tomoe Sharingan in natural eyes at biological age 6, or on the first check for an older carrier. Preserves prostheses, missing eyes and existing advanced ocular powers. Uses existing evolution mechanics and persists its one-time awakening state.
+Rarity/value order: Senju, Uzumaki, Uchiha. Selection weights 0.02 / 0.10 / 0.25; native gene-pack market-value factors 6 / 3 / 1.5. Approximately 0.2% / 0.8% / 2% of newly generated non-player baseliners receive one bloodline. No existing pawn reroll, save edit, inherited newborn overwrite or insertion into forced custom gene sets.
+Mixed bloodline capacity adds; recovery takes the strongest factor (×6 maximum here). Health/stat factors stack normally. No periodic chakra refills. Removal revokes bonuses and caps stored energy. Active bloodlines can enable chakra while preserving the original chakra-less flag. Temporary clones follow source chakra capacity/recovery without gaining gene vitality, regeneration or awakening eyes.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_136</defName>
+    <version>2.0.136</version>
+    <sections>
+      <li>
+        <title>商队交易与派系数量修复</title>
+        <body>忍者商人新增「与某人交易（两）」右键选项，走到商人身边后打开铜钱货单；不再依赖原版白银交易资格。也可右键同一商队的护卫/驮运者找到实际商人。
+1.7 的抓捕改用原生独立右键选项接口，移除对整个右键菜单生成器的补丁。普通移动和交易指令不再进入抓捕处理。
+默认只生成宇智波、漩涡、千手三个忍者派系；其余九个保留为新建世界时可选。默认据点权重由 0.35 降为 0.1，旧档不再自动补齐全部十二个。已经存在的派系和据点不会被删除。
+每日委托按世界实际存在且未覆灭的忍者派系轮换。
+修复忍者角色缺少初始抵抗/意志、内部状态缺少说明、悬赏榜通行配置、鲛肌/草薙剑的空制作配方和无产出熔炼、烟雾弹/闪光弹的投掷散布配置。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>忍者商人新增「与某人交易（两）」右键选项，走到商人身边后打开铜钱货单；不再依赖原版白银交易资格。也可右键同一商队的护卫/驮运者找到实际商人。
+1.7 的抓捕改用原生独立右键选项接口，移除对整个右键菜单生成器的补丁。普通移动和交易指令不再进入抓捕处理。
+默认只生成宇智波、漩涡、千手三个忍者派系；其余九个保留为新建世界时可选。默认据点权重由 0.35 降为 0.1，旧档不再自动补齐全部十二个。已经存在的派系和据点不会被删除。
+每日委托按世界实际存在且未覆灭的忍者派系轮换。
+修复忍者角色缺少初始抵抗/意志、内部状态缺少说明、悬赏榜通行配置、鲛肌/草薙剑的空制作配方和无产出熔炼、烟雾弹/闪光弹的投掷散布配置。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_86</defName>
+    <version>2.0.86</version>
+    <sections>
+      <li>
+        <title>神罗天征更新</title>
+        <body>普通主动神罗天征攻击推进距离从24格增加至48格，波宽按同一比例扩大两倍，选点距离24.9格改为49.8格。
+冲击波不再在攻击边缘突然消失：越过48格攻击推进边缘后，动画继续向外约24格，在1.5秒内逐渐减速、变淡并消散。尾段为余波动画，不额外延长伤害判定。
+波的起点与地图固定在施放瞬间，施术者移动或瞬移不会拖动已经发出的冲击波。沿途目标保持单次命中，冷却、消耗和单次伤害保留。
+动画按固定间隔发出气浪与尘雾，余波透明度平滑递减。中英说明同步。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>The standard active Shinra Tensei attack travels 48 cells instead of 24 with twice the wave width. Target selection range increases from 24.9 to 49.8 cells.
+The visible wave continues approximately 24 more cells beyond the attack edge, slowing and fading smoothly over 1.5 seconds. This trailing visual does not extend damage beyond the doubled attack phase.
+Origin and map are captured at launch, so caster movement or teleportation cannot drag the existing wave. Per-target single-hit tracking, cooldown, cost and damage per hit remain.
+Pressure and dust visuals are emitted at a fixed interval with smooth trailing opacity. Chinese and English descriptions are synchronized.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_132</defName>
+    <version>2.0.132</version>
+    <sections>
+      <li>
+        <title>神威空间内向外传送修复</title>
+        <body>修复神威空间内无法向外传送：原技能会拒绝空间内除自身以外的目标，并且始终调用吸入流程。现在“神威·传送”根据施术者所在地图，自动选择外界吸入或空间内单目标外送。
+在空间内选中人物、动物、尸体或地面物品，会送到施术者记录的外部位置附近。空间内自然死亡产生的尸体与新物品也可以传出，不要求先前被吸入登记。
+点击自身仍按原规则进出空间。原外界吸入、外界批量释放与神威门维持原有流程。
+只有成功移动目标后才清理该目标的吸入记录和返回记录，保留施术者自己的返回点。落点失效或传送失败时保留原物和记录，不消耗额外瞳力、查克拉、尾兽查克拉或眼负担；成功只支付一次常规费用。
+更新中英文技能说明和向外传送成功/失败提示。万花筒及继承神威的轮回眼共用这条传送流程。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Fixed Kamui Transport being unable to send other targets out from inside the dimension. The skill now routes by the caster's map: absorb from outside, or export one selected target from inside.
+Inside Kamui, select a pawn, animal, corpse or ground item to send it near the caster's recorded external return point. Newly created items and corpses from deaths inside are supported without a captured-list requirement.
+Self-targeting retains normal travel. Outside absorption, outside batch release and maintained portal behavior are preserved.
+Only successful transfer removes the selected target's captured/return records; the caster's own return point stays intact. Failed movement preserves cargo and records without spending extra ocular power, normal/beast chakra or eye strain. Successful transfer pays the normal cost once.
+Updated Chinese/English descriptions and export success/failure messages. Mangekyo and inherited-Kamui Rinnegan share the route.
+Verified with both builds, actual ability entry and full offline regression, plus package/install parity. No live game, save changes or Workshop upload.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_113</defName>
+    <version>2.0.113</version>
+    <sections>
+      <li>
+        <title>神威空间与战斗修复</title>
+        <body>新增共用的60×60神威空间地图，首次使用时生成石质空间，并随存档保存。人物、动物和物品吸入后仍是原对象，生物在空间内正常活动、生存和战斗，仍然需要食物。
+新增“神威·空间传送”：拥有神威的万花筒或继承神威的轮回眼使用者可自行进入，再次使用返回进入前的位置。被占用时寻找安全落点；原地图丢失时优先返回仍存在的家园或其他普通地图，没有外界地图时拒绝传送。
+普通生物无法从地图边缘、远行队、运输舱或引力飞船离开，空间没有可步行通过的传送门。神威使用者可用原有“释放物体”把被吸入的目标带回外界，主动访客及后来建造的设施不会随释放清空。被他人携带或容器收纳的物品须先放回地面。
+地图不随施术者失去眼睛或死亡而删除。旧版眼睛内暂存内容在正常游戏运行时迁入新空间；空位不足或转移失败时保留原对象。地图中目标以引用保存，避免重复保存出副本。
+修复豪火球被自己或同阵营之前留下的强水场吞掉：接触时仍可出现蒸汽，火球继续飞行且不清除友方水域。敌方强水场、实体水壁及其他真实拦截沿用原有规则；飞行速度不变。
+分身单独征召/取消征召的命令不再被本体状态定时覆盖，并随存档保存。本体之后明确切换征召时仍可整队跟随；影、水、木分身不再因原生空闲自动取消征召而跑去工作。
+天碍震星改用地爆天星的巨石材质，保留下落轨迹、大小、伤害与范围。所有原有图片文件保持不变。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Added a shared 60x60 stone Kamui map, generated on first use and saved natively. Absorbed people, animals and items retain their actual identities. Inhabitants keep living and fighting and still need food.
+Added Kamui: Dimensional Travel for ocular users who possess or inherited Kamui. Cast again to return to the entry location. Blocked cells use a safe arrival location; missing source maps fall back to a surviving home or normal map. No outside map means travel is refused.
+Edges, caravans, transport pods and gravships cannot provide ordinary escape. There is no walkable portal. Kamui release retrieves absorbed targets, excluding voluntary visitors and later constructions. Carried or contained items must first be dropped.
+The dimension persists when an ocular user dies or loses the eye. Legacy eye inventories migrate during normal gameplay. Full maps and failed transfers preserve original objects. Cargo is saved as references rather than duplicate pawns/items.
+Fireballs can pass stronger residual water from the caster or the same faction, producing steam without destroying friendly water. Opposing water fields, physical water walls and genuine interception retain their rules. Flight speed is unchanged.
+Individual clone draft orders survive periodic synchronization and are saved. Explicit later source toggles still command the squad. Shadow, water and wood clones no longer automatically undraft while idle.
+Tengai Shinsei uses the Chibaku Tensei boulder material, preserving descent, size, damage and radius. Existing texture files are unchanged.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_114</defName>
+    <version>2.0.114</version>
+    <sections>
+      <li>
+        <title>神威落点恒温与传送门</title>
+        <body>“神威·传送”和“神威·空间传送”合并为一个按钮。点击自己进入神威，再次点击自己返回；点击其他人物、动物或物品则将其吸入空间。旧存档中的独立空间传送按钮自动隐藏并移除。
+神威地图新增绿色友方落点与橙色目标落点，默认分开。自身和同阵营生物使用友方落点，其他被吸入目标使用目标落点；指定格被占用时在附近寻找安全空位。
+在神威地图选中拥有神威的己方角色，使用“设置友方落点”或“设置目标落点”再点选地面，即可重设落点。两处标记有持续显示的文字和轮廓，随存档保存，已有神威地图会自动补齐默认标记。
+神威空间固定为21°C：室外、季节、房间温度和逐格空气温度查询统一锁定；升温和降温无法改变空间温度，其他地图不受影响。
+新增“神威·传送门”技能。使用一次开启连接外界与神威友方落点的一对双向门，再次使用关闭。外界门出现在施术者附近；在神威内开启时，外界门使用该施术者的返回地图与位置。
+普通同阵营殖民者无需神威，可选中后右键门口自行走入，也可点击传送门选择进入者；抵达友方落点附近，再通过另一端返回。门开启不允许敌方或囚犯借此逃出。移动友方落点时，神威端门同步调整。
+每对门持续消耗约100点瞳力/游戏天，按60000刻计费，两端合算；手动关闭时结清不足一个计费周期的消耗，读档不重复扣费。人物本身的瞳力恢复规则沿用。
+瞳力不足、维持者死亡或失去神威、任一端或关联地图失效时关闭两端。关闭不会删除空间或其中的人与物。传送门采用旋转、径向扭曲的旋涡网格，并有开启扩张与穿越收缩动画。
+更新本地安装及压缩包，未修改玩家存档、未上传工坊。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Merged dimensional self travel into Kamui: Transport. Target yourself to enter and yourself again to return; other targets are absorbed. The separate legacy travel button is hidden and removed from existing pawns.
+Added separate green friendly and orange target arrival markers. The caster and same-faction pawns use green; other absorbed targets use orange. Occupied cells use nearby safe space. Select a friendly Kamui user inside the dimension to reposition either marker. Both positions persist through saves, including upgraded existing maps.
+The dimension is always 21 degrees Celsius. Native outdoor, seasonal, room and cell-air temperature interfaces are fixed; heating and cooling cannot change the dimension. Other maps remain unchanged.
+Added Kamui: Portal. Cast once to open a two-way pair linking the outside world and the friendly Kamui arrival area, then cast again to close. An outside caster opens the entrance nearby; an inside caster uses the remembered return map and position.
+Same-faction colonists can right-click and walk through without Kamui, or be chosen from the portal command. They arrive near the friendly marker and can return through the other endpoint. Hostiles and prisoners cannot use it to escape. Moving the friendly marker moves the inside endpoint.
+Each pair consumes about 100 ocular power per 60000-tick game day, charged once for both endpoints. Partial intervals are settled on manual closure; reloads do not duplicate payments. Normal personal ocular regeneration still applies.
+Insufficient power, caster death/loss of Kamui, endpoint loss or map loss closes both ends without deleting inhabitants or the dimension. Animated spiral geometry twists radially, expands on opening and contracts during transit.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_115</defName>
+    <version>2.0.115</version>
+    <sections>
+      <li>
+        <title>神威修正与配置修复</title>
+        <body>神威传送门外观与占地统一为一格，开门从小点旋转展开，约75刻达到完整大小；内部为暗紫色漩涡，外围为黑色弯曲线条，不再铺成大片亮紫色圆盘。
+关门先停用两端绘制并清空动画网格，再移除传送门；离开地图绘制时清理对应缓存，防止关闭后继续显示。
+神威落点改为飞雷神式地面术式：在神威空间选中拥有神威的己方角色，点击“神威·标记友方落点”或“神威·标记目标落点”后点选地面放置；再次标记替换旧术式，选中地面术式可解除。
+新空间不再预设可见固定圈。未放置术式时使用安全入场位置，保证首次能进入空间；旧存档中的落点转为可重设和解除的术式。重设友方标记同步调整空间内的门。
+空间21°C、双向通行、友方落点规则和每对门约100点瞳力/游戏天的维持消耗保留。
+修复尾兽幻术控制状态缺少描述，补齐中英文文本；秽土木棺与仪式锚点保持临时物件设计并设为不可燃，消除“无耐久但可燃”的矛盾配置。
+11种尾兽玉弹体改为不以数字结尾的内部名称，同时兼容旧存档定义、对象编号及单个/列表交叉引用。伤害、爆炸范围、速度和其他弹体属性不变。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Portals now fit inside one tile. A pinpoint spins open over 75 ticks into a dark purple vortex with black curved streaks, replacing the large bright purple disc.
+Closing disables both endpoints and clears their meshes before removal. Despawning also releases the visual cache.
+Arrival points are now selectable ground sigils, placed like Flying Raijin marks. Select a friendly Kamui user inside the dimension, choose Mark friendly/target arrival, then click a floor tile. Mark again to replace the old sigil; select a sigil to remove it.
+New dimensions have no visible preset rings. Unmarked travelers use a safe fallback so the first user can enter and place marks. Existing saved arrival coordinates become removable sigils. Moving the friendly mark also moves the inside portal.
+Constant 21C, two-way travel and the 100 ocular-power-per-pair-per-day cost remain.
+Added the missing beast-control description in both languages. Temporary Edo coffins and ritual anchors are now nonflammable, resolving their no-hitpoints/flammability conflict.
+Renamed all 11 beast-ball projectile definitions so they no longer end in digits. Legacy save definitions, numeric IDs and individual/list references migrate on load. Damage, radius, speed and other projectile properties are unchanged.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_117</defName>
+    <version>2.0.117</version>
+    <sections>
+      <li>
+        <title>神威眼部与目标施术特效</title>
+        <body>使用神威技能蓄力时，施术者眼部出现细小红黑旋纹；成功发动后短暂保留并淡出。优先读取角色眼部伤痕锚点，缺少锚点时使用按朝向区分的眼部偏移；朝北或对应眼部不可见时不画穿头特效。
+神威传送和空间扭曲蓄力时，暗紫旋涡跟随目标移动、逐渐聚拢。传送成功后，原位置出现向内收束效果，抵达处反向展开；自行往返、释放和通过神威传送门移动也显示两端的短时空间旋纹。
+空间扭曲命中时，目标周围出现加快收束的撕裂旋纹。保留原来的伤害、视力代价、瞳力消耗和立即生效的传送时机；不延长施法，不移动或删除额外对象。
+开启与手动关闭神威传送门时同样触发施术者眼部小旋纹，普通穿门者不会获得神威眼部效果。
+蓄力被打断时立即停止对应特效，普通短时效果约半秒至不足一秒内消散；只保存临时绘制数据，不生成地图实体或额外状态。地图卸载会清空网格，反复施法的绘制数量有上限。
+处理传送后角色短暂保留旧地图插值坐标的情况，避免抵达特效出现在旧位置或地图边界外。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Kamui preparation now shows a small red-black spiral at the caster's eye, with a brief fading pulse after successful use. Native eye wound anchors are preferred, with facing-aware fallback offsets. Back-facing or hidden-side eyes do not glow through the head.
+Transport and spatial-warp preparation gather dark purple spirals around the moving target. Successful movement leaves an inward collapse at the source and an outward opening at arrival. Self travel, release and portal transit also show short endpoint effects.
+Spatial-warp hits add a faster contracting tear spiral. Existing damage, vision strain, ocular costs and immediate transfer timing remain unchanged.
+Opening and manually closing portals also trigger the owner's eye pulse; ordinary portal travelers do not receive an eye effect.
+Interrupted preparation stops immediately. Other effects fade within roughly half a second to under one second. These are bounded transient drawing lists, without spawned entities or additional gameplay statuses; map removal clears their meshes.
+Arrival effects reject a just-teleported pawn's stale old-map tween position.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_116</defName>
+    <version>2.0.116</version>
+    <sections>
+      <li>
+        <title>神威子菜单与落点传送门修正</title>
+        <body>万花筒菜单新增“神威”子菜单，统一收纳虚化、空间扭曲、传送、传送门、释放及友方/目标落点标记。两个标记命令不再单独占用人物技能栏；技能的冷却、禁用提示和原生施法流程保留。
+传送门改为点选24.9格内可站立的空地放置，必须没有人物、墙或已有传送门，不会自动偏移到面前。外界放门连接神威友方落点；在神威内放门连接施术者先前的返回位置。已有门时，从神威子菜单选择关闭即可直接关闭。
+修正关门后仍能选中门点的根因：旧配置将实体设为不可销毁，原生删除逻辑会拒绝移除。现在两端均可由技能删除，但没有耐久、不可攻击和不可拆解的规则保留。
+每120刻检查并删除旧版本遗留的无效门实体。加载新版后解除暂停即可自动清理，无需手改存档。加载地图时也清理已不对应当前落点的旧术式。
+落点不再把飞雷神技能图标贴到地面上，改为专用的透明底术式几何：细线双环、三旋涡与角形符纹。友方为青绿，目标为朱红，限定在一格内；可重设或选中解除。
+神威空间恒温21°C，一格旋转展开动画与每对双向门约100点瞳力/游戏天的消耗规则保留。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Added Mangekyo &gt; Kamui, containing all Kamui skills and both arrival-mark commands. Mark commands no longer occupy standalone pawn gizmos. Original cooldown/disabled states and ability input are retained.
+Place a portal on an exact clear, standable tile within 24.9 cells. Occupied tiles, walls and existing portals are rejected. Outside placement connects to the friendly Kamui arrival; inside placement connects to the remembered return position. An active pair can be closed directly from the submenu.
+Fixed the actual cause of closed-but-selectable gates: the old definition marked them non-destroyable, so native deletion refused to remove them. Scripted deletion now succeeds while gates and sigils remain without hit points, untargetable and non-deconstructible.
+Unlinked old gates are cleaned every 120 ticks after unpausing. Loading also removes stale arrival sigils that no longer match the saved landing positions. No manual save editing is required.
+Dedicated transparent ground-seal geometry replaces the borrowed Flying Raijin icon: fine double rings, three inward hooks and angular seal glyphs, within one tile. Friendly seals are teal; target seals are vermilion. Re-mark or select to remove.
+Constant 21C, the one-tile spinning opening and the 100 ocular-power-per-pair-per-day cost remain.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_175</defName>
+    <version>2.0.175</version>
+    <sections>
+      <li>
+        <title>师徒初版</title>
+        <body>2.0.175 师徒初版
+入口：选择小人 → 忍术指令栏 → 师徒。
+选择掌握适合自己学习的普通忍术的老师，每位老师最多带两名徒弟。
+可选传授忍术、允许每日自动野外修行，也可手动邀请训练。
+双方空闲、吃饱休息好且环境安全时，每日偶尔共同出发；最多一次，实际练习约两小时。
+交替进行教学演示和切磋。初版使用独立训练动作和特效，不调用真实攻击技能；不会伤害、点燃、控制、击退或击倒任何人。
+真实伤害、危险、征召、饥饿或疲劳会中断；训练不赋予无敌。
+徒弟基础修炼收益+25%，消耗原每日额度；普通忍术积累学习进度，满进度后学会，仍需符合原等级和属性条件。瞳术、血继、尾兽等不能通过拜师绕过条件。
+天才型：同等时间修炼和普通忍术学习收益+50%。
+努力型：每日可分配修炼额度×3，实际修炼速度不变，额度分配同步扩大；需要花时间练完。
+两种性格互斥，新生成小人有概率获得；旧小人不会自动随机重抽性格。
+饮食消耗率：查克拉静态训练及教学演示×1.5，体术训练及切磋×2；集合走路和停止后恢复原值。不直接扣食物条，不改变食物营养。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>2.0.175 师徒初版
+入口：选择小人 → 忍术指令栏 → 师徒。
+选择掌握适合自己学习的普通忍术的老师，每位老师最多带两名徒弟。
+可选传授忍术、允许每日自动野外修行，也可手动邀请训练。
+双方空闲、吃饱休息好且环境安全时，每日偶尔共同出发；最多一次，实际练习约两小时。
+交替进行教学演示和切磋。初版使用独立训练动作和特效，不调用真实攻击技能；不会伤害、点燃、控制、击退或击倒任何人。
+真实伤害、危险、征召、饥饿或疲劳会中断；训练不赋予无敌。
+徒弟基础修炼收益+25%，消耗原每日额度；普通忍术积累学习进度，满进度后学会，仍需符合原等级和属性条件。瞳术、血继、尾兽等不能通过拜师绕过条件。
+天才型：同等时间修炼和普通忍术学习收益+50%。
+努力型：每日可分配修炼额度×3，实际修炼速度不变，额度分配同步扩大；需要花时间练完。
+两种性格互斥，新生成小人有概率获得；旧小人不会自动随机重抽性格。
+饮食消耗率：查克拉静态训练及教学演示×1.5，体术训练及切磋×2；集合走路和停止后恢复原值。不直接扣食物条，不改变食物营养。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_112</defName>
+    <version>2.0.112</version>
+    <sections>
+      <li>
+        <title>水分身水域判定修复</title>
+        <body>水分身召唤、附近生成位置、步行/瞬身/飞雷神落点和离水消散统一使用同一水域判定。支持天然湖水、河流、海水，以及仍有效的水遁制造水域；不再只检查脚下地形的Water标签。
+兼容部分未填写原生水标签、但使用明确浅水/深水命名的模组水地形；带Waterproof等字样的干燥地板不视为水域。水遁水场使用实际仍有效的水属性记录，不把单纯受潮状态当成可生成分身的水面。
+水场新增或转换时刷新水分身的水域寻路缓存，可以立即进入刚形成的水域；大范围扫描复用水场来源并避免逐格分配临时数组。水域过期后召唤、落点和活动限制重新生效，原有离水消散规则沿用。
+禁用提示区分施术者状态、非水域、查克拉不足、正在施术和附近没有空水格。非水域提示附带脚下地形名称，方便定位贴图看似有水但实际地形不是水的问题。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Summoning, nearby spawning, walking/teleport destinations and water-loss survival now share a single water predicate. Native lakes, rivers, oceans and valid water-ninjutsu fields work, including water created over dry terrain.
+Added compatibility for clearly named shallow/deep modded water without native water tags. Waterproof flooring and mere wetness are not water sources.
+New or converted water fields immediately refresh the water-only navigation cache. Bulk scans reuse the field component and avoid per-cell temporary allocations. Expired fields stop supporting summoning and movement, retaining water-loss dissolution rules.
+Failure reasons distinguish caster state, terrain, chakra, active casting and lack of an empty water spawn tile. Terrain failures include the actual terrain label.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_137</defName>
+    <version>2.0.137</version>
+    <sections>
+      <li>
+        <title>讨伐活捉与隐藏氏族</title>
+        <body>忍术继续默认只击倒。已经接取的旧讨伐任务，现在也接受“击倒 → 右键抓捕 → 携带回当前悬赏榜地图 → 交接领奖”。同一任务可以混合击杀与活捉。单纯倒地不算完成，逃跑或释放后撤销活捉进度。
+新旧讨伐任务都要求把活捉目标实际带回再领奖，交付后转交原人物，不能既领奖又保留同一俘虏。纯击杀的完成方式保留，重复领奖会被拒绝。当前在办任务无需放弃重接。
+宇智波、漩涡、千手继续显示；另外九个氏族/部族使用原版隐藏派系标记。新生成隐藏派系不建据点、不参加据点份额分配，也不出现在开局派系选择列表。开发者“显示全部”仍可能看到它们。
+隐藏派系的商人可由悬赏榜主动联络；不会因此解锁自然商队随机选取。原版其他商队资格检查继续执行，敌对派系仍不能召商。
+隐藏派系的高级委托使用悬赏榜信誉门槛，避免原版隐藏派系没有普通外交好感而无法解锁。
+旧档加载后调整额外氏族的隐藏状态，保持派系对象、已有据点、人物和任务引用，不清理存档据点。
+验证边界：双版本构建、1.7原生隐藏商队资格检查（基础地图资格使用离线边界）、实际俘虏容器、原人物交接、旧任务击杀/活捉混合完成与防重复支付、原生XML及存档检查。没有在用户完整模组组合和原存档中实机验证。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>忍术继续默认只击倒。已经接取的旧讨伐任务，现在也接受“击倒 → 右键抓捕 → 携带回当前悬赏榜地图 → 交接领奖”。同一任务可以混合击杀与活捉。单纯倒地不算完成，逃跑或释放后撤销活捉进度。
+新旧讨伐任务都要求把活捉目标实际带回再领奖，交付后转交原人物，不能既领奖又保留同一俘虏。纯击杀的完成方式保留，重复领奖会被拒绝。当前在办任务无需放弃重接。
+宇智波、漩涡、千手继续显示；另外九个氏族/部族使用原版隐藏派系标记。新生成隐藏派系不建据点、不参加据点份额分配，也不出现在开局派系选择列表。开发者“显示全部”仍可能看到它们。
+隐藏派系的商人可由悬赏榜主动联络；不会因此解锁自然商队随机选取。原版其他商队资格检查继续执行，敌对派系仍不能召商。
+隐藏派系的高级委托使用悬赏榜信誉门槛，避免原版隐藏派系没有普通外交好感而无法解锁。
+旧档加载后调整额外氏族的隐藏状态，保持派系对象、已有据点、人物和任务引用，不清理存档据点。
+验证边界：双版本构建、1.7原生隐藏商队资格检查（基础地图资格使用离线边界）、实际俘虏容器、原人物交接、旧任务击杀/活捉混合完成与防重复支付、原生XML及存档检查。没有在用户完整模组组合和原存档中实机验证。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_138</defName>
+    <version>2.0.138</version>
+    <sections>
+      <li>
+        <title>讨伐统一击杀</title>
+        <body>护送商队、外派帮工改为选择指定小人后自动离图，分别执行 3 天、2 天后自动返回出发殖民地。全员离图开始计时，保留原人物、装备和物品；可在委托详情看剩余时间，放弃任务提前召回。旧的在办护送/帮工也兼容新模式。
+每日委托不再生成抓捕任务，原 B 级抓捕档位改为讨伐叛忍，仍保留每日 12 份委托。
+讨伐仅统计登记目标的实际死亡。倒地、随队押送或成为俘虏不计入完成；全部击杀后回任意悬赏榜领奖，无需运送尸体。
+忍术整体默认恢复正常致命伤害，敌人可能受伤、倒地或死亡；旧设置首次升级时同步关闭“只击倒”。右键抓捕倒地且仍活着的人物、随队押送和保留原人物装备/器官的功能继续保留。可选保命开关仍可手动开启。
+已接取的旧抓捕任务自动改成击杀该任务全部登记敌人；保留目标人物、地点、小队、押金及期限。之前靠活捉达到待领奖状态但仍有活目标的任务会恢复为进行中。已经结束的任务不重新发奖。
+若目标已经被随队押送，请先从押送物品中释放原人物，再击杀；更新不自动杀死或删除俘虏。
+评价按完成速度、受伤和伤亡计算，取消活捉加分。快速无伤仍可获得 S 评价及 40% 奖金。
+保留额外九个氏族的隐藏派系和悬赏榜主动召商功能，以及普通抓捕/随队押送操作。
+适用于 RimWorld 1.6 / 1.7。替换文件后完整退出并重启游戏再读档。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>护送商队、外派帮工改为选择指定小人后自动离图，分别执行 3 天、2 天后自动返回出发殖民地。全员离图开始计时，保留原人物、装备和物品；可在委托详情看剩余时间，放弃任务提前召回。旧的在办护送/帮工也兼容新模式。
+每日委托不再生成抓捕任务，原 B 级抓捕档位改为讨伐叛忍，仍保留每日 12 份委托。
+讨伐仅统计登记目标的实际死亡。倒地、随队押送或成为俘虏不计入完成；全部击杀后回任意悬赏榜领奖，无需运送尸体。
+忍术整体默认恢复正常致命伤害，敌人可能受伤、倒地或死亡；旧设置首次升级时同步关闭“只击倒”。右键抓捕倒地且仍活着的人物、随队押送和保留原人物装备/器官的功能继续保留。可选保命开关仍可手动开启。
+已接取的旧抓捕任务自动改成击杀该任务全部登记敌人；保留目标人物、地点、小队、押金及期限。之前靠活捉达到待领奖状态但仍有活目标的任务会恢复为进行中。已经结束的任务不重新发奖。
+若目标已经被随队押送，请先从押送物品中释放原人物，再击杀；更新不自动杀死或删除俘虏。
+评价按完成速度、受伤和伤亡计算，取消活捉加分。快速无伤仍可获得 S 评价及 40% 奖金。
+保留额外九个氏族的隐藏派系和悬赏榜主动召商功能，以及普通抓捕/随队押送操作。
+适用于 RimWorld 1.6 / 1.7。替换文件后完整退出并重启游戏再读档。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_127</defName>
+    <version>2.0.127</version>
+    <sections>
+      <li>
+        <title>威装须佐与分阶段剑气</title>
+        <body>六阶段近战距离分别为4、6、8、10、14、20格，扇形角度分别为36、46、56、66、76、84度。主目标仍使用原生近战；范围冲击在12游戏刻后结算，保留友军保护、墙体遮挡、扬尘与击退。
+第四形态先斩击，8游戏刻后在目标处爆发3.6格范围冲击。完全体发出三路紫色弯月剑气，沿途逐段斩击，在36游戏刻内推进至最远20格，再产生4.5格范围爆炸。特效由连续网格组成，不绘制实心扇形；同一轮的多格建筑、重叠剑气及爆炸会去重，墙体阻挡剑气与爆炸作用线。
+完全体须佐与已完全羁绊、具有查克拉的完全尾兽化同时存在时，可点击“威装·须佐能乎”。紫焰从尾兽躯干向各自的尾巴、四肢、护甲展开，4.5秒形成威装；退出尾兽化、耗尽查克拉或失去完全体须佐时解除。反复开关不会恢复护盾，状态与变身进度可保存。
+为一至九尾制作27张正面、右侧、背面贴图及1张独立尾巴透明贴图；左侧镜像右侧，覆盖两个游戏版本。九尾采用金色查克拉本体、黑色纹路，双腿直立、双臂下垂。尾根接后腰与臀部，九条尾巴都有紫甲，本体无武器。
+须佐成形后默认覆盖全身浓密紫色燃烧火层，内部连续填充，纹理原地变化，不平移贴图，按对应方向的透明轮廓柔化边界。变身火团膨胀直接进入轮廓变形，去除随机交叉导致的中间收缩。既有24张须佐立绘与原尾兽贴图不改字节。
+保留2.0.126回退包，不改玩家存档、不上传工坊。尾兽容量与挡伤、神威空间好感隔离、传送门任务修复均保留。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Six melee ranges are 4/6/8/10/14/20 cells with 36/46/56/66/76/84 degree sectors. Native melee hits the primary target; area impacts follow 12 ticks later with ally protection, wall occlusion, dust and knockback.
+Fourth form follows its cleave with a 3.6-cell blast 8 ticks later. Perfect sends three thin purple crescent waves through successive path segments over 36 ticks, reaching up to 20 cells before 4.5-cell end blasts. Connected soft meshes replace filled fan graphics. Multi-cell buildings and overlapping lanes/blasts are deduplicated; opaque walls block travel and blast lines.
+An active Perfect Susanoo can add Majestic Attire to a fully bonded, manifested real sealed beast with chakra. Purple flames spread from the beast torso into its own tails and limbs; armor resolves in 4.5 seconds. Losing manifestation, chakra or Perfect dismisses it. Repeated activation never refills shields. State and animation timing persist.
+27 authored front/right/rear body sprites plus one independent tail sprite cover all nine beasts in both game versions; left mirrors right. Kurama uses a golden chakra body with black markings, stands upright on two hind legs with two arms down, and has nine armored tails rooted at the rear hips. No idle weapons.
+Dense full-body purple fire with stationary evolving texture follows each directional alpha silhouette with a soft edge. Expanded cocoons map directly into the destination silhouette without random crossing-center collapse. All previous Susanoo and beast PNG bytes remain intact.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_110</defName>
+    <version>2.0.110</version>
+    <sections>
+      <li>
+        <title>尾兽查克拉等级增幅</title>
+        <body>正常人柱力开启“调用尾兽查克拉”、且尾兽储备可用时，忍术实际施法等级额外+3：基础1/2/3/4/5级分别按4/5/6/7/8级施放。例如5级豪火灭却实际按8级计算。
+等级选择仍为已经学会的1～5级；选择菜单和忍术详情显示尾兽增幅后的实际等级。临时增幅不增加永久熟练度，不解锁尚未学会的忍术，也不修改角色原来的等级选择。
+扩展6～8级的伤害和范围系数；豪火球尺寸与爆炸范围、弹幕数量、土流壁厚度、掌仙术治疗伤口数量和原有熟练度相关的蓄力速度同步使用增幅等级。8级土流壁可建造8层；单块耐久保持之前降低后的数值。
+已经成功支付的施法保留本次等级：覆盖通用延迟施法、五行蓄力、飞行弹幕、土水前沿、雷遁脉冲/四柱束缚/麒麟和已经合成的螺旋丸。消耗最后一点尾兽储备或随后关闭调用，不会把已发出的这次攻击降级。可保存的飞行/蓄力状态包含该等级数据。
+关闭调用、尾兽储备耗尽、恢复阶段、封印压制或暴走时，新施法不获得该加成；仅继承战衣外观的影分身不视为原尾兽的人柱力。体术与瞳术不添加这项忍术等级增幅。查克拉支付仍沿用尾兽优先、自身补足的原有规则。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>A living, genuine jinchuriki borrowing usable beast chakra casts ninjutsu three levels above its selected/learned base tier: levels 1-5 become 4-8. Level-five Great Fire Annihilation therefore uses level-eight effects.
+The saved selection and learned mastery remain unchanged. Menus and details show the effective level. This temporary bonus does not teach unknown arts.
+Added level 6-8 power/range coefficients, scaling fireball size/radius, volley size, wall thickness, medical wound count and existing mastery-dependent charge speed. Level-eight Earth Wall has eight layers; individual wall durability remains unchanged.
+Accepted casts retain their level through payment and delayed effects, including stored projectiles, elemental fronts, lightning pulses/cages/Kirin and formed Rasengan. Using the final reserve or switching borrowing off does not downgrade an already accepted cast. Saved pending effects retain the metadata.
+New casts lose the bonus when borrowing is off or beast chakra is empty, recharging, suppressed or rampaging. Cosmetic cloak clones are not genuine hosts. Taijutsu and ocular arts receive no ninjutsu level bonus. Resource payment retains beast-first rules.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_93</defName>
+    <version>2.0.93</version>
+    <sections>
+      <li>
+        <title>尾兽居中定位修正</title>
+        <body>移除2.0.92增加的尾兽脚底偏移，取消南、北、侧面锚点。尾兽贴图与实际格子恢复原版动物（敲击兽）的居中对应方式，修正落点过低和大幅偏移后被场景遮挡的问题。
+保留专用绘制树中的固定旋转、固定偏移和禁用动画缩放处理，正常移动、转向及原有贴图大小保留。
+尾兽玉最低距离规则保留：至少30格，且位于爆炸半径外20格；八尾38格、九尾48.8格。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Remove the extra foot displacement and directional anchors introduced in 2.0.92. Tailed beast graphics now use the standard centered animal placement used by thrumbos, correcting the low selection position and scene occlusion caused by the large displacement.
+Retain fixed root/body rotation and displacement, with animated scaling disabled. Normal movement, facing and existing sprite sizes are preserved.
+Keep the Beast Ball distance rule: at least 30 cells and 20 cells beyond the blast radius; Gyuki requires 38 cells and Kurama 48.8 cells.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_118</defName>
+    <version>2.0.118</version>
+    <sections>
+      <li>
+        <title>尾兽立绘重绘</title>
+        <body>按提供的参考重绘又旅、矶抚、孙悟空、穆王、犀犬、重明和牛鬼，共21张正面、右侧面和背面透明贴图；左侧由游戏镜像右侧。
+统一清晰轮廓和赛璐璐阴影：二尾蓝焰黑纹、三尾灰甲、四尾赤红猿身、五尾白色马身与海豚脸、六尾浅紫黏液、七尾六片虫翼和绿色尾部、八尾牛头肌肉上身与八条吸盘触手。
+重新检查背面脚掌朝向，按后踝和脚跟视角修正；五尾头脸依据新参考改成平缓圆润的海豚吻部。
+保留原有显示尺寸、技能、数值和存档标识。一尾、九尾及九尾查克拉动画未改动。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Redrew Matatabi, Isobu, Son Goku, Kokuo, Saiken, Chomei and Gyuki from the supplied references: 21 transparent front, right-profile and rear sprites. RimWorld mirrors east for west.
+Unified crisp outlines and cel shading, preserving beast anatomy, palette and tail count, including Gyuki's muscular bull torso and eight suction-cup tentacles.
+Corrected rear-view foot orientation to show heels and hocks. Kokuo has a smooth rounded dolphin muzzle based on the updated reference.
+Existing draw sizes, abilities, balance and save identifiers are preserved. Shukaku, Kurama and Kurama chakra animation are unchanged.
+Checked transparency, all 63 content copies and package/install parity. Source, assemblies and gameplay definitions remain byte-identical.
+Synced local installation. In-game turning, scale and lighting remain untested. No game launch, save edits or Workshop upload.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_100</defName>
+    <version>2.0.100</version>
+    <sections>
+      <li>
+        <title>尾兽认可后取消狂暴</title>
+        <body>人柱力初期仍会因实际调用尾兽查克拉积累狂暴值，满值仍会失控。
+达到初期查克拉模式的解锁条件后，永久停用狂暴值：不要求当前开着模式，关闭模式、直接调用储备、切换战衣或尾兽模式也不会再积累。
+获得认可后自动清零旧狂暴值，结束尾兽造成的狂暴及随机尾兽玉蓄力，移除对应狂暴状态；保留无关的精神状态和正常手动尾兽玉连发。
+联合资源面板隐藏已认可人柱力的狂暴条，尾兽说明同步移除狂暴数值。未认可人柱力继续显示；混合选择时仅统计仍有狂暴机制的角色。
+保留初期查克拉剩余时不能恢复、必须耗尽后才能开始积累的规则；进阶尾兽模式继续支持使用中恢复。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Before recognition, drawing beast chakra still builds rage and can trigger rampage.
+Unlocking early Chakra Mode permanently disables rage, including while modes are off, borrowing directly, switching cloak or entering advanced Beast Mode.
+Recognition clears old rage and beast-induced berserk, removes its status and cancels random rampage shots. Unrelated mental states and normal manual Beast Ball volleys are preserved.
+The combined resource panel hides recognized hosts' rage rows and the tooltip omits their rage values. Unrecognized hosts retain rage; mixed selections only count hosts still subject to rage.
+Early chakra still requires complete exhaustion before regeneration starts. Advanced mode keeps regeneration during use.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_83</defName>
+    <version>2.0.83</version>
+    <sections>
+      <li>
+        <title>尾兽任务与封印</title>
+        <body>尾兽改为仅通过特殊任务“尾兽现身”获取。接受任务后，在据点2～8个世界格内出现任务地点；进入后生成独立地图，每个任务只有一只指定尾兽。任务候选会预留尾兽，未接受的任务10天到期；拒绝/到期后释放未生成的名额。
+删除直接走入殖民地的尾兽事件，普通动物生成、商人、繁殖和普通开发者生物生成不能获得新尾兽；首个实体只允许在对应任务地图生成。已有存档尾兽保留身份。
+原来同一只尾兽跨地图、商队、封印、读档仍保持唯一。离开后重进任务地图会找回原实体，不能重刷第二只。放弃已进入的任务会保留仍有活尾兽的地点。
+无法驯服。点击驯服指令或执行原版招募/驯服入口会拒绝并触发暴走；仅悬停查看不会触怒。遭受伤害也会暴走，重复受击不会反复重置正在进行的追击。
+三勾玉以下不能对尾兽施加控制。万花筒、永恒万花筒或轮回眼可用写轮眼幻术/催眠眼控制尾兽；月读、别天神对尾兽也接入相同控制逻辑，对普通目标保留原效果。
+控制持续6000 ticks，正常速度约100秒。期间可下达移动、攻击命令；到期或控制者死亡/消散后停止命令、恢复原阵营（包括野生的空阵营）并暴走。
+对受控尾兽使用四象封印，结印完成后选择尾兽6格内的己方人类宿主，可封入施术者本人或附近己方小人体内。每名宿主只能封一只，分身不能成为宿主。健康页显示“人柱力·尾兽封印”及尾兽名。解尾法印释放原来同一只实体。
+成功封印才完成任务；尾兽死亡或原实体丢失则任务失败，不会生成替代品。四象封印对普通忍者的查克拉压制和其他既有封印术保留。
+尾兽移动速度提高至9～13，基础生命尺度180～340；每60 ticks恢复最多24点非永久伤势。普通近战命中后对落点3.5格内其他生物/建筑造成50%基础近战伤害的钝击溅射（最低30），不重复伤害主目标，不穿墙；受控时溅射避开同阵营。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>尾兽改为仅通过特殊任务“尾兽现身”获取。接受任务后，在据点2～8个世界格内出现任务地点；进入后生成独立地图，每个任务只有一只指定尾兽。任务候选会预留尾兽，未接受的任务10天到期；拒绝/到期后释放未生成的名额。
+删除直接走入殖民地的尾兽事件，普通动物生成、商人、繁殖和普通开发者生物生成不能获得新尾兽；首个实体只允许在对应任务地图生成。已有存档尾兽保留身份。
+原来同一只尾兽跨地图、商队、封印、读档仍保持唯一。离开后重进任务地图会找回原实体，不能重刷第二只。放弃已进入的任务会保留仍有活尾兽的地点。
+无法驯服。点击驯服指令或执行原版招募/驯服入口会拒绝并触发暴走；仅悬停查看不会触怒。遭受伤害也会暴走，重复受击不会反复重置正在进行的追击。
+三勾玉以下不能对尾兽施加控制。万花筒、永恒万花筒或轮回眼可用写轮眼幻术/催眠眼控制尾兽；月读、别天神对尾兽也接入相同控制逻辑，对普通目标保留原效果。
+控制持续6000 ticks，正常速度约100秒。期间可下达移动、攻击命令；到期或控制者死亡/消散后停止命令、恢复原阵营（包括野生的空阵营）并暴走。
+对受控尾兽使用四象封印，结印完成后选择尾兽6格内的己方人类宿主，可封入施术者本人或附近己方小人体内。每名宿主只能封一只，分身不能成为宿主。健康页显示“人柱力·尾兽封印”及尾兽名。解尾法印释放原来同一只实体。
+成功封印才完成任务；尾兽死亡或原实体丢失则任务失败，不会生成替代品。四象封印对普通忍者的查克拉压制和其他既有封印术保留。
+尾兽移动速度提高至9～13，基础生命尺度180～340；每60 ticks恢复最多24点非永久伤势。普通近战命中后对落点3.5格内其他生物/建筑造成50%基础近战伤害的钝击溅射（最低30），不重复伤害主目标，不穿墙；受控时溅射避开同阵营。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_82</defName>
+    <version>2.0.82</version>
+    <sections>
+      <li>
+        <title>尾兽生物与唯一性</title>
+        <body>新增一尾守鹤、二尾又旅、三尾矶抚、四尾孙悟空、五尾穆王、六尾犀犬、七尾重明、八尾牛鬼、九尾九喇嘛。均为实际动物生物，各自有身体部件、血量、移速与近战攻击。
+每只使用南、北、东三张512×512透明方向图，西向由原版镜像；采用原版动物寻路、位置插值和动作，无需逐帧行走贴图，不增加持续粒子。
+每局存档每种尾兽只有一个永久身份，所有地图、商队和封印状态共享。首次生成即登记，第二次生成直接拒绝。普通生成、直接生成、原版开发者生成菜单均有检查；原来的同一只可以移动、跨地图、读档。尸体消失不会腾出名额，本次不加入死亡重生。
+无性别，不能繁殖，不加入普通动物群或商人货物。低概率中立事件“尾兽现身”最早第20天起、至少间隔20天，每次只让一只尚未登记的尾兽从地图边缘出现。不会主动袭击殖民地，受攻击会反击。
+变身术复用尾兽外观，不生成隐藏副本；影分身、水分身、木分身不能复制尾兽生物。
+解尾法印已对接保存原实体的宿主/释放接口；本次先加入生物与唯一性，完整人柱力封印操作、尾兽查克拉模式、尾兽玉和各尾兽专属忍术尚未加入。普通角色没有尾兽时不能被剥离。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>新增一尾守鹤、二尾又旅、三尾矶抚、四尾孙悟空、五尾穆王、六尾犀犬、七尾重明、八尾牛鬼、九尾九喇嘛。均为实际动物生物，各自有身体部件、血量、移速与近战攻击。
+每只使用南、北、东三张512×512透明方向图，西向由原版镜像；采用原版动物寻路、位置插值和动作，无需逐帧行走贴图，不增加持续粒子。
+每局存档每种尾兽只有一个永久身份，所有地图、商队和封印状态共享。首次生成即登记，第二次生成直接拒绝。普通生成、直接生成、原版开发者生成菜单均有检查；原来的同一只可以移动、跨地图、读档。尸体消失不会腾出名额，本次不加入死亡重生。
+无性别，不能繁殖，不加入普通动物群或商人货物。低概率中立事件“尾兽现身”最早第20天起、至少间隔20天，每次只让一只尚未登记的尾兽从地图边缘出现。不会主动袭击殖民地，受攻击会反击。
+变身术复用尾兽外观，不生成隐藏副本；影分身、水分身、木分身不能复制尾兽生物。
+解尾法印已对接保存原实体的宿主/释放接口；本次先加入生物与唯一性，完整人柱力封印操作、尾兽查克拉模式、尾兽玉和各尾兽专属忍术尚未加入。普通角色没有尾兽时不能被剥离。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_84</defName>
+    <version>2.0.84</version>
+    <sections>
+      <li>
+        <title>尾兽贴图修复</title>
+        <body>修复一尾至九尾在游戏内显示缺失贴图红叉的问题：将27张方向贴图分别放入LoadFolders实际加载的1.6与1.7目录，涵盖正常身体及死亡后的干枯身体显示。
+九只尾兽显示尺寸统一扩大至原来的7倍，绘制尺寸为35～47.6格；四尾为40.6格，按反馈截图中圈出的比例调整。透明留白会使可见轮廓略小于绘制尺寸。
+已存在的尾兽读档后同样使用新贴图与尺寸，无需重新生成。身份、唯一性、任务、战斗数值与封印机制不变。
+已检查两个版本所有方向贴图的实际加载路径、PNG透明通道、尺寸与安装文件一致性。此次仅修改资源和定义，四个程序集保持原样。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Fixed missing-texture markers for all nine beasts by placing all 27 directional sprites inside each version folder actually selected by LoadFolders (1.6 and 1.7). Both living and desiccated graphics are covered.
+Increased every beast's draw size sevenfold to 35-47.6 cells. Son Goku uses 40.6 cells, following the scale marked in the feedback screenshot. Transparent margins make the visible silhouette slightly smaller.
+Existing beasts use the corrected graphics after reloading. Identity, uniqueness, quests, combat stats and sealing are unchanged.
+Verified version-aware texture resolution, PNG alpha, scale and deployed file equality. All four assemblies are unchanged.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_88</defName>
+    <version>2.0.88</version>
+    <sections>
+      <li>
+        <title>尾兽玉重制与离体清理</title>
+        <body>修复删除封印后仍保留尾兽查克拉条、主动技能和增益：读取权限现在同时核对真实封印标记与存放中的活尾兽，尾兽已经在地图上现身、标记消失或失效时立即拒绝调用。移除封印的原生回调同步清理后台宿主关联、狂暴状态和待发连射；按秒核对可兜底其他模组直接修改的记录。
+读档会清理2.0.87遗留的无封印宿主记录，不再根据旧记录自动补回已经删除的封印。仍然有效的旧版封印可安全迁移增益类型。原尾兽身份和剩余储备保留，不生成第二只，不补满查克拉。未读取或修改玩家存档文件。
+尾兽玉改为独立绘制的黑色实体球，带紫色亮边、球面高光和旋转能量环，不再用一团暗色空气雾充当球体。一般尾兽球体直径3.8格，牛鬼5.2格，九喇嘛6.2格；凝聚球从小到大持续成长，发射后保留明确的实体球和紫色拖尾。
+初始凝聚从1秒延长为8秒，牛鬼10秒、九喇嘛12秒；凝聚期间持续从周围吸入蓝紫/暗红粒子，粒子速度与生命周期计算为到达球心时消散。牛鬼、九尾后续连射每发重新凝聚1秒。蓄力起点和总时长存档，旧版待发攻击迁移到新凝聚阶段，不重复扣首发查克拉。
+九种尾兽玉基础伤害统一变为原来的4倍，爆炸半径为原来的1.8倍；原有各尾兽强弱排序、查克拉消耗与狂暴计算保留。牛鬼3600伤害/半径18格，九喇嘛10000伤害/半径28.8格。射程50格、最低瞄准距离随爆炸范围同步调整。
+飞行速度由45降为30（原版投射物单位），使飞行更易辨认。命中加入大范围亮闪、白金/橙红扩散气浪与尘烟，冲击环持续扩展并在约3秒内消散。真正伤害仍由原版投射物/爆炸处理。
+球体网格、材质和淡出档位全体共享；球体持续绘制不依赖原生粒子配额。相近位置的爆炸主视觉合并，最多同时保留12组；不合并伤害，不在绘制帧生成粒子或重建网格。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Removed-seal hosts immediately lose reserve access, skills and bonuses. Access now requires a real active host marker and the original living, unspawned beast. Native marker removal unlinks the host and cancels rage/queued attacks; periodic reconciliation catches external edits.
+Loading clears stale 2.0.87 host links rather than recreating deleted seals. Valid legacy seals still migrate safely. The original beast identity and remaining reserve are retained without duplication/refill. Player save files were not edited.
+Balls now use a persistent opaque black sphere with a purple rim, highlights and a rotating energy ring, rather than faint dark smoke. Diameters: 3.8 cells normally, 5.2 for Gyuki, 6.2 for Kurama. The sphere grows during condensation and remains clear in flight with a purple wake.
+Initial charge is 8 seconds, Gyuki 10, Kurama 12. Blue-violet/crimson particles continuously converge into the center and expire there. Subsequent volley shots condense for one second each. Charge start/duration persist; legacy pending shots initialize the new charge without paying the first cost again.
+Real base damage is multiplied by four and blast radius by 1.8, retaining species rankings, chakra costs and rage rules. Gyuki: 3600/radius 18. Kurama: 10000/radius 28.8. Range remains 50, with minimum targeting distance adjusted to the larger blast.
+Native flight speed changes from 45 to 30 for clearer travel. Impacts add a large flash, expanding pale-gold/orange pressure rings and dust, fading over roughly three seconds. Native projectiles/explosions still own actual collision and damage.
+Meshes/materials are shared; sphere visibility does not depend on native fleck quotas. Nearby impact visuals coalesce with at most 12 active groups, without coalescing damage or creating particles/meshes per rendered frame.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_85</defName>
+    <version>2.0.85</version>
+    <sections>
+      <li>
+        <title>尾兽战斗更新</title>
+        <body>九只尾兽恢复到放大前的原始显示尺寸（5～6.8格），保留2.0.84修复的版本目录贴图，已有尾兽读档即可使用。
+所有尾兽进入战斗后自动战吼，使用原版巨兽怒吼音效，并在0.6秒内向外扩散气浪。10格内可见敌人眩晕1.5秒，战吼冷却15秒；受幻术控制时不震慑同阵营。
+对5～38格内可见目标蓄力0.75秒后发射空气弹，命中后冷却4秒。使用真空玉气流拖尾、空气团弹体和命中气浪；弹体按原版投射物逐步飞行，有墙体拦截与护盾处理，造成90钝击伤害、0.65基础破甲。
+近身保留范围普攻，远处增加空气弹。野生尾兽未进入敌对/暴走战斗时不会主动用技能攻击中立访客；受控尾兽会对敌人或明确指定的攻击目标施放，不攻击同阵营。
+冷却、蓄力时间与目标引用接入存档。停止生成于死亡、倒地、眩晕或未生成地图的尾兽；目标离图、失效或被遮挡会取消蓄力。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Restored all nine beasts to their original 5-6.8 cell draw sizes while retaining the corrected version-local textures. Existing beasts update after loading.
+In combat, beasts roar with a native giant-animal angry sound and an expanding 0.6-second pressure wave. Visible enemies within 10 cells are stunned for 1.5 seconds; cooldown is 15 seconds. Controlled beasts exclude their faction.
+Visible distant targets at 5-38 cells trigger a 0.75-second charge, followed by a native air projectile with Vacuum Bullet trails, an air-puff body and impact pressure wave. Cooldown after launch is 4 seconds. The projectile travels across the map, respects native interception/shields, and deals 90 blunt damage with 0.65 base armor penetration.
+Area melee is retained at close range. Neutral wild beasts do not cast at visitors without combat; controlled beasts attack hostile targets or explicitly ordered targets, excluding allies.
+Cooldowns, charge timing and target references persist. Dead, downed, stunned, sleeping or unspawned beasts cannot fire. Invalid, obstructed or departed targets cancel charging.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_92</defName>
+    <version>2.0.92</version>
+    <sections>
+      <li>
+        <title>尾兽站位与尾兽玉距离修正</title>
+        <body>尾兽玉目标距离至少30格，同时必须在爆炸半径外再留出20格缓冲；八尾最低38格、九尾最低48.8格，其余尾兽为30—30.8格。选点、最低距离圈、失败提示、蓄力完成时的发射检查使用同一规则，连发每一枚都会重新检查。
+人柱力失控时的随机选点同步扩大到新的合法距离，避免九尾最低距离提高后找不到落点；直接按方向和距离采样，不调用超出原生上限的径向格子表。
+九只尾兽按南、北、侧面共27张原有贴图分别校准脚底位置，地图上的实际格子落点位于身体下方。只调整绘制偏移，不修改寻路坐标和碰撞位置；头像及倒地姿态不套用站立偏移。
+尾兽使用专用绘制树，固定身体和根节点的旋转、偏移与动画缩放，去掉贴图摇晃，保留正常移动、转向及原生伤口、泡沫覆盖。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Beast Balls require at least 30 cells of distance and a further 20-cell margin beyond the blast radius: 38 cells for Gyuki, 48.8 for Kurama, and 30 to 30.8 for the others. Target selection, the inner targeting circle, rejection text and each shot's final warmup check share this rule.
+Rampaging hosts choose random targets over the updated valid distance range. Direction/distance sampling avoids the native radial-cell table limit and keeps Kurama able to find distant targets.
+Foot anchors are calibrated separately for 27 existing south, north and side sprites across all nine beasts. The real map cell now sits below the standing body. This is a rendering offset; pathfinding and collision coordinates are unchanged. Portrait and lying poses do not receive the standing displacement.
+A dedicated beast render tree fixes root/body rotation, displacement and animated scaling to stop sprite wobble, while retaining movement, facing, native wound and firefoam overlays.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_106</defName>
+    <version>2.0.106</version>
+    <sections>
+      <li>
+        <title>尾兽转移修复与耐久检查</title>
+        <body>土流壁最终最大耐久减半，向下取整，最少1点。例：原2438变1219。实体宽度和1～5层厚度不变；普通建筑不受影响。
+旧存档土流壁在加载时将剩余耐久同步减半，保留受损比例；保存迁移版本，重复读档不会再次减半。新生成墙直接使用新的最大耐久。
+修复健康人柱力被原版医疗床动作拒绝：温和尾兽转移改用专用的走到睡眠格、保持卧床的仪式动作，不要求受伤、生病、睡眠需求或原版手术清单。医疗用途、种族/体型适配、囚犯/奴隶床设置、宗教、火灾和占用条件仍检查。
+新宿主与封印师使用不同床边位置；封印师预留明确站位，避免随机站在新宿主目的地。三人全部预留成功后才停止原宿主尾兽模式、解除征召并启动任务；禁用途中顺手搬运，逐一确认任务已实际启动后才提示正在准备。
+预留或启动失败会清理所有仪式预留和已启动的仪式任务、显示失败原因；不可打断的现有任务会提前提示。准备取消、条件失效、任务终止和超时有反馈。准备阶段不会抽取尾兽、触发暴走或消耗尾兽查克拉。正式引导的消耗、成功率、中断暴走和唯一原尾兽转移规则保留。
+中断尾兽转移按钮的说明显示三人到位状态和引导百分比。保存封印师站位；兼容旧仪式的床目标，并保留原有两个动作索引，避免加载中的引导因索引变化错位。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Final earth-wall maximum HP is halved, rounded down, with a minimum of one. 2438 becomes 1219. Width and physical layer scaling remain. Ordinary buildings are unaffected.
+Existing walls migrate remaining HP once on load, retaining damage proportion. A saved migration marker prevents repeated halving. New walls start with the reduced maximum.
+Healthy original hosts use ritual-specific bed movement and awake lying toils, without vanilla medical-rest eligibility or a surgery bill. Medical designation, bed suitability, prisoner/slave settings, ideology, burning and occupancy still apply.
+The new host and sealer receive separate stations. All participant jobs reserve before anyone is interrupted, opportunistic hauling is disabled, and actual startup is verified before displaying the gathering notice. Failure cleans ritual reservations and started jobs, retaining the sealed beast and reporting a reason. Uninterruptible jobs, invalid preparation and timeouts report failure.
+The cancel-command tooltip shows participant arrival and channel progress. Operator station and diagnostic data persist; old bed targets migrate without shifting the original two-toil save indices. Channel cost, chance, dangerous interruption and the unique original-beast transaction remain unchanged.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_103</defName>
+    <version>2.0.103</version>
+    <sections>
+      <li>
+        <title>温和尾兽转移与检查</title>
+        <body>在原人柱力的健康→手术→添加手术中选择“温和转移尾兽（高阶封印转移术）”，进入类似分娩准备的角色分配窗口，选择原人柱力、新宿主、掌握八卦封印的封印师和医疗床。无需DLC；三名参与者必须不同、仍然存活且是己方真人（患者允许殖民地囚犯），新宿主体内不能已有尾兽，分身不能参加。封印师必须清醒且未被封印限制。
+需要一张标记为医疗用途、适合原人柱力的床，普通床改为医疗用途也有效。原宿主到床上，新宿主在床边，封印师在旁长时间引导。已经倒地的原宿主需先救助到所选医疗床；倒地的新宿主需先安置在3格内的床上。
+成功率为35% + 智识等级×1.3% + 查克拉控制等级×1.9%，最高99%；窗口实时显示人选、成功率、消耗和风险。正式开始时固定预计成功率，角色成长不会导致重复判定或重掷。
+持续引导18000游戏刻，按1倍速60刻/秒约5分钟。默认查克拉消耗=1000+尾兽基础储备×0.4：一尾1240、二尾1200、三尾1160、四尾1280、五尾1260、六尾1180、七尾1140、八尾1720、九尾3000；随现有全局查克拉消耗倍率调整。使用封印师自身查克拉，开场支付10%，其余逐段支付，不使用参与者尾兽储备、不透支生命。秽土体保留既有无限查克拉规则。
+准备阶段取消不打开封印、不扣仪式费用、不造成后遗症。正式引导后，中断、伤害、眩晕、精神失常、离位、改派任务、床失效、失去八卦封印资格、封印限制或查克拉不足会中断；判定失败也会释放原尾兽并触发暴走。中断按钮会说明后果。没有释放空间时保留原尾兽和封印关系，限频重试，不删除、不另生成尾兽。
+成功时直接切换同一只原始世界尾兽的宿主关系，不让尾兽先落地、不要求写轮眼；旧宿主立即失去尾兽能力，新宿主重新建立羁绊。保留唯一性登记和现有能量，不靠转移补满储备。
+原宿主衰弱5天：移速×0.45、工作速度×0.35、近战伤害×0.55。新宿主精神冲击1天、工作速度×0.5，另有3天心情-30，并有5%概率立即精神暴走；之后仍遵循正常心情机制。转移代码不造成伤口、器官损伤或生命维持能力降低，不处死原宿主。失败/中断的正式仪式也会留下冲击后遗症；外部伤害仍由正常战斗规则处理。
+仪式阶段、角色引用、床、站位、已付费用、引导进度与固定成功率随存档保存。中断/成功的终态先提交再清理任务，避免清理回调重复放出尾兽或重掷结果。仪式期间暂停参与者尾兽调用，避免边转移边使用尾兽攻击。
+修正既有秽土引导JobDef中的无效checkOverrideOnExpire字段，避免该定义出现字段读取错误。其余忍术、贴图与2.0.102轮廓变身保持。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Original host: Health → Operations → Add bill → Gentle beast transfer. A childbirth-style preparation window assigns the living original host, living empty new host, a different allied sealer who knows Eight Trigrams Seal, and a medical bed. No DLC required; clones are excluded. Colony prisoners may be patients. Downed donors must already be rescued to the selected bed; downed recipients must be in a bed within 3 cells.
+Success = 35% + Intellectual level ×1.3% + Chakra Control level ×1.9%, capped at 99%, fixed when preparation begins and displayed in the window.
+Channel for 18000 ticks (about 5 minutes at 1×). Default cost = 1000 + base beast capacity ×0.4, scaled by the existing global chakra cost setting. Kurama costs 3000. Pay 10% when channeling starts, then installments. Only the sealer's personal chakra is used, with no beast borrowing or bodily overdraft. Existing Edo infinite-chakra rules remain.
+Gathering cancellation is harmless. Once channeling starts, interruption, actual damage, stun, mental states, displacement, reassignment, an unusable bed, losing seal eligibility, seal suppression, insufficient chakra or a failed roll unleash the same enraged beast. If no release cell exists, preserve its identity/seal and retry at a bounded rate.
+Success changes ownership of the same stored world pawn without spawning a copy or requiring Sharingan control. The original host loses access immediately; the new host builds a fresh bond. Energy and the unique ledger are preserved without refilling.
+Original host: five days of debilitation (movement ×0.45, work ×0.35, melee ×0.55). New host: one day of mental shock (work ×0.5), three days of -30 mood, and a 5% immediate berserk chance; ordinary mood mechanics still apply afterward. The transfer inflicts no wounds, organ damage, vital-capacity reduction or execution. Failed/interrupted open rituals also cause aftermath. External combat damage retains its normal consequences.
+Session roles, bed, position, stage, progress, paid chakra and success chance persist. Terminal stages precede job cleanup to avoid duplicate releases or rerolls. Participant beast actions are suppressed during the ritual. A legacy invalid Edo JobDef XML field was removed. Existing art and 2.0.102 contour transformations remain.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_130</defName>
+    <version>2.0.130</version>
+    <sections>
+      <li>
+        <title>须佐冲击波与威装强化</title>
+        <body>变身火焰更浓密：细火尖覆盖宽度增加 25%，透明度提高并补充边缘细火；短高度保持。
+完全体劈砍改为向前推进的弧形冲击波，移除三条直线拖尾。第四阶段分 4 批、完全体分 5 批，从近到远在整个扇形范围爆炸。同一目标每挥最多受一次波斩和一次爆炸，保留墙遮挡与友军保护。
+范围攻击留下原版可清扫地面灰烬，每挥最多 24 格，不向邻格传播。
+新增持续燃烧紫焰仅用于初始、第一、第二阶段。第三、第四、完全体和全部威装取消这层覆盖；原有变形动画保留，前三阶段火尖缩短至原高度的 40%。
+威装强化（相对同一尾兽普通完全尾兽化）：对外造成的最终伤害×2，覆盖近战、须佐冲击波与爆炸、忍术、尾兽玉和尾兽特殊攻击；移动速度×7，高于尾兽战衣的×6。
+威装来伤在消耗尾兽查克拉和须佐护盾前减半，两种资源等效耐久翻倍；容量和已损失量保持，反复开关不会回盾。解除、失去资格或尾兽查克拉耗尽即取消强化；递延攻击按命中时状态结算。
+九尾背面修正：手臂位于身体正面，从背后由臀部尾巴遮住前臂和手；耳朵只显示金色外侧。身体和九条尾巴保留为同一张完整立绘。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Denser transformation fire: 25% wider fine tips, stronger opacity and more edge coverage, retaining the short height.
+Perfect slashes now send an expanding curved shockwave instead of three straight trails. Four explosion fronts for the legged form and five for Perfect spread outward across the full fan. One wave cut and one explosion per target per swing, with friendly protection and wall blocking.
+Area attacks leave cleanable vanilla ash on at most 24 cells per swing, without propagation.
+Persistent rising violet fire is limited to ribs, skeleton and flesh forms. Armor, legged, perfect and all majestic forms use clear artwork. Existing transformation animations remain, with short tips at 40% of their previous height.
+Majestic attire exceeds the same beast's normal full manifestation: final outgoing external damage x2 for melee, curved shockwaves, explosions, ninjutsu, beast bombs and species attacks; movement x7, exceeding cloak x6.
+Incoming external damage is halved before beast chakra and Susanoo shield absorption, doubling effective durability without raising capacity or refilling losses. Dismissal, lost eligibility or empty beast chakra removes the bonuses immediately. In-flight attacks use the mode active when they hit.
+Corrected Kurama's rear anatomy: the tail fan occludes the front-side forearms and hands, and ears show golden outer backs. Body and nine hip-rooted tails remain a complete integrated sprite.
+Verified with 1.6/1.7 builds, native offline regression, texture/package/install consistency and browser preview. No live game or save changes.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_124</defName>
+    <version>2.0.124</version>
+    <sections>
+      <li>
+        <title>须佐第四形态全身盔甲与火焰恢复</title>
+        <body>第四形态四张正面、左侧、右侧和背面全部重画为覆盖全身的乌天狗盔甲：胸腹甲、肩甲、臂甲、拳甲、腰裙、大腿甲、护膝、胫甲及甲靴。四个方向均无翼、空手；完全体继续保留双翼。
+背面显示头盔后片、背甲、手背拳甲和靴后跟。四张透明原始PNG直接复制到1.6/1.7，没有像素加工；绘制宽高比和头部锚点随素材更新，火焰生成轮廓使用新盔甲立绘。
+按要求恢复2.0.122原先升腾、卷曲和明暗起伏的火焰效果，移除试验性整团紫焰方案。每个形态仍独立播放自己的动画，不从肋骨重播，不恢复受损护盾。
+更新第四形态中英名称和描述，并清除原说明中逐阶段重播的旧表述。其他20张须佐立绘和其他角色素材保持原文件。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Redrawn all four fourth-form directions with complete tengu armor: torso, abdomen, shoulders, arms, gauntlets, waist skirt, thighs, knees, shins and boots. This form is wingless and unarmed; Perfect retains its wings.
+Rear artwork shows helmet back plates, dorsal gauntlets and boot heels. Original RGBA PNGs are copied without pixel edits. Native image aspect, pilot anchors and directional flame silhouettes follow the new armor artwork.
+Restored the requested 2.0.122 rising, curling, flickering flame effect. The experimental single-blob effect is removed. Each form still plays independently without replaying lower stages or repairing shield damage.
+Updated bilingual form names/descriptions and removed obsolete sequential-replay wording. The other 20 Susanoo sprites and all unrelated artwork retain their existing bytes.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_122</defName>
+    <version>2.0.122</version>
+    <sections>
+      <li>
+        <title>须佐独立火焰变身与背面修正</title>
+        <body>六个形态分别拥有自己的生成动画。开启或选择任一已掌握形态时，直接播放该形态的动画，不从肋骨重播，也不经过其他阶段。持续150/174/198/222/246/270游戏刻，即常速约2.5至4.5秒。
+紫色火焰先浓密包裹小人，随后膨胀；火焰根据24张实际方向立绘的透明轮廓变形成对应的躯干、手臂、双腿和双翼，最后整身凝实。移除从下到上的贴图扫描效果。加入上升、卷曲、明暗起伏和不规则焰缘，独立透明火焰素材通过内置imagegen生成。
+重画六个阶段的背面拳头：掌骨、手背肌腱和拳甲背板朝向观察者，拇指位于内侧；完全体重画背部翼根及羽片叠放。继续全部空手，正面和左右立绘、兼容图标均保留2.0.121文件。
+切换形态继承护盾已损失的数值，不补盾；同一形态重复点击不重播、不回血。动画进度继续存档，取消、破盾和离图沿用原生清理。兼容旧版尚在播放的过渡记录。
+本地预览可独立选择六个形态和四个方向、暂停与拖动，并导出当前形态WebM动画。预览是素材与动画示意，不是游戏实录。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Each chosen form starts its own 150/174/198/222/246/270 tick animation (2.5–4.5 seconds at normal speed). Activation and form switching select the destination directly without replaying lower forms.
+Dense violet fire wraps the caster, expands, morphs toward the actual alpha silhouette of that form/direction, then resolves across the whole body. All 24 silhouettes drive the procedural flame mesh. There is no bottom-to-top texture wipe. Flames rise, curl and flicker with an irregular perimeter; a dedicated RGBA fire wisp was created with built-in imagegen.
+Redrawn dorsal fists for all six rear views and rebuilt Perfect rear wing roots and feather overlap. All forms stay unarmed. Front, left, right and icon sprites remain byte-identical to 2.0.121.
+Damage carries across direct form switches. Repeated selection of the same form cannot restart the timer or repair the shield. Native progress saving and cancellation cleanup remain compatible, including old partial transitions.
+The standalone local preview supports individual forms/directions, scrubbing and WebM export. It is an art/animation preview, not game footage.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_133</defName>
+    <version>2.0.133</version>
+    <sections>
+      <li>
+        <title>须佐挥刀方向与速度调整</title>
+        <body>修正须佐刀刃的挥砍方向：根据贴图实际刃口朝向调整扫动轨迹，刃口先行，拖影跟随；攻击中段仍对准锁定方向。
+挥刀由36刻缩短至24刻（约0.6秒至0.4秒），命中起点由20刻提前至12刻（约0.33秒至0.2秒），对应挥刀中段。
+完全体伤害波由每6刻推进一步改为每3刻，19步总飞行时间由108刻缩短至54刻（约1.8秒至0.9秒）；最后18刻继续飞行并逐渐淡出，视觉和伤害采用同一节奏。
+扇形爆炸随推进加快：完全体在攻击后22/34/46/58/70刻逐批扩散，第四阶段为16/19/22/25刻，并留下地面灰烬。
+存档中已发出的旧攻击保存原有推进节奏，继续完成且不重复命中。
+合并2.0.132神威修复：空间内可将尸体、人物和物品送回外部返回点，成功后再结算瞳力、查克拉及眼负担。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Corrected the Susanoo sweep from the actual blade-edge orientation. The cutting edge leads the motion, afterimages follow, and mid-swing still points at the target heading.
+Reduced the swing from 36 to 24 ticks (0.6 to 0.4 seconds) and impact wind-up from 20 to 12 ticks (about 0.33 to 0.2 seconds), matching the midpoint of the swing.
+Perfect-form damage advances every 3 ticks instead of 6. The 19-step flight now takes 54 instead of 108 ticks (0.9 instead of 1.8 seconds), with continued travel and gradual fading over the last 18 ticks. Visuals and damage share the same timing.
+Accelerated the expanding fan explosions: perfect form bursts at attack ticks 22/34/46/58/70; fourth form at 16/19/22/25, leaving ground ash.
+Attacks already in a save retain their original travel timing and complete without repeat hits.
+Includes the 2.0.132 Kamui fix: selected corpses, pawns and items can leave the dimension for the external return point. Custom resource costs and eye strain apply after successful transfer.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_125</defName>
+    <version>2.0.125</version>
+    <sections>
+      <li>
+        <title>须佐近战巨刃与护盾增强</title>
+        <body>肋骨、骷髅、血肉等半身立绘下移，四个方向同步；第四形态绘制尺寸由4.45放大到6.7，完全体由5.4放大到8.6。全身甲和完全体的施术者头部位置跟随尺寸更新。
+六阶段护盾翻倍为360、600、1200、1600、2000、2400。旧存档中的现有护盾按剩余比例一次性迁移；切换形态仍保留累计损伤，不靠切换回血。
+普通近战实际触发距离依次为2.4、3、3.8、4.8、6.2、8格。攻击接近逻辑会在新的有效距离停步并使用原生攻击回调；仍受墙体视线、游戏命中率、闪避、攻击冷却及护甲影响，不修改共用技能射程。
+每次主攻击基础伤害下限依次35、65、110、180、280、420；对建筑另乘2、3、4、5、6、8。完全体在默认设置下建筑基础伤害下限3360，再经过原伤害类型的建筑倍率和游戏机制。更强的原武器伤害保留，不覆盖额外武器伤害或攻击归属。
+命中后附加90度前方扇形斩击，次级目标承受本阶段伤害下限的65%，建筑仍享受对应倍率。不会重复打到主目标、多格建筑只结算一次、排除友军和分身保护目标、墙体会挡住斩击。敌方存活小人最多击退1、1、2、2、3、4格，遇障碍和其他小人停下。
+使用内置imagegen绘制一张独立2172×724透明紫色查克拉刀，原始PNG直接部署至1.6/1.7，没有像素加工。刀绑定四向手部位置，普通攻击时挥动22帧（约0.37秒），带两道短残影；待机、护盾消失、倒地、死亡、切换形态和离图时停止显示。每次攻击最多12团扬尘；没有常驻挥刀粒子发射器。
+24张须佐本体立绘继续保持空手，所有既有PNG字节均保持不变，原先升腾卷曲的火焰变身保留，每个所选阶段独立播放。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Lowered the upper-body sprites in all four directions. Fourth form draw size increases from 4.45 to 6.7, Perfect from 5.4 to 8.6; pilot anchors follow the native scale.
+Doubled six-stage shields to 360/600/1200/1600/2000/2400. Legacy active shields migrate once at the same remaining proportion; changing form retains accumulated damage.
+Actual ordinary melee reach is 2.4/3/3.8/4.8/6.2/8 cells. The approach toil stops at valid reach and uses its native attack callback. Walls block reach, while native hit chance, dodge, cooldown and armor remain relevant. Shared ability ranges are untouched.
+Primary strike base damage floors are 35/65/110/180/280/420, with building multipliers 2/3/4/5/6/8. Perfect has a default 3360 building damage floor before the original damage type and game mechanics. Stronger original attacks, supplemental damage and attribution are preserved.
+Connected hits add a 90-degree forward cone at 65% of that form's damage floor. Buildings retain the multiplier; multi-cell targets are deduplicated. The primary target, allies and clone-protected targets are excluded from secondary damage; walls occlude it. Surviving enemies are pushed up to 1/1/2/2/3/4 cells with native obstruction checks.
+Built-in imagegen created a separate original 2172x724 RGBA purple chakra sword, copied without pixel edits to both game versions. Four-direction hand anchors drive a 22-tick swing with two faint trailing poses. It is absent while idle and stops on dismissal, downing, death, form change or leaving the map. Dust is capped at 12 flecks per attack, with no persistent attack emitter.
+All 24 body sprites remain unarmed and every pre-existing PNG is byte-identical. Independent selected-form transformations and the restored rising, curling flames remain.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_121</defName>
+    <version>2.0.121</version>
+    <sections>
+      <li>
+        <title>须佐空手四向修正</title>
+        <body>重新逐张检查并用内置 imagegen 修改六阶段共24张正面、左侧、右侧和背面贴图，全部改为空手姿态；刀剑、弓箭、弓弦、刀柄、剑鞘和武器残影全部移除。
+双臂统一为自然下垂或略屈肘的空手双拳，重新整理肩、肘、腕和手部连接。始形态正面使用胸骨与胸肋，背面增加肩胛骨和背脊；其余背面展示后脑、肩背和脚跟，侧面改为明确的侧向轮廓。
+保留每个阶段的骨架、血肉、天狗盔甲、下半身和双翼特征；六阶段凝聚动画与已解锁形态选择继续使用。技能图标和旧贴图兼容别名也同步为空手版，避免遗漏旧的带武器图像。
+原始透明PNG直接复制入模组，不改动像素。按每张原图实际宽高比绘制，避免竖幅双腿形态被拉宽；四向头部定位随新图调整。预览加入版本参数，避免浏览器显示旧缓存。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Visually reviewed and edited all 24 sprites across six stages and four directions using built-in imagegen. Every form is empty-handed. Swords, bows, arrows, strings, hilts, scabbards and weapon fragments are removed.
+Reposed both arms with natural elbows/wrists and empty closed fists. Initial front ribs use a sternum, while the rear has scapulae and a dorsal spine. Rear views show backs of heads/bodies and heels; side views have clearer profile silhouettes.
+Each form retains its skeleton, flesh, tengu armor, legs or wings. Existing timed transformations and mastered-form selection remain. Ability icons and historical texture aliases also use the unarmed artwork.
+Original RGBA PNGs are copied without pixel edits. Rendering preserves native image aspect, preventing portrait legged sprites from widening. Pilot anchors follow the new directional layouts. Preview URLs use a version parameter to avoid stale browser images.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_120</defName>
+    <version>2.0.120</version>
+    <sections>
+      <li>
+        <title>须佐六阶段四向变身</title>
+        <body>须佐能乎扩展为始形态（肋骨巨臂）、第一形态（骷髅）、第二形态（血肉）、第三形态（天狗盔甲）、第四形态（双腿）、完全体（披甲双翼）六阶段。
+使用内置 imagegen 根据提供的参考图重绘24张原生1254×1254透明PNG：每阶段都有独立正面、左侧、右侧、背面。左右没有共用镜像；背面展示后脑、背甲与脚跟。1.6/1.7同步使用新素材，旧贴图路径保留兼容别名。
+正常开启从肋骨开始，逐段凝聚到已解锁上限。每段90游戏刻，正常速度约1.5秒，六段共约9秒（施法蓄力之后）。连续透明渐变、查克拉流焰、骨架/血肉/盔甲交替与完全体双翼展开，转身时上一层和新一层同步切换方向。
+沿用原有永恒万花筒/轮回眼入口；觉醒后第0/2/10/16/23/30天分别解锁六阶段。开启后使用“须佐形态”选择已掌握阶段或解除；开发者“须佐能乎进入满级阶段”解锁全部并播放完整变身。旧骷髅、半身和完全体DefName兼容已有存档。
+六阶段护盾基础耐久180/300/600/800/1000/1200，普通攻击倍率1.3/1.7/3.7/5.2/7.0/9.1。变形保留累计受损量，低阶护盾承受不了现有损伤时解除；切换不会修复伤害、不会叠加多个外壳。
+第四形态起，真实施术者的显示位置随动画升至对应方向的头部并缩小，世界坐标和寻路不受影响；神威眼部特效同步对齐。解除、倒地、死亡、护盾破碎后停止显示；变身进度及目标阶段可随存档保存。
+保留尾兽等其他立绘；未修改玩家存档，未上传工坊。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Six forms: initial ribs/arms, skeleton, flesh, tengu armor, legged body and the perfect armored winged warrior.
+Built-in imagegen produced 24 original 1254x1254 RGBA sprites. Every form has independently drawn front, left, right and rear views. Both game versions use them; historical texture paths remain compatible aliases.
+Activation forms ribs first and grows through all mastered layers. Each phase lasts 90 game ticks, about 1.5 seconds at normal speed; the full sequence takes about 9 seconds after cast warmup. Continuous alpha, flowing chakra, layered transitions and wing unfolding follow the selected direction.
+Existing Eternal Mangekyo/Rinnegan access remains. Forms unlock on days 0/2/10/16/23/30 after awakening. The active Susanoo form command chooses mastered forms or dismisses. Enter complete Susanoo in developer tools unlocks and plays the full sequence. Existing active-form DefNames remain compatible.
+Base shields: 180/300/600/800/1000/1200. Ordinary attack factors: 1.3/1.7/3.7/5.2/7.0/9.1. Transitions retain accumulated damage; a weaker shield collapses if existing damage exceeds its capacity. No repair or stacked shells from switching.
+The real pilot visibly rises into the direction-specific head from the legged form, with matching Kamui eye effects. World cells/pathing are unchanged. Dismissal, incapacitation, death and shield break stop the shell. Partial transformations persist across saves.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_131</defName>
+    <version>2.0.131</version>
+    <sections>
+      <li>
+        <title>须佐命中延迟与破墙冲击波</title>
+        <body>修复神威传送无法选择尸体：补齐尸体目标许可，传送同一具尸体并保留内部死者、装备与引用，禁止复制或复活。
+修正锁定目标即时受伤：保留原版命中判定、经验与冷却，主目标的伤害改在斩击到达时结算；完全体随冲击波实际飞行到目标位置后才造成伤害，不再提前扣血。
+挥刀时间由22刻延长至36刻（0.6秒），伤害启动同步移至第20刻，保留动作与命中对应。
+须佐各阶段基础伤害提高至原来的2.5倍；修复扇形攻击漏掉无势力墙体的问题。完整墙体仍能挡住冲击，遭本次攻击击碎的墙体不再把后续波前锁死。
+完全体弧形冲击带加厚至原来的2.25倍，在实际20格范围内持续飞行108刻（1.8秒）。最后36刻一边前进一边渐隐，不在终点停住后才消失。
+完全体5批爆炸跟随波前，从近到远在攻击后40、64、88、112、136刻触发；第四形态保留28、34、40、46刻的4批爆炸。继续保留地面灰烬、每挥命中去重和友军保护。
+保持上一版火焰阶段限制、威装加成与全部贴图不变。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Fixed corpse targeting for Kamui Transport. The original corpse object, dead pawn, equipment and references are preserved during transfer, without duplication or revival.
+Fixed immediate damage to the selected target. Native hit rolls, experience and cooldown remain; primary damage is applied when the slash arrives, and Perfect target damage follows the actual travelling wave.
+Sword swings last 36 ticks (0.6 seconds), up from 22, with damage launch moved to tick 20 to stay aligned with the swing.
+Base Susanoo damage is 2.5 times its previous value. Unclaimed walls are included in sector collision. Intact walls block the wave; walls destroyed by the attack no longer freeze its later fronts.
+The Perfect pressure band is 2.25 times wider and travels through its real 20-cell reach for 108 ticks (1.8 seconds). It continues forward while fading over the final 36 ticks.
+Perfect explosions follow in five batches at attack ticks 40, 64, 88, 112 and 136. The legged form retains four batches at ticks 28, 34, 40 and 46. Ash, per-swing deduplication and friendly protection remain.
+Previous flame stage limits, majestic bonuses and all artwork are preserved.
+Verified with 1.6/1.7 builds, native offline regression, vanilla wall damage, package/install consistency and browser preview. No live game or save changes.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_129</defName>
+    <version>2.0.129</version>
+    <sections>
+      <li>
+        <title>须佐全程燃烧与完整九尾</title>
+        <body>细密向上的紫焰贯穿紫焰包裹、火团膨胀、轮廓变形和肌体凝实全过程，覆盖全身并在外缘淡出；变形火尖宽度缩至原来的 30%，保持长度。
+九尾威装重新绘制为完整透明立绘，身体与九条尾巴同图；尾根从臀部伸出，手臂和护甲遮住靠近身体的尾段。保留金色查克拉、黑色纹路与双腿站立姿态。
+移除九尾独立尾巴贴图和拼接绘制，正面、背面、侧面改用完整图，左侧镜像。
+保留已完成的须佐阶段、剑气爆炸、尾兽容量及神威修复。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Fine rising violet fire runs throughout wrapping, expansion, silhouette morphing and solidification with dense coverage and soft edges. Formation tips retain their height at 30% of their previous width.
+Kurama uses complete integrated golden bipedal artwork with nine tails rooted at the rear sacrum, behind the arms and armor. Front, rear and side images contain the body and tails together; west mirrors east.
+Removed detached-tail artwork and assembly rendering.
+Preserves prior Susanoo combat, beast capacity and Kamui fixes.
+Verified through 1.6/1.7 builds, native offline regression, package/install consistency and browser preview. No live game or save changes.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_126</defName>
+    <version>2.0.126</version>
+    <sections>
+      <li>
+        <title>须佐长斩击与神威隔离及尾兽增强</title>
+        <body>须佐六阶段普通近战触发距离改为4、6、8、10、14、16格；第四形态14格、完全体16格。范围斩击改为60度长扇形，完全体覆盖末端约16格宽，保持墙体遮挡和友军保护。
+挥刀立即开始，扇形伤害、扬尘和击退在12游戏刻（约0.2秒）后结算；每次最多12团扬尘。同一击只结算一次，切换形态、失去护盾、倒地、死亡或离图会取消未完成冲击；未结算冲击会保存并在读档后按原定时刻继续。
+修复神威门离图AI任务循环：无权使用、囚犯、失效或无法维持的门不再产生EnterPortal任务；保留同势力有效通行及其他正常传送门的离图选择。
+修复两处世界创建时过早访问玩家势力：血继生成改按已生成小人所属势力定义识别玩家，稀有写轮眼NPC生成改用可空的已缓存玩家势力，尚未创建时直接跳过。
+按确认的固定加成规则，一至八尾每个羁绊阶段都额外增加1500容量，九尾额外增加2000；加成不再随羁绊翻倍。完全羁绊九尾10000→12000。一至八尾满羁绊容量分别为2700、2500、2300、2900、2800、2400、2200、5100。旧存档储备一次性补入相同加成，保留原有查克拉缺口，重复读档不会反复补充。
+开启尾兽战衣或完全尾兽化后，以1点尾兽查克拉抵挡1点攻击伤害；先消耗尾兽池，再由须佐等其他防御承接余量，最后才伤及身体。不使用个人查克拉挡伤。耗尽会解除战衣；原有虚化、自动神罗等已完全挡住的攻击不会白扣尾兽储备。
+神威空间内的攻击与死亡不改变外界好感或直接切换外界势力关系。内部受攻击一方获得仅本地图有效的敌意和反击目标；离开空间后不延续，读档后空间内仍保留。外界攻击和嵌套的外界伤害继续正常改变好感，异常中断不会把隔离状态泄漏到外界。
+既有贴图保持原文件；保留独立变身、空手本体与攻击时显现的独立刀。已更新本地安装，保留2.0.125回退包，未改玩家存档、未上传工坊。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Ordinary Susanoo melee reach is now 4/6/8/10/14/16 cells. Fourth form reaches 14 cells, Perfect 16. A 60-degree long cone spans about 16 cells at Perfect's far edge, retaining wall occlusion and ally protection.
+The sword starts immediately; area damage, dust and knockback resolve after 12 game ticks (0.2 seconds). Each impact runs once with at most 12 dust flecks. Form change, dismissal, downing, death or map transfer cancels it. Pending impacts persist with their original due tick across saves.
+Fixed pocket-map exit AI repeatedly selecting an unusable Kamui portal. Unauthorized, captive, closed or unsustainable gates create no EnterPortal job. Valid same-faction travel and other native portals remain usable.
+Fixed early player-faction access in two generation hooks. Bloodlines identify player pawns through their faction definition; rare Sharingan NPC generation reads the nullable cached player faction and skips when unavailable.
+As confirmed, every bond stage receives a fixed +1500 capacity for One through Eight Tails and +2000 for Nine Tails, applied after existing multipliers. Fully bonded Kurama increases from 10000 to 12000. Fully bonded One through Eight Tails now have 2700/2500/2300/2900/2800/2400/2200/5100 capacity. Legacy reserves gain that bonus once while retaining their previous missing amount; reloading never repeats the bonus.
+Active cloaks and full manifestation absorb one point of attack damage per point of beast chakra before Susanoo or the body. Personal chakra is not spent. Exhaustion removes the cloak. Already-negated attacks from Kamui intangibility or automatic Shinra protection do not consume the reserve.
+Assaults and deaths inside Kamui cannot change world goodwill or directly change world faction relations. Attacked factions gain map-local hostility and retaliation targets, saved with the map; it does not extend outside. Outside combat and nested outside damage still update real goodwill, and exception finalizers restore the correct context.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_108</defName>
+    <version>2.0.108</version>
+    <sections>
+      <li>
+        <title>叙事者与开局</title>
+        <body>新增可直接选择的宇智波一族、漩涡一族和千手一族异种人预设，每种仅使用对应的可遗传血统，保持普通人类外观；三大血统继续互斥。不增加随机异种人生成权重，保留既有血统稀有度。需要 Biotech。
+新增青岚·修行导师、赤烬·忍界烽火和浮云·命运无常三名叙事者，分别偏向长平静期与修行援助、较密集的负面事件与忍者袭击、随机起伏的事件和威胁强度。继承原版共用叙事者系统，保留终局与 DLC 任务；难度仍由玩家选择。
+新增忍者卷轴援助（基础卷轴与4份工业时代药品）、修行指点（随机一名已有查克拉的非分身殖民者获得10永久修炼容量与1000查克拉控制学习经验）、忍者袭击。专属事件只由新叙事者明确调度，不混入原版叙事者的随机事件池。
+忍者袭击沿用现有敌对人类派系，最多六名攻击者获得初级查克拉训练与匹配性质的五行攻击术；事件基础袭击点数乘0.75，补偿忍术强化。专属施法调度每120 tick最多处理12名登记攻击者，并保存引用；普通袭击不修改。NPC施法使用独立任务，不调用玩家群选施法。
+新增四个专属开局：忍者小队（三名初学忍者）、宇智波遗孤（一名宇智波）、初代人柱力（一名宿主与随机唯一尾兽）、没落家族（两名漩涡幸存者）。各有独立补给和基础卷轴，初始成员已学变身术，其他忍术继续通过卷轴学习。宇智波遗孤与没落家族需要 Biotech，另两种开局和叙事者可独立使用。
+初代人柱力等待宿主离开降落舱后封印一只未占用、未被任务预留的尾兽，保留原世界小人和唯一登记。尾兽初始认可为0，不开启借用或高级模式。开局初始化只处理真正选中的初始殖民者，不影响未选择候选人、后来的加入者和旧存档；保存准备、完成状态和宿主/尾兽引用，防止读档重复给予或补满。
+三张独立叙事者立绘使用内置 imagegen 生成，1024×1536、RGBA透明背景，分别随1.6与1.7版本目录加载。原有贴图未改动；完整生成提示词见叙事者立绘生成说明。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Added inheritable Uchiha, Uzumaki and Senju Clan presets, each using its existing exclusive bloodline gene and normal human appearance. Biotech required. Existing random bloodline rarity is preserved.
+Added Qinglan the Mentor, Chijin the Warlord and Fuyun the Unpredictable, with distinct event pacing and native shared/DLC quest systems. Difficulty remains player-selected.
+Added scroll supplies, mentor advice and ninja assaults. These incidents are explicitly scheduled by the new storytellers and have zero random-selection weight for ordinary storytellers. Mentor advice grants one eligible colonist 10 trained chakra capacity and 1000 Chakra Control learning experience.
+Ninja assaults use hostile human factions and train up to six attackers in basic chakra and one matching elemental attack. Base raid points are scaled by 0.75. A saved NPC registry processes up to 12 attackers per 120 ticks; NPC casts use independent jobs. Normal raids are unchanged.
+Added Ninja Squad (three novices), Uchiha Survivor (one Uchiha), An Unproven Jinchuriki (one host and a random unique beast), and A Fallen Clan (two Uzumaki survivors), with distinct limited supplies and scrolls. Starters know Transformation. The two clan-specific scenarios require Biotech.
+The jinchuriki origin waits for landing before sealing an available, unreserved beast. It retains the exact unique world pawn, starts at zero recognition and leaves borrowing and advanced forms locked. Only selected starters receive origin effects. Persisted preparation/completion flags and pawn references prevent replay or refills after loading.
+Three original storyteller portraits generated with the built-in imagegen tool, with RGBA transparency and separate version-folder delivery. Existing textures are unchanged. Prompt provenance is included.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_134</defName>
+    <version>2.0.134</version>
+    <sections>
+      <li>
+        <title>悬赏榜与忍者氏族</title>
+        <body>在「杂项」建造悬赏榜（80木材、30钢铁），接取与交付委托、领取报酬、召集氏族商人及打开到场商队货单。
+每个游戏日全局共享一批委托：D/C/B/A/S级补给，以及C/B/A/S级出征悬赏；最多同时在办3份。补给交货消耗本地图实际物资；战斗任务在世界地图生成独立营地，只认指定目标，全部击败后返回悬赏榜领奖。详细目标、期限与报酬以榜中任务为准。
+报酬为实体货币「两」，每格堆叠上限1000。1两为单枚铜钱、2至99两为铜钱堆、100至299两为数堆铜钱、300至699两为敞口钱袋、700至1000两为装满铜钱的敞口宝箱；地图与物品栏随数量切换外观。
+新增宇智波、漩涡与千手三个可交往的氏族阵营，以及各自的忍者、精锐和商人。旧存档载入后自动补入缺少的氏族，已有或覆灭的氏族不会重复生成。
+宇智波货单偏向火遁、千鸟；漩涡偏向分身、螺旋丸与封印；千手偏向土遁、水遁、医疗与仙人修行。各族共有基础入门卷轴。
+召集商队每次50两，同一地图同一氏族冷却3天；成功到场后才收费。真空地图、神威等口袋空间不接收步行商队。到场后从悬赏榜「与到访氏族商人交易」入口或与商人交互，用本地图未禁用且殖民者能接触的两购买卷轴。普通阵营继续按原规则交易。
+氏族成员获得实际查克拉、学习进度和战斗施术逻辑；部分宇智波成员拥有写轮眼，少数精锐可使用更高阶瞳术。友好成员维持商队职责，遇敌才施术。
+在办任务、指定敌人、已领报酬、商队库存与召集冷却随存档保存；重建悬赏榜或重开交易窗口不会重复领奖、重填货单。
+更新包含2.0.132和2.0.133的神威向外传送、须佐挥刀方向及速度修复。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>在「杂项」建造悬赏榜（80木材、30钢铁），接取与交付委托、领取报酬、召集氏族商人及打开到场商队货单。
+每个游戏日全局共享一批委托：D/C/B/A/S级补给，以及C/B/A/S级出征悬赏；最多同时在办3份。补给交货消耗本地图实际物资；战斗任务在世界地图生成独立营地，只认指定目标，全部击败后返回悬赏榜领奖。详细目标、期限与报酬以榜中任务为准。
+报酬为实体货币「两」，每格堆叠上限1000。1两为单枚铜钱、2至99两为铜钱堆、100至299两为数堆铜钱、300至699两为敞口钱袋、700至1000两为装满铜钱的敞口宝箱；地图与物品栏随数量切换外观。
+新增宇智波、漩涡与千手三个可交往的氏族阵营，以及各自的忍者、精锐和商人。旧存档载入后自动补入缺少的氏族，已有或覆灭的氏族不会重复生成。
+宇智波货单偏向火遁、千鸟；漩涡偏向分身、螺旋丸与封印；千手偏向土遁、水遁、医疗与仙人修行。各族共有基础入门卷轴。
+召集商队每次50两，同一地图同一氏族冷却3天；成功到场后才收费。真空地图、神威等口袋空间不接收步行商队。到场后从悬赏榜「与到访氏族商人交易」入口或与商人交互，用本地图未禁用且殖民者能接触的两购买卷轴。普通阵营继续按原规则交易。
+氏族成员获得实际查克拉、学习进度和战斗施术逻辑；部分宇智波成员拥有写轮眼，少数精锐可使用更高阶瞳术。友好成员维持商队职责，遇敌才施术。
+在办任务、指定敌人、已领报酬、商队库存与召集冷却随存档保存；重建悬赏榜或重开交易窗口不会重复领奖、重填货单。
+更新包含2.0.132和2.0.133的神威向外传送、须佐挥刀方向及速度修复。</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_111</defName>
+    <version>2.0.111</version>
+    <sections>
+      <li>
+        <title>战斗与远距离特效修复</title>
+        <body>尾兽玉伤害调整为2.0.110的3倍，全部单发与三连发同步；爆炸半径、射程、冷却与查克拉消耗不变。三连发每颗仍保持单颗模式的三分之一伤害，九尾单发基础伤害30000、三连发每颗10000。
+大玉螺旋丸在原有主目标冲击之外，增加命中点周围的圆形范围伤害，以及施术者前方90度扇形冲击。周围伤害为冲击伤害60%，扇形为45%；同一对象处在重叠区域只结算较高的一次，多格建筑也不重复命中，主目标和施术者不追加这两段伤害。范围随原有忍术范围增幅成长，并检查遮挡。
+修复对人类目标使用变身术后身体消失、只剩武器的问题。借用目标外观时先准备完整渲染树请求与矩阵，包含衣服和头饰，并恢复目标原来的绘制状态；异常路径同样恢复。透明度按施术者自身状态处理。
+豪火灭却的波面只由实体高墙和关闭的门遮挡；植被和低矮掩体不会再在长距离投出细长三角空洞。火焰仍能打中阻挡物本身，真实墙体和五行强度对抗保留。
+水遁·大瀑布与大爆水冲波使用保留到本次施法结束的连续水幕，按已经到达并通过对抗的格子合批绘制。移除固定角度的稀疏波纹前沿及独立月牙形末端，不再只剩远端零散水花。水遁扇形推进改用移动环带扫描，超过原版径向查表的距离仍完整覆盖；可解除已经消失的水流阻挡，并保留新的状态数据。
+豪火球飞行速度24→72，即原来的3倍；其伤害、爆炸范围与蓄力时间不变。上一版调用尾兽查克拉等级+3规则保留。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>All beast bombs now deal three times their 2.0.110 damage. Blast radii, range, cooldown and cost are unchanged. Burst shots retain one-third single-shot damage: Kurama single 30000, each burst shot 10000.
+Odama Rasengan adds a circular impact area at 60% impact damage and a forward 90-degree sector at 45%. Their union uses the larger hit once per object, including large buildings, and excludes the caster and already-hit primary target. Area uses existing range growth and obstruction checks.
+Fixed invisible human disguises by preparing body render requests and matrices before drawing, including clothes/headgear, and restoring the real target's state even on exceptions. Opacity follows the caster.
+Great Fire Annihilation checks solid tall structures and closed doors rather than vegetation/low-cover visibility. Actual walls and elemental contests remain effective.
+Great Waterfall and Water Shockwave now render their accepted footprints as continuous batched water surfaces. Removed sparse degree-stepped arcs and detached crescent ends. Moving annulus scanning remains complete beyond the vanilla radial table, and cleared water obstructions can release old clipping. Added saved obstruction metadata.
+Great Fireball travel speed increased from 24 to 72; damage, radius and charge time unchanged. The prior +3 borrowed-chakra cast levels remain intact.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_91</defName>
+    <version>2.0.91</version>
+    <sections>
+      <li>
+        <title>资源面板分身技能与尾兽玉更新</title>
+        <body>体力、查克拉、自然能量、尾兽查克拉和狂暴值合并到同一张240×75资源面板，根据已拥有的资源显示2—5行；鼠标移到各行查看详情，点击体力/查克拉仍可打开每日修炼。尾兽不再额外占用一张240宽双条面板。多选含分身的忍者时，资源面板合并为一张，数值显示所选角色合计，提示中说明合计范围。
+多选影分身、木分身、水分身或本体与分身混选时，只保留所有所选角色共同拥有的技能。同名忍术、体术、螺旋丸及瞳术按技能定义合并按钮；五遁子菜单也取交集。未开启对应八门的招式继续隐藏。冷却或查克拉不足不改变“共同拥有”的判定，群体释放仍会跳过当前不能施法的成员。单选和不含分身的普通多选保持既有技能行为。
+尾兽玉射程从50格提高到120格，投射物速度从30提高到90，为原来的3倍。目标选择显示120格外圈与爆炸半径加3格的近身限制圈；现有爆炸范围、基础伤害、首发8/10/12秒凝聚及每发消耗保留。
+九尾尾兽玉按钮增加“单发尾兽玉”与“尾兽玉·三连发”选择，不额外堆放两个攻击图标。单发只排队一枚，连发最多三枚，九尾首发凝聚12秒，后续每枚1秒；分别扣除500尾兽查克拉并增加狂暴值，储备不足会停止连发。旧版调用默认连发方式保留。
+尾兽玉外观改为带体积明暗、流动纹理与轻微不规则轮廓的深色查克拉球，移除此前明亮紫色圆环/轨道的外观。凝聚时绘制30个立体球泡，其中24个明蓝色、6个暗红色，持续从周围汇向球心并被吸收；两种颜色分别均匀分布在汇聚周期，避免红色球泡扎堆消失。球泡与球体使用共享网格/材质，不依赖原生烟雾粒子是否被配额隐藏。
+每枚尾兽玉真正发射时播放已有的神罗天征音效SC_ShinraTenseiSound，蓄力阶段不播放该发射声音。
+中英文资源标签、模式菜单、说明和射程提示同步更新；原生语言表核对无重复键。火遁显示修正版与地爆天星尾兽归还修复代码保留。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Stamina, chakra, nature energy, beast chakra and rage now share one 240x75 panel with two to five rows as applicable. Hover each row for details; stamina/chakra rows still open daily training. A clone-containing multi-selection combines resource panels into one with aggregate values and an explanatory tooltip.
+Multi-selected shadow, wood and water clones, including mixed owner/clone selections, show only abilities common to every selected member. Ninjutsu, taijutsu, Rasengan and ocular commands group by definition; elemental submenus use the same intersection. Gate-dependent moves remain hidden until their required gate is open. Cooldowns/resources do not remove ownership from the intersection; group casts skip currently unavailable members. Single selection and ordinary non-clone selections retain existing skill behavior.
+Beast Ball targeting range increases from 50 to 120 cells. Native projectile speed increases from 30 to 90, three times its previous value. Targeting draws the outer range and the existing blast-radius-plus-three minimum distance. Damage, blast radii, initial 8/10/12-second condensation and per-shot costs are retained.
+Kurama's single Beast Ball button now offers a single shot or a three-shot volley. Single mode queues one ball; volleys queue up to three. First charge remains 12 seconds, subsequent shots one second. Each ball spends 500 beast chakra and adds rage separately; insufficient reserve stops the volley. Existing default volley callers remain supported.
+The main ball is a dark, volume-shaded chakra sphere with flowing surface variation and an irregular animated silhouette, replacing the bright purple ring/orbit appearance. Thirty persistent spherical bubbles (24 blue, six crimson) gather into the core, with both color families distributed throughout the convergence cycle. Bodies/bubbles share cached meshes/materials and do not rely on native smoke-fleck quotas.
+Every actual launch plays the existing Shinra Tensei sound, SC_ShinraTenseiSound. The launch sound does not play during condensation.
+English and Chinese resource labels, firing choices, help and range prompts are updated with no duplicate language keys. Previous fire and Chibaku beast-return fixes are retained.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_128</defName>
+    <version>2.0.128</version>
+    <sections>
+      <li>
+        <title>紫焰竖直燃烧</title>
+        <body>参照用户指定视频10:18–10:23的紫色查克拉火焰，将六阶段须佐与九大尾兽威装的稳定火焰改为细长火舌竖直向上推进、生长、变形并消散；取消正弦波纹与偏白闪光。
+火焰使用连续紫色底层与动态长火舌两层网格；轮廓上方可伸出火尖，边界淡出。小人、须佐与尾兽立绘、尾巴和护甲不随纹理移动；不新增粒子实体。
+程序纹理在所有角色间共享，每三个游戏刻更新一次。保留全身覆盖，避免火舌之间出现完全透空；不改六阶段战斗参数、独立变身、九尾九根独立尾巴或神威规则。</body>
+        <titleEnglish>Archived update</titleEnglish>
+        <bodyEnglish>Rebuilt stable fire on all Susanoo forms and Majestic beasts as long vertical tongues that rise, grow, change shape and dissipate. Removed sine-wave ripples and white specular flashes.
+A continuous violet core underlies a connected animated flame mesh with upward tips and a soft boundary. Body artwork, armor and tails stay anchored. No additional particle Things.
+One procedural texture is shared across characters and updates every three game ticks. Filled coverage remains between tongues. Combat, independent transformations, Kurama's nine hip-rooted tails and Kamui rules retain their 2.0.127 behavior.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+</Defs>
+
+
+
+
+
+
+

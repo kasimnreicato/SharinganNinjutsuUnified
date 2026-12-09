@@ -1,0 +1,15 @@
+{
+  "TextureModID": "kasinotfound.sharinganninjutsuunified",
+  "ItemDefName": "NS_Samehada",
+  "ItemType": "ThingDef",
+  "ItemTypeNamespace": "Verse",
+  "OffX": 0.29,
+  "OffY": 0.0,
+  "Rotation": 0.0,
+  "ScaleX": 0.9,
+  "ScaleY": 0.9,
+  "BladeStart": 0.08,
+  "BladeEnd": 0.68,
+  "MeleeWeaponType": 1,
+  "HandsMode": 0
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NBH_SelectBinding>切换尾兽（当前：{0}）</NBH_SelectBinding>
+  <NBH_SelectBindingHelp>体内的尾兽共用查克拉和战衣。选择一只尾兽来修习羁绊、使用它的专属忍术或完全尾兽化。</NBH_SelectBindingHelp>
+  <NBH_BindingOption>{0}　{1}</NBH_BindingOption>
+  <NBH_CurrentBinding>✓ {0}</NBH_CurrentBinding>
+  <NBH_CannotSwitch>请先退出完全尾兽化，等变身、施术、尾兽交流或转移仪式结束后再切换。</NBH_CannotSwitch>
+  <NBH_PersonalBinding>{0}（鸣人专属）</NBH_PersonalBinding>
+  <NBH_WorldBinding>{0}（世界尾兽）</NBH_WorldBinding>
+  <NBH_AllBindings>体内的尾兽：{0}</NBH_AllBindings>
+</LanguageData>

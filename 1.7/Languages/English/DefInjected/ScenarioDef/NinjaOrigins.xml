@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NS_NinjaSquad.label>Ninja Squad</NS_NinjaSquad.label>
+  <NS_NinjaSquad.description>Three novice ninja reach an unfamiliar world with basic supplies and a few scrolls. Establish a new outpost and continue training. Transformation is learned; other techniques require study.</NS_NinjaSquad.description>
+  <NS_NinjaSquad.scenario.summary>Ninja Squad: 3 starting colonists. Three novice ninja: guaranteed chakra, at least 150 trained capacity, Ninjutsu and Knowledge at least 3, Transformation learned.</NS_NinjaSquad.scenario.summary>
+  <NS_UchihaSurvivor.label>Uchiha Survivor</NS_UchihaSurvivor.label>
+  <NS_UchihaSurvivor.description>After your clan fell, you escaped alone with limited supplies. Your Uchiha bloodline endures, and your ocular path is only beginning. One Uchiha Clan pawn. Requires Biotech.</NS_UchihaSurvivor.description>
+  <NS_UchihaSurvivor.scenario.summary>Uchiha Survivor: 1 starting colonists. One Uchiha survivor: Uchiha Clan xenotype, at least 100 trained capacity, Ninjutsu and Knowledge at least 3, Transformation learned.</NS_UchihaSurvivor.scenario.summary>
+  <NS_FirstJinchuriki.label>An Unproven Jinchuriki</NS_FirstJinchuriki.label>
+  <NS_FirstJinchuriki.description>You arrive alone with an untested seal. A random available unique beast is sealed after landing, but has no bond or recognition. Balance survival, training and communication. Borrowing chakra can cause rage; advanced cloak forms are not unlocked.</NS_FirstJinchuriki.description>
+  <NS_FirstJinchuriki.scenario.summary>An Unproven Jinchuriki: 1 starting colonists. One new jinchuriki: at least 200 trained capacity. A random available unique beast is sealed after landing, with no recognition.</NS_FirstJinchuriki.scenario.summary>
+  <NS_FallenClan.label>A Fallen Clan</NS_FallenClan.label>
+  <NS_FallenClan.description>Two Uzumaki survivors escaped with scarce supplies and a Mystical Palm scroll. Great vitality cannot replace shelter and food. Rebuild your home from nothing. Two Uzumaki Clan pawns. Requires Biotech.</NS_FallenClan.description>
+  <NS_FallenClan.scenario.summary>A Fallen Clan: 2 starting colonists. Two Uzumaki survivors: Uzumaki Clan xenotype, at least 100 trained capacity each, limited supplies.</NS_FallenClan.scenario.summary>
+</LanguageData>

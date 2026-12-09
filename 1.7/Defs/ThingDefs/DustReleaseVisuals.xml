@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="MoteBase">
+    <defName>SC_Mote_DustCube</defName>
+    <thingClass>SharinganCybernetics.Mote_DustCube</thingClass>
+    <label>尘遁晶体视觉</label>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <graphicData>
+      <texPath>Things/Mote/DustCube</texPath>
+      <graphicClass>Graphic_Mote</graphicClass>
+      <shaderType>Transparent</shaderType>
+      <drawSize>(1,1)</drawSize>
+      <color>(255,255,255,255)</color>
+    </graphicData>
+    <mote>
+      <fadeInTime>0.04</fadeInTime>
+      <solidTime>10000</solidTime>
+      <fadeOutTime>0.25</fadeOutTime>
+      <needsMaintenance>true</needsMaintenance>
+      <fadeOutUnmaintained>true</fadeOutUnmaintained>
+      <realTime>false</realTime>
+    </mote>
+  </ThingDef>
+</Defs>

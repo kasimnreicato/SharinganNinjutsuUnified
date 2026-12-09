@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/QuestScriptDef[defName="Opportunity_AncientInfestedSettlement" or defName="Opportunity_AncientStructureChemfuelRefinery" or defName="Opportunity_AncientStructureGarrison" or defName="Opportunity_AncientStructureLaunchSite" or defName="Opportunity_AncientStructureWarehouse" or defName="OpportunitySite_AncientComplex_Giver" or defName="OpportunitySite_AncientMercenaries" or defName="OpportunitySite_BanditCamp_Giver" or defName="OpportunitySite_ItemStash_Giver"]/root/nodes</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/QuestScriptDef[defName="Opportunity_AncientInfestedSettlement" or defName="Opportunity_AncientStructureChemfuelRefinery" or defName="Opportunity_AncientStructureGarrison" or defName="Opportunity_AncientStructureLaunchSite" or defName="Opportunity_AncientStructureWarehouse" or defName="OpportunitySite_AncientComplex_Giver" or defName="OpportunitySite_AncientMercenaries" or defName="OpportunitySite_BanditCamp_Giver" or defName="OpportunitySite_ItemStash_Giver"]/root/nodes</xpath>
+      <value>
+        <li Class="NinjutsuSystem.QuestNode_DiscoveryTextContext" />
+      </value>
+    </match>
+  </Operation>
+</Patch>

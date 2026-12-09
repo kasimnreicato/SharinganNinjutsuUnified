@@ -1,0 +1,8 @@
+<LanguageData>
+  <NSR_CommissionCapacity1.label>Commission coordination 1</NSR_CommissionCapacity1.label>
+  <NSR_CommissionCapacity1.description>Increase the maximum number of simultaneous active or unclaimed ninja commissions to 5. Existing commissions are retained.</NSR_CommissionCapacity1.description>
+  <NSR_CommissionCapacity2.label>Commission coordination 2</NSR_CommissionCapacity2.label>
+  <NSR_CommissionCapacity2.description>Increase the maximum number of simultaneous active or unclaimed ninja commissions to 7. Existing commissions are retained.</NSR_CommissionCapacity2.description>
+  <NSR_CommissionCapacity3.label>Commission coordination 3</NSR_CommissionCapacity3.label>
+  <NSR_CommissionCapacity3.description>Increase the maximum number of simultaneous active or unclaimed ninja commissions to 10. Existing commissions are retained.</NSR_CommissionCapacity3.description>
+</LanguageData>

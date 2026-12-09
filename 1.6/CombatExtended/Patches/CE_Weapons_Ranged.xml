@@ -1,0 +1,413 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- 苦无 NS_Kunai (无限投掷 + 近战) -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_Kunai"]/tools</xpath>
+    <value>
+      <tools>
+        <li Class="CombatExtended.ToolCE">
+          <label>edge</label>
+          <capacities>
+            <li>Cut</li>
+          </capacities>
+          <power>12</power>
+          <cooldownTime>1.0</cooldownTime>
+          <armorPenetrationSharp>3.0</armorPenetrationSharp>
+          <armorPenetrationBlunt>1.2</armorPenetrationBlunt>
+          <linkedBodyPartsGroup>Edge</linkedBodyPartsGroup>
+        </li>
+        <li Class="CombatExtended.ToolCE">
+          <label>point</label>
+          <capacities>
+            <li>Stab</li>
+          </capacities>
+          <power>14</power>
+          <cooldownTime>1.05</cooldownTime>
+          <armorPenetrationSharp>4.0</armorPenetrationSharp>
+          <armorPenetrationBlunt>1.1</armorPenetrationBlunt>
+          <linkedBodyPartsGroup>Point</linkedBodyPartsGroup>
+        </li>
+      </tools>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="NS_Kunai"]/statBases</xpath>
+    <value>
+      <Bulk>0.9</Bulk>
+      <SightsEfficiency>1.0</SightsEfficiency>
+      <ShotSpread>0.12</ShotSpread>
+      <SwayFactor>0.85</SwayFactor>
+      <MeleeCounterParryBonus>0.20</MeleeCounterParryBonus>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_Kunai"]/verbs</xpath>
+    <value>
+      <verbs>
+        <li Class="CombatExtended.VerbPropertiesCE">
+          <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+          <hasStandardCommand>true</hasStandardCommand>
+          <defaultProjectile>NS_ProjKunai_CE</defaultProjectile>
+          <warmupTime>0.3</warmupTime>
+          <range>24</range>
+          <burstShotCount>1</burstShotCount>
+          <recoilAmount>0.4</recoilAmount>
+          <soundCast>Bow_Small</soundCast>
+          <rangedFireRulepack>Combat_RangedFire_Thrown</rangedFireRulepack>
+          <targetParams>
+            <canTargetLocations>true</canTargetLocations>
+          </targetParams>
+        </li>
+      </verbs>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="NS_Kunai"]/comps</xpath>
+    <value>
+      <li Class="CombatExtended.CompProperties_FireModes">
+        <aiAimMode>Snapshot</aiAimMode>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="NS_Kunai"]/weaponTags</xpath>
+    <value>
+      <li>CE_OneHandedWeapon</li>
+    </value>
+  </Operation>
+
+  <!-- 手里剑 NS_Shuriken (无限投掷 + 近战) -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_Shuriken"]/tools</xpath>
+    <value>
+      <tools>
+        <li Class="CombatExtended.ToolCE">
+          <label>edge</label>
+          <capacities>
+            <li>Cut</li>
+          </capacities>
+          <power>12</power>
+          <cooldownTime>1.2</cooldownTime>
+          <armorPenetrationSharp>2.6</armorPenetrationSharp>
+          <armorPenetrationBlunt>1.0</armorPenetrationBlunt>
+          <linkedBodyPartsGroup>Edge</linkedBodyPartsGroup>
+        </li>
+      </tools>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="NS_Shuriken"]/statBases</xpath>
+    <value>
+      <Bulk>1.0</Bulk>
+      <SightsEfficiency>1.0</SightsEfficiency>
+      <ShotSpread>0.10</ShotSpread>
+      <SwayFactor>0.85</SwayFactor>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_Shuriken"]/verbs</xpath>
+    <value>
+      <verbs>
+        <li Class="CombatExtended.VerbPropertiesCE">
+          <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+          <hasStandardCommand>true</hasStandardCommand>
+          <defaultProjectile>NS_ProjShuriken_CE</defaultProjectile>
+          <warmupTime>0.35</warmupTime>
+          <range>28</range>
+          <burstShotCount>1</burstShotCount>
+          <recoilAmount>0.45</recoilAmount>
+          <soundCast>Bow_Small</soundCast>
+          <rangedFireRulepack>Combat_RangedFire_Thrown</rangedFireRulepack>
+          <targetParams>
+            <canTargetLocations>true</canTargetLocations>
+          </targetParams>
+        </li>
+      </verbs>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="NS_Shuriken"]/comps</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="NS_Shuriken"]/comps</xpath>
+      <value>
+        <li Class="CombatExtended.CompProperties_FireModes">
+          <aiAimMode>AimedShot</aiAimMode>
+        </li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="NS_Shuriken"]</xpath>
+      <value>
+        <comps>
+          <li Class="CombatExtended.CompProperties_FireModes">
+            <aiAimMode>AimedShot</aiAimMode>
+          </li>
+        </comps>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="NS_Shuriken"]/weaponTags</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="NS_Shuriken"]/weaponTags</xpath>
+      <value>
+        <li>CE_OneHandedWeapon</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="NS_Shuriken"]</xpath>
+      <value>
+        <weaponTags>
+          <li>CE_OneHandedWeapon</li>
+        </weaponTags>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <!-- 风魔手里剑 NS_FumaShuriken (无限重型投掷 + 溅射) -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_FumaShuriken"]/tools</xpath>
+    <value>
+      <tools>
+        <li Class="CombatExtended.ToolCE">
+          <label>edge</label>
+          <capacities>
+            <li>Cut</li>
+          </capacities>
+          <power>20</power>
+          <cooldownTime>1.35</cooldownTime>
+          <armorPenetrationSharp>4.8</armorPenetrationSharp>
+          <armorPenetrationBlunt>3.2</armorPenetrationBlunt>
+          <linkedBodyPartsGroup>Edge</linkedBodyPartsGroup>
+        </li>
+      </tools>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="NS_FumaShuriken"]/statBases</xpath>
+    <value>
+      <Bulk>3.2</Bulk>
+      <SightsEfficiency>1.05</SightsEfficiency>
+      <ShotSpread>0.09</ShotSpread>
+      <SwayFactor>1.05</SwayFactor>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_FumaShuriken"]/verbs</xpath>
+    <value>
+      <verbs>
+        <li Class="CombatExtended.VerbPropertiesCE">
+          <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+          <hasStandardCommand>true</hasStandardCommand>
+          <defaultProjectile>NS_ProjFumaShuriken_CE</defaultProjectile>
+          <warmupTime>0.45</warmupTime>
+          <range>36</range>
+          <burstShotCount>1</burstShotCount>
+          <recoilAmount>0.8</recoilAmount>
+          <soundCast>Bow_Small</soundCast>
+          <rangedFireRulepack>Combat_RangedFire_Thrown</rangedFireRulepack>
+          <targetParams>
+            <canTargetLocations>true</canTargetLocations>
+          </targetParams>
+        </li>
+      </verbs>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="NS_FumaShuriken"]/comps</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="NS_FumaShuriken"]/comps</xpath>
+      <value>
+        <li Class="CombatExtended.CompProperties_FireModes">
+          <aiAimMode>AimedShot</aiAimMode>
+        </li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="NS_FumaShuriken"]</xpath>
+      <value>
+        <comps>
+          <li Class="CombatExtended.CompProperties_FireModes">
+            <aiAimMode>AimedShot</aiAimMode>
+          </li>
+        </comps>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <!-- 烟雾弹 NS_SmokeBomb (一次性投掷忍具) -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_SmokeBomb"]/tools</xpath>
+    <value>
+      <tools>
+        <li Class="CombatExtended.ToolCE">
+          <label>body</label>
+          <capacities>
+            <li>Blunt</li>
+          </capacities>
+          <power>4</power>
+          <cooldownTime>1.4</cooldownTime>
+          <armorPenetrationBlunt>0.5</armorPenetrationBlunt>
+          <linkedBodyPartsGroup>Base</linkedBodyPartsGroup>
+        </li>
+      </tools>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="NS_SmokeBomb"]/statBases</xpath>
+    <value>
+      <Bulk>0.25</Bulk>
+      <SightsEfficiency>1.0</SightsEfficiency>
+      <ShotSpread>0.2</ShotSpread>
+      <SwayFactor>1.0</SwayFactor>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_SmokeBomb"]/verbs</xpath>
+    <value>
+      <verbs>
+        <li Class="CombatExtended.VerbPropertiesCE">
+          <label>throw smoke bomb</label>
+          <verbClass>CombatExtended.Verb_ShootCEOneUse</verbClass>
+          <hasStandardCommand>true</hasStandardCommand>
+          <range>28</range>
+          <minRange>1.5</minRange>
+          <warmupTime>0.6</warmupTime>
+          <defaultProjectile>NS_ProjSmokeBomb_CE</defaultProjectile>
+          <soundCast>ThrowGrenade</soundCast>
+          <onlyManualCast>true</onlyManualCast>
+          <ignorePartialLoSBlocker>true</ignorePartialLoSBlocker>
+          <rangedFireRulepack>Combat_RangedFire_Thrown</rangedFireRulepack>
+          <targetParams>
+            <canTargetLocations>true</canTargetLocations>
+          </targetParams>
+        </li>
+      </verbs>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="NS_SmokeBomb"]/weaponTags</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="NS_SmokeBomb"]/weaponTags</xpath>
+      <value>
+        <li>CE_AI_Grenade</li>
+        <li>CE_OneHandedWeapon</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="NS_SmokeBomb"]</xpath>
+      <value>
+        <weaponTags>
+          <li>CE_AI_Grenade</li>
+          <li>CE_OneHandedWeapon</li>
+        </weaponTags>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <!-- 闪光弹 NS_FlashBomb (一次性投掷忍具) -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_FlashBomb"]/tools</xpath>
+    <value>
+      <tools>
+        <li Class="CombatExtended.ToolCE">
+          <label>body</label>
+          <capacities>
+            <li>Blunt</li>
+          </capacities>
+          <power>4</power>
+          <cooldownTime>1.4</cooldownTime>
+          <armorPenetrationBlunt>0.5</armorPenetrationBlunt>
+          <linkedBodyPartsGroup>Base</linkedBodyPartsGroup>
+        </li>
+      </tools>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="NS_FlashBomb"]/statBases</xpath>
+    <value>
+      <Bulk>0.25</Bulk>
+      <SightsEfficiency>1.0</SightsEfficiency>
+      <ShotSpread>0.2</ShotSpread>
+      <SwayFactor>1.0</SwayFactor>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_FlashBomb"]/verbs</xpath>
+    <value>
+      <verbs>
+        <li Class="CombatExtended.VerbPropertiesCE">
+          <label>throw flash bomb</label>
+          <verbClass>CombatExtended.Verb_ShootCEOneUse</verbClass>
+          <hasStandardCommand>true</hasStandardCommand>
+          <range>28</range>
+          <minRange>1.5</minRange>
+          <warmupTime>0.6</warmupTime>
+          <defaultProjectile>NS_ProjFlashBomb_CE</defaultProjectile>
+          <soundCast>ThrowGrenade</soundCast>
+          <onlyManualCast>true</onlyManualCast>
+          <ignorePartialLoSBlocker>true</ignorePartialLoSBlocker>
+          <rangedFireRulepack>Combat_RangedFire_Thrown</rangedFireRulepack>
+          <targetParams>
+            <canTargetLocations>true</canTargetLocations>
+          </targetParams>
+        </li>
+      </verbs>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="NS_FlashBomb"]/weaponTags</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="NS_FlashBomb"]/weaponTags</xpath>
+      <value>
+        <li>CE_AI_Grenade</li>
+        <li>CE_OneHandedWeapon</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="NS_FlashBomb"]</xpath>
+      <value>
+        <weaponTags>
+          <li>CE_AI_Grenade</li>
+          <li>CE_OneHandedWeapon</li>
+        </weaponTags>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <!-- 起爆符 / 起爆符陷阱 / 通灵书 / 飞雷神苦无 Bulk & 破片 -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="NS_ExplosiveTag"]/statBases</xpath>
+    <value>
+      <Bulk>0.15</Bulk>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_ExplosiveTagTrap"]/comps/li[@Class="CompProperties_Explosive"]/damageAmountBase</xpath>
+    <value>
+      <damageAmountBase>85</damageAmountBase>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="NS_ExplosiveTagTrap"]/comps</xpath>
+    <value>
+      <li Class="CombatExtended.CompProperties_Fragments">
+        <fragments>
+          <Fragment_Small>18</Fragment_Small>
+        </fragments>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="NS_SummoningBook"]/statBases</xpath>
+    <value>
+      <Bulk>0.4</Bulk>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="SC_FlyingRaijinKunaiTool"]/statBases</xpath>
+    <value>
+      <Bulk>0.5</Bulk>
+    </value>
+  </Operation>
+</Patch>

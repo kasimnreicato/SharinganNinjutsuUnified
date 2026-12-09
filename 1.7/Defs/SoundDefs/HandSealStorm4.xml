@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs><SoundDef><defName>NS_HandSealStorm4</defName><context>MapOnly</context><maxSimultaneous>4</maxSimultaneous><subSounds><li><grains><li Class="AudioGrain_Clip"><clipPath>StageAudio/HandSealStorm4</clipPath></li></grains><volumeRange>24~24</volumeRange><pitchRange>1~1</pitchRange></li></subSounds></SoundDef></Defs>

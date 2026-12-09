@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <JobDef>
+    <defName>NS_MentorTraining175</defName>
+    <driverClass>NinjutsuSystem.JobDriver_MentorTraining175</driverClass>
+    <reportString>师徒野外修行。</reportString>
+    <casualInterruptible>true</casualInterruptible>
+  </JobDef>
+  <TraitDef>
+    <defName>NS_Genius175</defName>
+    <commonality>0.7</commonality>
+    <conflictingTraits>
+      <li>NS_HardWorker175</li>
+    </conflictingTraits>
+    <degreeDatas>
+      <li>
+        <label>天才型</label>
+        <description>[PAWN_nameDef]相同时间的修炼和普通忍术学习收益提高50%。</description>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+  <TraitDef>
+    <defName>NS_HardWorker175</defName>
+    <commonality>0.7</commonality>
+    <conflictingTraits>
+      <li>NS_Genius175</li>
+    </conflictingTraits>
+    <degreeDatas>
+      <li>
+        <label>努力型</label>
+        <description>[PAWN_nameDef]每日可分配修炼额度提高到三倍，仍需要实际修炼。</description>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+</Defs>

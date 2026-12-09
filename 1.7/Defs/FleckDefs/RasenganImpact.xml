@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <FleckDef ParentName="FleckBase_Thrown">
+    <defName>NS_RasenganImpactAir</defName>
+    <graphicData><texPath>Things/Mote/AirPuff</texPath><renderInstanced>true</renderInstanced></graphicData>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <fadeInTime>0.02</fadeInTime><solidTime>0.03</solidTime><fadeOutTime>0.22</fadeOutTime>
+  </FleckDef>
+</Defs>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NS_AutoFlickerOn>开启自动瞬身赶路</NS_AutoFlickerOn>
+  <NS_AutoFlickerOff>关闭自动瞬身赶路</NS_AutoFlickerOff>
+  <NS_AutoFlickerHelp>非征召赶路时，沿当前路线瞬身到视线内的安全位置。当前查克拉须过半，施术后至少保留一半。</NS_AutoFlickerHelp>
+  <NS_FlickerVisibleLanding>瞬身术需要视线内无遮挡的空闲落点。</NS_FlickerVisibleLanding>
+  <SC_KotoNeedsEye>没有携带别天神的可用眼睛。</SC_KotoNeedsEye>
+  <SC_KotoRecovery>别天神正在恢复，最快还有 {0:0.##} 天。</SC_KotoRecovery>
+  <SC_KamuiNoComms>神威空间无法联络外界。请在现实地图使用通讯台。</SC_KamuiNoComms>
+  <NBC_RefreshPaid>刷新 · {0} 两</NBC_RefreshPaid>
+  <NBC_RefreshPaidHelp>更换可领取的委托，已接委托继续进行。</NBC_RefreshPaidHelp>
+  <NBC_RefreshFunds>两数不足，无法刷新悬赏榜。</NBC_RefreshFunds>
+</LanguageData>

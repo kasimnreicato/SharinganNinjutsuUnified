@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NS_TailedBeastManifestation.questNameRules.rulesStrings.0>questName-&gt;Tailed Beast Manifestation: [beastName]</NS_TailedBeastManifestation.questNameRules.rulesStrings.0>
+  <NS_TailedBeastManifestation.questDescriptionRules.rulesStrings.0>questDescription-&gt;[beastName] has been sighted near your settlement. Accept this mission and travel to the marked independent map. Each mission contains exactly one tailed beast.\n\nIt cannot be tamed; taming attempts or attacks provoke a rampage. Its melee attacks deal area damage, and it has high speed, health and regeneration. Control it with Mangekyo-level or higher Sharingan genjutsu, then cast Four Symbols Seal and choose an allied human host within 6 cells. The mission succeeds when the beast is sealed.\n\nA tailed beast reforms for 15 days after its body dies, then its matching quest is offered automatically. Old saves use the corpse's death time when available; otherwise the timer starts when this version first loads. Each tailed beast retains only one active incarnation.</NS_TailedBeastManifestation.questDescriptionRules.rulesStrings.0>
+</LanguageData>

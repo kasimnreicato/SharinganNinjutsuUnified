@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NDK_Mentors>师徒</NDK_Mentors>
+  <NMT_Title>师徒修行</NMT_Title>
+  <NMT_Genius>天才型：修炼与学习收益 +50%</NMT_Genius>
+  <NMT_Worker>努力型：每日修炼额度 ×3</NMT_Worker>
+  <NMT_Normal>普通修炼资质</NMT_Normal>
+  <NMT_Quota>每日额度 {0}</NMT_Quota>
+  <NMT_Teacher>师父：{0}</NMT_Teacher>
+  <NMT_None>未拜师</NMT_None>
+  <NMT_Choose>选择师父</NMT_Choose>
+  <NMT_Unbind>解除师徒</NMT_Unbind>
+  <NMT_Auto>允许每日自动野外修行</NMT_Auto>
+  <NMT_Arts>可传授 {0} 种忍术</NMT_Arts>
+  <NMT_NoTeacher>没有可传授适合忍术的老师</NMT_NoTeacher>
+  <NMT_BindFail>无法拜师：每位师父最多两名徒弟，不能形成循环关系。</NMT_BindFail>
+  <NMT_Teaching>传授：{0} · {1}</NMT_Teaching>
+  <NMT_Basics>基础修炼</NMT_Basics>
+  <NMT_ChooseArt>选择传授忍术</NMT_ChooseArt>
+  <NMT_Start>邀请野外修行</NMT_Start>
+  <NMT_Stop>结束修行</NMT_Stop>
+  <NMT_Active>正在野外演示与切磋</NMT_Active>
+  <NMT_Done>今日已安排修行</NMT_Done>
+  <NMT_Waiting>等待双方空闲</NMT_Waiting>
+  <NMT_Students>我的徒弟</NMT_Students>
+  <NMT_Help>可选择师父掌握、自己尚未学会的所有忍术，包括 S 级。属性不足时先定向修炼该忍术缺少的八维属性，达标后才积累忍术学习进度。每天最多一次、约两小时，沿用每日修炼额度；徒弟修炼收益 +25%。静态练习饮食 ×1.5，切磋 ×2，遇险中止。</NMT_Help>
+  <NMT_Unavailable>双方需要在同一地图、未征召且状态良好；当天尚未训练，徒弟仍有修炼额度。</NMT_Unavailable>
+  <NMT_NoPlace>附近没有可安全到达的野外空地。</NMT_NoPlace>
+  <NMT_PrepareAttributes>修炼属性中：{0}。达标后开始学习忍术。</NMT_PrepareAttributes>
+  <NMT_LearnTechnique>属性已达标：正在学习所选忍术。</NMT_LearnTechnique>
+</LanguageData>

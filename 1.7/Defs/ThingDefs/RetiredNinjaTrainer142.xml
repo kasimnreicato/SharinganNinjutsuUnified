@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="ResourceBase">
+    <defName>SC_RetiredTrainer</defName>
+    <label>spent ninja trainer</label>
+    <description>Legacy facility. Learn jutsu from scrolls and ocular arts from their corresponding eyes.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <stackLimit>1</stackLimit>
+    <tradeability>None</tradeability>
+    <forceDebugSpawnable>false</forceDebugSpawnable>
+    <graphicData>
+      <texPath>Things/Item/Special/MechSerumNeurotrainer</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>0</MarketValue>
+      <Mass>0.2</Mass>
+      <MaxHitPoints>80</MaxHitPoints>
+    </statBases>
+  </ThingDef>
+</Defs>

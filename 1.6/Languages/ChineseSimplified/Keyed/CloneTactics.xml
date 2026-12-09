@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NCT_Menu>分身战术</NCT_Menu>
+  <NCT_TacticsHelp>设置本体所属影分身与木分身的战术。手动指令优先；集中突破需选择一个敌人。</NCT_TacticsHelp>
+  <NCT_Spread>分散进攻</NCT_Spread>
+  <NCT_Guard>保护本体</NCT_Guard>
+  <NCT_Focus>集中突破</NCT_Focus>
+  <NCT_Melee>近战牵制</NCT_Melee>
+  <NCT_Economy>节省查克拉</NCT_Economy>
+  <NCT_Encircle>包围敌人</NCT_Encircle>
+  <NCT_Advance>同向推进</NCT_Advance>
+  <NCT_Teams>小队协同</NCT_Teams>
+  <NCT_Formation>战斗队形</NCT_Formation>
+  <NCT_Spacing>队形距离：{0} 格</NCT_Spacing>
+  <NCT_Cooperative>启用小队组合施术</NCT_Cooperative>
+  <NCT_TeamSize>每队人数</NCT_TeamSize>
+  <NCT_TeamHelp>同队靠近后共同施放可用忍术。其他小队以单体攻击牵制；手动命令优先。没有合适组合时各自攻击。</NCT_TeamHelp>
+  <NCT_Priority>自动施术优先度（点击切换）</NCT_Priority>
+  <NCT_Priority0>禁用自动释放</NCT_Priority0>
+  <NCT_Priority1>普通</NCT_Priority1>
+  <NCT_Priority2>优先</NCT_Priority2>
+  <NCT_Priority3>最高优先</NCT_Priority3>
+  <NCT_Combination0>同术齐射</NCT_Combination0>
+  <NCT_Combination1>风火组合</NCT_Combination1>
+  <NCT_Combination2>水雷接力</NCT_Combination2>
+</LanguageData>

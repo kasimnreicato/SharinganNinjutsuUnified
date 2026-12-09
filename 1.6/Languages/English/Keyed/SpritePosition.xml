@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NS_SpritePosition>Sprite position</NS_SpritePosition>
+  <NS_SpritePositionHelp>Adjust each facing while viewing the preview. Positive values move the sprite right or up. 1.00 equals one tile.</NS_SpritePositionHelp>
+  <NS_SpritePawn>Pawn</NS_SpritePawn>
+  <NS_SpriteApparel>Apparel</NS_SpriteApparel>
+  <NS_SpriteWeapon>Held weapon</NS_SpriteWeapon>
+  <NS_SpriteNorth>Back</NS_SpriteNorth>
+  <NS_SpriteEast>Right</NS_SpriteEast>
+  <NS_SpriteSouth>Front</NS_SpriteSouth>
+  <NS_SpriteWest>Left</NS_SpriteWest>
+  <NS_SpriteSelect>Select an item</NS_SpriteSelect>
+  <NS_SpriteUseSelected>Use the selected item or pawn ({0})</NS_SpriteUseSelected>
+  <NS_SpriteHorizontal>Horizontal {0:0.00}</NS_SpriteHorizontal>
+  <NS_SpriteVertical>Vertical {0:0.00}</NS_SpriteVertical>
+  <NS_SpriteReset>Reset position for this selection</NS_SpriteReset>
+  <NS_SpritePreviewLoadGame>Load a colony to see the preview.</NS_SpritePreviewLoadGame>
+  <NS_SpritePreviewUnavailable>Preview unavailable for this model.</NS_SpritePreviewUnavailable>
+</LanguageData>

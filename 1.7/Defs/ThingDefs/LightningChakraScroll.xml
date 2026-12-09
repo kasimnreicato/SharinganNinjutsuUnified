@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="NS_AdvancedScrollBase">
+    <defName>NS_ScrollLightningChakraMode</defName>
+    <label>卷轴：雷遁查克拉模式</label>
+    <statBases><MarketValue>3200</MarketValue></statBases>
+    <generateCommonality>0.008</generateCommonality>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_LightningChakraMode</abilityDef>
+            <learningRequired>9000</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NTR_Title>每日修炼分配</NTR_Title>
+  <NTR_Chakra>查克拉</NTR_Chakra>
+  <NTR_Used>今日已修炼 {0:0.#}/10</NTR_Used>
+  <NTR_Category>分配 {0} · 已练 {1:0.#}</NTR_Category>
+  <NTR_Help>剩余可分配：{0}点。方案每天重复使用；修改方案不会退还今日已用额度。需要在对应设施实际修炼。</NTR_Help>
+  <NTR_Click>点击调整每日修炼分配</NTR_Click>
+  <NTR_TaijutsuGroup>体术</NTR_TaijutsuGroup>
+  <NTR_StrengthHelp>提高近战伤害，加成逐渐递减。当前伤害加成：+{0:0.#}%。</NTR_StrengthHelp>
+  <NTR_AgilityHelp>提高行走速度与近战攻击速度，加成逐渐递减。当前移速 +{0:0.#}% · 近战攻速 +{1:0.#}%。</NTR_AgilityHelp>
+  <NTR_EnduranceHelp>提高体术及近战伤害和穿甲，同时改善体力使用。消耗 −{0:0.#}% · 恢复 +{1:0.#}% · 穿甲 +{2:0.#}个百分点。</NTR_EnduranceHelp>
+  <NTR_BodyGrowthHelp>力量、敏捷、耐力每完成1点修炼，都增加1点基础体力上限。八门按当前剩余体力判断可开启门数。</NTR_BodyGrowthHelp>
+  <NTR_BodyUnlockHelp>体术按招式要求体和力或速；无查克拉的角色也能练习。</NTR_BodyUnlockHelp>
+  <NTR_BodyUnlockEntry>{0} · {1} · {2}</NTR_BodyUnlockEntry>
+  <NTR_Locked>未解锁</NTR_Locked>
+  <NTR_Auto>自动分配</NTR_Auto>
+  <NTR_AutoTip>按现有修炼点重新安排剩余额度，优先分配给较低的属性。今天已用的额度照常计入。</NTR_AutoTip>
+  <NTR_CopyPlan>复制方案</NTR_CopyPlan>
+  <NTR_PastePlan>粘贴方案</NTR_PastePlan>
+  <NTR_PlanCopied>已复制修炼方案。</NTR_PlanCopied>
+  <NTR_PlanPasted>已应用修炼方案，今日已用额度照常计算。</NTR_PlanPasted>
+  <NTR_PasteInvalid>剪贴板中没有有效的修炼方案。</NTR_PasteInvalid>
+  <NTR_PasteNoChakra>这名小人没有查克拉，无法使用这份方案。</NTR_PasteNoChakra>
+  <NTR_PasteKnowledge>这名小人的贤已满级，无法使用这份方案。</NTR_PasteKnowledge>
+  <NTR_PasteLimit>方案超出了这名小人的修炼额度。</NTR_PasteLimit>
+  <NTR_Required>每日必练</NTR_Required>
+  <NTR_RequiredTip>优先练完当天方案里已分配的点数。征召、救援、吃饭、睡觉和必要的治疗优先。条件恢复后自动接着练。</NTR_RequiredTip>
+  <NTR_RequiredAllOn>全体开启</NTR_RequiredAllOn>
+  <NTR_RequiredAllOff>全体关闭</NTR_RequiredAllOff>
+  <NTR_RequiredEnabledCount>已为 {0} 名殖民者开启每日必练。</NTR_RequiredEnabledCount>
+  <NTR_RequiredDisabledCount>已为 {0} 名殖民者关闭每日必练。</NTR_RequiredDisabledCount>
+  <NTR_RequiredOff>每日必练已关闭</NTR_RequiredOff>
+  <NTR_RequiredOffMap>返回地图后继续修炼</NTR_RequiredOffMap>
+  <NTR_RequiredDrafted>解除征召后继续修炼</NTR_RequiredDrafted>
+  <NTR_RequiredMedical>需要先恢复行动能力或接受治疗</NTR_RequiredMedical>
+  <NTR_RequiredHungry>吃饭后继续修炼</NTR_RequiredHungry>
+  <NTR_RequiredRest>休息后继续修炼</NTR_RequiredRest>
+  <NTR_RequiredUnavailable>小人暂时无法修炼</NTR_RequiredUnavailable>
+  <NTR_RequiredNoPlan>今天还没有分配修炼点数</NTR_RequiredNoPlan>
+  <NTR_RequiredDone>今日已分配的修炼点数已完成</NTR_RequiredDone>
+  <NTR_RequiredRescue>正在救援，结束后继续修炼</NTR_RequiredRescue>
+  <NTR_RequiredTraining>正在按今日方案修炼</NTR_RequiredTraining>
+  <NTR_RequiredStamina>等待体力恢复</NTR_RequiredStamina>
+  <NTR_RequiredNoChakra>当前无法修炼查克拉</NTR_RequiredNoChakra>
+  <NTR_RequiredWaiting>等待下一次安排修炼</NTR_RequiredWaiting>
+  <NTR_RequiredNoSpot>需要空闲且可到达的对应修炼设施</NTR_RequiredNoSpot>
+  <NTR_RequiredEmergency>紧急任务结束后继续修炼</NTR_RequiredEmergency>
+  <NTR_RequiredPlayerOrder>手动指令结束后继续修炼</NTR_RequiredPlayerOrder>
+</LanguageData>

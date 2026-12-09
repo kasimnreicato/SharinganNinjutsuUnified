@@ -1,0 +1,4 @@
+<Defs>
+<FleckDef ParentName="FleckBase"><defName>NS_ContinuousFireFlame</defName><altitudeLayer>MoteOverhead</altitudeLayer><graphicData><texPath>Things/Mote/BlastFlame</texPath><shaderType>TransparentPostLight</shaderType><color>(1,0.48,0.08,0.8)</color><renderInstanced>true</renderInstanced></graphicData><fadeInTime>0.02</fadeInTime><solidTime>0.05</solidTime><fadeOutTime>0.13</fadeOutTime></FleckDef>
+<FleckDef ParentName="FleckBase"><defName>NS_ContinuousFireGlow</defName><altitudeLayer>MoteOverhead</altitudeLayer><graphicData><texPath>Things/Mote/ExplosionFlash</texPath><shaderType>MoteGlow</shaderType><color>(1,0.25,0.02,0.035)</color><renderInstanced>true</renderInstanced></graphicData><fadeInTime>0.02</fadeInTime><solidTime>0.04</solidTime><fadeOutTime>0.12</fadeOutTime></FleckDef>
+</Defs>

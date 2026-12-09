@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <HediffDef Name="NS_BeastSignatureCloakCondition" Abstract="True">
+    <hediffClass>HediffWithComps</hediffClass>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="NinjutsuSystem.HediffCompProperties_BeastSignatureCloak" />
+    </comps>
+  </HediffDef>
+  <HediffDef ParentName="NS_BeastSignatureCloakCondition">
+    <defName>NS_BeastSignatureSandArmor</defName>
+    <label>砂铠护身</label>
+    <description>砂铠在六秒内最多吸收 110 点伤害。</description>
+  </HediffDef>
+  <HediffDef ParentName="NS_BeastSignatureCloakCondition">
+    <defName>NS_BeastSignatureClawBurn</defName>
+    <label>蓝焰灼烧</label>
+    <description>蓝焰持续灼烧三秒，每秒造成 6 点火焰伤害。</description>
+    <isBad>true</isBad>
+  </HediffDef>
+  <HediffDef ParentName="NS_BeastSignatureCloakCondition">
+    <defName>NS_BeastSignatureWaterMirror</defName>
+    <label>水镜诱影</label>
+    <description>水镜持续四秒，可以拦住一枚本来会命中的普通单发飞行物。</description>
+  </HediffDef>
+  <HediffDef ParentName="NS_BeastSignatureCloakCondition">
+    <defName>NS_BeastSignatureLavaArmor</defName>
+    <label>熔甲反震</label>
+    <description>熔甲在六秒内最多反击三次近战命中，每次向攻击者回敬 25 点火焰伤害。</description>
+  </HediffDef>
+  <HediffDef ParentName="NS_BeastSignatureCloakCondition">
+    <defName>NS_BeastSignatureSteamStep</defName>
+    <label>蒸汽爆步</label>
+    <description>沿合法地面快速移动。</description>
+    <scenarioCanAdd>false</scenarioCanAdd>
+  </HediffDef>
+  <HediffDef ParentName="NS_BeastSignatureCloakCondition">
+    <defName>NS_BeastSignatureAcid</defName>
+    <label>溶酸腐蚀</label>
+    <description>六秒内降低 25 个百分点的利器和钝器护甲。</description>
+    <isBad>true</isBad>
+    <stages>
+      <li>
+        <statOffsets>
+          <ArmorRating_Sharp>-0.25</ArmorRating_Sharp>
+          <ArmorRating_Blunt>-0.25</ArmorRating_Blunt>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+  <HediffDef ParentName="NS_BeastSignatureCloakCondition">
+    <defName>NS_BeastSignatureGoldGuard</defName>
+    <label>查克拉护持</label>
+    <description>金色查克拉在六秒内最多吸收 90 点伤害。</description>
+  </HediffDef>
+</Defs>

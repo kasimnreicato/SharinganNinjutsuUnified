@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NBB_CastBoostOption> → 尾兽增幅后 {0} 级</NBB_CastBoostOption>
+  <NBB_CastBoostDetail>调用尾兽查克拉：忍术等级 +3（基础 {0} 级 → 实际 {1} 级）。</NBB_CastBoostDetail>
+</LanguageData>

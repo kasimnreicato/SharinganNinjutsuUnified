@@ -1,0 +1,595 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="SC_InsightMode"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/SC_InsightMode</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="SC_InsightModeDual"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/SC_InsightModeDual</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="SC_SharinganGenjutsu"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/SC_SharinganGenjutsu</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="SC_SharinganGenjutsuDual"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/SC_SharinganGenjutsuDual</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="SC_HypnosisEye"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/SC_HypnosisEye</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="SC_HypnosisEyeDual"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/SC_HypnosisEyeDual</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="SC_Kotoamatsukami"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/SC_Kotoamatsukami</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="SC_Tsukuyomi"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/SC_Tsukuyomi</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="SC_KamuiIntangibility"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/SC_KamuiIntangibility</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="SC_KamuiWarp"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/SC_KamuiWarp</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="SC_KamuiTransport"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/SC_KamuiTransport</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="SC_KamuiRelease"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/SC_KamuiRelease</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="SC_Amaterasu"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/SC_Amaterasu</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="SC_Izanagi"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/SC_Izanagi</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="SC_Susanoo"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/SC_Susanoo</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="SC_ShriRaTensei"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/SC_ShriRaTensei</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="SC_SuperShinraTensei"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/SC_SuperShinraTensei</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="SC_ShriRaGuard"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/SC_ShriRaGuard</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="SC_BanshoTenin"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/SC_BanshoTenin</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="SC_ChibakuTensei"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/SC_ChibakuTensei</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="SC_Amenotejikara"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/SC_Amenotejikara</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="SC_RinneTensei"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/SC_RinneTensei</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="SC_NingendoSoulExtract"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/SC_NingendoSoulExtract</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="SC_WoodReleaseForest"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/SC_WoodReleaseForest</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="SC_WoodClone"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/SC_WoodClone</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="SC_Asakujaku"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/SC_Asakujaku</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="SC_Hirudora"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/SC_Hirudora</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="SC_Sekizo"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/SC_Sekizo</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="SC_NightGuy"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/SC_NightGuy</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="SC_FlyingRaijinMark"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/SC_FlyingRaijinMark</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="SC_FlyingRaijinBlink"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/SC_FlyingRaijinBlink</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="SC_KamuiTravel"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/SC_KamuiTravel</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="SC_KamuiPortal"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/SC_KamuiPortal</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_ShadowClone"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_ShadowClone</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_Rasengan"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_Rasengan</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_PhoenixFire"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_PhoenixFire</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_GreatFireAnnihilation"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_GreatFireAnnihilation</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_EarthWall"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_EarthWall</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_EarthBullet"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_EarthBullet</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_Rasenshuriken"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_Rasenshuriken</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_MultiShadowClone"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_MultiShadowClone</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_OdamaRasengan"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_OdamaRasengan</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_EdoTensei"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_EdoTensei</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_EdoTenseiRelease"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_EdoTenseiRelease</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_EightGates"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_EightGates</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_WaterWall"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_WaterWall</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_WaterShockwave"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_WaterShockwave</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_Swamp"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_Swamp</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_WindBreakthrough"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_WindBreakthrough</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_Chidori"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_Chidori</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_GroundLightning"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_GroundLightning</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_FireAnnihilationStrike"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_FireAnnihilationStrike</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_FireDragonClaw"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_FireDragonClaw</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_FlameBullet"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_FlameBullet</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_FireDragonFlame"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_FireDragonFlame</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_GreatFireDestruction"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_GreatFireDestruction</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_SlashingDance"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_SlashingDance</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_WindHandBlade"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_WindHandBlade</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_WindBlades"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_WindBlades</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_VacuumBullets"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_VacuumBullets</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_GreatVacuumBullet"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_GreatVacuumBullet</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_Raikiri"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_Raikiri</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_FourPillarBind"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_FourPillarBind</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_FalseDarkness"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_FalseDarkness</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_LightningFangs"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_LightningFangs</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_Kirin"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_Kirin</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_LightningPulse"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_LightningPulse</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_EarthFlowSurge"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_EarthFlowSurge</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_EarthFist"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_EarthFist</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_EarthPrisonArt"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_EarthPrisonArt</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_EarthBoulder"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_EarthBoulder</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_WaterCuttingWave"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_WaterCuttingWave</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_WaterVortex"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_WaterVortex</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_WaterWildWave"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_WaterWildWave</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_WaterPrisonArt"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_WaterPrisonArt</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_GreatWaterfall"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_GreatWaterfall</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_FlyingRaijinSecondStep"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_FlyingRaijinSecondStep</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_LightningChakraMode"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_LightningChakraMode</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_WaterWalking"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_WaterWalking</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_Transformation"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_Transformation</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_GreatFireball"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_GreatFireball</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_WaterBullet"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_WaterBullet</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_BodyFlicker"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_BodyFlicker</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_MysticalPalm"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_MysticalPalm</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_SageMode"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_SageMode</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_ReaperDeathSeal"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_ReaperDeathSeal</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_ReaperDeathSealRelease"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_ReaperDeathSealRelease</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_FourSymbolsSeal"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_FourSymbolsSeal</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_EightTrigramsSeal"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_EightTrigramsSeal</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_TailedBeastRelease"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_TailedBeastRelease</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_FiveElementsSeal"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_FiveElementsSeal</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_ContractSeal"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_ContractSeal</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_LeafWhirlwind"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_LeafWhirlwind</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_DynamicEntry"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_DynamicEntry</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_DancingLeaf"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_DancingLeaf</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_LionsBarrage"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_LionsBarrage</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="SC_TengaiShinsei"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/SC_TengaiShinsei</iconPath>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/AbilityDef[defName="NS_WaterClone"]/iconPath</xpath>
+        <value>
+          <iconPath>UI/Abilities/Custom168/NS_WaterClone</iconPath>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

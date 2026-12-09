@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NSBS_WrongForm>Enter the tailed-beast form required for this technique.</NSBS_WrongForm>
+  <NSBS_Cooling>This technique is still on cooldown.</NSBS_Cooling>
+  <NSBS_NotEnough>The jinchuriki or their tailed beast has insufficient chakra.</NSBS_NotEnough>
+  <NSBS_InvalidTarget>This technique cannot be used on that target.</NSBS_InvalidTarget>
+  <NSBS_Numbers>Chakra cost (per pool): {0}. Cooldown: {1} seconds.</NSBS_Numbers>
+  <NSBS_Range>Range: {0} cells.</NSBS_Range>
+  <NSBS_SupportCost>35 + chakra transferred, up to 150 transferred</NSBS_SupportCost>
+  <NSBS_Cloak1>Sand Armor</NSBS_Cloak1>
+  <NSBS_Cloak1Help>Gather sand into armor that absorbs 110 damage and lasts up to 6 seconds.</NSBS_Cloak1Help>
+  <NSBS_Cloak2>Blue Flame Claws</NSBS_Cloak2>
+  <NSBS_Cloak2Help>Sweep three streams of blue fire through enemies for 36 total flame damage, then burn them for 6 damage per second for 3 seconds.</NSBS_Cloak2Help>
+  <NSBS_Cloak3>Water Mirror</NSBS_Cloak3>
+  <NSBS_Cloak3Help>Form a water mirror for 4 seconds. It deflects one ordinary projectile that would hit you, then shatters.</NSBS_Cloak3Help>
+  <NSBS_Cloak4>Lava Armor Counter</NSBS_Cloak4>
+  <NSBS_Cloak4Help>Wear lava armor for 6 seconds. A melee hit deals 25 flame damage back to the attacker, up to three times.</NSBS_Cloak4Help>
+  <NSBS_Cloak5>Steam Step</NSBS_Cloak5>
+  <NSBS_Cloak5Help>Release steam to dash across clear ground, moving out of a firing line or closing with an enemy.</NSBS_Cloak5Help>
+  <NSBS_Cloak6>Acid Bubble</NSBS_Cloak6>
+  <NSBS_Cloak6Help>Hit a single target for 24 damage and lower its sharp and blunt armor by 25 percentage points for 6 seconds.</NSBS_Cloak6Help>
+  <NSBS_Cloak7>Wing Leap</NSBS_Cloak7>
+  <NSBS_Cloak7Help>Form chakra wings briefly to leap over low barriers and land on a clear cell.</NSBS_Cloak7Help>
+  <NSBS_Cloak8>Tentacle Rescue</NSBS_Cloak8>
+  <NSBS_Cloak8Help>Pull an ally to a safe cell next to you with a chakra tentacle. You can pull downed allies.</NSBS_Cloak8Help>
+  <NSBS_Cloak9>Chakra Guard</NSBS_Cloak9>
+  <NSBS_Cloak9Help>Send golden chakra to refill up to 150 chakra and form a 90-point shield for 6 seconds. An ally with full chakra can still receive the shield.</NSBS_Cloak9Help>
+  <NSBS_Beast1>Sand Binding Seal</NSBS_Beast1>
+  <NSBS_Beast1Help>Bind enemies within 8 cells for 8 seconds and seal their chakra casting for the first 5 seconds.</NSBS_Beast1Help>
+  <NSBS_Beast2>Blue Flame Breath</NSBS_Beast2>
+  <NSBS_Beast2Help>Exhale blue fire in an 85-degree cone reaching 24 cells. It deals 145 flame damage, followed by 22 per second for 6 seconds.</NSBS_Beast2Help>
+  <NSBS_Beast3>Shell Water Shield</NSBS_Beast3>
+  <NSBS_Beast3Help>Raise a 160-degree shield that absorbs up to 850 projectile damage for up to 10 seconds. When it ends, a wave reaches 10 cells, deals 110 blunt damage and knocks enemies back by up to 6 cells.</NSBS_Beast3Help>
+  <NSBS_Beast4>Lava Release: Eruption</NSBS_Beast4>
+  <NSBS_Beast4Help>After a 0.8-second warning, lava erupts for 225 damage within 8 cells. It persists for 10 seconds, deals 26 damage per second and cuts enemy movement speed to 45%.</NSBS_Beast4Help>
+  <NSBS_Beast5>Boil Release: Charge</NSBS_Beast5>
+  <NSBS_Beast5Help>Charge along walkable ground toward an enemy within 36 cells. Deal 245 blunt damage and stun the target for 3 seconds. Other enemies within 6 cells take 120 blunt damage and are pushed back by up to 5 cells.</NSBS_Beast5Help>
+  <NSBS_Beast6>Corrosive Foam</NSBS_Beast6>
+  <NSBS_Beast6Help>Cover an 8-cell radius for 12 seconds. Enemies take 22 damage per second and lose 60 percentage points of sharp and blunt armor. Wall damage follows mod settings.</NSBS_Beast6Help>
+  <NSBS_Beast7>Scale Powder Shot</NSBS_Beast7>
+  <NSBS_Beast7Help>Hit directly for 190 damage. Leave a 9-cell-radius powder cloud for 10 seconds, reducing shooting accuracy inside it to 35%.</NSBS_Beast7Help>
+  <NSBS_Beast8>Ink Decoy</NSBS_Beast8>
+  <NSBS_Beast8Help>Create an ink decoy with 550 durability that draws fire for up to 12 seconds. When it dissolves, enemies within 7 cells are slowed by 80 percent for 8 seconds.</NSBS_Beast8Help>
+  <NSBS_Beast9>Giant Chakra Claw</NSBS_Beast9>
+  <NSBS_Beast9Help>Deal 330 blunt damage and knock the target back by up to 10 cells. Other enemies within 5 cells of the impact take 155 damage and are knocked back by up to 5 cells.</NSBS_Beast9Help>
+</LanguageData>

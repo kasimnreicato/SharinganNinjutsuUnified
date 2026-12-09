@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NAR_Stamina>体力</NAR_Stamina>
+  <NAR_StaminaGateNeed>需要当前体力 {0:0} 点（当前 {1:0}）。</NAR_StaminaGateNeed>
+  <NAR_BodyDirection0>力量</NAR_BodyDirection0>
+  <NAR_BodyDirection1>敏捷</NAR_BodyDirection1>
+  <NAR_BodyDirection2>耐力</NAR_BodyDirection2>
+  <NAR_BodyTrain>体术训练：{0}</NAR_BodyTrain>
+  <NAR_BodyTraining>体术与体力</NAR_BodyTraining>
+  <NAR_BodyKnown>已解锁</NAR_BodyKnown>
+  <NAR_BodyUnknown>尚未解锁</NAR_BodyUnknown>
+  <NAR_BodyUnlock>{0}：格斗 {1}，{2}</NAR_BodyUnlock>
+  <NAR_BodyCannotMove>身体状态无法施展体术。</NAR_BodyCannotMove>
+  <NAR_BodyCost>需要 {0:0.#} 点体力。</NAR_BodyCost>
+  <NAR_StaminaGateClosed>{0} 体力耗尽，八门遁甲已关闭。</NAR_StaminaGateClosed>
+  <NAR_StaminaSummary>体、力、速与其他属性共享每日修炼额度。点体力条或右键设施分配。</NAR_StaminaSummary>
+  <NAR_StaminaGatePolicy>研读卷轴解锁八门。各门体力门槛为 40、80、140、220、320、440、1000、1300。开门耗门槛 25%，维持每秒耗 1/40。死门不可解除。</NAR_StaminaGatePolicy>
+  <NAR_BodySkillDetail>体力消耗：{0:0.#}；末段伤害：{1:0.#}；攻击距离：{2:0.#}格；冷却：{3:0.#}秒
+熟练阶段：{4}。力量提升伤害，敏捷提升突进，耐力降低消耗。木叶旋风扩大扫击范围，狮子连弹增加连击次数；不受查克拉影响。</NAR_BodySkillDetail>
+  <NAR_StaminaBonuses>体力成长加成：伤害 ×{0:0.##}，近战攻速 ×{1:0.##}，行走速度 ×{2:0.##}，闪避 +{3:0.#}个百分点。按体力上限计算。</NAR_StaminaBonuses>
+  <NAR_GatesNeedLearning>须先研习八门遁甲卷轴并完成学习。</NAR_GatesNeedLearning>
+  <NAR_GatesUnlearned>尚未学习八门遁甲</NAR_GatesUnlearned>
+</LanguageData>

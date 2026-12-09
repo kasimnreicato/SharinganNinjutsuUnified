@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NBC_Task_Delivery>supply delivery</NBC_Task_Delivery>
+  <NBC_Task_Gather>field gathering</NBC_Task_Gather>
+  <NBC_Task_Work>off-site labor</NBC_Task_Work>
+  <NBC_Task_Beasts>beast hunt</NBC_Task_Beasts>
+  <NBC_Task_Bandits>bandit clearance</NBC_Task_Bandits>
+  <NBC_Task_Ninja>ninja hunt</NBC_Task_Ninja>
+  <NBC_Task_Escort>caravan escort</NBC_Task_Escort>
+  <NBC_Task_Capture>fugitive capture</NBC_Task_Capture>
+  <NBC_Task_Rescue>personnel rescue</NBC_Task_Rescue>
+  <NBC_MixedReward>Base reward: {0} Ryo + {1}. Grade bonus is extra; successful completion refunds the deposit.</NBC_MixedReward>
+  <NBC_GatherObjective>Send the registered squad to the site and actually harvest {0} marked mature berry bushes. Supplies brought from home do not count.</NBC_GatherObjective>
+  <NBC_WorkObjective>Send colonists to the site and perform {0} total labor at the contract work shelter. Right-click it to work; progress is saved.</NBC_WorkObjective>
+  <NBC_EscortObjective>Escort both caravan members alive to the marked extraction point. {0} bandits are present. Merchants move only with a squad member nearby and no immediate enemy threat.</NBC_EscortObjective>
+  <NBC_CaptureObjective>Capture the first registered fugitive alive and bring them back to a bounty-board map for handover. Their death fails the contract. Enemy personnel present: {0}. Down the target, then right-click Capture (carry in custody). No prison bed is needed; health is paused in custody.</NBC_CaptureObjective>
+  <NBC_RescueObjective>Rescue the wounded person from {0} strong guards and carry or escort them to the extraction marker with a registered squad member. Their death fails the mission.</NBC_RescueObjective>
+  <NBC_FightObjective>Eliminate {1} targets.</NBC_FightObjective>
+  <NBC_Issuer>Issuing faction: {0}</NBC_Issuer>
+  <NBC_SquadNames>Team: {0}</NBC_SquadNames>
+  <NBC_SquadUnavailable>Select available colonists on this map; clones, downed pawns and mental states are excluded.</NBC_SquadUnavailable>
+  <NBC_SquadBusy>A selected pawn is registered for another active contract.</NBC_SquadBusy>
+  <NBC_RequiresTwo>A/S missions require at least two chakra-trained ninja; both must be present on initial arrival.</NBC_RequiresTwo>
+  <NBC_UnlockA>Faction A rank requires 6 completed D/C contracts, at least 6 contract trust and 10 faction goodwill.</NBC_UnlockA>
+  <NBC_UnlockS>Faction S rank requires 12 completed B/A contracts, at least 12 contract trust and 25 faction goodwill.</NBC_UnlockS>
+  <NBC_IssuerUnavailable>The issuer is missing, defeated or hostile.</NBC_IssuerUnavailable>
+  <NBC_DepositMissing>Not enough available physical Ryo for the contract deposit.</NBC_DepositMissing>
+  <NBC_FailureCost>{0} failed or abandoned: {1} Ryo deposit forfeited, faction goodwill and contract trust lost. No reward.</NBC_FailureCost>
+  <NBC_CaptiveDelivery>Bring all required living captives onto this bounty-board map, carried in custody or held as colony prisoners, before handover.</NBC_CaptiveDelivery>
+  <NBC_GatherProgress>Harvested bushes: {0}/{1}</NBC_GatherProgress>
+  <NBC_WorkProgress>Labor: {0}/{1}</NBC_WorkProgress>
+  <NBC_DispatchHelp>Acceptance registers the squad. Use a normal caravan to travel to the mission site; high-rank missions initially require two registered ninja.</NBC_DispatchHelp>
+  <NBC_GradeResult>Completion grade: {0}. Extra Ryo and supplies: +{1}%.</NBC_GradeResult>
+  <NBC_RatingHelp>Team scores add. Low scores reduce rewards proportionally. Colony net is 80%; deposits return in full.</NBC_RatingHelp>
+  <NBC_DoWork>Perform contract labor</NBC_DoWork>
+  <NBC_SelectSquad>register squad</NBC_SelectSquad>
+  <NBC_DispatchTerms>Requires {0} ninja. Deposit: {1} Ryo. Selected pawns cannot join another contract until this one ends.</NBC_DispatchTerms>
+  <NBC_Ninja>ninja</NBC_Ninja>
+  <NBC_Worker>colonist</NBC_Worker>
+  <NBC_AcceptDispatch>Register squad and accept</NBC_AcceptDispatch>
+  <NBC_NewOperationRules>Unaccepted offers rotate daily; accepted contracts persist until their deadline. Only claimed successes grant trust and goodwill. Failure, expiry and abandonment have costs.</NBC_NewOperationRules>
+  <NBC_Publish>Publish bounty / request support</NBC_Publish>
+  <NBC_PublishDesc>Hire a ninja squad for 5000 Ryo (2 days), medical team for 8000 (1 day), or senior jonin guards for 12000 (4 days). Charge after successful arrival. Global 3-day cooldown per service. Ordinary non-vacuum maps only.</NBC_PublishDesc>
+  <NBC_Support_0>ninja support squad</NBC_Support_0>
+  <NBC_Support_1>medical ninja rescue</NBC_Support_1>
+  <NBC_Support_2>senior jonin guards</NBC_Support_2>
+  <NBC_SupportUnavailable>Support cannot arrive safely here; no payment taken. Use an ordinary non-vacuum colony map and a non-hostile faction.</NBC_SupportUnavailable>
+  <NBC_SupportCooldown>This support service has a global three-day cooldown.</NBC_SupportCooldown>
+  <NBC_SupportArrived>{0} arrived for {1} days. Guards engage enemies; medics prioritize bleeding and severe injuries. They leave when the service ends.</NBC_SupportArrived>
+  <NBC_FactionProgress>Faction progress: {0} D/C successes, {1} contract trust, {2} goodwill.</NBC_FactionProgress>
+  <NBC_FailureTerms>Failure or abandonment forfeits {0} Ryo deposit, {1} goodwill and {2} contract trust.</NBC_FailureTerms>
+  <NBC_AbandonOperation>Abandon? Forfeit the {0} Ryo deposit, lose faction goodwill and contract trust.</NBC_AbandonOperation>
+  <NBC_CaptureTarget>Fugitive to capture and deliver alive: {0}</NBC_CaptureTarget>
+  <NBC_ProtectedNames>Protected personnel: {0}</NBC_ProtectedNames>
+  <NBC_TargetProgress>Targets: {0}/{1}</NBC_TargetProgress>
+  <NBC_UnlockAHidden>Complete 6 D/C contracts for this hidden faction and reach 6 board trust to unlock A rank.</NBC_UnlockAHidden>
+  <NBC_UnlockSHidden>Complete 12 B/A contracts for this hidden faction and reach 12 board trust to unlock S rank.</NBC_UnlockSHidden>
+  <NBC_AwayWorkObjective>Select colonists to leave the map for {0} days of work. They return automatically; no mission-map visit is needed.</NBC_AwayWorkObjective>
+  <NBC_AwayEscortObjective>Select colonists to leave the map and escort a client caravan for {0} days. They return automatically.</NBC_AwayEscortObjective>
+  <NBC_AwayHelp>Selected colonists walk to the map edge. Duty time starts once everyone has left. The original pawns, gear and inventory are saved while away. They return to the departure colony automatically; then claim the reward. Abandoning recalls them early. If no safe colony map is available, they remain saved until return is possible.</NBC_AwayHelp>
+  <NBC_AwayDeparting>Departing: {0}/{1} have left. Keep an accessible route to the map edge.</NBC_AwayDeparting>
+  <NBC_AwayRemaining>Away on duty. Time until return: {0}</NBC_AwayRemaining>
+  <NBC_AwayWaiting>Duty finished. Waiting for a safe colony map to return to.</NBC_AwayWaiting>
+  <NBC_AwayDone>Dispatched colonists have returned. Reward ready.</NBC_AwayDone>
+  <NBC_AwayReturned>{0}: dispatched colonists have returned. Claim payment at a bounty board.</NBC_AwayReturned>
+  <NBC_AwayCarryingPawn>Put down any carried pawn before dispatching.</NBC_AwayCarryingPawn>
+</LanguageData>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/AbilityDef[starts-with(defName,"NS_")]</xpath>
+    <value>
+      <abilityClass>Ability</abilityClass>
+      <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+      <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/AbilityDef[starts-with(defName,"NS_")]/verbProperties</xpath>
+    <value>
+      <verbClass>Verb_CastAbility</verbClass>
+    </value>
+  </Operation>
+</Patch>

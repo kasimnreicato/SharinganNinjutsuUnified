@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BaseBullet">
+    <defName>NS_TailedBeastAirBullet</defName>
+    <label>尾兽空气弹</label>
+    <thingClass>NinjutsuSystem.Projectile_TailedBeastAirBullet</thingClass>
+    <graphicData>
+      <texPath>Things/Mote/AirPuff</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>TransparentPostLight</shaderType>
+      <color>(0.85,0.95,1,0.8)</color>
+      <drawSize>(2.2,3.2)</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Blunt</damageDef>
+      <damageAmountBase>90</damageAmountBase>
+      <armorPenetrationBase>0.65</armorPenetrationBase>
+      <speed>38</speed>
+    </projectile>
+  </ThingDef>
+</Defs>

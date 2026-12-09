@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NBT_Title>温和转移尾兽 · 高阶封印转移术</NBT_Title>
+  <NBT_Intro>在医疗床旁组织封印仪式。选择要转移的尾兽、原人柱力、新宿主和一名掌握八卦封印的封印师。三人必须不同。</NBT_Intro>
+  <NBT_Donor>原人柱力</NBT_Donor>
+  <NBT_Vessel>新宿主</NBT_Vessel>
+  <NBT_Sealer>封印师（掌握八卦封印）</NBT_Sealer>
+  <NBT_Select>选择…</NBT_Select>
+  <NBT_NoneAvailable>没有符合条件的人选</NBT_NoneAvailable>
+  <NBT_Bed>医疗床</NBT_Bed>
+  <NBT_NoMedicalBed>没有可用的医疗床</NBT_NoMedicalBed>
+  <NBT_Beast>转移尾兽：{0}</NBT_Beast>
+  <NBT_Estimate>预计成功率：{0}
+封印师自身查克拉消耗：{1}
+持续引导时间：{2}</NBT_Estimate>
+  <NBT_Factors>贤：{0}/20
+忍：{1}/20
+两项越高，成功率越高（最高99%）。</NBT_Factors>
+  <NBT_Consequences>成功：原宿主衰弱5天；新宿主不受精神冲击、不产生负面心情或随机精神暴走，重新建立羁绊。失败或中断仍会造成冲击。</NBT_Consequences>
+  <NBT_Ready>参与者、医疗床和查克拉条件已满足。</NBT_Ready>
+  <NBT_Warning>正式引导后，中断、受伤或失败会释放尾兽并触发暴走。准备阶段取消无伤害。</NBT_Warning>
+  <NBT_Begin>开始准备转移</NBT_Begin>
+  <NBT_Cancel>中断尾兽转移</NBT_Cancel>
+  <NBT_DonorInvalid>请选择仍然存活的原人柱力及其体内可转移的尾兽。</NBT_DonorInvalid>
+  <NBT_VesselInvalid>请选择同一地图上仍然存活的另一名真人作为新宿主。</NBT_VesselInvalid>
+  <NBT_SealerInvalid>请选择另一名清醒、未被封印限制、掌握八卦封印的己方真人担任封印师。</NBT_SealerInvalid>
+  <NBT_ParticipantsUnfit>参与者正处于精神状态或眩晕，无法参加。</NBT_ParticipantsUnfit>
+  <NBT_Busy>参与者已在另一场尾兽转移中。</NBT_Busy>
+  <NBT_BedInvalid>请选择为原人柱力准备的空闲医疗床（普通床设为医疗用途也可以）。</NBT_BedInvalid>
+  <NBT_MoveDonor>原人柱力已倒地，请先将其救助到所选医疗床。</NBT_MoveDonor>
+  <NBT_Unreachable>无法到达医疗床或床边没有新宿主的位置。倒地的新宿主需先安置在3格内的床上。</NBT_Unreachable>
+  <NBT_NotEnoughChakra>封印师自身查克拉不足，需要至少{0}点；不使用尾兽储备，也不透支身体。</NBT_NotEnoughChakra>
+  <NBT_Gathering>正在准备温和尾兽转移，参与者前往医疗床。</NBT_Gathering>
+  <NBT_ChannelStarted>高阶封印转移术开始引导。此后中断将导致尾兽暴走！</NBT_ChannelStarted>
+  <NBT_Success>温和尾兽转移成功：{0}体内的尾兽已转入{1}。原宿主存活，但需要休养。</NBT_Success>
+  <NBT_FailedTitle>封印转移中断：尾兽暴走</NBT_FailedTitle>
+  <NBT_FailedText>高阶封印转移术失败或中断，{0}脱离封印并暴走。双方承受转移冲击，请立即处理尾兽。</NBT_FailedText>
+</LanguageData>

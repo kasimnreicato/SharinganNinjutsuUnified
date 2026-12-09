@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NS_ClanRank_Genin.label>Genin</NS_ClanRank_Genin.label>
+  <NS_ClanRank_Genin.description>A novice ninja formally recognized by the clan and ready to take on basic commissions with a squad. Promotion to this rank costs 4 honor with the awarding clan. Accept the promotion quest to receive this rank immediately.</NS_ClanRank_Genin.description>
+  <NS_ClanRank_Chunin.label>Chunin</NS_ClanRank_Chunin.label>
+  <NS_ClanRank_Chunin.description>A ninja trusted to carry out commissions independently and lead Genin in the field. Promotion to this rank costs 8 honor with the awarding clan. Accept the promotion quest to receive this rank immediately.</NS_ClanRank_Chunin.description>
+  <NS_ClanRank_SpecialJonin.label>Special Jonin</NS_ClanRank_SpecialJonin.label>
+  <NS_ClanRank_SpecialJonin.description>A ninja recognized for a specialty such as tracking, medicine, or intelligence. Promotion to this rank costs 12 honor with the awarding clan. Accept the promotion quest to receive this rank immediately.</NS_ClanRank_SpecialJonin.description>
+  <NS_ClanRank_Jonin.label>Jonin</NS_ClanRank_Jonin.label>
+  <NS_ClanRank_Jonin.description>A veteran ninja trusted to handle high-risk commissions and command a squad. Promotion to this rank costs 18 honor with the awarding clan. The clan envoy confers this rank at a ceremony after arriving. No throne room is required.</NS_ClanRank_Jonin.description>
+  <NS_ClanRank_EliteJonin.label>Elite Jonin</NS_ClanRank_EliteJonin.label>
+  <NS_ClanRank_EliteJonin.description>A Jonin recognized for repeated distinguished service and relied on during critical operations. Promotion to this rank costs 25 honor with the awarding clan. The clan envoy confers this rank at a ceremony after arriving. No throne room is required.</NS_ClanRank_EliteJonin.description>
+  <NS_ClanRank_LesserKage.label>Lesser Kage</NS_ClanRank_LesserKage.label>
+  <NS_ClanRank_LesserKage.description>A ninja whose record meets the standard of a Kage and who can carry out missions vital to the clan. Promotion to this rank costs 35 honor with the awarding clan. The clan envoy confers this rank at a ceremony after arriving. No throne room is required.</NS_ClanRank_LesserKage.description>
+  <NS_ClanRank_Kage.label>Kage</NS_ClanRank_Kage.label>
+  <NS_ClanRank_Kage.description>A clan-conferred distinction for a ninja whose service has shaped the outcome of major battles. Promotion to this rank costs 50 honor with the awarding clan. The clan envoy confers this rank at a ceremony after arriving. No throne room is required.</NS_ClanRank_Kage.description>
+  <NS_ClanRank_GreaterKage.label>Greater Kage</NS_ClanRank_GreaterKage.label>
+  <NS_ClanRank_GreaterKage.description>A distinguished Kage whose reputation and record reach beyond a single settlement. Promotion to this rank costs 70 honor with the awarding clan. The clan envoy confers this rank at a ceremony after arriving. No throne room is required.</NS_ClanRank_GreaterKage.description>
+  <NS_ClanRank_SuperKage.label>Super Kage</NS_ClanRank_SuperKage.label>
+  <NS_ClanRank_SuperKage.description>The highest distinction the great clans confer, awarded for service that has shaped the affairs of the ninja world. Promotion to this rank costs 95 honor with the awarding clan. The clan envoy confers this rank at a ceremony after arriving. No throne room is required.</NS_ClanRank_SuperKage.description>
+</LanguageData>

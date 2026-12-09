@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SC_NinjaClanTraining.label>clan ninja training</SC_NinjaClanTraining.label>
+  <SC_NinjaClanTraining.description>A lasting record of clan training. Clan members use their learned combat techniques automatically. This record does not restore lost eyes or refill resources when a pawn spawns.</SC_NinjaClanTraining.description>
+</LanguageData>

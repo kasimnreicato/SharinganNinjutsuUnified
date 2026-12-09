@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NS_HiddenMist.label>Water Release: Hidden Mist Technique</NS_HiddenMist.label>
+  <NS_HiddenMist.description>Creates drifting ground mist centered where the caster stands. The caster and allies inside are hidden from opposing sight and lock-on but can still see intruders. Wind Release reveals anyone caught in its path by dispersing that part of the mist. Cast levels 1–5 have radii of 7, 8, 9, 10 and 11 cells. Lasts 20 seconds. Base cost: 35 chakra.</NS_HiddenMist.description>
+</LanguageData>

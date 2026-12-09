@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <FleckDef>
+    <defName>NS_GreatFireballTrail</defName>
+    <fleckSystemClass>FleckSystemStatic</fleckSystemClass>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <graphicData>
+      <texPath>Things/Mote/FireGlow</texPath>
+      <graphicClass>Graphic_Fleck</graphicClass>
+      <shaderType>MoteGlow</shaderType>
+      <color>(255,160,35,180)</color>
+    </graphicData>
+    <fadeInTime>0</fadeInTime>
+    <solidTime>0.02</solidTime>
+    <fadeOutTime>0.1</fadeOutTime>
+  </FleckDef>
+  <FleckDef>
+    <defName>NS_GreatFireballBurst</defName>
+    <fleckSystemClass>FleckSystemStatic</fleckSystemClass>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <graphicData>
+      <texPath>Things/Mote/FireGlow</texPath>
+      <graphicClass>Graphic_Fleck</graphicClass>
+      <shaderType>MoteGlow</shaderType>
+    </graphicData>
+    <fadeInTime>0</fadeInTime>
+    <solidTime>0.15</solidTime>
+    <fadeOutTime>0.35</fadeOutTime>
+  </FleckDef>
+  <FleckDef>
+    <defName>NS_ElementalStreamFlame</defName>
+    <fleckSystemClass>FleckSystemStatic</fleckSystemClass>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <graphicData><texPath>Things/Mote/BlastFlame</texPath><graphicClass>Graphic_Fleck</graphicClass><shaderType>TransparentPostLight</shaderType></graphicData>
+    <fadeInTime>0</fadeInTime><solidTime>0.02</solidTime><fadeOutTime>0.10</fadeOutTime>
+  </FleckDef>
+</Defs>

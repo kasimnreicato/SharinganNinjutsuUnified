@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_ChidoriSpear</defName>
+    <label>雷遁·千鸟锐枪</label>
+    <description>在掌心凝聚雷属性查克拉，伸出锐枪贯穿直线上的目标。枪尖遇到实心墙时停下，接触积水会触发一次扩散电击。A级忍术，基础消耗50点查克拉。</description>
+    <level>0</level>
+    <abilityClass>Ability</abilityClass>
+    <iconPath>UI/Abilities/Chidori</iconPath>
+    <showPsycastEffects>false</showPsycastEffects>
+    <targetRequired>true</targetRequired>
+    <cooldownTicksRange>1200</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>24</range>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetBuildings>true</canTargetBuildings>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_FiveElementArt" />
+    </comps>
+  </AbilityDef>
+  <ThingDef ParentName="NS_ScrollBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_ScrollChidoriSpear</defName>
+    <label>卷轴：雷遁·千鸟锐枪</label>
+    <description>记录千鸟锐枪的A级卷轴。通过研读掌握雷枪的直线贯穿与控制方法。</description>
+    <statBases>
+      <MarketValue>1700</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_ChidoriSpear</abilityDef>
+            <learningRequired>8500</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+  </ThingDef>
+</Defs>

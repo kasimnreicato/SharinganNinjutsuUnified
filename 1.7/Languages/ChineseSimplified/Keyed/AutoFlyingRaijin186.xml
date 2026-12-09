@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NAR_AutoRaijinEnable186>开启自动飞雷神赶路</NAR_AutoRaijinEnable186>
+  <NAR_AutoRaijinDisable186>关闭自动飞雷神赶路</NAR_AutoRaijinDisable186>
+  <NAR_AutoRaijinHelp186>本次赶路消耗：{0} 查克拉（忍 {1}）。至少保留自身20%查克拉，不满足时正常步行。</NAR_AutoRaijinHelp186>
+  <NAR_RaijinNoLanding186>该飞雷神坐标附近没有安全落点。</NAR_RaijinNoLanding186>
+</LanguageData>

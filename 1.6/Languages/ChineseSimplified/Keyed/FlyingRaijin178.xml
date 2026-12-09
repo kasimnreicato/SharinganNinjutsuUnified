@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NRT_Craft>制作飞雷神苦无</NRT_Craft>
+  <NRT_CraftHelp>学会飞雷神后，将一把普通苦无刻入术式。需要苦无×1，可重复回收使用。</NRT_CraftHelp>
+  <NRT_NeedKunai>需要一把可用的普通苦无</NRT_NeedKunai>
+  <NRT_Equip>装备飞雷神苦无</NRT_Equip>
+  <NRT_Throw>投掷飞雷神苦无</NRT_Throw>
+  <NRT_ToolHelp>先装备，再手动投掷布点。投出后从携带数量中扣除，落地成为可回收的飞雷神落点；不会凭空补充。</NRT_ToolHelp>
+  <NRT_ThrowBlocked>需要学会飞雷神、装备并携带飞雷神苦无；目标需在32格内、无遮挡且可站立。</NRT_ThrowBlocked>
+  <NRT_EtchNear>只能在身旁一格以内刻写飞雷神术式。</NRT_EtchNear>
+  <NRT_Carry>携带飞雷神苦无</NRT_Carry>
+  <NRT_Recover>回收飞雷神苦无</NRT_Recover>
+</LanguageData>

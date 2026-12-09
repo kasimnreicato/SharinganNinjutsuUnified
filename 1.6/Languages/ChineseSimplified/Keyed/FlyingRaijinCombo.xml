@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NRC_Requires>需要学会飞雷神与螺旋丸。</NRC_Requires>
+  <NRC_Unavailable>当前无法执行飞雷神二段。</NRC_Unavailable>
+  <NRC_Combat>需要征召，并能够进行近战攻击。</NRC_Combat>
+  <NRC_Busy>正在执行飞雷神二段。</NRC_Busy>
+  <NRC_Resources>需要可用的螺旋丸，并留足一次瞬移的查克拉。</NRC_Resources>
+  <NRC_Target>请选择标记射程内的敌人，或身上已有共享飞雷神标记的敌人。</NRC_Target>
+  <NRC_Cost>本次连招预计消耗：{0} 查克拉（含一次瞬移）。</NRC_Cost>
+  <NRC_Priority>均衡与近战策略可自动选择此连招。提高连招优先度后，优先于较低优先度的可用攻击；禁用刻印、瞬移或某种螺旋丸时，不会自动使用对应的关联技能。</NRC_Priority>
+  <NRC_BusySphere>正在凝聚螺旋丸。</NRC_BusySphere>
+</LanguageData>

@@ -1,0 +1,453 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="NS_ScrollBase">
+    <defName>NS_ScrollFireAnnihilationStrike</defName>
+    <label>卷轴：火遁·豪火灭杀之术</label>
+    <description>强化近战30秒，近战命中或战斗中靠近3格内敌人时自动射出小火团，叠加灼烧并每秒造成火焰伤害。</description>
+    <statBases>
+      <MarketValue>700</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_FireAnnihilationStrike</abilityDef>
+            <learningRequired>3500</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase">
+    <defName>NS_ScrollFireDragonClaw</defName>
+    <label>卷轴：火遁·火龙爪之术</label>
+    <description>强化近战30秒，下一次近战命中触发半径3格火焰爪击，使范围内除自身外的全部生物受到伤害并灼烧。</description>
+    <statBases>
+      <MarketValue>700</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_FireDragonClaw</abilityDef>
+            <learningRequired>3500</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase">
+    <defName>NS_ScrollFlameBullet</defName>
+    <label>卷轴：火遁·火焰弹之术</label>
+    <description>高速发射高爆发火焰弹，贯穿第一个生物后继续飞行，落点大范围引燃。</description>
+    <statBases>
+      <MarketValue>1100</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_FlameBullet</abilityDef>
+            <learningRequired>5500</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase">
+    <defName>NS_ScrollFireDragonFlame</defName>
+    <label>卷轴：火遁·火龙炎弹之术</label>
+    <description>沿超长直线贯穿生物与障碍，沿途引燃可燃物并留下原版火焰，燃烧与蔓延遵循原版规则。</description>
+    <statBases>
+      <MarketValue>1700</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_FireDragonFlame</abilityDef>
+            <learningRequired>8500</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase">
+    <defName>NS_ScrollGreatFireDestruction</defName>
+    <label>卷轴：火遁·豪火灭失之术</label>
+    <description>在远处爆发大型火海并引燃可燃物，留下会自然蔓延的原版火焰；雨天爆发伤害和半径减弱，后续火焰可被水遁扑灭。</description>
+    <statBases>
+      <MarketValue>4200</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_GreatFireDestruction</abilityDef>
+            <learningRequired>13000</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase">
+    <defName>NS_ScrollSlashingDance</defName>
+    <label>卷轴：风遁·斩斩舞之术</label>
+    <description>半径6格的环形风刃，30%护甲穿透，造成流血并驱散敌人的火焰强化和小型属性屏障。 C级忍术，通过研读掌握；同时可以研习对应属性。
+
+Manual right-click study only. Existing learning prerequisites apply. Learning successfully consumes one scroll; interruption preserves the scroll and progress.</description>
+    <statBases>
+      <MarketValue>700</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers Inherit="False" />
+      </li>
+    </comps>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <thingSetMakerTags Inherit="False" />
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase">
+    <defName>NS_ScrollWindHandBlade</defName>
+    <label>卷轴：风遁·风手刀之术</label>
+    <description>强化近战30秒，附加50%护甲穿透的风刃切割与高额流血。</description>
+    <statBases>
+      <MarketValue>700</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_WindHandBlade</abilityDef>
+            <learningRequired>3500</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase">
+    <defName>NS_ScrollWindBlades</defName>
+    <label>卷轴：风遁·风刃</label>
+    <description>发射多道高速薄刃，优先打击选定区域中护甲较高的敌人。</description>
+    <statBases>
+      <MarketValue>1100</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_WindBlades</abilityDef>
+            <learningRequired>5500</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase">
+    <defName>NS_ScrollVacuumBullets</defName>
+    <label>卷轴：风遁·真空玉</label>
+    <description>六发窄空气炮在目标周围小范围随机落地，沿途切割生物、树木和岩块，并损伤墙体。B级忍术，通过研读掌握；同时可以研习风属性。</description>
+    <statBases>
+      <MarketValue>1100</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_VacuumBullets</abilityDef>
+            <learningRequired>5500</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase">
+    <defName>NS_ScrollRaikiri</defName>
+    <label>卷轴：雷遁·雷切</label>
+    <description>高速突进至目标身边，造成高穿透伤害和麻痹，对机械族造成双倍伤害。</description>
+    <statBases>
+      <MarketValue>1700</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_Raikiri</abilityDef>
+            <learningRequired>8500</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase">
+    <defName>NS_ScrollFourPillarBind</defName>
+    <label>卷轴：雷遁·四柱束缚</label>
+    <description>在目标区域生成四道临时雷电栅栏，束缚3格内的敌人，持续触电、麻痹并消耗查克拉。</description>
+    <statBases>
+      <MarketValue>1100</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_FourPillarBind</abilityDef>
+            <learningRequired>5500</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase">
+    <defName>NS_ScrollFalseDarkness</defName>
+    <label>卷轴：雷遁·伪暗</label>
+    <description>向前方扇形区域降下多道雷电，麻痹命中单位；钢板和金属地面扩大电击连锁。</description>
+    <statBases>
+      <MarketValue>1700</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_FalseDarkness</abilityDef>
+            <learningRequired>8500</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase">
+    <defName>NS_ScrollLightningFangs</defName>
+    <label>卷轴：雷遁·雷牙</label>
+    <description>强化近战武器30秒，普攻附带雷电、麻痹和中距离导电劈斩。</description>
+    <statBases>
+      <MarketValue>1100</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_LightningFangs</abilityDef>
+            <learningRequired>5500</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase">
+    <defName>NS_ScrollKirin</defName>
+    <label>卷轴：雷遁·麒麟</label>
+    <description>远处降下大范围雷电爆发，雨天伤害提高40%，金属建筑和地面形成连锁，机械族短时间停机。</description>
+    <statBases>
+      <MarketValue>4200</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_Kirin</abilityDef>
+            <learningRequired>13000</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase">
+    <defName>NS_ScrollLightningPulse</defName>
+    <label>卷轴：雷遁·雷遁脉冲弹</label>
+    <description>高速雷电光球命中造成电击，机械目标受到电路瘫痪，短时间无法移动或开火。</description>
+    <statBases>
+      <MarketValue>1100</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_LightningPulse</abilityDef>
+            <learningRequired>5500</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase">
+    <defName>NS_ScrollEarthFlowSurge</defName>
+    <label>卷轴：土遁·土流冲之术</label>
+    <description>掀起向前推进的扇形岩浪，造成钝击并震飞敌人，目标落地后眩晕2秒；山地或岩石地面消耗降低20%。</description>
+    <statBases>
+      <MarketValue>700</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_EarthFlowSurge</abilityDef>
+            <learningRequired>3500</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase">
+    <defName>NS_ScrollEarthFist</defName>
+    <label>卷轴：土遁·土拳</label>
+    <description>强化双臂 30 秒，提高护甲与近战钝击伤害，并可重击墙体。耗 30 查克拉。</description>
+    <statBases>
+      <MarketValue>700</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_EarthFist</abilityDef>
+            <learningRequired>3500</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase">
+    <defName>NS_ScrollEarthPrisonArt</defName>
+    <label>卷轴：土遁·土牢之术</label>
+    <description>将单个目标禁锢12秒，无法移动或施术，每秒遭受钝击；高温火遁能打破牢笼。</description>
+    <statBases>
+      <MarketValue>1100</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_EarthPrisonArt</abilityDef>
+            <learningRequired>5500</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase">
+    <defName>NS_ScrollEarthBoulder</defName>
+    <label>卷轴：土遁·土陵团子</label>
+    <description>掷出巨石，落地造成范围钝击，对建筑和炮台伤害更高。耗 80 查克拉。</description>
+    <statBases>
+      <MarketValue>1700</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_EarthBoulder</abilityDef>
+            <learningRequired>8500</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase">
+    <defName>NS_ScrollWaterCuttingWave</defName>
+    <label>卷轴：水遁·水断波之术</label>
+    <description>近距离高压细水流切割目标，造成穿透伤害和高额流血，并立即清除全部灼烧。</description>
+    <statBases>
+      <MarketValue>1100</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_WaterCuttingWave</abilityDef>
+            <learningRequired>5500</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase">
+    <defName>NS_ScrollWaterVortex</defName>
+    <label>卷轴：水遁·水流涡之术</label>
+    <description>制造跟随自身的半径3格水域领域，敌人移速减半，清除火焰与灼烧，领域内火遁伤害减半。</description>
+    <statBases>
+      <MarketValue>1100</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_WaterVortex</abilityDef>
+            <learningRequired>5500</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase">
+    <defName>NS_ScrollWaterWildWave</defName>
+    <label>卷轴：水遁·水乱波之术</label>
+    <description>大范围扇形喷水，浸湿目标、扑灭经过的火焰，拦截同强度或更弱的豪火球。</description>
+    <statBases>
+      <MarketValue>1100</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_WaterWildWave</abilityDef>
+            <learningRequired>5500</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase">
+    <defName>NS_ScrollWaterPrisonArt</defName>
+    <label>卷轴：水遁·水牢之术</label>
+    <description>水球禁锢单个目标10秒，无法移动、攻击或结印并持续窒息受伤；雷遁击穿后额外电击。</description>
+    <statBases>
+      <MarketValue>1100</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_WaterPrisonArt</abilityDef>
+            <learningRequired>5500</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase">
+    <defName>NS_ScrollGreatWaterfall</defName>
+    <label>卷轴：水遁·大瀑布之术</label>
+    <description>巨型水幕冲击大范围敌人并冲飞小型生物；河道、沼泽等水域地形消耗减半，范围扩大。</description>
+    <statBases>
+      <MarketValue>1700</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_GreatWaterfall</abilityDef>
+            <learningRequired>8500</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase">
+    <defName>NS_ScrollGreatVacuumBullet</defName>
+    <label>卷轴：风遁·真空大玉</label>
+    <description>较大的风压球沿途卷起生物与散落物品，带到目标位置并爆开造成范围风压。A级忍术，通过研读掌握；同时可以研习风属性。</description>
+    <statBases>
+      <MarketValue>1700</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_GreatVacuumBullet</abilityDef>
+            <learningRequired>8500</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+  </ThingDef>
+</Defs>

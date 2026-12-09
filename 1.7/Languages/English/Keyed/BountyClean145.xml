@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NBC_AwayObjective145>Off-map duty for {0} days, then automatic return.</NBC_AwayObjective145>
+  <NBC_AwayShort145>Off-map {0} days</NBC_AwayShort145>
+  <NBC_Deliver145>Deliver the requested supplies.</NBC_Deliver145>
+  <NBC_KillObjective145>Eliminate {0} targets.</NBC_KillObjective145>
+  <NBC_Cargo145>Cargo: {0}</NBC_Cargo145>
+  <NBC_NetPay145>Net pay: {0} ryo</NBC_NetPay145>
+  <NBC_Deposit145>Deposit: {0} ryo</NBC_Deposit145>
+  <NBC_MinNinjas145>At least {0} ninja</NBC_MinNinjas145>
+  <NBC_ControlXp145>Ninjutsu training: +{0} per participant</NBC_ControlXp145>
+  <NBC_ScoreLine145>Team score {0} / requirement {1}</NBC_ScoreLine145>
+  <NBC_Materials145>Materials: {0}</NBC_Materials145>
+  <NBC_DepositReturn145>Deposit returned: {0} ryo</NBC_DepositReturn145>
+  <NBC_RetiredShort145>Mission retired; {0} ryo deposit pending return.</NBC_RetiredShort145>
+  <NBC_WaitReturn145>Assigned colonists have not returned</NBC_WaitReturn145>
+  <NBC_TargetsPending145>Mission objective incomplete</NBC_TargetsPending145>
+  <NBC_ClaimAfterReturn145>Claim after return</NBC_ClaimAfterReturn145>
+  <NBC_Percent145> ({0}% reward)</NBC_Percent145>
+  <NBC_Preview145>Required {0} · team {1}
+Net pay {2} ryo{4} · Ninjutsu training +{3} each</NBC_Preview145>
+</LanguageData>

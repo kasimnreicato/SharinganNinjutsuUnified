@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SC_OcularControlRecovery.label>Sharingan control immunity</SC_OcularControlRecovery.label>
+  <SC_ChibakuCaptiveRelations.label>Chibaku captive record</SC_ChibakuCaptiveRelations.label>
+  <SC_OcularControlRecovery.description>One full day of immunity after a successful Sharingan genjutsu control. Shared across all casters and saved with the target. Rinnegan is always immune to Sharingan control.</SC_OcularControlRecovery.description>
+  <SC_ChibakuCaptiveRelations.description>Preserves the sealed captive's original faction identity for restoration after release.</SC_ChibakuCaptiveRelations.description>
+</LanguageData>

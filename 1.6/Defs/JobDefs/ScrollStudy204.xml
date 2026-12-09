@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs><JobDef><defName>NS_StudyNinjutsuScroll</defName><driverClass>NinjutsuSystem.JobDriver_StudyNinjutsuScroll</driverClass><reportString>正在学习忍术卷轴。</reportString><playerInterruptible>true</playerInterruptible><casualInterruptible>false</casualInterruptible></JobDef></Defs>

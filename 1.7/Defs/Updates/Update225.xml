@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update225</defName>
+    <version>2.0.225</version>
+    <sections>
+      <li>
+        <title>后台与流体性能优化</title>
+        <body>缓存组件查找和未变化的健康检查，组件列表替换或伤势变化时刷新。复用墙体与网格几何数据，仅上传三角形实际引用的顶点。1.7采用向量化水体运输、精确空白区域跳过及独立平流分段计算；所有计算完成后再结算碰撞和伤害。保留原有流体分辨率、碰撞步数、视觉档位和技能数值。</body>
+        <titleEnglish>Background and fluid performance</titleEnglish>
+        <bodyEnglish>Cache component lookups and unchanged contract health checks, invalidating after list or health changes. Reuse obstacle geometry and upload only referenced mesh vertices. RimWorld 1.7 uses vectorized water transport, exact dry-region skips and independent advection partitions joined before contacts and damage. Fluid resolution, collision substeps, visual quality and gameplay values are preserved.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+</Defs>

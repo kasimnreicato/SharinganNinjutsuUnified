@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NBG_Awakened>{0}的宇智波血统觉醒了，双眼开启写轮眼。</NBG_Awakened>
+  <NBF_AwakenedByakugan>{0}的血统觉醒了，双眼开启白眼。</NBF_AwakenedByakugan>
+  <NBF_AwakenedTwinEyes>{0}的融合血统觉醒了，双眼显现出写轮眼与白眼的异色双瞳！</NBF_AwakenedTwinEyes>
+  <NBF_UnknownParent>未知</NBF_UnknownParent>
+  <NBF_FusionLetterTitle>血统融合：{0}</NBF_FusionLetterTitle>
+  <NBF_FusionLetterBody>{0}在诞生时融合了父母（{1} 与 {2}）的忍者血脉，觉醒了稀有的「{3}」！\n\n随着成长（6岁时觉醒对应瞳术），这份崭新的血脉将展现出远超单一忍族的潜力。</NBF_FusionLetterBody>
+  <NBF_OtsutsukiLetterTitle>终极返祖：{0}</NBF_OtsutsukiLetterTitle>
+  <NBF_OtsutsukiLetterBody>奇迹降临！{0}继承并汇聚了来自 {1} 与 {2} 的多重古老忍族血脉，触发了传说中的血统返祖，觉醒「{3}」！\n\n此子天生兼具双瞳、仙人体与木遁潜质，注定震撼边缘世界。</NBF_OtsutsukiLetterBody>
+  <NBF_SettingsTab>血统融合</NBF_SettingsTab>
+  <NBF_SettingsHeader>血统融合与跨代返祖（Biotech）</NBF_SettingsHeader>
+  <NBF_SettingsSummary>当携带不同忍者血统（含隐性因子）的父母通过 Biotech 繁衍后代时，新生儿有概率觉醒全新的融合血统，并在多代汇聚三系血脉时触发大筒木返祖。</NBF_SettingsSummary>
+  <NBF_Tier2Chance>二阶双血统融合概率：{0}%</NBF_Tier2Chance>
+  <NBF_Tier3Chance>三阶大筒木返祖概率：{0}%</NBF_Tier3Chance>
+  <NBF_KeepRecessive>未融合时保留隐性血统因子</NBF_KeepRecessive>
+  <NBF_KeepRecessiveHelp>开启后，即使当代后代未触发融合，也有概率保留另一方亲代的零代谢隐性血统因子，便于下一代实现跨代融合与大筒木返祖。</NBF_KeepRecessiveHelp>
+  <NBF_RecipeOverview>融合配方一览：\n• 宇智波 + 千手 → 六道因缘血统（写轮眼、柱间兼容、轮回眼资格、自愈）\n• 千手 + 漩涡 → 森涡圣体血统（先天木遁、极致查克拉与仙术、断肢再生）\n• 宇智波 + 漩涡 → 赤瞳封躯血统（写轮眼反噬大幅减半、封印亲和、尾兽镇压）\n• 日向 + 宇智波 → 阴阳双瞳血统（6岁觉醒一侧写轮眼 + 一侧白眼异色双瞳）\n• 日向 + 漩涡 → 净眼潜质血统（超广白眼、半耗柔拳、看穿雾隐与敌方潜行）\n• 日向 + 千手 → 仙躯白眼血统（强力柔拳、八门损耗降低、仙术与自愈）\n• 宇智波 + 日向 +（千手或漩涡）跨代汇聚 → 大筒木返祖血统（终极三阶）</NBF_RecipeOverview>
+</LanguageData>

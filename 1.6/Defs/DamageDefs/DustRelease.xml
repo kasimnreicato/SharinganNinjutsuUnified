@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+
+  <!-- 尘遁·分子分解：护甲完全无效、穿透一切防护的独立伤害类型 -->
+  <DamageDef>
+    <defName>SC_MolecularDisintegration</defName>
+    <label>分子分解</label>
+    <workerClass>DamageWorker_AddInjury</workerClass>
+    <externalViolence>true</externalViolence>
+    <defaultArmorPenetration>9999</defaultArmorPenetration>
+    <harmAllLayersUntilOutside>true</harmAllLayersUntilOutside>
+    <minDamageToFragment>99999</minDamageToFragment>
+    <isExplosive>false</isExplosive>
+    <makesBlood>false</makesBlood>
+    <deathMessage>{0} 已被尘遁分子级分解，不留一丝残骸。</deathMessage>
+  </DamageDef>
+
+</Defs>

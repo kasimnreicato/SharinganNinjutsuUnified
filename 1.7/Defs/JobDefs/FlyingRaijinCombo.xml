@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <JobDef>
+    <defName>NS_FlyingRaijinComboWait</defName>
+    <driverClass>NinjutsuSystem.JobDriver_FlyingRaijinComboWait</driverClass>
+    <reportString>正在准备飞雷神二段。</reportString>
+  </JobDef>
+</Defs>

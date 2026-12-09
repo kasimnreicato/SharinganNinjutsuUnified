@@ -1,0 +1,14 @@
+<LanguageData>
+  <SC_SusanooRibsActive.label>Susanoo · initial</SC_SusanooRibsActive.label>
+  <SC_SusanooRibsActive.description>Incomplete protective ribs and enormous skeletal arms. Shield capacity 360; melee reach 4 cells; base strike damage floor 35, multiplied by 2 against buildings. Hits add a 60-degree long cone after 0.2 seconds and push surviving enemies up to 1 cells. The chakra sword appears and swings only during attacks; idle artwork is unarmed.</SC_SusanooRibsActive.description>
+  <SC_SusanooActive.label>Susanoo · skeleton</SC_SusanooActive.label>
+  <SC_SusanooActive.description>An unarmed skeletal torso with powerful empty fists. The bottom remains open. Shield capacity 600; melee reach 6 cells; base strike damage floor 65, multiplied by 3 against buildings. Hits add a 60-degree long cone after 0.2 seconds and push surviving enemies up to 1 cells. The chakra sword appears and swings only during attacks; idle artwork is unarmed.</SC_SusanooActive.description>
+  <SC_SusanooHalfActive.label>Susanoo · flesh</SC_SusanooHalfActive.label>
+  <SC_SusanooHalfActive.description>Sinew and flesh cover the skeleton; a chakra cloak forms around its unarmed body. Shield capacity 1200; melee reach 8 cells; base strike damage floor 110, multiplied by 4 against buildings. Hits add a 60-degree long cone after 0.2 seconds and push surviving enemies up to 2 cells. The chakra sword appears and swings only during attacks; idle artwork is unarmed.</SC_SusanooHalfActive.description>
+  <SC_SusanooArmorActive.label>Susanoo · tengu armor</SC_SusanooArmorActive.label>
+  <SC_SusanooArmorActive.description>Crow-tengu armor, mask and shoulder plates protect the upper body. Shield capacity 1600; melee reach 10 cells; base strike damage floor 180, multiplied by 5 against buildings. Hits add a 60-degree long cone after 0.2 seconds and push surviving enemies up to 2 cells. The chakra sword appears and swings only during attacks; idle artwork is unarmed.</SC_SusanooArmorActive.description>
+  <SC_SusanooLeggedActive.label>Susanoo · full armor</SC_SusanooLeggedActive.label>
+  <SC_SusanooLeggedActive.description>Tengu Susanoo with a 2,000-point shield and 14-cell melee reach. Minimum base slash damage 280, ×6 against buildings, followed by a cone slash and knockback.</SC_SusanooLeggedActive.description>
+  <SC_SusanooCompleteActive.label>Susanoo · perfect</SC_SusanooCompleteActive.label>
+  <SC_SusanooCompleteActive.description>The complete armored winged warrior, with the pilot at its forehead. Shield capacity 2400; melee reach 16 cells; base strike damage floor 420, multiplied by 8 against buildings. Hits add a 60-degree long cone after 0.2 seconds and push surviving enemies up to 4 cells. The chakra sword appears and swings only during attacks; idle artwork is unarmed.</SC_SusanooCompleteActive.description>
+</LanguageData>

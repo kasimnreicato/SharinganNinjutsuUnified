@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- These inert definitions let existing saves read and discard old abilities. -->
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>SC_DustReleaseGenkai</defName>
+    <label>已移除的尘遁技能</label>
+    <description>仅用于读取旧存档；载入后会自动从角色身上移除。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/DustRelease</iconPath>
+    <verbProperties><warmupTime>0</warmupTime><range>0</range><targetParams><canTargetSelf>true</canTargetSelf></targetParams></verbProperties>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>SC_DustReleaseKengai</defName>
+    <label>已移除的尘遁技能</label>
+    <description>仅用于读取旧存档；载入后会自动从角色身上移除。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/DustRelease</iconPath>
+    <verbProperties><warmupTime>0</warmupTime><range>0</range><targetParams><canTargetSelf>true</canTargetSelf></targetParams></verbProperties>
+  </AbilityDef>
+</Defs>

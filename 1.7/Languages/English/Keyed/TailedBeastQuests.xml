@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NSTBQ_InvalidBeast>The target must be a living tailed beast on the same map.</NSTBQ_InvalidBeast>
+  <NSTBQ_EyeRequired>Controlling a tailed beast requires a Mangekyo Sharingan or a higher eye stage.</NSTBQ_EyeRequired>
+  <NSTBQ_ControlFirst>First control the tailed beast using Mangekyo-level Sharingan genjutsu.</NSTBQ_ControlFirst>
+  <NSTBQ_NoReceiver>An allied human host must be within 6 cells. Clones cannot be hosts.</NSTBQ_NoReceiver>
+  <NSTBQ_ControlSuccess>{0} is controlled for 100 seconds. You can order movement/attacks or use Four Symbols Seal to choose a host.</NSTBQ_ControlSuccess>
+  <NSTBQ_ControlTip>Controller: {0}. About {1:0} seconds remain. When control ends it returns to the wild and rampages again.</NSTBQ_ControlTip>
+  <NSTBQ_SealSelf>Seal into yourself: {0}</NSTBQ_SealSelf>
+  <NSTBQ_SealOther>Choose host: {0}</NSTBQ_SealOther>
+  <NSTBQ_SealSuccess>{0} has been sealed inside {1}.</NSTBQ_SealSuccess>
+  <NSTBQ_TameAnger>{0} cannot be tamed! The taming attempt has enraged it.</NSTBQ_TameAnger>
+  <NSTBQ_Move>Genjutsu order: move</NSTBQ_Move>
+  <NSTBQ_Attack>Genjutsu order: attack</NSTBQ_Attack>
+  <NSTBQ_ControlOrder>Available only during genjutsu control. When control ends, orders stop and the beast resumes its rampage.</NSTBQ_ControlOrder>
+</LanguageData>

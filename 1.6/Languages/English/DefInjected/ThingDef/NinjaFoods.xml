@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NS_RamenMiso.label>Ichiraku miso chashu ramen</NS_RamenMiso.label>
+  <NS_RamenMiso.description>A ninja cuisine specialty. Can be purchased from selected ninja caravans or cooked at a fueled or electric stove.</NS_RamenMiso.description>
+  <NS_RamenTonkotsu.label>Ichiraku tonkotsu ramen</NS_RamenTonkotsu.label>
+  <NS_RamenTonkotsu.description>A ninja cuisine specialty. Can be purchased from selected ninja caravans or cooked at a fueled or electric stove.</NS_RamenTonkotsu.description>
+  <NS_RamenShoyu.label>Ichiraku shoyu chicken ramen</NS_RamenShoyu.label>
+  <NS_RamenShoyu.description>A ninja cuisine specialty. Can be purchased from selected ninja caravans or cooked at a fueled or electric stove.</NS_RamenShoyu.description>
+  <NS_RamenSeafood.label>Ichiraku shio seafood ramen</NS_RamenSeafood.label>
+  <NS_RamenSeafood.description>A ninja cuisine specialty. Can be purchased from selected ninja caravans or cooked at a fueled or electric stove.</NS_RamenSeafood.description>
+  <NS_Dango.label>three-color dango</NS_Dango.label>
+  <NS_Dango.description>A ninja cuisine specialty. Can be purchased from selected ninja caravans or cooked at a fueled or electric stove.</NS_Dango.description>
+  <NS_Onigiri.label>onigiri</NS_Onigiri.label>
+  <NS_Onigiri.description>A ninja cuisine specialty. Can be purchased from selected ninja caravans or cooked at a fueled or electric stove.</NS_Onigiri.description>
+  <NS_Daifuku.label>daifuku mochi</NS_Daifuku.label>
+  <NS_Daifuku.description>A ninja cuisine specialty. Can be purchased from selected ninja caravans or cooked at a fueled or electric stove.</NS_Daifuku.description>
+  <NS_RedBeanSoup.label>sweet red bean soup</NS_RedBeanSoup.label>
+  <NS_RedBeanSoup.description>A ninja cuisine specialty. Can be purchased from selected ninja caravans or cooked at a fueled or electric stove.</NS_RedBeanSoup.description>
+  <NS_RedBeanCake.label>red bean rice cake</NS_RedBeanCake.label>
+  <NS_RedBeanCake.description>A ninja cuisine specialty. Can be purchased from selected ninja caravans or cooked at a fueled or electric stove.</NS_RedBeanCake.description>
+</LanguageData>

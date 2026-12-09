@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <EDO_NeedHumanCorpse>秽土转生第一步：选择一具人形遗体作为复活对象。</EDO_NeedHumanCorpse>
+  <EDO_NeedVessel>选择另一具人形遗体或活人形载体：与复活遗体相距12格内、处于不同格子即可，无需贴邻。Esc取消。</EDO_NeedVessel>
+  <EDO_AtLimit>同时控制的秽土体已达上限（{0}个）。提升熟练度可以增加上限。</EDO_AtLimit>
+  <EDO_CoffinRises>保存着{0}的木棺正在升起。选中棺材可打开。</EDO_CoffinRises>
+  <EDO_Summoned>{0}的木棺开启，{1}现身。</EDO_Summoned>
+  <EDO_OutOfControl>{0} 的查克拉压制失效，已挣脱术式束缚并转入狂暴。</EDO_OutOfControl>
+  <EDO_Suppressed>施术者：{0}　自身查克拉上限：{1}　施术者查克拉上限：{2}</EDO_Suppressed>
+  <EDO_Adjacent>复活遗体与载体须在不同格子，彼此距离不超过12格。</EDO_Adjacent>
+  <EDO_TooFar>载体须在施术者16格范围内。</EDO_TooFar>
+  <EDO_RitualFailed>准备未完成：请检查目标位置、控制名额和查克拉；原目标尚未消耗。</EDO_RitualFailed>
+  <EDO_Open>打开棺材</EDO_Open>
+  <EDO_OpenHelp>打开木棺，释放内部的秽土体。施术者查克拉上限不高于复活对象时，秽土体会立即失控。</EDO_OpenHelp>
+  <EDO_Rising>木棺正在升起。</EDO_Rising>
+  <EDO_ModeDirect>直接秽土：准备后立即现身</EDO_ModeDirect>
+  <EDO_ModeWaiting>等待秽土：准备并保存角色</EDO_ModeWaiting>
+  <EDO_NotReady>冷却中或查克拉不足</EDO_NotReady>
+  <EDO_DeployName>召唤棺材：{0}</EDO_DeployName>
+  <EDO_DeployFailed>无法在此召唤：请检查30格范围、落点、控制名额及待召唤记录。</EDO_DeployFailed>
+  <EDO_DirectForming>{0}正在由纸片重塑。</EDO_DirectForming>
+  <EDO_WaitForming>正在保存{0}的秽土准备。</EDO_WaitForming>
+  <EDO_Stored>{0}已准备完成，可从秽土转生的名字列表召唤。</EDO_Stored>
+  <EDO_DirectReady>{0}完成直接秽土，{1}现身。</EDO_DirectReady>
+</LanguageData>

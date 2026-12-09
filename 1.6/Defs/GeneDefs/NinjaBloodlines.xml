@@ -1,0 +1,376 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <GeneCategoryDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>NS_NinjaBloodlines</defName>
+    <label>忍者血统</label>
+    <displayPriorityInXenotype>150</displayPriorityInXenotype>
+  </GeneCategoryDef>
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>NS_UchihaBloodline</defName>
+    <label>宇智波血统</label>
+    <labelShortAdj>宇智波</labelShortAdj>
+    <description>宇智波一族的遗传血统。生物年龄在4至15岁之间随机自动觉醒双眼单勾玉写轮眼；保留已有的高阶瞳术，不替换义眼或缺失的眼睛。可遗传，自然出现率约2%，三大血统中相对常见。 与其他忍者血统（含日向）互斥，同一人只能生效一种血统。</description>
+    <geneClass>NinjutsuSystem.Gene_NinjaBloodline</geneClass>
+    <displayCategory>NS_NinjaBloodlines</displayCategory>
+    <displayOrderInCategory>0</displayOrderInCategory>
+    <iconPath>UI/Abilities/SharinganInsight</iconPath>
+    <minAgeActive>4</minAgeActive>
+    <biostatCpx>3</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <selectionWeight>0.25</selectionWeight>
+    <marketValueFactor>1.5</marketValueFactor>
+    <passOnDirectly>true</passOnDirectly>
+    <customEffectDescriptions>
+      <li>4至15岁之间随机觉醒双眼单勾玉写轮眼（保留已有瞳术）</li>
+    </customEffectDescriptions>
+    <exclusionTags>
+      <li>NS_NinjaClanBloodline</li>
+    </exclusionTags>
+  </GeneDef>
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>NS_UzumakiBloodline</defName>
+    <label>漩涡血统</label>
+    <labelShortAdj>漩涡</labelShortAdj>
+    <description>漩涡一族的遗传血统。额外1000查克拉上限，查克拉恢复速度×4，活动中也可恢复；身体生命力×2.5，伤口自然恢复×4，免疫增长×2.5，受到伤害×0.8。可遗传，自然出现率约0.8%，稀有度与基因包价值高于宇智波、低于千手。 与其他忍者血统（含日向）互斥，同一人只能生效一种血统。</description>
+    <geneClass>NinjutsuSystem.Gene_NinjaBloodline</geneClass>
+    <displayCategory>NS_NinjaBloodlines</displayCategory>
+    <displayOrderInCategory>10</displayOrderInCategory>
+    <iconPath>UI/Abilities/SealEightTrigramsSeal</iconPath>
+    <minAgeActive>0</minAgeActive>
+    <biostatCpx>5</biostatCpx>
+    <biostatMet>-3</biostatMet>
+    <selectionWeight>0.1</selectionWeight>
+    <marketValueFactor>3</marketValueFactor>
+    <passOnDirectly>true</passOnDirectly>
+    <statFactors>
+      <InjuryHealingFactor>4</InjuryHealingFactor>
+      <ImmunityGainSpeed>2.5</ImmunityGainSpeed>
+      <IncomingDamageFactor>0.8</IncomingDamageFactor>
+    </statFactors>
+    <customEffectDescriptions>
+      <li>查克拉上限 +1000</li>
+      <li>查克拉恢复 ×4，活动中持续恢复</li>
+      <li>身体生命力 ×2.5</li>
+    </customEffectDescriptions>
+    <exclusionTags>
+      <li>NS_NinjaClanBloodline</li>
+    </exclusionTags>
+  </GeneDef>
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>NS_SenjuBloodline</defName>
+    <label>千手血统</label>
+    <labelShortAdj>千手</labelShortAdj>
+    <description>千手一族极为罕见的遗传血统。额外3000查克拉上限，查克拉恢复速度×6，活动中也可恢复；身体生命力×4，伤口自然恢复×12，免疫增长×4，受到伤害×0.5。每秒自动为最多6处最重伤口各恢复2点，包括旧伤；每个游戏日最多再生一处缺失部位，不替换义体，不复活死人。可遗传，自然出现率约0.2%，三大血统中最稀有、基因包最贵重。 与其他忍者血统（含日向）互斥，同一人只能生效一种血统。</description>
+    <geneClass>NinjutsuSystem.Gene_NinjaBloodline</geneClass>
+    <displayCategory>NS_NinjaBloodlines</displayCategory>
+    <displayOrderInCategory>20</displayOrderInCategory>
+    <iconPath>UI/Abilities/MysticalPalm</iconPath>
+    <minAgeActive>0</minAgeActive>
+    <biostatCpx>8</biostatCpx>
+    <biostatMet>-5</biostatMet>
+    <selectionWeight>0.02</selectionWeight>
+    <marketValueFactor>6</marketValueFactor>
+    <passOnDirectly>true</passOnDirectly>
+    <statFactors>
+      <InjuryHealingFactor>12</InjuryHealingFactor>
+      <ImmunityGainSpeed>4</ImmunityGainSpeed>
+      <IncomingDamageFactor>0.5</IncomingDamageFactor>
+    </statFactors>
+    <customEffectDescriptions>
+      <li>查克拉上限 +3000</li>
+      <li>查克拉恢复 ×6，活动中持续恢复</li>
+      <li>身体生命力 ×4</li>
+      <li>每秒治疗最多6处伤口，各2点；可治疗旧伤</li>
+      <li>每个游戏日最多再生一处缺失部位</li>
+    </customEffectDescriptions>
+    <exclusionTags>
+      <li>NS_NinjaClanBloodline</li>
+    </exclusionTags>
+  </GeneDef>
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>NS_Bloodline_RikudoFate</defName>
+    <label>六道因缘血统</label>
+    <labelShortAdj>六道因缘</labelShortAdj>
+    <description>宇智波与千手两族血统在后代中自然交汇形成的融合血统。结合了因陀罗的瞳力与阿修罗的仙人体，4至15岁之间随机双眼自动觉醒单勾玉写轮眼，且先天兼容柱间细胞，拥有万花筒或永恒万花筒时无需额外移植即可满足轮回眼觉醒条件，并具备木遁修行资格。仅通过通婚繁衍觉醒，不会随机生成。与其他忍者血统互斥，同一人只能生效一种。</description>
+    <geneClass>NinjutsuSystem.Gene_NinjaBloodline</geneClass>
+    <displayCategory>NS_NinjaBloodlines</displayCategory>
+    <displayOrderInCategory>100</displayOrderInCategory>
+    <iconPath>UI/Abilities/Rinnegan</iconPath>
+    <minAgeActive>0</minAgeActive>
+    <biostatCpx>9</biostatCpx>
+    <biostatMet>-5</biostatMet>
+    <selectionWeight>0</selectionWeight>
+    <canGenerateInGeneSet>false</canGenerateInGeneSet>
+    <marketValueFactor>7</marketValueFactor>
+    <passOnDirectly>true</passOnDirectly>
+    <statFactors>
+      <InjuryHealingFactor>6</InjuryHealingFactor>
+      <ImmunityGainSpeed>3</ImmunityGainSpeed>
+      <IncomingDamageFactor>0.65</IncomingDamageFactor>
+    </statFactors>
+    <customEffectDescriptions>
+      <li>查克拉上限 +2000，查克拉恢复 ×5（活动中持续恢复），身体生命力 ×3</li>
+      <li>4至15岁之间随机觉醒双眼单勾玉写轮眼；瞳力上限 ×1.2、恢复 ×1.5、消耗减半、反噬 -30%</li>
+      <li>先天兼容柱间细胞，万花筒或永恒万花筒可直接开启轮回眼，具备木遁学习资格</li>
+      <li>每秒治疗最多3处伤口，各1.2点；仙术吸收 ×1.25，尾兽暴走压力 -30%，全属性修行 ×1.2</li>
+    </customEffectDescriptions>
+    <exclusionTags>
+      <li>NS_NinjaClanBloodline</li>
+    </exclusionTags>
+  </GeneDef>
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>NS_Bloodline_SenjuUzumaki</defName>
+    <label>森涡圣体血统</label>
+    <labelShortAdj>森涡圣体</labelShortAdj>
+    <description>千手与漩涡两支仙人体血脉再度汇聚而成的极致体魄血统。天生觉醒木遁血继限界并继承漩涡封印术亲和，兼具恐怖的查克拉总量、仙术自然能量吸收与伤势再生能力。仅通过通婚繁衍觉醒，不会随机生成。与其他忍者血统互斥，同一人只能生效一种。</description>
+    <geneClass>NinjutsuSystem.Gene_NinjaBloodline</geneClass>
+    <displayCategory>NS_NinjaBloodlines</displayCategory>
+    <displayOrderInCategory>110</displayOrderInCategory>
+    <iconPath>UI/Abilities/Mokuton/MokutonBloodline</iconPath>
+    <minAgeActive>0</minAgeActive>
+    <biostatCpx>10</biostatCpx>
+    <biostatMet>-5</biostatMet>
+    <selectionWeight>0</selectionWeight>
+    <canGenerateInGeneSet>false</canGenerateInGeneSet>
+    <marketValueFactor>8</marketValueFactor>
+    <passOnDirectly>true</passOnDirectly>
+    <statFactors>
+      <InjuryHealingFactor>14</InjuryHealingFactor>
+      <ImmunityGainSpeed>4.5</ImmunityGainSpeed>
+      <IncomingDamageFactor>0.45</IncomingDamageFactor>
+    </statFactors>
+    <customEffectDescriptions>
+      <li>查克拉上限 +3500，查克拉恢复 ×7（活动中持续恢复），身体生命力 ×4.5</li>
+      <li>先天木遁血继限界，兼容柱间细胞，继承漩涡封印术亲和</li>
+      <li>仙术自然能量吸收 ×1.6，尾兽暴走压力 -30%，全属性修行 ×1.2</li>
+      <li>每秒治疗最多6处伤口，各2点（含旧伤）；每个游戏日最多再生一处缺失部位</li>
+    </customEffectDescriptions>
+    <exclusionTags>
+      <li>NS_NinjaClanBloodline</li>
+    </exclusionTags>
+  </GeneDef>
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>NS_Bloodline_UchihaUzumaki</defName>
+    <label>赤瞳封躯血统</label>
+    <labelShortAdj>赤瞳封躯</labelShortAdj>
+    <description>宇智波瞳力与漩涡强韧生命力交融而成的血统。4至15岁之间随机自动觉醒双眼单勾玉写轮眼，充沛的漩涡查克拉与封印亲和大幅缓解万花筒瞳术的消耗与反噬，同时大幅压制尾兽暴走风险。仅通过通婚繁衍觉醒，不会随机生成。与其他忍者血统互斥，同一人只能生效一种。</description>
+    <geneClass>NinjutsuSystem.Gene_NinjaBloodline</geneClass>
+    <displayCategory>NS_NinjaBloodlines</displayCategory>
+    <displayOrderInCategory>120</displayOrderInCategory>
+    <iconPath>UI/Abilities/Mangekyo</iconPath>
+    <minAgeActive>0</minAgeActive>
+    <biostatCpx>7</biostatCpx>
+    <biostatMet>-4</biostatMet>
+    <selectionWeight>0</selectionWeight>
+    <canGenerateInGeneSet>false</canGenerateInGeneSet>
+    <marketValueFactor>5</marketValueFactor>
+    <passOnDirectly>true</passOnDirectly>
+    <statFactors>
+      <InjuryHealingFactor>4</InjuryHealingFactor>
+      <ImmunityGainSpeed>2.5</ImmunityGainSpeed>
+      <IncomingDamageFactor>0.8</IncomingDamageFactor>
+    </statFactors>
+    <customEffectDescriptions>
+      <li>查克拉上限 +1200，查克拉恢复 ×4（活动中持续恢复），身体生命力 ×2.5</li>
+      <li>4至15岁之间随机觉醒双眼单勾玉写轮眼；瞳力上限 ×1.35、恢复 ×1.5、消耗减半、反噬 -50%</li>
+      <li>继承漩涡封印术亲和；作为人柱力时尾兽暴走压力 -50%</li>
+    </customEffectDescriptions>
+    <exclusionTags>
+      <li>NS_NinjaClanBloodline</li>
+    </exclusionTags>
+  </GeneDef>
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>NS_Bloodline_YinYangEyes</defName>
+    <label>阴阳双瞳血统</label>
+    <labelShortAdj>阴阳双瞳</labelShortAdj>
+    <description>宇智波与日向两大瞳术世家结合诞生的罕见异色双瞳血统。生物年龄在4至15岁之间随机时，一侧自然眼觉醒单勾玉写轮眼，另一侧自然眼觉醒白眼，可同时修习两族瞳术与柔拳体术。仅通过通婚繁衍觉醒，不会随机生成。与其他忍者血统互斥，同一人只能生效一种。</description>
+    <geneClass>NinjutsuSystem.Gene_NinjaBloodline</geneClass>
+    <displayCategory>NS_NinjaBloodlines</displayCategory>
+    <displayOrderInCategory>130</displayOrderInCategory>
+    <iconPath>UI/Abilities/Custom168/SC_HypnosisEyeDual</iconPath>
+    <minAgeActive>0</minAgeActive>
+    <biostatCpx>7</biostatCpx>
+    <biostatMet>-3</biostatMet>
+    <selectionWeight>0</selectionWeight>
+    <canGenerateInGeneSet>false</canGenerateInGeneSet>
+    <marketValueFactor>5</marketValueFactor>
+    <passOnDirectly>true</passOnDirectly>
+    <statFactors>
+      <InjuryHealingFactor>1.5</InjuryHealingFactor>
+      <ImmunityGainSpeed>1.3</ImmunityGainSpeed>
+      <IncomingDamageFactor>0.9</IncomingDamageFactor>
+    </statFactors>
+    <customEffectDescriptions>
+      <li>查克拉上限 +600，查克拉恢复 ×2.5（活动中持续恢复），身体生命力 ×1.5</li>
+      <li>4至15岁之间随机觉醒异色双瞳（一侧单勾玉写轮眼、一侧白眼，保留已有瞳术）</li>
+      <li>兼具宇智波瞳术亲和（消耗减半）与日向白眼血统；白眼视野 ×1.2，柔拳伤害 ×1.15</li>
+    </customEffectDescriptions>
+    <exclusionTags>
+      <li>NS_NinjaClanBloodline</li>
+    </exclusionTags>
+  </GeneDef>
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>NS_Bloodline_JoganVessel</defName>
+    <label>净眼潜质血统</label>
+    <labelShortAdj>净眼潜质</labelShortAdj>
+    <description>日向白眼与漩涡庞大查克拉结合后显现出的纯净洞察血统。4至15岁之间随机双眼自动觉醒白眼，大幅拓展白眼侦测半径并减半白眼与柔拳的查克拉消耗，能看穿雾隐术遮蔽与敌方潜行渗透，同时继承漩涡封印术亲和。仅通过通婚繁衍觉醒，不会随机生成。与其他忍者血统互斥，同一人只能生效一种。</description>
+    <geneClass>NinjutsuSystem.Gene_NinjaBloodline</geneClass>
+    <displayCategory>NS_NinjaBloodlines</displayCategory>
+    <displayOrderInCategory>140</displayOrderInCategory>
+    <iconPath>Things/Items/ByakuganEye</iconPath>
+    <minAgeActive>0</minAgeActive>
+    <biostatCpx>7</biostatCpx>
+    <biostatMet>-3</biostatMet>
+    <selectionWeight>0</selectionWeight>
+    <canGenerateInGeneSet>false</canGenerateInGeneSet>
+    <marketValueFactor>5</marketValueFactor>
+    <passOnDirectly>true</passOnDirectly>
+    <statFactors>
+      <InjuryHealingFactor>4</InjuryHealingFactor>
+      <ImmunityGainSpeed>2.5</ImmunityGainSpeed>
+      <IncomingDamageFactor>0.8</IncomingDamageFactor>
+    </statFactors>
+    <customEffectDescriptions>
+      <li>查克拉上限 +1000，查克拉恢复 ×4（活动中持续恢复），身体生命力 ×2.5</li>
+      <li>4至15岁之间随机觉醒双眼白眼；白眼视野 ×1.35，白眼与柔拳查克拉消耗减半，柔拳伤害 ×1.25</li>
+      <li>先天洞察：可看穿雾隐术遮蔽与敌方潜行渗透；继承漩涡封印术亲和</li>
+    </customEffectDescriptions>
+    <exclusionTags>
+      <li>NS_NinjaClanBloodline</li>
+    </exclusionTags>
+  </GeneDef>
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>NS_Bloodline_SageByakugan</defName>
+    <label>仙躯白眼血统</label>
+    <labelShortAdj>仙躯白眼</labelShortAdj>
+    <description>日向柔拳瞳术与千手强横体魄结合而成的近战体术血统。4至15岁之间随机双眼自动觉醒白眼，柔拳杀伤力大幅跃升，八门遁甲带来的肉体损耗显著降低，并兼具可观的自然能量吸收与伤口自愈。仅通过通婚繁衍觉醒，不会随机生成。与其他忍者血统互斥，同一人只能生效一种。</description>
+    <geneClass>NinjutsuSystem.Gene_NinjaBloodline</geneClass>
+    <displayCategory>NS_NinjaBloodlines</displayCategory>
+    <displayOrderInCategory>150</displayOrderInCategory>
+    <iconPath>UI/Abilities/SageMode</iconPath>
+    <minAgeActive>0</minAgeActive>
+    <biostatCpx>8</biostatCpx>
+    <biostatMet>-4</biostatMet>
+    <selectionWeight>0</selectionWeight>
+    <canGenerateInGeneSet>false</canGenerateInGeneSet>
+    <marketValueFactor>6</marketValueFactor>
+    <passOnDirectly>true</passOnDirectly>
+    <statFactors>
+      <InjuryHealingFactor>8</InjuryHealingFactor>
+      <ImmunityGainSpeed>3.2</ImmunityGainSpeed>
+      <IncomingDamageFactor>0.6</IncomingDamageFactor>
+    </statFactors>
+    <customEffectDescriptions>
+      <li>查克拉上限 +2200，查克拉恢复 ×5（活动中持续恢复），身体生命力 ×3.5</li>
+      <li>4至15岁之间随机觉醒双眼白眼；白眼视野 ×1.2，白眼与柔拳消耗 -25%，柔拳伤害 ×1.35</li>
+      <li>仙术自然能量吸收 ×1.25，八门遁甲损耗 -30%；每秒治疗最多4处伤口，各1.5点</li>
+    </customEffectDescriptions>
+    <exclusionTags>
+      <li>NS_NinjaClanBloodline</li>
+    </exclusionTags>
+  </GeneDef>
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>NS_Bloodline_Otsutsuki</defName>
+    <label>大筒木返祖血统</label>
+    <labelShortAdj>大筒木</labelShortAdj>
+    <description>跨越世代汇聚宇智波、日向以及千手或漩涡血脉后，极罕见触发的终极返祖血统。集双瞳、仙人体、先天木遁、柱间细胞兼容与封印术亲和于一身，拥有凌驾所有凡俗忍族的查克拉、体魄与全属性修行天赋。仅通过多代通婚返祖觉醒，不会随机生成。与其他忍者血统互斥，同一人只能生效一种。</description>
+    <geneClass>NinjutsuSystem.Gene_NinjaBloodline</geneClass>
+    <displayCategory>NS_NinjaBloodlines</displayCategory>
+    <displayOrderInCategory>200</displayOrderInCategory>
+    <iconPath>Things/Items/RinneganEye</iconPath>
+    <minAgeActive>0</minAgeActive>
+    <biostatCpx>12</biostatCpx>
+    <biostatMet>-6</biostatMet>
+    <selectionWeight>0</selectionWeight>
+    <canGenerateInGeneSet>false</canGenerateInGeneSet>
+    <marketValueFactor>12</marketValueFactor>
+    <passOnDirectly>true</passOnDirectly>
+    <statFactors>
+      <InjuryHealingFactor>16</InjuryHealingFactor>
+      <ImmunityGainSpeed>5</ImmunityGainSpeed>
+      <IncomingDamageFactor>0.4</IncomingDamageFactor>
+    </statFactors>
+    <customEffectDescriptions>
+      <li>查克拉上限 +5000，查克拉恢复 ×8（活动中持续恢复），身体生命力 ×5</li>
+      <li>4至15岁之间随机觉醒异色双瞳（写轮眼 + 白眼），万花筒或永恒万花筒可直接开启轮回眼</li>
+      <li>瞳力上限 ×1.5、恢复 ×2、消耗 ×0.4、反噬 -65%；白眼视野 ×1.35、消耗减半、柔拳伤害 ×1.35，可看穿雾隐与潜行</li>
+      <li>先天木遁、柱间细胞兼容与封印术亲和；仙术吸收 ×1.8，全属性修行 ×1.5，八门损耗 -30%，尾兽暴走压力 -60%</li>
+      <li>每秒治疗最多6处伤口，各2点（含旧伤）；每个游戏日最多再生一处缺失部位</li>
+    </customEffectDescriptions>
+    <exclusionTags>
+      <li>NS_NinjaClanBloodline</li>
+    </exclusionTags>
+  </GeneDef>
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>NS_Recessive_Uchiha</defName>
+    <label>隐性宇智波因子</label>
+    <labelShortAdj>隐性宇智波</labelShortAdj>
+    <description>未在当代显现的宇智波隐性血统因子，本身不提供数值加成也不消耗代谢。携带者与拥有其他忍者血统的伴侣繁衍后代时，可触发跨代血统融合或大筒木返祖。</description>
+    <displayCategory>NS_NinjaBloodlines</displayCategory>
+    <displayOrderInCategory>300</displayOrderInCategory>
+    <iconPath>UI/Abilities/SharinganInsight</iconPath>
+    <minAgeActive>0</minAgeActive>
+    <biostatCpx>0</biostatCpx>
+    <biostatMet>0</biostatMet>
+    <selectionWeight>0</selectionWeight>
+    <canGenerateInGeneSet>false</canGenerateInGeneSet>
+    <passOnDirectly>true</passOnDirectly>
+    <customEffectDescriptions>
+      <li>不提供直接加成，不消耗代谢，可在繁衍后代时参与跨代血统融合与大筒木返祖</li>
+    </customEffectDescriptions>
+  </GeneDef>
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>NS_Recessive_Uzumaki</defName>
+    <label>隐性漩涡因子</label>
+    <labelShortAdj>隐性漩涡</labelShortAdj>
+    <description>未在当代显现的漩涡隐性血统因子，本身不提供数值加成也不消耗代谢。携带者与拥有其他忍者血统的伴侣繁衍后代时，可触发跨代血统融合或大筒木返祖。</description>
+    <displayCategory>NS_NinjaBloodlines</displayCategory>
+    <displayOrderInCategory>310</displayOrderInCategory>
+    <iconPath>UI/Abilities/SealEightTrigramsSeal</iconPath>
+    <minAgeActive>0</minAgeActive>
+    <biostatCpx>0</biostatCpx>
+    <biostatMet>0</biostatMet>
+    <selectionWeight>0</selectionWeight>
+    <canGenerateInGeneSet>false</canGenerateInGeneSet>
+    <passOnDirectly>true</passOnDirectly>
+    <customEffectDescriptions>
+      <li>不提供直接加成，不消耗代谢，可在繁衍后代时参与跨代血统融合与大筒木返祖</li>
+    </customEffectDescriptions>
+  </GeneDef>
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>NS_Recessive_Senju</defName>
+    <label>隐性千手因子</label>
+    <labelShortAdj>隐性千手</labelShortAdj>
+    <description>未在当代显现的千手隐性血统因子，本身不提供数值加成也不消耗代谢。携带者与拥有其他忍者血统的伴侣繁衍后代时，可触发跨代血统融合或大筒木返祖。</description>
+    <displayCategory>NS_NinjaBloodlines</displayCategory>
+    <displayOrderInCategory>320</displayOrderInCategory>
+    <iconPath>UI/Abilities/MysticalPalm</iconPath>
+    <minAgeActive>0</minAgeActive>
+    <biostatCpx>0</biostatCpx>
+    <biostatMet>0</biostatMet>
+    <selectionWeight>0</selectionWeight>
+    <canGenerateInGeneSet>false</canGenerateInGeneSet>
+    <passOnDirectly>true</passOnDirectly>
+    <customEffectDescriptions>
+      <li>不提供直接加成，不消耗代谢，可在繁衍后代时参与跨代血统融合与大筒木返祖</li>
+    </customEffectDescriptions>
+  </GeneDef>
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>NS_Recessive_Hyuga</defName>
+    <label>隐性日向因子</label>
+    <labelShortAdj>隐性日向</labelShortAdj>
+    <description>未在当代显现的日向隐性血统因子，本身不提供数值加成也不消耗代谢。携带者与拥有其他忍者血统的伴侣繁衍后代时，可触发跨代血统融合或大筒木返祖。</description>
+    <displayCategory>NS_NinjaBloodlines</displayCategory>
+    <displayOrderInCategory>330</displayOrderInCategory>
+    <iconPath>Things/Items/ByakuganEye</iconPath>
+    <minAgeActive>0</minAgeActive>
+    <biostatCpx>0</biostatCpx>
+    <biostatMet>0</biostatMet>
+    <selectionWeight>0</selectionWeight>
+    <canGenerateInGeneSet>false</canGenerateInGeneSet>
+    <passOnDirectly>true</passOnDirectly>
+    <customEffectDescriptions>
+      <li>不提供直接加成，不消耗代谢，可在繁衍后代时参与跨代血统融合与大筒木返祖</li>
+    </customEffectDescriptions>
+  </GeneDef>
+</Defs>

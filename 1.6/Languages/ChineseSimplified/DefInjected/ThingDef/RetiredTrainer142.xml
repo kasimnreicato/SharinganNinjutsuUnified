@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SC_RetiredTrainer.label>失效忍术训练器</SC_RetiredTrainer.label>
+  <SC_RetiredTrainer.description>旧存档保留设施。忍术靠卷轴学习，瞳术需要对应眼睛。</SC_RetiredTrainer.description>
+</LanguageData>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NS_BeastSignatureSandRoot.label>sand binding</NS_BeastSignatureSandRoot.label>
+  <NS_BeastSignatureSandRoot.description>Grasping sand temporarily prevents movement.</NS_BeastSignatureSandRoot.description>
+  <NS_BeastSignatureSandSeal.label>sand seal</NS_BeastSignatureSandSeal.label>
+  <NS_BeastSignatureSandSeal.description>Sand blocks the chakra pathways and temporarily prevents chakra casting.</NS_BeastSignatureSandSeal.description>
+  <NS_BeastSignatureBlueBurn.label>blue-flame burn</NS_BeastSignatureBlueBurn.label>
+  <NS_BeastSignatureBlueBurn.description>Blue chakra flames steadily burn the body.</NS_BeastSignatureBlueBurn.description>
+  <NS_BeastSignatureLavaSlow.label>clinging lava</NS_BeastSignatureLavaSlow.label>
+  <NS_BeastSignatureLavaSlow.description>Viscous lava slows movement.</NS_BeastSignatureLavaSlow.description>
+  <NS_BeastSignatureAcidArmor.label>corrosive foam</NS_BeastSignatureAcidArmor.label>
+  <NS_BeastSignatureAcidArmor.description>Caustic foam reduces sharp and blunt armor by 60 percentage points.</NS_BeastSignatureAcidArmor.description>
+  <NS_BeastSignaturePowderAim.label>obscuring scale powder</NS_BeastSignaturePowderAim.label>
+  <NS_BeastSignaturePowderAim.description>Airborne scales reduce shooting accuracy to 35% of normal.</NS_BeastSignaturePowderAim.description>
+  <NS_BeastSignatureInkSlow.label>sticky ink</NS_BeastSignatureInkSlow.label>
+  <NS_BeastSignatureInkSlow.description>Ink from the decoy reduces movement speed by 80%.</NS_BeastSignatureInkSlow.description>
+  <NS_BeastSignatureBoilSpeed.label>boil release charge</NS_BeastSignatureBoilSpeed.label>
+  <NS_BeastSignatureBoilSpeed.description>Boiling chakra powers a high-speed charge along a legal path.</NS_BeastSignatureBoilSpeed.description>
+</LanguageData>

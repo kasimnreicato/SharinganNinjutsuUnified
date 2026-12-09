@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NUI_PageTraining>Training and learning</NUI_PageTraining>
+  <NUI_PageBody>Stamina and gates</NUI_PageBody>
+  <NUI_PageCombat>Combat and damage</NUI_PageCombat>
+  <NUI_PageAutomaticCombat>Automatic combat</NUI_PageAutomaticCombat>
+  <NUI_PageEyes>Eyes and evolution</NUI_PageEyes>
+  <NUI_PageDisplay>Effects and HUD</NUI_PageDisplay>
+  <NUI_FriendlyAutomaticCombat>Friendly auto-casting</NUI_FriendlyAutomaticCombat>
+  <NUI_EnemyTactics>Enemy tactics</NUI_EnemyTactics>
+  <NUI_OpenUpdateNotes>View update notes</NUI_OpenUpdateNotes>
+  <NUI_LearningSpeedHelp>Affects how quickly pawns learn a jutsu from scrolls or from a mentor.</NUI_LearningSpeedHelp>
+  <NUI_MasterySpeedHelp>Affects mastery gained by using a jutsu.</NUI_MasterySpeedHelp>
+  <NUI_EyesAppearance>Eye appearance</NUI_EyesAppearance>
+  <NUI_RareEnemyNinjas>Rare enemy shinobi</NUI_RareEnemyNinjas>
+  <NUI_EyeEvolution>Evolution and Izanagi</NUI_EyeEvolution>
+  <NUI_EyeImplants>Implants and Susanoo</NUI_EyeImplants>
+  <NUI_WoodBalance>Damage and chakra cost</NUI_WoodBalance>
+  <NUI_WoodCells>Hashirama cells</NUI_WoodCells>
+  <NUI_WoodSummons>Summons and clones</NUI_WoodSummons>
+  <NUI_WoodField>Vegetation and control</NUI_WoodField>
+  <NUI_WoodProduction>Construction and crafting</NUI_WoodProduction>
+  <NUI_WoodAIAndEffects>Auto-casting and effects</NUI_WoodAIAndEffects>
+</LanguageData>

@@ -1,0 +1,126 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="Human">
+    <defName>NH_NarutoOriginalHuman</defName>
+    <label>漩涡鸣人</label>
+    <description>第四次忍界大战结束后的漩涡鸣人真身。具有独立的九尾封印与完美人柱力。他可以被击倒，但不会被杀死。击倒后可以俘虏并招募，九尾封印与鸣人专属绑定，无法通过手术转移。</description>
+    <thingClass>NinjaSpecialHeroes.Pawn_NarutoOriginal</thingClass>
+  </ThingDef>
+  <PawnKindDef ParentName="OutlanderBase">
+    <defName>NH_NarutoOriginal</defName>
+    <label>漩涡鸣人</label>
+    <race>NH_NarutoOriginalHuman</race>
+    <combatPower>2400</combatPower>
+    <initialResistanceRange>15~24</initialResistanceRange>
+    <initialWillRange>1~3</initialWillRange>
+    <isFighter>true</isFighter>
+    <requiredWorkTags>Violent</requiredWorkTags>
+    <minGenerationAge>17</minGenerationAge>
+    <maxGenerationAge>17</maxGenerationAge>
+    <weaponMoney>0</weaponMoney>
+    <apparelMoney>0</apparelMoney>
+    <apparelRequired Inherit="False" />
+    <weaponTags Inherit="False" />
+    <chemicalAddictionChance>0</chemicalAddictionChance>
+    <allowRoyalApparelRequirements>false</allowRoyalApparelRequirements>
+    <allowOldAgeInjuries>false</allowOldAgeInjuries>
+  </PawnKindDef>
+  <ThingDef ParentName="NS_TailedBeastBase">
+    <defName>NH_NarutoKurama</defName>
+    <label>九尾·九喇嘛</label>
+    <description>封印在漩涡鸣人体内的九喇嘛，与鸣人已经建立完美的默契。</description>
+    <statBases>
+      <MoveSpeed>12</MoveSpeed>
+    </statBases>
+    <race>
+      <body>NS_TailedBeast_Kurama_Body</body>
+      <baseBodySize>16</baseBodySize>
+      <baseHealthScale>340</baseHealthScale>
+    </race>
+    <tools Inherit="False">
+      <li>
+        <label>尾兽重击</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>130</power>
+        <armorPenetration>0.65</armorPenetration>
+        <cooldownTime>2.2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>NH_NarutoKurama</defName>
+    <label>九尾·九喇嘛</label>
+    <race>NH_NarutoKurama</race>
+    <combatPower>4050</combatPower>
+    <ecoSystemWeight>0</ecoSystemWeight>
+    <canArriveManhunter>false</canArriveManhunter>
+    <minGenerationAge>100</minGenerationAge>
+    <maxGenerationAge>101</maxGenerationAge>
+    <allowOldAgeInjuries>false</allowOldAgeInjuries>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/TailedBeasts/Kurama/Kurama</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <shaderType>Cutout</shaderType>
+          <drawSize>6.8</drawSize>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <texPath>Things/Pawn/TailedBeasts/Kurama/Kurama</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <shaderType>Cutout</shaderType>
+          <drawSize>6.8</drawSize>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+    <showInDebugSpawner>false</showInDebugSpawner>
+  </PawnKindDef>
+  <ThinkTreeDef>
+    <defName>NH_NarutoOriginalThink</defName>
+    <thinkRoot Class="ThinkNode_Priority">
+      <subNodes>
+        <li Class="NinjaSpecialHeroes.JobGiver_NarutoOriginal" />
+      </subNodes>
+    </thinkRoot>
+  </ThinkTreeDef>
+  <JobDef>
+    <defName>NH_NarutoOriginalTactic</defName>
+    <driverClass>NinjaSpecialHeroes.JobDriver_NarutoOriginal</driverClass>
+    <reportString>正在判断战况。</reportString>
+    <checkOverrideOnDamage>Never</checkOverrideOnDamage>
+    <playerInterruptible>true</playerInterruptible>
+  </JobDef>
+  <HediffDef>
+    <defName>NH_NarutoKnockedOut</defName>
+    <label>战败昏迷</label>
+    <description>重创令鸣人暂时失去战斗能力，但九尾守护着他的生命。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <stages>
+      <li>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <setMax>.1</setMax>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>12000</disappearsAfterTicks>
+      </li>
+    </comps>
+  </HediffDef>
+  <HediffDef>
+    <defName>NH_NarutoUzumaki</defName>
+    <label>漩涡血统</label>
+    <description>漩涡一族的血统赋予鸣人充沛的查克拉、旺盛的生命力与恢复能力。</description>
+    <isBad>false</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd>
+  </HediffDef>
+  <HediffDef><defName>NH_NarutoChakraConstitution</defName><label>鸣人专属查克拉体质</label><description>鸣人拥有额外的自身查克拉容量与恢复能力，致命伤只会令他失去战斗能力。招募后继续保留。</description><hediffClass>HediffWithComps</hediffClass><isBad>false</isBad><scenarioCanAdd>false</scenarioCanAdd><comps><li Class="NinjaSpecialHeroes.HediffCompProperties_NarutoChakra"/></comps></HediffDef>
+</Defs>

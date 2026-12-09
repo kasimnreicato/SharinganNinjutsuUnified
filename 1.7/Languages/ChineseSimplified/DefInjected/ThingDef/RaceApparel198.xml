@@ -1,0 +1,91 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NS_Ratkin_NinjaHeadband.description>轻巧的金属护额，不遮住面部和种族耳朵。提供少量头部防护。</NS_Ratkin_NinjaHeadband.description>
+  <NS_Ratkin_NinjaHeadband.label>鼠族护额</NS_Ratkin_NinjaHeadband.label>
+  <NS_Ratkin_FieldCloak.label>鼠族野外斗篷</NS_Ratkin_FieldCloak.label>
+  <NS_Ratkin_FieldCloak.description>贴合躯干、没有独立袖口的野外斗篷，提供保暖与遮阳。 与其他躯干服装互斥；整套服装也排斥裙裤。护额、腰带及工具配件可搭配。</NS_Ratkin_FieldCloak.description>
+  <NS_Ratkin_CasualWear.description>便宜耐用的日常忍者服装，提供基础保暖。 与其他躯干服装互斥；整套服装也排斥裙裤。护额、腰带及工具配件可搭配。</NS_Ratkin_CasualWear.description>
+  <NS_Ratkin_CasualWear.label>鼠族便服</NS_Ratkin_CasualWear.label>
+  <NS_Ratkin_TrainingWear.description>适合活动的轻便修炼服。六项修炼速度提高15%，每日修炼上限不变。 与其他躯干服装互斥；整套服装也排斥裙裤。护额、腰带及工具配件可搭配。</NS_Ratkin_TrainingWear.description>
+  <NS_Ratkin_TrainingWear.label>鼠族修炼服</NS_Ratkin_TrainingWear.label>
+  <NS_Ratkin_WeightedWear.description>附有可调金属配重的修炼服。力量及耐力修炼速度提高35%；移速降低0.35格每秒，实际修炼时饮食消耗额外提高20%。不增加每日修炼上限。 与其他躯干服装互斥；整套服装也排斥裙裤。护额、腰带及工具配件可搭配。</NS_Ratkin_WeightedWear.description>
+  <NS_Ratkin_WeightedWear.label>鼠族负重修炼服</NS_Ratkin_WeightedWear.label>
+  <NS_Ratkin_TacticalVest.description>无袖口、无臂孔的战术马甲，贴合躯干。提供中等躯干防护，搬运容量及实际背包、远行队负重容量各增加10千克。 与其他躯干服装互斥；整套服装也排斥裙裤。护额、腰带及工具配件可搭配。</NS_Ratkin_TacticalVest.description>
+  <NS_Ratkin_TacticalVest.label>鼠族战术马甲</NS_Ratkin_TacticalVest.label>
+  <NS_Ratkin_ScoutWear.description>适合移动和投掷忍具的轻型作战服。移速增加0.15格每秒，瞄准时间系数降低5个百分点。 与其他躯干服装互斥；整套服装也排斥裙裤。护额、腰带及工具配件可搭配。</NS_Ratkin_ScoutWear.description>
+  <NS_Ratkin_ScoutWear.label>鼠族侦察作战服</NS_Ratkin_ScoutWear.label>
+  <NS_Ratkin_MedicWear.label>鼠族医疗忍者服</NS_Ratkin_MedicWear.label>
+  <NS_Ratkin_MedicWear.description>便于急救操作的医疗制服。包扎速度系数增加15个百分点，包扎质量增加5个百分点；掌仙术仍按医疗研究与忍术本身规则结算。 与其他躯干服装互斥；整套服装也排斥裙裤。护额、腰带及工具配件可搭配。</NS_Ratkin_MedicWear.description>
+  <NS_Ratkin_AnbuWear.description>隐秘行动用的黑色作战服，配有轻型复合护甲。防护优于普通忍服，制作成本较高。 与其他躯干服装互斥；整套服装也排斥裙裤。护额、腰带及工具配件可搭配。</NS_Ratkin_AnbuWear.description>
+  <NS_Ratkin_AnbuWear.label>鼠族暗部作战服</NS_Ratkin_AnbuWear.label>
+  <NS_Ratkin_ClanRobe.label>鼠族氏族长袍</NS_Ratkin_ClanRobe.label>
+  <NS_Ratkin_ClanRobe.description>带有扇形族纹的传统长袍，适合会面与日常生活。社交影响力系数增加10个百分点。 与其他躯干服装互斥；整套服装也排斥裙裤。护额、腰带及工具配件可搭配。</NS_Ratkin_ClanRobe.description>
+  <NS_Ratkin_RogueRobe.description>黑底红云的高领长袍。可由高级裁缝制作、从忍者商队购买，或在精英叛忍身上缴获。 与其他躯干服装互斥；整套服装也排斥裙裤。护额、腰带及工具配件可搭配。</NS_Ratkin_RogueRobe.description>
+  <NS_Ratkin_RogueRobe.label>鼠族叛忍火云袍</NS_Ratkin_RogueRobe.label>
+  <NS_Kiiro_NinjaHeadband.description>轻巧的金属护额，不遮住面部和种族耳朵。提供少量头部防护。</NS_Kiiro_NinjaHeadband.description>
+  <NS_Kiiro_NinjaHeadband.label>绮罗护额</NS_Kiiro_NinjaHeadband.label>
+  <NS_Kiiro_FieldCloak.label>绮罗野外斗篷</NS_Kiiro_FieldCloak.label>
+  <NS_Kiiro_FieldCloak.description>贴合躯干、没有独立袖口的野外斗篷，提供保暖与遮阳。 与其他躯干服装互斥；整套服装也排斥裙裤。护额、腰带及工具配件可搭配。</NS_Kiiro_FieldCloak.description>
+  <NS_Kiiro_CasualWear.label>绮罗便服</NS_Kiiro_CasualWear.label>
+  <NS_Kiiro_CasualWear.description>便宜耐用的日常忍者服装，提供基础保暖。 与其他躯干服装互斥；整套服装也排斥裙裤。护额、腰带及工具配件可搭配。</NS_Kiiro_CasualWear.description>
+  <NS_Kiiro_TrainingWear.description>适合活动的轻便修炼服。六项修炼速度提高15%，每日修炼上限不变。 与其他躯干服装互斥；整套服装也排斥裙裤。护额、腰带及工具配件可搭配。</NS_Kiiro_TrainingWear.description>
+  <NS_Kiiro_TrainingWear.label>绮罗修炼服</NS_Kiiro_TrainingWear.label>
+  <NS_Kiiro_WeightedWear.description>附有可调金属配重的修炼服。力量及耐力修炼速度提高35%；移速降低0.35格每秒，实际修炼时饮食消耗额外提高20%。不增加每日修炼上限。 与其他躯干服装互斥；整套服装也排斥裙裤。护额、腰带及工具配件可搭配。</NS_Kiiro_WeightedWear.description>
+  <NS_Kiiro_WeightedWear.label>绮罗负重修炼服</NS_Kiiro_WeightedWear.label>
+  <NS_Kiiro_TacticalVest.description>无袖口、无臂孔的战术马甲，贴合躯干。提供中等躯干防护，搬运容量及实际背包、远行队负重容量各增加10千克。 与其他躯干服装互斥；整套服装也排斥裙裤。护额、腰带及工具配件可搭配。</NS_Kiiro_TacticalVest.description>
+  <NS_Kiiro_TacticalVest.label>绮罗战术马甲</NS_Kiiro_TacticalVest.label>
+  <NS_Kiiro_ScoutWear.description>适合移动和投掷忍具的轻型作战服。移速增加0.15格每秒，瞄准时间系数降低5个百分点。 与其他躯干服装互斥；整套服装也排斥裙裤。护额、腰带及工具配件可搭配。</NS_Kiiro_ScoutWear.description>
+  <NS_Kiiro_ScoutWear.label>绮罗侦察作战服</NS_Kiiro_ScoutWear.label>
+  <NS_Kiiro_MedicWear.description>便于急救操作的医疗制服。包扎速度系数增加15个百分点，包扎质量增加5个百分点；掌仙术仍按医疗研究与忍术本身规则结算。 与其他躯干服装互斥；整套服装也排斥裙裤。护额、腰带及工具配件可搭配。</NS_Kiiro_MedicWear.description>
+  <NS_Kiiro_MedicWear.label>绮罗医疗忍者服</NS_Kiiro_MedicWear.label>
+  <NS_Kiiro_AnbuWear.description>隐秘行动用的黑色作战服，配有轻型复合护甲。防护优于普通忍服，制作成本较高。 与其他躯干服装互斥；整套服装也排斥裙裤。护额、腰带及工具配件可搭配。</NS_Kiiro_AnbuWear.description>
+  <NS_Kiiro_AnbuWear.label>绮罗暗部作战服</NS_Kiiro_AnbuWear.label>
+  <NS_Kiiro_ClanRobe.label>绮罗氏族长袍</NS_Kiiro_ClanRobe.label>
+  <NS_Kiiro_ClanRobe.description>带有扇形族纹的传统长袍，适合会面与日常生活。社交影响力系数增加10个百分点。 与其他躯干服装互斥；整套服装也排斥裙裤。护额、腰带及工具配件可搭配。</NS_Kiiro_ClanRobe.description>
+  <NS_Kiiro_RogueRobe.label>绮罗叛忍火云袍</NS_Kiiro_RogueRobe.label>
+  <NS_Kiiro_RogueRobe.description>黑底红云的高领长袍。可由高级裁缝制作、从忍者商队购买，或在精英叛忍身上缴获。 与其他躯干服装互斥；整套服装也排斥裙裤。护额、腰带及工具配件可搭配。</NS_Kiiro_RogueRobe.description>
+  <NS_Axolotl_NinjaHeadband.description>轻巧的金属护额，不遮住面部和种族耳朵。提供少量头部防护。</NS_Axolotl_NinjaHeadband.description>
+  <NS_Axolotl_NinjaHeadband.label>萌螈护额</NS_Axolotl_NinjaHeadband.label>
+  <NS_Axolotl_FieldCloak.label>萌螈野外斗篷</NS_Axolotl_FieldCloak.label>
+  <NS_Axolotl_FieldCloak.description>贴合躯干、没有独立袖口的野外斗篷，提供保暖与遮阳。 与其他躯干服装互斥；整套服装也排斥裙裤。护额、腰带及工具配件可搭配。</NS_Axolotl_FieldCloak.description>
+  <NS_Axolotl_CasualWear.label>萌螈便服</NS_Axolotl_CasualWear.label>
+  <NS_Axolotl_CasualWear.description>便宜耐用的日常忍者服装，提供基础保暖。 与其他躯干服装互斥；整套服装也排斥裙裤。护额、腰带及工具配件可搭配。</NS_Axolotl_CasualWear.description>
+  <NS_Axolotl_TrainingWear.label>萌螈修炼服</NS_Axolotl_TrainingWear.label>
+  <NS_Axolotl_TrainingWear.description>适合活动的轻便修炼服。六项修炼速度提高15%，每日修炼上限不变。 与其他躯干服装互斥；整套服装也排斥裙裤。护额、腰带及工具配件可搭配。</NS_Axolotl_TrainingWear.description>
+  <NS_Axolotl_WeightedWear.description>附有可调金属配重的修炼服。力量及耐力修炼速度提高35%；移速降低0.35格每秒，实际修炼时饮食消耗额外提高20%。不增加每日修炼上限。 与其他躯干服装互斥；整套服装也排斥裙裤。护额、腰带及工具配件可搭配。</NS_Axolotl_WeightedWear.description>
+  <NS_Axolotl_WeightedWear.label>萌螈负重修炼服</NS_Axolotl_WeightedWear.label>
+  <NS_Axolotl_TacticalVest.label>萌螈战术马甲</NS_Axolotl_TacticalVest.label>
+  <NS_Axolotl_TacticalVest.description>无袖口、无臂孔的战术马甲，贴合躯干。提供中等躯干防护，搬运容量及实际背包、远行队负重容量各增加10千克。 与其他躯干服装互斥；整套服装也排斥裙裤。护额、腰带及工具配件可搭配。</NS_Axolotl_TacticalVest.description>
+  <NS_Axolotl_ScoutWear.label>萌螈侦察作战服</NS_Axolotl_ScoutWear.label>
+  <NS_Axolotl_ScoutWear.description>适合移动和投掷忍具的轻型作战服。移速增加0.15格每秒，瞄准时间系数降低5个百分点。 与其他躯干服装互斥；整套服装也排斥裙裤。护额、腰带及工具配件可搭配。</NS_Axolotl_ScoutWear.description>
+  <NS_Axolotl_MedicWear.description>便于急救操作的医疗制服。包扎速度系数增加15个百分点，包扎质量增加5个百分点；掌仙术仍按医疗研究与忍术本身规则结算。 与其他躯干服装互斥；整套服装也排斥裙裤。护额、腰带及工具配件可搭配。</NS_Axolotl_MedicWear.description>
+  <NS_Axolotl_MedicWear.label>萌螈医疗忍者服</NS_Axolotl_MedicWear.label>
+  <NS_Axolotl_AnbuWear.description>隐秘行动用的黑色作战服，配有轻型复合护甲。防护优于普通忍服，制作成本较高。 与其他躯干服装互斥；整套服装也排斥裙裤。护额、腰带及工具配件可搭配。</NS_Axolotl_AnbuWear.description>
+  <NS_Axolotl_AnbuWear.label>萌螈暗部作战服</NS_Axolotl_AnbuWear.label>
+  <NS_Axolotl_ClanRobe.label>萌螈氏族长袍</NS_Axolotl_ClanRobe.label>
+  <NS_Axolotl_ClanRobe.description>带有扇形族纹的传统长袍，适合会面与日常生活。社交影响力系数增加10个百分点。 与其他躯干服装互斥；整套服装也排斥裙裤。护额、腰带及工具配件可搭配。</NS_Axolotl_ClanRobe.description>
+  <NS_Axolotl_RogueRobe.description>黑底红云的高领长袍。可由高级裁缝制作、从忍者商队购买，或在精英叛忍身上缴获。 与其他躯干服装互斥；整套服装也排斥裙裤。护额、腰带及工具配件可搭配。</NS_Axolotl_RogueRobe.description>
+  <NS_Axolotl_RogueRobe.label>萌螈叛忍火云袍</NS_Axolotl_RogueRobe.label>
+  <NS_Wolfein_NinjaHeadband.description>轻巧的金属护额，不遮住面部和种族耳朵。提供少量头部防护。</NS_Wolfein_NinjaHeadband.description>
+  <NS_Wolfein_NinjaHeadband.label>沃芬护额</NS_Wolfein_NinjaHeadband.label>
+  <NS_Wolfein_FieldCloak.description>贴合躯干、没有独立袖口的野外斗篷，提供保暖与遮阳。 与其他躯干服装互斥；整套服装也排斥裙裤。护额、腰带及工具配件可搭配。</NS_Wolfein_FieldCloak.description>
+  <NS_Wolfein_FieldCloak.label>沃芬野外斗篷</NS_Wolfein_FieldCloak.label>
+  <NS_Wolfein_CasualWear.label>沃芬便服</NS_Wolfein_CasualWear.label>
+  <NS_Wolfein_CasualWear.description>便宜耐用的日常忍者服装，提供基础保暖。 与其他躯干服装互斥；整套服装也排斥裙裤。护额、腰带及工具配件可搭配。</NS_Wolfein_CasualWear.description>
+  <NS_Wolfein_TrainingWear.description>适合活动的轻便修炼服。六项修炼速度提高15%，每日修炼上限不变。 与其他躯干服装互斥；整套服装也排斥裙裤。护额、腰带及工具配件可搭配。</NS_Wolfein_TrainingWear.description>
+  <NS_Wolfein_TrainingWear.label>沃芬修炼服</NS_Wolfein_TrainingWear.label>
+  <NS_Wolfein_WeightedWear.label>沃芬负重修炼服</NS_Wolfein_WeightedWear.label>
+  <NS_Wolfein_WeightedWear.description>附有可调金属配重的修炼服。力量及耐力修炼速度提高35%；移速降低0.35格每秒，实际修炼时饮食消耗额外提高20%。不增加每日修炼上限。 与其他躯干服装互斥；整套服装也排斥裙裤。护额、腰带及工具配件可搭配。</NS_Wolfein_WeightedWear.description>
+  <NS_Wolfein_TacticalVest.description>无袖口、无臂孔的战术马甲，贴合躯干。提供中等躯干防护，搬运容量及实际背包、远行队负重容量各增加10千克。 与其他躯干服装互斥；整套服装也排斥裙裤。护额、腰带及工具配件可搭配。</NS_Wolfein_TacticalVest.description>
+  <NS_Wolfein_TacticalVest.label>沃芬战术马甲</NS_Wolfein_TacticalVest.label>
+  <NS_Wolfein_ScoutWear.label>沃芬侦察作战服</NS_Wolfein_ScoutWear.label>
+  <NS_Wolfein_ScoutWear.description>适合移动和投掷忍具的轻型作战服。移速增加0.15格每秒，瞄准时间系数降低5个百分点。 与其他躯干服装互斥；整套服装也排斥裙裤。护额、腰带及工具配件可搭配。</NS_Wolfein_ScoutWear.description>
+  <NS_Wolfein_MedicWear.label>沃芬医疗忍者服</NS_Wolfein_MedicWear.label>
+  <NS_Wolfein_MedicWear.description>便于急救操作的医疗制服。包扎速度系数增加15个百分点，包扎质量增加5个百分点；掌仙术仍按医疗研究与忍术本身规则结算。 与其他躯干服装互斥；整套服装也排斥裙裤。护额、腰带及工具配件可搭配。</NS_Wolfein_MedicWear.description>
+  <NS_Wolfein_AnbuWear.description>隐秘行动用的黑色作战服，配有轻型复合护甲。防护优于普通忍服，制作成本较高。 与其他躯干服装互斥；整套服装也排斥裙裤。护额、腰带及工具配件可搭配。</NS_Wolfein_AnbuWear.description>
+  <NS_Wolfein_AnbuWear.label>沃芬暗部作战服</NS_Wolfein_AnbuWear.label>
+  <NS_Wolfein_ClanRobe.label>沃芬氏族长袍</NS_Wolfein_ClanRobe.label>
+  <NS_Wolfein_ClanRobe.description>带有扇形族纹的传统长袍，适合会面与日常生活。社交影响力系数增加10个百分点。 与其他躯干服装互斥；整套服装也排斥裙裤。护额、腰带及工具配件可搭配。</NS_Wolfein_ClanRobe.description>
+  <NS_Wolfein_RogueRobe.description>黑底红云的高领长袍。可由高级裁缝制作、从忍者商队购买，或在精英叛忍身上缴获。 与其他躯干服装互斥；整套服装也排斥裙裤。护额、腰带及工具配件可搭配。</NS_Wolfein_RogueRobe.description>
+  <NS_Wolfein_RogueRobe.label>沃芬叛忍火云袍</NS_Wolfein_RogueRobe.label>
+</LanguageData>

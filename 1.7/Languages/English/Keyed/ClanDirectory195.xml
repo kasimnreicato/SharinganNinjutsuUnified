@@ -1,0 +1,31 @@
+<LanguageData>
+  <NCC_All195>All</NCC_All195>
+  <NCC_Apparel195>Apparel</NCC_Apparel195>
+  <NCC_Call195>Call caravan · {0} ryo</NCC_Call195>
+  <NCC_CanContact195>Caravan contact available</NCC_CanContact195>
+  <NCC_Cooperation195>Mission standing {0}</NCC_Cooperation195>
+  <NCC_Defeated195>Defeated; caravans unavailable</NCC_Defeated195>
+  <NCC_HiddenHelp195>Hidden-clan mission standing is trust x 3, capped at 100, not native goodwill. Shop tier uses goodwill, trust and completed mission ranks.</NCC_HiddenHelp195>
+  <NCC_Hostile195>Hostile; caravans unavailable</NCC_Hostile195>
+  <NCC_InPool195>In pool · random stock</NCC_InPool195>
+  <NCC_Locked195>Locked</NCC_Locked195>
+  <NCC_NoClans195>No clan records in this world yet. Please reopen shortly.</NCC_NoClans195>
+  <NCC_NoProducts195>No matching goods.</NCC_NoProducts195>
+  <NCC_OpenHelp195>View clan goodwill, commission trust, unlock progress and caravan product pools.</NCC_OpenHelp195>
+  <NCC_PoolHelp195>{0} product types. This is the pool, not current stock. Higher-tier goods require unlocks. Also carries random equipment seals and 5 silver / 9 ryo exchange.</NCC_PoolHelp195>
+  <NCC_PoolHint195>Randomly stocked when the caravan is generated. Scroll learning prerequisites still apply.</NCC_PoolHint195>
+  <NCC_RankProgress195>{0} missions: {1} · D/C {2}/{3} · Trust {4}/{5} · Standing {6}/{7}</NCC_RankProgress195>
+  <NCC_RankProgressS195>{0} missions: {1} · B/A {2}/{3} · Trust {4}/{5} · Standing {6}/{7}</NCC_RankProgressS195>
+  <NCC_Rare195>Unlocked · chance stock</NCC_Rare195>
+  <NCC_Relations195>Goodwill {0}   Trust {1}   Shop tier {2}</NCC_Relations195>
+  <NCC_RelationsHelp195>Goodwill is this faction relationship with your colony. Trust comes from successfully claimed commissions. Shop tier also considers completed mission ranks.</NCC_RelationsHelp195>
+  <NCC_RelationsShort195>Goodwill {0} · Trust {1}</NCC_RelationsShort195>
+  <NCC_RequireC195>Available after claiming a C-rank or higher commission for this clan.</NCC_RequireC195>
+  <NCC_RequireD195>Available after claiming at least one D-rank or higher commission.</NCC_RequireD195>
+  <NCC_RequireTier195>Requires shop tier {0}: goodwill or trust x 3 reaches {1}, or a claimed mission of the corresponding rank for this clan.</NCC_RequireTier195>
+  <NCC_Scrolls195>Scrolls</NCC_Scrolls195>
+  <NCC_Supplies195>Supplies</NCC_Supplies195>
+  <NCC_Title195>Clans and goods</NCC_Title195>
+  <NCC_Unlocked195>Unlocked</NCC_Unlocked195>
+  <NCC_Weapons195>Weapons</NCC_Weapons195>
+</LanguageData>

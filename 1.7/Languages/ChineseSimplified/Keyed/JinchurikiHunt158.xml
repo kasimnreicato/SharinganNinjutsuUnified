@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NH_HuntTitle158>精英叛忍突袭</NH_HuntTitle158>
+  <NH_HuntText158>两名具备万花筒写轮眼与第四形态须佐能乎的精英叛忍正在突袭殖民地。他们会正常使用忍术与武器作战。</NH_HuntText158>
+  <NH_AbductTitle158>人柱力被劫走</NH_AbductTitle158>
+  <NH_AbductText158>{0}已被精英叛忍带出地图。“解救人柱力行动”现已开启：十天内前往标记营地解除束缚。期限从被带离的这一刻起计算。</NH_AbductText158>
+  <NH_RescueTitle158>解救人柱力行动</NH_RescueTitle158>
+  <NH_RescueDescription158>人柱力 {0} · 剩余 {1} 天
+到标记营地，右键人柱力解除束缚。逾期人柱力死亡，尾兽转移到新的敌方宿主。</NH_RescueDescription158>
+  <NH_Deadline158>尾兽抽取期限：{0}天</NH_Deadline158>
+  <NH_Jump158>查看人柱力囚禁营地</NH_Jump158>
+  <NH_Release158>解除{0}的束缚</NH_Release158>
+  <NH_RescuedTitle158>人柱力已获救</NH_RescuedTitle158>
+  <NH_RescuedText158>已解除{0}的封印束缚，十天倒计时结束。人物与体内原有尾兽均已保全，可以组织返回殖民地。</NH_RescuedText158>
+  <NH_FailedTitle158>营救失败：尾兽被夺</NH_FailedTitle158>
+  <NH_FailedText158>期限已届满，{0}已被杀害。原有尾兽已被封印到叛忍{1}体内，对方会在后续突袭中出现。</NH_FailedText158>
+  <NH_ReturnTitle158>叛忍人柱力突袭</NH_ReturnTitle158>
+  <NH_ReturnText158>夺走尾兽的叛忍人柱力{0}再次出现。其体内封印的仍是此前失去的那只尾兽。</NH_ReturnText158>
+</LanguageData>

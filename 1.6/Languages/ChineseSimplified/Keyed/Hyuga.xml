@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NS_HyugaModeRequired>需要先开启白眼模式。</NS_HyugaModeRequired>
+  <NS_HyugaGate>需要体 {0} · 速 {1} · 力 {2}</NS_HyugaGate>
+  <NS_HyugaTarget>需要范围内可见的站立目标。</NS_HyugaTarget>
+  <NS_HyugaStamina>需要 {0} 体力。</NS_HyugaStamina>
+  <NS_ByakuganSignals>白眼发现 {0} 处敌人位置。</NS_ByakuganSignals>
+  <NS_ByakuganNoEye>需要至少一只完好的白眼。</NS_ByakuganNoEye>
+  <NS_HyugaChakra>需要 {0} 查克拉。</NS_HyugaChakra>
+  <NS_HyugaTraining>白眼招式解锁</NS_HyugaTraining>
+  <NS_HyugaBusy>正在施展柔拳连击或回天。</NS_HyugaBusy>
+  <NS_HyugaFullySealed>查克拉已被封印。</NS_HyugaFullySealed>
+</LanguageData>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <FleckDef ParentName="FleckBase_Thrown">
+    <defName>NS_WindFlowAir</defName>
+    <graphicData><texPath>Things/Mote/AirPuff</texPath><renderInstanced>true</renderInstanced></graphicData>
+    <altitudeLayer>MoteOverhead</altitudeLayer><fadeInTime>0.015</fadeInTime><solidTime>0.025</solidTime><fadeOutTime>0.23</fadeOutTime>
+  </FleckDef>
+  <FleckDef ParentName="FleckBase_Thrown">
+    <defName>NS_WindFlowDust</defName>
+    <graphicData><texPath>Things/Mote/DustPuff</texPath><renderInstanced>true</renderInstanced></graphicData>
+    <altitudeLayer>MoteOverhead</altitudeLayer><fadeInTime>0.015</fadeInTime><solidTime>0.025</solidTime><fadeOutTime>0.20</fadeOutTime>
+  </FleckDef>
+  <FleckDef ParentName="FleckBase_Thrown">
+    <defName>NS_WindFlowSmoke</defName>
+    <graphicData><texPath>Things/Mote/Smoke</texPath><renderInstanced>true</renderInstanced></graphicData>
+    <altitudeLayer>MoteOverhead</altitudeLayer><fadeInTime>0.015</fadeInTime><solidTime>0.025</solidTime><fadeOutTime>0.23</fadeOutTime>
+  </FleckDef>
+  <FleckDef ParentName="FleckBase_Thrown">
+    <defName>NS_VacuumAirJet</defName>
+    <graphicData><texPath>Things/Mote/AirPuff</texPath><renderInstanced>true</renderInstanced></graphicData>
+    <altitudeLayer>MoteOverhead</altitudeLayer><fadeInTime>0.01</fadeInTime><solidTime>0.02</solidTime><fadeOutTime>0.12</fadeOutTime>
+  </FleckDef>
+</Defs>

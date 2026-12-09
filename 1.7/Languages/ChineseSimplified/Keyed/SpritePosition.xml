@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NS_SpritePosition>贴图位置</NS_SpritePosition>
+  <NS_SpritePositionHelp>四个朝向可单独调整。正数向右或向上，1.00 等于一格，0.00 使用原位置。</NS_SpritePositionHelp>
+  <NS_SpritePawn>小人</NS_SpritePawn>
+  <NS_SpriteApparel>穿戴装备</NS_SpriteApparel>
+  <NS_SpriteWeapon>手持武器</NS_SpriteWeapon>
+  <NS_SpriteNorth>背面</NS_SpriteNorth>
+  <NS_SpriteEast>朝右</NS_SpriteEast>
+  <NS_SpriteSouth>正面</NS_SpriteSouth>
+  <NS_SpriteWest>朝左</NS_SpriteWest>
+  <NS_SpriteSelect>选择装备</NS_SpriteSelect>
+  <NS_SpriteUseSelected>使用当前选中的对象（{0}）</NS_SpriteUseSelected>
+  <NS_SpriteHorizontal>横移 {0:0.00}</NS_SpriteHorizontal>
+  <NS_SpriteVertical>纵移 {0:0.00}</NS_SpriteVertical>
+  <NS_SpriteReset>恢复当前对象的位置</NS_SpriteReset>
+  <NS_SpritePreviewLoadGame>进入存档后可查看预览。</NS_SpritePreviewLoadGame>
+  <NS_SpritePreviewUnavailable>这个小人暂时无法预览。</NS_SpritePreviewUnavailable>
+</LanguageData>

@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NS_NinjaImpact.label>ninjutsu impact</NS_NinjaImpact.label>
+  <NS_NinjaImpact.description>Recoverable ninjutsu impact. Accumulated force incapacitates without bleeding or destroying organs. A full knockout recovers over roughly half a day; health is paused while in custody.</NS_NinjaImpact.description>
+</LanguageData>

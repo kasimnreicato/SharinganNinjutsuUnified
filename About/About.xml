@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ModMetaData>
+  <name>重生，到了边缘世界当上最强忍者</name>
+  <author>吴织亚切</author>
+  <packageId>KasiNotFound.SharinganNinjutsuUnified</packageId>
+  <supportedVersions>
+    <li>1.6</li>
+    <li>1.7</li>
+  </supportedVersions>
+  <modVersion>2.1</modVersion>
+  <description>重生，到了边缘世界当上最强忍者
+Reborn in RimWorld: Rise of the Strongest Shinobi
+
+在 RimWorld 修炼忍者八维，研习五行忍术、体术、幻术与封印术。觉醒写轮眼、白眼与轮回眼，修习影分身、仙人模式，挑战特殊英雄，与忍者氏族往来并培养自己的最强忍者。
+
+新增完整木遁血继限界：水、土与柱间细胞解锁，24个独立忍术及顶上化佛，包含战斗召唤、查克拉压制、房屋和木制品创造、森林与生产辅助。
+
+支持 RimWorld 1.6 和 1.7。需要 Harmony 与 Royalty；血统异种人功能需要 Biotech。版本变更见游戏内更新记录。</description>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>erdelf.HumanoidAlienRaces</li>
+    <li>CETeam.CombatExtended</li>
+    <li>CETeam.CombatExtended_steam</li>
+  </loadAfter>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+    <li>
+      <packageId>ludeon.rimworld.royalty</packageId>
+      <displayName>RimWorld - Royalty</displayName>
+      <downloadUrl>https://store.steampowered.com/app/1149640/RimWorld__Royalty/</downloadUrl>
+    </li>
+  </modDependencies>
+</ModMetaData>

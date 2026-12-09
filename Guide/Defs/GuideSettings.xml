@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <NinjutsuSystem.NinjaGuideEntryDef>
+    <defName>NG_Preferences</defName>
+    <group>Settings</group>
+    <order>10</order>
+    <label>调节查克拉、成长、分身和战斗</label>
+    <description>在模组设置按标签调整查克拉、忍术成长、体术与八门、影分身、瞳术、战斗 AI、通灵养成和贴图位置。改之前读当前标签说明，调好后可用底部恢复当前页默认设置。</description>
+  </NinjutsuSystem.NinjaGuideEntryDef>
+  <NinjutsuSystem.NinjaGuideEntryDef>
+    <defName>NG_Sprites</defName>
+    <group>Settings</group>
+    <order>20</order>
+    <label>分方向微调小人和装备贴图</label>
+    <description>在「贴图位置」选择小人、穿戴装备或手持武器，选对象后用四向预览查看。分别调整北、东、南、西的横移和纵移。示例小人穿戴本模组的服装和武器。偏移 0 使用原位置，1 相当于一格。</description>
+  </NinjutsuSystem.NinjaGuideEntryDef>
+  <NinjutsuSystem.NinjaGuideEntryDef>
+    <defName>NG_Troubleshooting</defName>
+    <group>Settings</group>
+    <order>30</order>
+    <label>术式用不了时怎么排查</label>
+    <description>先读灰色按钮、卷轴或设施的提示。施术查资源、冷却、结印与目标，学习查八维、属性与前置，修炼查额度、工作和设施。旧存档出现问题时，记下版本、具体术式或任务名、能否稳定复现，再在「查看更新说明」核对对应改动。</description>
+  </NinjutsuSystem.NinjaGuideEntryDef>
+</Defs>

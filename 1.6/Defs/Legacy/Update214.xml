@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update214</defName>
+    <version>2.0.214</version>
+    <sections>
+      <li>
+        <title>写轮眼觉醒、血脉与学习</title>
+        <body>写轮眼改为近距离重伤、倒地和自身精神冲击觉醒。宇智波瞳力消耗减半；非宇智波写轮眼降低30%查克拉上限并带来-5心情。漩涡封印术的控制和智识门槛减半，结印速度+25%。查克拉修炼每实际修炼点附带50智识经验。新增建筑伤害开关及建筑、类人、机械伤害倍率，自动尾兽交流，Show Me Your Hands结印动作。新增中后期研究“封印之书编纂”，符合条件的小人按修炼工作优先级自动在柜旁学习五行D-A级卷轴；柜内卷轴可反复学习，普通散装卷轴仍为一次性。修复旧卷轴的空白名称，攻击忍术支持空地、建筑、生物与墙后选点。</body>
+        <titleEnglish>Sharingan awakening, bloodlines and study</titleEnglish>
+        <bodyEnglish>Sharingan evolves through nearby serious injuries, downing and mental trauma. Uchiha ocular costs are halved; foreign Sharingan reduces maximum chakra by 30% and mood by 5. Uzumaki sealing skill requirements are halved and cast speed increases by 25%. Chakra training grants 50 Intellectual XP per actual point. Adds target damage settings, automatic beast communication, optional SMYH hand seals, and a mid-to-late game reusable D-A elemental scroll library with automatic study under the ninja training work priority. Fixes blank scroll titles and expands offensive targeting.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+</Defs>

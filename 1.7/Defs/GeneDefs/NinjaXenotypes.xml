@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <XenotypeDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>NS_UchihaClan</defName>
+    <label>宇智波一族</label>
+    <description>宇智波一族的预设血统类型。保持普通人类外观，使用对应的可遗传忍者血统基因；与其他忍者家族血统互斥。</description>
+    <descriptionShort>宇智波一族血统预设，可直接在开局选择。</descriptionShort>
+    <iconPath>UI/Abilities/SharinganInsight</iconPath>
+    <inheritable>true</inheritable>
+    <factionlessGenerationWeight>0</factionlessGenerationWeight>
+    <displayPriority>100</displayPriority>
+    <genes>
+      <li>NS_UchihaBloodline</li>
+    </genes>
+  </XenotypeDef>
+  <XenotypeDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>NS_UzumakiClan</defName>
+    <label>漩涡一族</label>
+    <description>漩涡一族的预设血统类型，携带可遗传的漩涡血统与漩涡红发基因，呈现标志性的深红色头发；与其他忍者家族血统互斥。</description>
+    <descriptionShort>漩涡血统与深红发色预设，可直接在开局选择。</descriptionShort>
+    <iconPath>UI/Abilities/SealEightTrigramsSeal</iconPath>
+    <inheritable>true</inheritable>
+    <factionlessGenerationWeight>0</factionlessGenerationWeight>
+    <displayPriority>100</displayPriority>
+    <genes>
+      <li>NS_UzumakiBloodline</li>
+      <li>NS_UzumakiRedHair</li>
+    </genes>
+  </XenotypeDef>
+  <XenotypeDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>NS_SenjuClan</defName>
+    <label>千手一族</label>
+    <description>千手一族的预设血统类型。保持普通人类外观，使用对应的可遗传忍者血统基因；与其他忍者家族血统互斥。</description>
+    <descriptionShort>千手一族血统预设，可直接在开局选择。</descriptionShort>
+    <iconPath>UI/Abilities/MysticalPalm</iconPath>
+    <inheritable>true</inheritable>
+    <factionlessGenerationWeight>0</factionlessGenerationWeight>
+    <displayPriority>100</displayPriority>
+    <genes>
+      <li>NS_SenjuBloodline</li>
+    </genes>
+  </XenotypeDef>
+  <XenotypeDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>NS_HyugaClan</defName>
+    <label>日向一族</label>
+    <description>日向一族的预设血统类型。携带可遗传的日向血统，满6岁时在完好的原生眼睛上觉醒白眼，最多两只；与宇智波、漩涡、千手血统互斥，同一人只能生效一种忍者血统。</description>
+    <descriptionShort>日向血统与白眼觉醒预设，可直接在开局选择。</descriptionShort>
+    <iconPath>Things/Items/ByakuganEye</iconPath>
+    <inheritable>true</inheritable>
+    <factionlessGenerationWeight>0</factionlessGenerationWeight>
+    <displayPriority>100</displayPriority>
+    <genes><li>NS_HyugaByakugan</li></genes>
+  </XenotypeDef>
+</Defs>

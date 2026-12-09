@@ -1,0 +1,726 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_FireAnnihilationStrike</defName>
+    <label>火遁·豪火灭杀之术</label>
+    <description>强化近战30秒，近战命中或战斗中靠近3格内敌人时自动射出小火团，叠加灼烧并每秒造成火焰伤害。 消耗25点查克拉，C级卷轴。无需启灵等级。</description>
+    <level>0</level>
+    <abilityClass>Ability</abilityClass>
+    <iconPath>UI/Abilities/FireSpew</iconPath>
+    <showPsycastEffects>false</showPsycastEffects>
+    <targetRequired>false</targetRequired>
+    <cooldownTicksRange>1800</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>0</range>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_FiveElementArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_FireDragonClaw</defName>
+    <label>火遁·火龙爪之术</label>
+    <description>强化近战30秒，下一次近战命中触发半径3格火焰爪击，使范围内除自身外的全部生物受到伤害并灼烧。 消耗30点查克拉，C级卷轴。无需启灵等级。</description>
+    <level>0</level>
+    <abilityClass>Ability</abilityClass>
+    <iconPath>UI/Abilities/FireSpew</iconPath>
+    <showPsycastEffects>false</showPsycastEffects>
+    <targetRequired>false</targetRequired>
+    <cooldownTicksRange>720</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>0</range>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_FiveElementArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_FlameBullet</defName>
+    <label>火遁·火焰弹之术</label>
+    <description>高速发射高爆发火焰弹，贯穿第一个生物后继续飞行，落点大范围引燃。 消耗40点查克拉，B级卷轴。无需启灵等级。</description>
+    <level>0</level>
+    <abilityClass>Ability</abilityClass>
+    <iconPath>UI/Abilities/FireSpew</iconPath>
+    <showPsycastEffects>false</showPsycastEffects>
+    <targetRequired>true</targetRequired>
+    <cooldownTicksRange>900</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>30</range>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetHumans>true</canTargetHumans>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetMechs>true</canTargetMechs>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetBuildings>true</canTargetBuildings>
+        <canTargetItems>true</canTargetItems>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_FiveElementArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_FireDragonFlame</defName>
+    <label>火遁·火龙炎弹之术</label>
+    <description>沿超长直线贯穿生物与障碍，沿途引燃可燃物并留下原版火焰，燃烧与蔓延遵循原版规则。 消耗70点查克拉，A级卷轴。无需启灵等级。</description>
+    <level>0</level>
+    <abilityClass>Ability</abilityClass>
+    <iconPath>UI/Abilities/FireSpew</iconPath>
+    <showPsycastEffects>false</showPsycastEffects>
+    <targetRequired>true</targetRequired>
+    <cooldownTicksRange>2400</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>50</range>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetHumans>true</canTargetHumans>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetMechs>true</canTargetMechs>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetBuildings>true</canTargetBuildings>
+        <canTargetItems>true</canTargetItems>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_FiveElementArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_GreatFireDestruction</defName>
+    <label>火遁·豪火灭失之术</label>
+    <description>在远处爆发大型火海并引燃可燃物，留下会自然蔓延的原版火焰；雨天爆发伤害和半径减弱，后续火焰可被水遁扑灭。 耗 90 查克拉，S级卷轴。无需启灵等级。基础火海半径5格，随修炼成长并受雨天削弱。</description>
+    <level>0</level>
+    <abilityClass>Ability</abilityClass>
+    <iconPath>UI/Abilities/FireSpew</iconPath>
+    <showPsycastEffects>false</showPsycastEffects>
+    <targetRequired>true</targetRequired>
+    <cooldownTicksRange>3000</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>45</range>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetHumans>true</canTargetHumans>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetMechs>true</canTargetMechs>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetBuildings>true</canTargetBuildings>
+        <canTargetItems>true</canTargetItems>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_FiveElementArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_SlashingDance</defName>
+    <label>风遁·斩斩舞之术</label>
+    <description>半径6格的环形风刃，30%护甲穿透，造成流血并驱散敌人的火焰强化和小型属性屏障。 消耗30点查克拉，C级卷轴。无需启灵等级。</description>
+    <level>0</level>
+    <abilityClass>Ability</abilityClass>
+    <iconPath>UI/Abilities/WindPressure</iconPath>
+    <showPsycastEffects>false</showPsycastEffects>
+    <targetRequired>false</targetRequired>
+    <cooldownTicksRange>720</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>0</range>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_FiveElementArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_WindHandBlade</defName>
+    <label>风遁·风手刀之术</label>
+    <description>强化近战30秒，附加50%护甲穿透的风刃切割与高额流血。 消耗25点查克拉，C级卷轴。无需启灵等级。</description>
+    <level>0</level>
+    <abilityClass>Ability</abilityClass>
+    <iconPath>UI/Abilities/WindPressure</iconPath>
+    <showPsycastEffects>false</showPsycastEffects>
+    <targetRequired>false</targetRequired>
+    <cooldownTicksRange>1800</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>0</range>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_FiveElementArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_WindBlades</defName>
+    <label>风遁·风刃</label>
+    <description>发射多道高速薄刃，优先打击选定区域中护甲较高的敌人。 消耗40点查克拉，B级卷轴。无需启灵等级。</description>
+    <level>0</level>
+    <abilityClass>Ability</abilityClass>
+    <iconPath>UI/Abilities/WindPressure</iconPath>
+    <showPsycastEffects>false</showPsycastEffects>
+    <targetRequired>true</targetRequired>
+    <cooldownTicksRange>900</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>30</range>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetHumans>true</canTargetHumans>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetMechs>true</canTargetMechs>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetBuildings>true</canTargetBuildings>
+        <canTargetItems>true</canTargetItems>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_FiveElementArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_VacuumBullets</defName>
+    <label>风遁·真空玉</label>
+    <description>连续发射六发约一格宽的高速高压空气炮，在选定目标周围两格内随机落地，对命中的生物、树木、岩块和墙体造成切割伤害。空气炮贯穿开阔路径，被未摧毁的厚实墙体阻挡。</description>
+    <level>0</level>
+    <abilityClass>Ability</abilityClass>
+    <iconPath>UI/Abilities/WindPressure</iconPath>
+    <showPsycastEffects>false</showPsycastEffects>
+    <targetRequired>true</targetRequired>
+    <cooldownTicksRange>720</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>42</range>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetHumans>true</canTargetHumans>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetMechs>true</canTargetMechs>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetBuildings>true</canTargetBuildings>
+        <canTargetItems>true</canTargetItems>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_FiveElementArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_GreatVacuumBullet</defName>
+    <label>风遁·真空大玉</label>
+    <description>生成较大的风压球，沿途卷走生物、尸体和散落物品，带向选定落点；抵达后爆发范围风压伤害。耗 65 查克拉，A级忍术，需要忍12、贤7，通过卷轴学习。</description>
+    <level>0</level>
+    <abilityClass>Ability</abilityClass>
+    <iconPath>UI/Abilities/WindPressure</iconPath>
+    <showPsycastEffects>false</showPsycastEffects>
+    <targetRequired>true</targetRequired>
+    <cooldownTicksRange>1500</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>42</range>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetHumans>true</canTargetHumans>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetMechs>true</canTargetMechs>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetBuildings>true</canTargetBuildings>
+        <canTargetItems>true</canTargetItems>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_FiveElementArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_Raikiri</defName>
+    <label>雷遁·雷切</label>
+    <description>高速突进至目标身边，造成高穿透伤害和麻痹，对机械族造成双倍伤害。 耗 60 查克拉，A级卷轴。无需启灵等级。 可为使用电池组件的储能建筑充电，每次施术最多充入600 Wd，多块电池共享这次电量；对充电目标不造成伤害或EMP。</description>
+    <level>0</level>
+    <abilityClass>Ability</abilityClass>
+    <iconPath>UI/Abilities/Chidori</iconPath>
+    <showPsycastEffects>false</showPsycastEffects>
+    <targetRequired>true</targetRequired>
+    <cooldownTicksRange>1500</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>16</range>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetHumans>true</canTargetHumans>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetMechs>true</canTargetMechs>
+        <canTargetBuildings>true</canTargetBuildings>
+        <canTargetItems>true</canTargetItems>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_FiveElementArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_FourPillarBind</defName>
+    <label>雷遁·四柱束缚</label>
+    <description>在目标区域生成四道临时雷电栅栏，束缚3格内的敌人，持续触电、麻痹并消耗查克拉。 消耗55点查克拉，B级卷轴。无需启灵等级。</description>
+    <level>0</level>
+    <abilityClass>Ability</abilityClass>
+    <iconPath>UI/Abilities/Chidori</iconPath>
+    <showPsycastEffects>false</showPsycastEffects>
+    <targetRequired>true</targetRequired>
+    <cooldownTicksRange>1800</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>18</range>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetHumans>true</canTargetHumans>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetMechs>true</canTargetMechs>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetBuildings>true</canTargetBuildings>
+        <canTargetItems>true</canTargetItems>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_FiveElementArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_FalseDarkness</defName>
+    <label>雷遁·伪暗</label>
+    <description>向前方扇形区域降下多道雷电，麻痹命中单位；钢板和金属地面扩大电击连锁。 消耗55点查克拉，A级卷轴。无需启灵等级。</description>
+    <level>0</level>
+    <abilityClass>Ability</abilityClass>
+    <iconPath>UI/Abilities/Chidori</iconPath>
+    <showPsycastEffects>false</showPsycastEffects>
+    <targetRequired>true</targetRequired>
+    <cooldownTicksRange>1500</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>30</range>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetHumans>true</canTargetHumans>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetMechs>true</canTargetMechs>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetBuildings>true</canTargetBuildings>
+        <canTargetItems>true</canTargetItems>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_FiveElementArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_LightningFangs</defName>
+    <label>雷遁·雷牙</label>
+    <description>强化近战武器30秒，普攻附带雷电、麻痹和中距离导电劈斩。 消耗40点查克拉，B级卷轴。无需启灵等级。</description>
+    <level>0</level>
+    <abilityClass>Ability</abilityClass>
+    <iconPath>UI/Abilities/Chidori</iconPath>
+    <showPsycastEffects>false</showPsycastEffects>
+    <targetRequired>false</targetRequired>
+    <cooldownTicksRange>1800</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>0</range>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_FiveElementArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_Kirin</defName>
+    <label>雷遁·麒麟</label>
+    <description>远处降下大范围雷电爆发，主雷击对小人、动物和机械族连续结算三次、基础总伤害152，后续落雷基础伤害24；雨天伤害提高50%、效果半径提高20%，后续落雷增多，金属建筑和地面形成连锁，机械族短时间停机。 耗 100 查克拉，S级卷轴。无需启灵等级。</description>
+    <level>0</level>
+    <abilityClass>Ability</abilityClass>
+    <iconPath>UI/Abilities/Chidori</iconPath>
+    <showPsycastEffects>false</showPsycastEffects>
+    <targetRequired>true</targetRequired>
+    <cooldownTicksRange>4200</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>50</range>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetHumans>true</canTargetHumans>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetMechs>true</canTargetMechs>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetBuildings>true</canTargetBuildings>
+        <canTargetItems>true</canTargetItems>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_FiveElementArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_LightningPulse</defName>
+    <label>雷遁·雷遁脉冲弹</label>
+    <description>高速雷电光球命中造成电击，机械目标受到电路瘫痪，短时间无法移动或开火。 耗 40 查克拉，B级卷轴。无需启灵等级。 可为使用电池组件的储能建筑充电，每次施术最多充入600 Wd，多块电池共享这次电量；对充电目标不造成伤害或EMP。</description>
+    <level>0</level>
+    <abilityClass>Ability</abilityClass>
+    <iconPath>UI/Abilities/Chidori</iconPath>
+    <showPsycastEffects>false</showPsycastEffects>
+    <targetRequired>true</targetRequired>
+    <cooldownTicksRange>900</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>45</range>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetHumans>true</canTargetHumans>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetMechs>true</canTargetMechs>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetBuildings>true</canTargetBuildings>
+        <canTargetItems>true</canTargetItems>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_FiveElementArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_EarthFlowSurge</defName>
+    <label>土遁·土流冲之术</label>
+    <description>掀起向前推进的扇形岩浪，造成钝击并震飞敌人，目标落地后眩晕2秒；山地或岩石地面消耗降低20%。 消耗30点查克拉，C级卷轴。无需启灵等级。</description>
+    <level>0</level>
+    <abilityClass>Ability</abilityClass>
+    <iconPath>UI/Abilities/PiercingSpine</iconPath>
+    <showPsycastEffects>false</showPsycastEffects>
+    <targetRequired>true</targetRequired>
+    <cooldownTicksRange>720</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>3</range>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetHumans>true</canTargetHumans>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetMechs>true</canTargetMechs>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetBuildings>true</canTargetBuildings>
+        <canTargetItems>true</canTargetItems>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_FiveElementArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_EarthFist</defName>
+    <label>土遁·土拳</label>
+    <description>强化双臂 30 秒，提高护甲与近战钝击伤害，并可重击墙体。耗 30 查克拉。</description>
+    <level>0</level>
+    <abilityClass>Ability</abilityClass>
+    <iconPath>UI/Abilities/PiercingSpine</iconPath>
+    <showPsycastEffects>false</showPsycastEffects>
+    <targetRequired>false</targetRequired>
+    <cooldownTicksRange>1800</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>0</range>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_FiveElementArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_EarthPrisonArt</defName>
+    <label>土遁·土牢之术</label>
+    <description>将单个目标禁锢12秒，无法移动或施术，每秒遭受钝击；高温火遁能打破牢笼。 消耗45点查克拉，B级卷轴。无需启灵等级。</description>
+    <level>0</level>
+    <abilityClass>Ability</abilityClass>
+    <iconPath>UI/Abilities/PiercingSpine</iconPath>
+    <showPsycastEffects>false</showPsycastEffects>
+    <targetRequired>true</targetRequired>
+    <cooldownTicksRange>1500</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>25</range>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetHumans>true</canTargetHumans>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetMechs>true</canTargetMechs>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_FiveElementArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_EarthBoulder</defName>
+    <label>土遁·土陵团子</label>
+    <description>掷出巨石，落地造成范围钝击，对建筑和炮台伤害更高。耗 80 查克拉。</description>
+    <level>0</level>
+    <abilityClass>Ability</abilityClass>
+    <iconPath>UI/Abilities/PiercingSpine</iconPath>
+    <showPsycastEffects>false</showPsycastEffects>
+    <targetRequired>true</targetRequired>
+    <cooldownTicksRange>2400</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>40</range>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetHumans>true</canTargetHumans>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetMechs>true</canTargetMechs>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetBuildings>true</canTargetBuildings>
+        <canTargetItems>true</canTargetItems>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_FiveElementArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_WaterCuttingWave</defName>
+    <label>水遁·水断波之术</label>
+    <description>近距离高压细水流切割目标，造成穿透伤害和高额流血，并立即清除全部灼烧。 消耗30点查克拉，B级卷轴。无需启灵等级。</description>
+    <level>0</level>
+    <abilityClass>Ability</abilityClass>
+    <iconPath>UI/Abilities/Waterskip</iconPath>
+    <showPsycastEffects>false</showPsycastEffects>
+    <targetRequired>true</targetRequired>
+    <cooldownTicksRange>720</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>6</range>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetHumans>true</canTargetHumans>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetMechs>true</canTargetMechs>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_FiveElementArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_WaterVortex</defName>
+    <label>水遁·水流涡之术</label>
+    <description>制造跟随自身的半径3格水域领域，敌人移速减半，清除火焰与灼烧，领域内火遁伤害减半。 消耗40点查克拉，B级卷轴。无需启灵等级。</description>
+    <level>0</level>
+    <abilityClass>Ability</abilityClass>
+    <iconPath>UI/Abilities/Waterskip</iconPath>
+    <showPsycastEffects>false</showPsycastEffects>
+    <targetRequired>false</targetRequired>
+    <cooldownTicksRange>1800</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>0</range>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_FiveElementArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_WaterWildWave</defName>
+    <label>水遁·水乱波之术</label>
+    <description>大范围扇形喷水，浸湿目标、扑灭经过的火焰，拦截同强度或更弱的豪火球。 消耗45点查克拉，B级卷轴。无需启灵等级。</description>
+    <level>0</level>
+    <abilityClass>Ability</abilityClass>
+    <iconPath>UI/Abilities/Waterskip</iconPath>
+    <showPsycastEffects>false</showPsycastEffects>
+    <targetRequired>true</targetRequired>
+    <cooldownTicksRange>1200</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>24</range>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetHumans>true</canTargetHumans>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetMechs>true</canTargetMechs>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetBuildings>true</canTargetBuildings>
+        <canTargetItems>true</canTargetItems>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_FiveElementArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_WaterPrisonArt</defName>
+    <label>水遁·水牢之术</label>
+    <description>水球禁锢单个目标10秒，无法移动、攻击或结印并持续窒息受伤；雷遁击穿后额外电击。 消耗45点查克拉，B级卷轴。无需启灵等级。</description>
+    <level>0</level>
+    <abilityClass>Ability</abilityClass>
+    <iconPath>UI/Abilities/Waterskip</iconPath>
+    <showPsycastEffects>false</showPsycastEffects>
+    <targetRequired>true</targetRequired>
+    <cooldownTicksRange>1500</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>22</range>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetHumans>true</canTargetHumans>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetMechs>true</canTargetMechs>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_FiveElementArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_GreatWaterfall</defName>
+    <label>水遁·大瀑布之术</label>
+    <description>巨型水幕冲击大范围敌人并冲飞小型生物；河道、沼泽等水域地形消耗减半，范围扩大。 消耗80点查克拉，A级卷轴。无需启灵等级。</description>
+    <level>0</level>
+    <abilityClass>Ability</abilityClass>
+    <iconPath>UI/Abilities/Waterskip</iconPath>
+    <showPsycastEffects>false</showPsycastEffects>
+    <targetRequired>true</targetRequired>
+    <cooldownTicksRange>2400</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>42</range>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetHumans>true</canTargetHumans>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetMechs>true</canTargetMechs>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetBuildings>true</canTargetBuildings>
+        <canTargetItems>true</canTargetItems>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_FiveElementArt" />
+    </comps>
+  </AbilityDef>
+</Defs>

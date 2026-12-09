@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NS_GenjutsuInvalidTarget>Invalid genjutsu target or no basic genjutsu to release.</NS_GenjutsuInvalidTarget>
+  <NS_GenjutsuNoRetreat>The target has no reachable retreat route.</NS_GenjutsuNoRetreat>
+</LanguageData>

@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NS_ShelterSavedName>庇护来访者</NS_ShelterSavedName>
+  <NS_ShelterSavedNamed>庇护{0}</NS_ShelterSavedNamed>
+  <NS_ShelterSavedDescription>在殖民地接待来访者并保证他们的安全，直到穿梭机抵达。</NS_ShelterSavedDescription>
+  <NS_ShelterSavedGuests>任务对象：{0}</NS_ShelterSavedGuests>
+  <NS_ShelterSavedDuration>接待时长：{0}</NS_ShelterSavedDuration>
+  <NS_HospitalityAnimalName>照护动物</NS_HospitalityAnimalName>
+  <NS_HospitalityAnimalDescription>在殖民地照顾任务动物，保证它们的安全，直到穿梭机抵达。</NS_HospitalityAnimalDescription>
+  <NS_HospitalityPrisonerName>看守囚犯</NS_HospitalityPrisonerName>
+  <NS_HospitalityPrisonerDescription>在殖民地看守任务囚犯，防止他们逃脱，直到穿梭机抵达。</NS_HospitalityPrisonerDescription>
+</LanguageData>

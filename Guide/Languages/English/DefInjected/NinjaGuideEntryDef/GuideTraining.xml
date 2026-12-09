@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NG_Attributes.label>What the eight attributes do</NG_Attributes.label>
+  <NG_Attributes.description>Ninjutsu affects technique strength and range. Taijutsu affects close combat and armor penetration. Genjutsu affects illusion strength and resistance. Knowledge gates study. Strength improves melee, Speed affects movement and attacks, Energy expands chakra capacity, and Seals shorten hand-sign time.
+
+The panel displays up to level 20. Energy, Seals, Taijutsu, Ninjutsu, Genjutsu, and Speed can still improve their effects through further training. Hover over each score for current values.</NG_Attributes.description>
+  <NG_DailyPlan.label>Plan daily training</NG_DailyPlan.label>
+  <NG_DailyPlan.description>Open Training allocation from the command deck. Use the plus and minus buttons or auto-allocate. Copy a plan, select another pawn, and paste it into that pawn's panel. Plans repeat daily. Editing or pasting does not refund points already used today. Reduce a plan that exceeds the recipient's daily limit.
+
+The base quota is 15 points per day, with bonuses from research and aptitude. Existing plans are kept. Allocate remaining points manually or use auto-allocation. Practice is 20% faster than before. Use the appropriate facility to earn progress.</NG_DailyPlan.description>
+  <NG_TrainingJobs.label>Automatic practice</NG_TrainingJobs.label>
+  <NG_TrainingJobs.description>Enable Ninja Training in Work to practice by priority during Work or Anything. During Recreation or Anything, colonists can also choose chakra spots or taijutsu posts as recreation. Both facilities satisfy recreation and use allocated practice points.
+
+While actually training at a chakra spot, psylink users regain psyfocus at the base meditation rate and dissipate neural heat twice as fast. For manual practice, select a pawn and right-click the facility. If practice does not start, check today&apos;s plan, path, reservations, draft status, food, and rest. Food and rest must each be at least 25%.</NG_TrainingJobs.description>
+  <NG_Natures.label>Learn more chakra natures</NG_Natures.label>
+  <NG_Natures.description>Select a chakra user, right-click the chakra training spot, and choose a nature to practice. With zero or one known nature, you need Ninjutsu 6 and 12.5 practice points. With two, you need 12 and 30. With three, you need 17 and 90. With four, you need 20 and 240.
+
+Ninjutsu 20 unlocks the final training opportunity. See the Natures page for the remaining practice.</NG_Natures.description>
+  <NG_Learning.label>Learn from scrolls</NG_Learning.label>
+  <NG_Learning.description>Read the scroll's info or select a pawn and right-click to check requirements. Ninjutsu uses Ninjutsu and Knowledge, genjutsu uses Genjutsu and Knowledge, and taijutsu uses Taijutsu plus Strength or Speed as listed. Elemental techniques also require their nature. D, C, B, A, and S mark technique ranks. Consult the individual scroll for exact requirements.
+
+Study after meeting the requirements. Check clan trade, bounties, and sealed scroll archives for new scrolls.</NG_Learning.description>
+  <NG_Mentors.label>Mentoring</NG_Mentors.label>
+  <NG_Mentors.description>Open the mentor controls to see the prerequisites and existing relationships. Choose a teacher and schedule guided practice. A teacher can have up to two students, and mentor loops are blocked. For a lesson, check that both pawns are available and can meet on the current map.</NG_Mentors.description>
+  <NG_Gates.label>The Eight Gates and Night Guy</NG_Gates.label>
+  <NG_Gates.description>Practice taijutsu to unlock the gates in sequence. Watch stamina and health while a gate is active. The Gate of Death cannot be closed manually. Night Guy requires the Gate of Death. Red vapor gathers into a dragon during the wind-up, then the pawn charges. Prepare the target and position before opening it.</NG_Gates.description>
+  <NG_Sage.label>Sage Mode and natural energy</NG_Sage.label>
+  <NG_Sage.description>Learn Sage Mode, stand in a safe spot, and activate it to gather natural energy. Activate it again or fill the reserve to enter Sage Mode, improving perception, taijutsu, ninjutsu, and recovery. Movement interrupts gathering. Use the same ability to turn it off.</NG_Sage.description>
+  <NG_Mastery.label>How a learned technique improves</NG_Mastery.label>
+  <NG_Mastery.description>Check the technique's mastery on the Techniques page. Repeated use improves mastery. Some techniques also scale with maximum chakra, attributes, and active bonuses, changing power, range, or sign time. Hover over the ability for its effective casting level and current effect.</NG_Mastery.description>
+</LanguageData>

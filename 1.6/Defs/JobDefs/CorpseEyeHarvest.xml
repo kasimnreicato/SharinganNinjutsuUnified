@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs><JobDef>
+  <defName>SC_HarvestCorpseEye</defName>
+  <driverClass>SharinganCybernetics.JobDriver_HarvestCorpseEye</driverClass>
+  <reportString>Extracting an eye from TargetA.</reportString>
+  <casualInterruptible>false</casualInterruptible>
+</JobDef></Defs>

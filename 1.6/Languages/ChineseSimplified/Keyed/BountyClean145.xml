@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NBC_AwayObjective145>离图执行 {0} 天，完成后自动返回。</NBC_AwayObjective145>
+  <NBC_AwayShort145>离图 {0} 天</NBC_AwayShort145>
+  <NBC_Deliver145>交付指定物资。</NBC_Deliver145>
+  <NBC_KillObjective145>击杀 {0} 名目标。</NBC_KillObjective145>
+  <NBC_Cargo145>携带：{0}</NBC_Cargo145>
+  <NBC_NetPay145>实得：{0} 两</NBC_NetPay145>
+  <NBC_Deposit145>押金 {0} 两</NBC_Deposit145>
+  <NBC_MinNinjas145>至少 {0} 名忍者</NBC_MinNinjas145>
+  <NBC_ControlXp145>忍修炼点：每人 +{0}</NBC_ControlXp145>
+  <NBC_ScoreLine145>队伍评分 {0} / 需求 {1}</NBC_ScoreLine145>
+  <NBC_Materials145>物资：{0}</NBC_Materials145>
+  <NBC_DepositReturn145>返还押金：{0} 两</NBC_DepositReturn145>
+  <NBC_RetiredShort145>委托已取消，待退押金 {0} 两。</NBC_RetiredShort145>
+  <NBC_WaitReturn145>执行人员尚未返回</NBC_WaitReturn145>
+  <NBC_TargetsPending145>任务目标尚未完成</NBC_TargetsPending145>
+  <NBC_ClaimAfterReturn145>返回后领取</NBC_ClaimAfterReturn145>
+  <NBC_Percent145>（奖励 {0}%）</NBC_Percent145>
+  <NBC_Preview145>需求 {0} 分 · 队伍 {1} 分
+预计实得 {2} 两{4} · 忍修炼点 +{3}/人</NBC_Preview145>
+</LanguageData>

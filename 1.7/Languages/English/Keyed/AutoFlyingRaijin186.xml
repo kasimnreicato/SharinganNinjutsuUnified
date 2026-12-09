@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NAR_AutoRaijinEnable186>Enable automatic Flying Raijin travel</NAR_AutoRaijinEnable186>
+  <NAR_AutoRaijinDisable186>Disable automatic Flying Raijin travel</NAR_AutoRaijinDisable186>
+  <NAR_AutoRaijinHelp186>Current travel cost: {0} chakra (Ninjutsu {1}). Keeps at least 20% of personal chakra; automatically walks when that reserve would be exceeded.</NAR_AutoRaijinHelp186>
+  <NAR_RaijinNoLanding186>No safe landing is available near this Flying Raijin mark.</NAR_RaijinNoLanding186>
+</LanguageData>

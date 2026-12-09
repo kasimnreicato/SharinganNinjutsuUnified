@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BookcaseBase">
+    <defName>NS_SealedScrollLibrary</defName>
+    <label>sealed scroll library</label>
+    <description>Holds 10 D–A rank elemental scrolls. Eligible pawns study through the Ninja Training work priority and can reuse stored scrolls.</description>
+    <thingClass>NinjutsuSystem.Building_SealedScrollLibrary214</thingClass>
+    <costStuffCount>80</costStuffCount>
+    <size>(2,1)</size>
+    <graphicData>
+      <texPath>Things/Building/Furniture/Bookcase/Bookcase</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(3,2)</drawSize>
+      <color>(0.55,0.24,0.18)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+      <Mass>12</Mass>
+      <WorkToBuild>1400</WorkToBuild>
+      <Beauty>3</Beauty>
+    </statBases>
+    <costList>
+      <Steel>30</Steel>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+    <building>
+      <storageGroupTag>NS_SealedScrollLibrary</storageGroupTag>
+      <bookendGraphicEast>
+        <texPath>Things/Building/Furniture/Bookcase/Bookcase_Bookend_east</texPath>
+        <graphicClass>Graphic_Single</graphicClass>
+        <addTopAltitudeBias>true</addTopAltitudeBias>
+        <drawSize>(2,3)</drawSize>
+      </bookendGraphicEast>
+      <bookendGraphicNorth>
+        <texPath>Things/Building/Furniture/Bookcase/Bookcase_Bookend_north</texPath>
+        <graphicClass>Graphic_Single</graphicClass>
+        <addTopAltitudeBias>true</addTopAltitudeBias>
+        <drawSize>(3,2)</drawSize>
+      </bookendGraphicNorth>
+    </building>
+    <researchPrerequisites>
+      <li>NSR_SealedScrollArchives</li>
+    </researchPrerequisites>
+  </ThingDef>
+</Defs>

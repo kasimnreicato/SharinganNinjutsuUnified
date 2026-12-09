@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_HiddenMist</defName>
+    <label>水遁·雾隐之术</label>
+    <description>以施术时的位置为中心放出贴地流动的雾。施术者与盟友在雾中隐身，非盟友无法锁定他们；施术方仍然看得到闯入雾中的敌人。风遁能吹散经过的雾，立刻暴露里面的目标。施术等级1–5的半径分别为7、8、9、10、11格。持续20秒，基础耗 35 查克拉。</description>
+    <level>0</level>
+    <abilityClass>Ability</abilityClass>
+    <iconPath>UI/Abilities/Waterskip</iconPath>
+    <showPsycastEffects>false</showPsycastEffects>
+    <targetRequired>false</targetRequired>
+    <cooldownTicksRange>1800</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>0</range>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_FiveElementArt" />
+    </comps>
+  </AbilityDef>
+  <ThingDef ParentName="NS_ScrollBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_ScrollHiddenMist</defName>
+    <label>卷轴：水遁·雾隐之术</label>
+    <description>记载以水属性查克拉布下雾区的B级忍术。施术方能看见雾中的敌人，敌人无法锁定藏在雾里的施术者和盟友。风遁能吹散经过的雾。</description>
+    <statBases><MarketValue>1100</MarketValue></statBases>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_HiddenMist</abilityDef>
+            <learningRequired>5500</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+  </ThingDef>
+</Defs>

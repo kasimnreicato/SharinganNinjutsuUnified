@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NCI_Title>Carry list</NCI_Title>
+  <NCI_Add>Add item</NCI_Add>
+  <NCI_AvailableOnly>Only items on this map or in inventory</NCI_AvailableOnly>
+  <NCI_Added>Added</NCI_Added>
+  <NCI_Empty>Add an item and choose how many to keep in inventory.</NCI_Empty>
+  <NCI_NoResults>No matching items. Change the search or disable the stock filter.</NCI_NoResults>
+  <NCI_Help>New items default to 5. Change quantities in Equipment. Saved per pawn.</NCI_Help>
+</LanguageData>

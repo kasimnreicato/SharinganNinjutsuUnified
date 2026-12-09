@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NE214_InnerTrauma>overwhelming mental trauma or being downed</NE214_InnerTrauma>
+  <NE214_FriendInjured>witnessed {0} suffer a serious injury</NE214_FriendInjured>
+  <NE214_FriendDowned>witnessed {0} being downed</NE214_FriendDowned>
+  <NE214_EvolutionSettings>By default, severe injuries, downing and mental trauma awaken Sharingan. Optional kill evolution uses one shared pool for both eyes.</NE214_EvolutionSettings>
+  <NE214_ForeignEyeHelp>Sharingan without Uchiha bloodline: maximum chakra -30%, mood -5. Multiple eyes do not stack the penalty.</NE214_ForeignEyeHelp>
+  <NE214_AutoTalk>Automatic beast communication</NE214_AutoTalk>
+  <NE214_AutoTalkHelp>Communicate with the sealed beast when idle and healthy. Respects the daily cooldown; does not interrupt manual orders, sleep or nearby combat.</NE214_AutoTalkHelp>
+  <NE214_BuildingDamage>Allow ninjutsu to damage buildings</NE214_BuildingDamage>
+  <NE214_DamageHelp>Applies only to this mod’s ninjutsu and ninja tools, for both sides. Buildings still block attacks when damage is disabled.</NE214_DamageHelp>
+  <NE214_BuildingMultiplier>Damage to buildings</NE214_BuildingMultiplier>
+  <NE214_HumanMultiplier>Damage to humans and humanoids</NE214_HumanMultiplier>
+  <NE214_MechMultiplier>Damage to mechanoids</NE214_MechMultiplier>
+  <NE214_ScrollName>Scroll: {0}</NE214_ScrollName>
+  <NE214_LibraryUnavailable>Cannot study at the sealed scroll library now</NE214_LibraryUnavailable>
+  <NE214_LibraryUnreachable>Cannot reach the sealed scroll library</NE214_LibraryUnreachable>
+  <NE214_LibraryStudy>Study stored ninjutsu</NE214_LibraryStudy>
+  <NE214_LibraryHelp>Holds 10 D–A rank elemental scrolls for reusable study through Ninja Training. Study other scrolls separately.</NE214_LibraryHelp>
+  <NE214_SelectStudent>Select student</NE214_SelectStudent>
+  <NE214_LibraryEmpty>No eligible scrolls stored. Allow them in storage settings and haul them in.</NE214_LibraryEmpty>
+</LanguageData>

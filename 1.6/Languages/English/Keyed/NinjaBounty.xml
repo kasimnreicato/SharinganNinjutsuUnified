@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NBC_Title>{0} rank: {1}</NBC_Title>
+  <NBC_Supply>Supply commission</NBC_Supply>
+  <NBC_Combat>Rogue ninja bounty</NBC_Combat>
+  <NBC_SupplyObjective>Deliver {0} {1}.</NBC_SupplyObjective>
+  <NBC_CombatObjective>Travel to the marked camp and kill all {0} registered targets.</NBC_CombatObjective>
+  <NBC_Reward>Reward: {0} ryo</NBC_Reward>
+  <NBC_Deadline>Time remaining: {0}</NBC_Deadline>
+  <NBC_Duration>Time limit after acceptance: {0} days</NBC_Duration>
+  <NBC_ReturnToBoard>The objective is complete. Return to any ninja bounty board to claim the reward.</NBC_ReturnToBoard>
+  <NBC_KillProgress>Registered targets killed: {0}/{1}</NBC_KillProgress>
+  <NBC_CombatRules>Elimination requires actual deaths. Ninjutsu can deal lethal damage to registered elimination targets before the contract expires. Downing, capture, escape and disappearance do not count. Return to a bounty board after all targets die; no bodies are required. Rewards are paid once.</NBC_CombatRules>
+  <NBC_SupplyRules>Submit at any bounty board. Required quantities of available, unforbidden physical supplies on that map are consumed. Ryo coins are delivered beside the board.</NBC_SupplyRules>
+  <NBC_NoBoard>This bounty board is unavailable.</NBC_NoBoard>
+  <NBC_Used>This daily offer has already been accepted. Abandoning it does not allow another attempt.</NBC_Used>
+  <NBC_Limit>The current commission limit has been reached. Research commission coordination to increase it.</NBC_Limit>
+  <NBC_NoColonist>No colonist on this map can accept the commission.</NBC_NoColonist>
+  <NBC_NoSite>No suitable nearby camp location is available. Accept combat commissions at a surface colony.</NBC_NoSite>
+  <NBC_AcceptFailed>This commission cannot be accepted right now.</NBC_AcceptFailed>
+  <NBC_NotActive>This commission has already been settled, abandoned or invalidated.</NBC_NotActive>
+  <NBC_Expired>This commission has expired.</NBC_Expired>
+  <NBC_NotFinished>Not all registered targets of this commission have been killed.</NBC_NotFinished>
+  <NBC_MissingSupplies>Not enough available supplies on this map.</NBC_MissingSupplies>
+  <NBC_DeliveryFailed>There is not enough safe delivery space beside the board. No reward was delivered and no supplies were consumed.</NBC_DeliveryFailed>
+  <NBC_Success>Bounty board operation completed.</NBC_Success>
+  <NBC_Offers>Daily commissions</NBC_Offers>
+  <NBC_OffersDesc>Browse D to S rank supply commissions and C to S rank combat bounties. All boards share the daily offers.</NBC_OffersDesc>
+  <NBC_Contracts>My commissions</NBC_Contracts>
+  <NBC_ContractsDesc>View progress, submit supplies, claim rewards or abandon commissions.</NBC_ContractsDesc>
+  <NBC_CallTraders>Call clan traders</NBC_CallTraders>
+  <NBC_CallTradersDesc>Contact an independent ninja faction to buy techniques, equipment, original-game supplies and sealed summoning books with Ryo. Costs 50 Ryo on successful arrival; the same clan tradition has a three-day cooldown per map. Send a pawn to trade with the arriving merchant.</NBC_CallTradersDesc>
+  <NBC_OffersIntro>Active missions: {0}/{1}</NBC_OffersIntro>
+  <NBC_ContractsIntro>Active commissions: {0}/{1}. Submit or claim at any bounty board.</NBC_ContractsIntro>
+  <NBC_Board>Ninja bounty board</NBC_Board>
+  <NBC_Accept>Accept commission</NBC_Accept>
+  <NBC_State_Active>Active</NBC_State_Active>
+  <NBC_State_Ready>Ready to claim</NBC_State_Ready>
+  <NBC_Submit>Submit supplies and claim</NBC_Submit>
+  <NBC_Claim>Claim reward</NBC_Claim>
+  <NBC_ViewSite>View camp</NBC_ViewSite>
+  <NBC_Abandon>Abandon commission</NBC_Abandon>
+  <NBC_AbandonConfirm>Abandon this commission? Its reward will be forfeited and today's offer cannot be accepted again. Your pawns currently visiting the camp will not be removed.</NBC_AbandonConfirm>
+  <NBC_ServiceUnavailable>The clan trader service is unavailable.</NBC_ServiceUnavailable>
+  <NBC_TargetName>Rank {0} rogue ninja {1}</NBC_TargetName>
+  <NBC_State_Claimed>Reward claimed</NBC_State_Claimed>
+  <NBC_State_Failed>Expired or failed</NBC_State_Failed>
+  <NBC_State_Abandoned>Abandoned</NBC_State_Abandoned>
+  <NBC_Trade>Trade with clan merchants</NBC_Trade>
+  <NBC_TradeDesc>Buy clan techniques from clan merchants currently visiting this map.</NBC_TradeDesc>
+</LanguageData>

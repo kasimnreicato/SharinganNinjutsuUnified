@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NS_BeastSignatureSandArmor.label>sand armor</NS_BeastSignatureSandArmor.label>
+  <NS_BeastSignatureSandArmor.description>Sand armor absorbs up to 110 damage for six seconds.</NS_BeastSignatureSandArmor.description>
+  <NS_BeastSignatureClawBurn.label>blue flame burn</NS_BeastSignatureClawBurn.label>
+  <NS_BeastSignatureClawBurn.description>Lingering blue flame deals 6 flame damage per second for three seconds.</NS_BeastSignatureClawBurn.description>
+  <NS_BeastSignatureWaterMirror.label>water mirror decoy</NS_BeastSignatureWaterMirror.label>
+  <NS_BeastSignatureWaterMirror.description>For four seconds, the mirror can intercept one ordinary single-shot projectile that would hit the pawn.</NS_BeastSignatureWaterMirror.description>
+  <NS_BeastSignatureLavaArmor.label>lava counter armor</NS_BeastSignatureLavaArmor.label>
+  <NS_BeastSignatureLavaArmor.description>For six seconds, the armor can return 25 flame damage to up to three melee strikes.</NS_BeastSignatureLavaArmor.description>
+  <NS_BeastSignatureSteamStep.label>steam burst step</NS_BeastSignatureSteamStep.label>
+  <NS_BeastSignatureSteamStep.description>A burst of speed along open ground.</NS_BeastSignatureSteamStep.description>
+  <NS_BeastSignatureAcid.label>acid corrosion</NS_BeastSignatureAcid.label>
+  <NS_BeastSignatureAcid.description>Reduces sharp and blunt armor by 25 percentage points for six seconds.</NS_BeastSignatureAcid.description>
+  <NS_BeastSignatureGoldGuard.label>chakra ward</NS_BeastSignatureGoldGuard.label>
+  <NS_BeastSignatureGoldGuard.description>Golden chakra absorbs up to 90 damage for six seconds.</NS_BeastSignatureGoldGuard.description>
+</LanguageData>

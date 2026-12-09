@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_SageMode</defName><label>仙人模式</label>
+    <description>静止汲取自然能量。再次点击或攒满时开启仙人模式，强化感知、体术、忍术和恢复。移动中断蓄力，模式可手动关闭。</description>
+    <level>0</level><iconPath>UI/Abilities/SageMode</iconPath><targetRequired>false</targetRequired><hostile>false</hostile>
+    <statBases><Ability_EntropyGain>0</Ability_EntropyGain><Ability_PsyfocusCost>0</Ability_PsyfocusCost></statBases>
+    <verbProperties><warmupTime>0.2</warmupTime><range>0</range><targetParams><canTargetSelf>true</canTargetSelf></targetParams></verbProperties>
+    <comps><li Class="SharinganCybernetics.CompProperties_SageModeCharge"><activeHediff>NS_SageModeActive</activeHediff><chargingHediff>SC_SageCharging</chargingHediff><chargePerSecond>2</chargePerSecond><minEnergyToActivate>10</minEnergyToActivate></li></comps>
+  </AbilityDef>
+</Defs>

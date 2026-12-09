@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NS_DebugIzanagiSelectPawn>先选择一名拥有三勾玉、万花筒、永恒万花筒或轮回眼的小人。</NS_DebugIzanagiSelectPawn>
+  <NS_IzanagiNewAwakening>{0}觉醒了伊邪那岐。</NS_IzanagiNewAwakening>
+  <NS_IzanagiAwakeningSetting>伊邪那岐觉醒概率：{0}%</NS_IzanagiAwakeningSetting>
+  <NS_IzanagiAwakeningSettingTip>每个小人在首次进化为三勾玉时判定一次。两眼共享同一次结果。调整概率仅作用于尚未判定的小人。</NS_IzanagiAwakeningSettingTip>
+  <NS_IzanagiActivationSetting>伊邪那岐死亡发动概率：{0}%</NS_IzanagiActivationSetting>
+  <NS_IzanagiActivationSettingTip>已觉醒且有可用眼睛时，在死亡时判定。成功复活才消耗眼睛。0% 关闭自动发动。</NS_IzanagiActivationSettingTip>
+  <NS_IzanagiActivationTooltip>伊邪那岐已觉醒。死亡时自动发动概率 {0}%，优先消耗一只备用眼。</NS_IzanagiActivationTooltip>
+  <NS_IzanagiEyeNotAwakened>这只眼睛没有觉醒伊邪那岐。</NS_IzanagiEyeNotAwakened>
+  <NS_IzanagiActivationRollFailed>{0}的伊邪那岐未通过死亡发动判定（{1}%）。</NS_IzanagiActivationRollFailed>
+  <NS_IzanagiResurrectionUnavailable>{0}发动了伊邪那岐，但当前状态无法复活。</NS_IzanagiResurrectionUnavailable>
+  <NS_AmaterasuExtinguished>已熄灭{0}身上的黑炎。</NS_AmaterasuExtinguished>
+  <NS_IzanagiPassiveTooltip>这只义眼携带伊邪那岐。移植后有机会在死亡时自动发动。</NS_IzanagiPassiveTooltip>
+</LanguageData>

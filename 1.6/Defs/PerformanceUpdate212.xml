@@ -1,0 +1,9 @@
+<Defs>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update_212</defName><version>2.0.212</version>
+    <sections>
+      <li><title>减少日常卡顿</title><body>未安装 AE 或 Matter Network 时，记住接口不存在的结果，不再在补货和库存查询中反复扫描所有程序集；已安装的存储接口也缓存反射入口。</body><titleEnglish>Reduce periodic stutter</titleEnglish><bodyEnglish>Cache unavailable AE and Matter Network adapters so restocking and stock queries do not repeatedly scan loaded assemblies. Cache reflection entry points for installed providers as well.</bodyEnglish></li>
+      <li><title>须佐能乎动画优化</title><body>加载时预生成并共享 48 帧循环火焰，保持原分辨率和动画节拍，运行中不再逐像素计算及重复上传火焰贴图。剑气和冲击波复用网格缓冲，同一游戏刻不重复上传网格；减少无须佐角色的状态查询分配。伤害、护盾和战斗判定不变。</body><titleEnglish>Susanoo rendering optimization</titleEnglish><bodyEnglish>Precompute 48 shared looping fire frames during loading, retaining the original resolution and animation cadence. Reuse sword-wave and blast geometry buffers and avoid repeated mesh uploads within the same game tick. Remove iterator allocations from shield lookups. Damage, shields and combat rules are unchanged.</bodyEnglish></li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+</Defs>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NS_EdoTenseiMarker.label>秽土转生</NS_EdoTenseiMarker.label>
+  <NS_EdoTenseiMarker.description>不死的秽土之躯，查克拉可无限支付，致命伤约3秒后重构。施术者的查克拉上限必须严格高于复活对象原有上限才能控制；否则脱离玩家阵营，不会因施术者离图而消失。</NS_EdoTenseiMarker.description>
+  <NS_EdoTenseiOutOfControl.label>秽土失控</NS_EdoTenseiOutOfControl.label>
+  <NS_EdoTenseiOutOfControl.description>已脱离玩家阵营的秽土体，仍有不死与无限查克拉能力。</NS_EdoTenseiOutOfControl.description>
+  <NS_EdoTenseiSlumber.label>棺中静卧</NS_EdoTenseiSlumber.label>
+  <NS_EdoTenseiSlumber.description>秽土体正躺在木棺之中，尚未苏醒。意识被压制在极低水平，无法行动，也不会被当作普通伤员处理。木棺开启后这一状态自动解除。</NS_EdoTenseiSlumber.description>
+</LanguageData>

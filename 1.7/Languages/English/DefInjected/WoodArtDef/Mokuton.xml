@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NS_WoodBuddha.label>Sage Art: True Several Thousand Hands</NS_WoodBuddha.label>
+  <NS_WoodBuddha.description>Summon a huge, independently damageable Buddha. Requires Sage Mode. Grants a finite, separately cooled area-assault command.</NS_WoodBuddha.description>
+  <SC_WoodReleaseForest.label>Wood Release: Deep Forest Emergence</SC_WoodReleaseForest.label>
+  <SC_WoodReleaseForest.description>Grow real permanent trees and temporary restraining roots without overwriting existing structures.</SC_WoodReleaseForest.description>
+  <NS_WoodFlowerForest.label>Wood Release: Flowering Tree World</NS_WoodFlowerForest.label>
+  <NS_WoodFlowerForest.description>Grow permanent trees and damageable pollen flowers. Every breathing pawn except the caster is vulnerable, including allies.</NS_WoodFlowerForest.description>
+  <NS_WoodDragon.label>Wood Release: Wood Dragon</NS_WoodDragon.label>
+  <NS_WoodDragon.description>Summon a pursuing wooden dragon. On contact it restrains and drains chakra to maintain itself, never refunding the caster.</NS_WoodDragon.description>
+  <SC_WoodClone.label>Wood Release: Wood Clone</SC_WoodClone.label>
+  <SC_WoodClone.description>Create a durable temporary pawn that inherits appearance, skills and permitted jutsu. No recursive cloning, social relationships, capture or equipment duplication.</SC_WoodClone.description>
+  <NS_WoodDomeWall.label>Wood Release: Wood Locking Wall</NS_WoodDomeWall.label>
+  <NS_WoodDomeWall.description>Raise a directional wooden defense with real durability, collision and projectile blocking.</NS_WoodDomeWall.description>
+  <NS_WoodHands.label>Wood Release: Hotei Hands</NS_WoodHands.label>
+  <NS_WoodHands.description>Generate giant wooden hands that restrain the target body, whether or not it has a tail. Especially effective against large beasts.</NS_WoodHands.description>
+  <NS_WoodCutting.label>Wood Release: Cutting</NS_WoodCutting.label>
+  <NS_WoodCutting.description>Launch a real wooden projectile. Embedded splinters cause bounded damage and chakra drain; growth cannot continue indefinitely.</NS_WoodCutting.description>
+  <NS_WoodBurial.label>Wood Release: Tree Binding Burial</NS_WoodBurial.label>
+  <NS_WoodBurial.description>Enclose one target in a damageable binding tree, suppressing movement, attacks and chakra while it lasts.</NS_WoodBurial.description>
+  <NS_WoodHouse.label>Wood Release: Four-Pillar House</NS_WoodHouse.label>
+  <NS_WoodHouse.description>Place and rotate a permanent 6 by 6 wooden house with a 4 by 4 interior, furniture, floor, door and roof. The entire template must be legal.</NS_WoodHouse.description>
+  <NS_WoodHouses.label>Wood Release: Serial Pillar Houses</NS_WoodHouses.label>
+  <NS_WoodHouses.description>Choose a level-gated permanent housing template, then preview and rotate it before confirming.</NS_WoodHouses.description>
+  <NS_WoodCreation.label>Wood Release: Creation</NS_WoodCreation.label>
+  <NS_WoodCreation.description>Create legal wooden products discovered from loaded definitions. Mixed materials, puppet vessels and chemfuel are excluded. Actual costs above 90 percent are rejected.</NS_WoodCreation.description>
+  <NS_WoodGolem.label>Wood Release: Wood Golem</NS_WoodGolem.label>
+  <NS_WoodGolem.description>Summon a giant wood guardian with its own combat jobs, durability and player target orders.</NS_WoodGolem.description>
+  <NS_WoodMaskShield.label>Wood Release: Expulsion Shield</NS_WoodMaskShield.label>
+  <NS_WoodMaskShield.description>Surround the caster with a stronger damageable wooden shield structure that also intercepts incoming damage.</NS_WoodMaskShield.description>
+  <NS_WoodBeastSuppression.label>Hokage-Style Tailed Beast Suppression</NS_WoodBeastSuppression.label>
+  <NS_WoodBeastSuppression.description>Temporarily end and suppress beast cloaks and transformations. Abilities return when the seal expires.</NS_WoodBeastSuppression.description>
+  <NS_WoodCage.label>Wood Release: Four-Pillar Prison</NS_WoodCage.label>
+  <NS_WoodCage.description>Create a real, temporary, destructible wooden enclosure without changing the target faction or prisoner status.</NS_WoodCage.description>
+  <NS_WoodGreatForest.label>Wood Release: Great Forest</NS_WoodGreatForest.label>
+  <NS_WoodGreatForest.description>Extend wooden branches through a forward cone for real area damage, knockback and brief restraint.</NS_WoodGreatForest.description>
+  <NS_WoodSilentBind.label>Wood Release: Silent Binding</NS_WoodSilentBind.label>
+  <NS_WoodSilentBind.description>Quickly bind movement while leaving partial attack and casting options.</NS_WoodSilentBind.description>
+  <NS_WoodForestRegeneration.label>Wood Release: Forest Regeneration</NS_WoodForestRegeneration.label>
+  <NS_WoodForestRegeneration.description>Create real mature permanent trees on fertile legal ground. They can be harvested normally.</NS_WoodForestRegeneration.description>
+  <NS_WoodGrowth.label>Wood Release: Accelerated Growth</NS_WoodGrowth.label>
+  <NS_WoodGrowth.description>Accelerate growing crops and trees. Level five reaches maturity without exceeding the growth limit.</NS_WoodGrowth.description>
+  <NS_WoodBridge.label>Wood Release: Wooden Bridge</NS_WoodBridge.label>
+  <NS_WoodBridge.description>Drag a route across terrain where native wooden bridges are legal. Confirmed bridges are permanent; deep unbridgeable water is rejected.</NS_WoodBridge.description>
+  <NS_WoodFence.label>Wood Release: Wooden Boundary</NS_WoodFence.label>
+  <NS_WoodFence.description>Drag a straight or rectangular wall/fence route. Confirmed structures are permanent and cannot overlap pawns or existing objects.</NS_WoodFence.description>
+  <NS_WoodRepair.label>Wood Release: Repair</NS_WoodRepair.label>
+  <NS_WoodRepair.description>Restore damaged wooden structures and items within a level-scaled repair budget. Cost reflects actual repaired durability.</NS_WoodRepair.description>
+  <NS_WoodSense.label>Wood Release: Root Sensing</NS_WoodSense.label>
+  <NS_WoodSense.description>Create a temporary sensing root network. Interval-based contacts reveal hostile positions, including some invisible targets, and survive save/load.</NS_WoodSense.description>
+  <NS_WoodBuddhaAssault.label>Top Transformed Buddha</NS_WoodBuddhaAssault.label>
+  <NS_WoodBuddhaAssault.description>Use the existing Buddha to execute a finite multi-wave area assault with strong building and armored-Susanoo damage. Uses one summon charge, not another summon fee.</NS_WoodBuddhaAssault.description>
+</LanguageData>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NG_Clans.label>Clan contact, trade, and commissions</NG_Clans.label>
+  <NG_Clans.description>Uchiha, Uzumaki, Senju, and Hyuga have their own trade, commissions, and honor. On a normal map, use the comms console to pick a clan and an available service. Check relations, requirements, and costs.</NG_Clans.description>
+  <NG_Bounty.label>Bounty board: contracts, refresh, and deployment</NG_Bounty.label>
+  <NG_Bounty.description>Research the Ninja commission system and build a bounty board. Choose a site, difficulty, and objective before sending a squad. The refresh control displays its cost. Dispatch slots and capacity affect availability. See commission coordination research for simultaneous teams.</NG_Bounty.description>
+  <NG_Capture.label>Capture, escort, and turn in</NG_Capture.label>
+  <NG_Capture.description>Check whether the contract asks for a kill or a live capture. For capture, right-click the contract target and choose the escorted-capture command. The custody record travels in the carrier's inventory. Return to the issuing map and turn in at its board. Check the name if the wrong pawn was taken or the record was dropped.</NG_Capture.description>
+  <NG_Titles.label>Clan honor and promotions</NG_Titles.label>
+  <NG_Titles.description>Complete commissions for honor with the issuing clan, then accept the promotion quest. Genin, Chunin, and Special Jonin are granted on acceptance. From Jonin onward, start the ceremony after the clan's representative arrives.
+
+The rank order is Genin, Chunin, Special Jonin, Jonin, Elite Jonin, Weak Kage, Kage, Strong Kage, and Super Kage. Check Clan titles for honor costs.</NG_Titles.description>
+  <NG_NinjaRaids.label>Ninja raids and elite enemies</NG_NinjaRaids.label>
+  <NG_NinjaRaids.description>High-point ninja raids can bring elite enemies with Mangekyo or Eternal Mangekyo and Susanoo. Inspect their health and casting behavior before deciding whom to disable first.</NG_NinjaRaids.description>
+  <NG_Craft.label>Craft tools, apparel, and supplies</NG_Craft.label>
+  <NG_Craft.description>Find ninja tools, clothing, pills, and paper bombs in Gear and items. Use Recipes and operations to find the bench, research, and ingredients. Where recipes allow a material choice, leather and metals can change armor and weapon stats.</NG_Craft.description>
+  <NG_Archives.label>Sealed scrolls and advanced rewards</NG_Archives.label>
+  <NG_Archives.description>Research Sealed scroll archives and inspect its unlocked facilities or recipes. Look for advanced scrolls in clan trade and commission rewards as well. Once a scroll is available, check the intended student's natures, attributes, and other requirements.</NG_Archives.description>
+  <NG_Ryo.label>Ryo, supply work, and off-map missions</NG_Ryo.label>
+  <NG_Ryo.description>Ryo pays for some clan trade and bounty refreshes. Check the available balance. The board also offers supply and off-map work. Before accepting, check the goods, crew, and time away, then confirm turn-in and rewards at the board.</NG_Ryo.description>
+</LanguageData>

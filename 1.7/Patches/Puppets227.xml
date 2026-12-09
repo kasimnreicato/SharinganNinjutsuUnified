@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/StatDef[defName="ArmorRating_Sharp"]/parts</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/StatDef[defName="ArmorRating_Sharp"]/parts</xpath>
+      <value>
+        <li Class="NinjutsuSystem.StatPart_PuppetArmor227" />
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/StatDef[defName="ArmorRating_Sharp"]</xpath>
+      <value>
+        <parts>
+          <li Class="NinjutsuSystem.StatPart_PuppetArmor227" />
+        </parts>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/StatDef[defName="ArmorRating_Blunt"]/parts</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/StatDef[defName="ArmorRating_Blunt"]/parts</xpath>
+      <value>
+        <li Class="NinjutsuSystem.StatPart_PuppetArmor227" />
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/StatDef[defName="ArmorRating_Blunt"]</xpath>
+      <value>
+        <parts>
+          <li Class="NinjutsuSystem.StatPart_PuppetArmor227" />
+        </parts>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/StatDef[defName="ArmorRating_Heat"]/parts</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/StatDef[defName="ArmorRating_Heat"]/parts</xpath>
+      <value>
+        <li Class="NinjutsuSystem.StatPart_PuppetArmor227" />
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/StatDef[defName="ArmorRating_Heat"]</xpath>
+      <value>
+        <parts>
+          <li Class="NinjutsuSystem.StatPart_PuppetArmor227" />
+        </parts>
+      </value>
+    </nomatch>
+  </Operation>
+</Patch>

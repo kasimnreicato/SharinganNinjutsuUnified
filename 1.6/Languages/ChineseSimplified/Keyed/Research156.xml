@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NR_TrainingUsed156>今日已修炼 {0}/{1}</NR_TrainingUsed156>
+  <NR_HealingCost156>查克拉不足，无法完成本次治疗。</NR_HealingCost156>
+  <NR_HealingTier156>医疗研究{0}级：一次治疗{1}处普通伤口，每处最多恢复{2}。</NR_HealingTier156>
+  <NR_HealingAll156>医疗大成：一次治愈全部普通伤口，消耗随实际治疗量增长。</NR_HealingAll156>
+  <NR_AllWounds156>全部伤口</NR_AllWounds156>
+  <NR_RequiresResearch156>需要研究：{0}</NR_RequiresResearch156>
+  <NR_EyeResearchMissing156>尚未研究此等级眼睛的摘取技术。</NR_EyeResearchMissing156>
+  <NR_AwayObjective156>选定小人离开地图执行任务，{0}天后自动返回。</NR_AwayObjective156>
+  <NR_AwayShort156>离图{0}天</NR_AwayShort156>
+  <NR_IntelBeasts156>情报：野兽×{0}</NR_IntelBeasts156>
+  <NR_IntelBasic156>情报：{0}人，近战{1}／远程{2}</NR_IntelBasic156>
+  <NR_IntelAdvanced156>忍术：{0}；高阶瞳术持有者{1}人</NR_IntelAdvanced156>
+  <NR_NoKnownArt156>无已知忍术</NR_NoKnownArt156>
+  <NR_HandIn156>上交叛忍俘虏</NR_HandIn156>
+  <NR_HandInHelp156>独立结算叛忍俘虏悬赏；同一人只支付一次。在办击杀委托的目标不能上交。</NR_HandInHelp156>
+  <NR_HandInOption156>{0}：{1}两</NR_HandInOption156>
+  <NR_NoCaptives156>没有可上交的叛忍俘虏</NR_NoCaptives156>
+  <NR_CaptivePaid156>已上交{0}，获得{1}两。</NR_CaptivePaid156>
+</LanguageData>

@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <SoundDef>
+    <defName>StageLoop_NS_RasenganSound</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>3</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Abilities/RasenganUser</clipPath>
+          </li>
+        </grains>
+        <volumeRange>28~28</volumeRange>
+        <sustainLoop>false</sustainLoop>
+        <sustainIntervalRange>999~999</sustainIntervalRange>
+        <muteWhenPaused>true</muteWhenPaused>
+      </li>
+    </subSounds>
+    <sustain>true</sustain>
+  <priorityMode>PrioritizeNearest</priorityMode></SoundDef>
+  <SoundDef>
+    <defName>StageLoop_NS_ChidoriSound</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>3</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Abilities/ChidoriUser</clipPath>
+          </li>
+        </grains>
+        <volumeRange>28~28</volumeRange>
+        <sustainLoop>false</sustainLoop>
+        <sustainIntervalRange>999~999</sustainIntervalRange>
+        <muteWhenPaused>true</muteWhenPaused>
+      </li>
+    </subSounds>
+    <sustain>true</sustain>
+  <priorityMode>PrioritizeNearest</priorityMode></SoundDef>
+  <SoundDef>
+    <defName>StageLoop_NS_RasenshurikenCast330</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>4</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Abilities/RasenshurikenUserCast330</clipPath>
+          </li>
+        </grains>
+        <volumeRange>30~30</volumeRange>
+        <sustainLoop>false</sustainLoop>
+        <sustainIntervalRange>999~999</sustainIntervalRange>
+        <muteWhenPaused>true</muteWhenPaused>
+      </li>
+    </subSounds>
+    <sustain>true</sustain>
+  <priorityMode>PrioritizeNearest</priorityMode></SoundDef>
+</Defs>

@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch><Operation Class="PatchOperationConditional"><xpath>Defs/ThingDef[@Name="Human" and @Class="AlienRace.ThingDef_AlienRace"]</xpath><match Class="PatchOperationAttributeSet"><xpath>Defs/ThingDef[defName="NS_PuppetMechanismRace"]</xpath><attribute>Class</attribute><value>AlienRace.ThingDef_AlienRace</value></match></Operation></Patch>

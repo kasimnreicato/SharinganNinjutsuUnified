@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <SitePartDef>
+    <defName>NS_TailedBeastLair</defName>
+    <label>尾兽领地</label>
+    <description>一只独一无二的尾兽栖息于此。</description>
+    <workerClass>SitePartWorker</workerClass>
+    <siteTexture>World/WorldObjects/Sites/GenericSite</siteTexture>
+    <expandingIconTexture>World/WorldObjects/Expanding/Sites/ItemStash</expandingIconTexture>
+    <requiresFaction>false</requiresFaction>
+    <disallowsAutomaticDetectionTimerStart>true</disallowsAutomaticDetectionTimerStart>
+    <forceExitAndRemoveMapCountdownDurationDays>0</forceExitAndRemoveMapCountdownDurationDays>
+    <considerEnteringAsAttack>false</considerEnteringAsAttack>
+    <copyQuestName>true</copyQuestName>
+    <arrivedLetter>尾兽就在这片区域。不要尝试驯服；请先以万花筒级幻术控制，再以四象封印选择宿主。</arrivedLetter>
+    <arrivedLetterLabelPart>尾兽领地</arrivedLetterLabelPart>
+    <arrivedLetterDef>NeutralEvent</arrivedLetterDef>
+  </SitePartDef>
+</Defs>

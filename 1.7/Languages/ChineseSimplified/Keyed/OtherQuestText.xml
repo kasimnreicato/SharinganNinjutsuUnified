@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NS_DiscoveryQuestMethod>你发现</NS_DiscoveryQuestMethod>
+  <NS_DiscoveryQuestLocation>地点：{0}</NS_DiscoveryQuestLocation>
+  <NS_MonumentQuestName>建造纪念碑</NS_MonumentQuestName>
+  <NS_MonumentQuestDescription>在时限内建成纪念碑。纪念碑标记会显示所需建筑和材料。完工后可领取报酬。</NS_MonumentQuestDescription>
+  <NS_MonumentQuestSize>纪念碑尺寸：{0} × {1} 格。</NS_MonumentQuestSize>
+  <NS_MonumentQuestDeadline>接取后的建造时限：{0}。</NS_MonumentQuestDeadline>
+  <NS_MonumentQuestProtection>完工后保护纪念碑 {0}。纪念碑受损可能引发委托方的惩罚。</NS_MonumentQuestProtection>
+  <NS_MonumentQuestKeep>完工后保持纪念碑完整 {0}，否则可能损失好感度。</NS_MonumentQuestKeep>
+  <NS_MonumentQuestProtectAfterCompletion>完工后保护纪念碑，直到保护期限结束。</NS_MonumentQuestProtectAfterCompletion>
+  <NS_BloodMeetingQuestName>接待血族会面</NS_BloodMeetingQuestName>
+  <NS_BloodMeetingQuestDescription>一群血族将到你的殖民地秘密会面。让他们完成会面并离开即可获得报酬。也可以袭击他们，并迫使倒地的血族转化一名殖民者。</NS_BloodMeetingQuestDescription>
+  <NS_BloodMeetingQuestDuration>预计会面时长：{0}。</NS_BloodMeetingQuestDuration>
+  <NS_PawnLendQuestName>借调殖民者</NS_PawnLendQuestName>
+  <NS_PawnLendQuestDescription>让符合要求的殖民者登上委托方的穿梭机。借调期结束后他们会返回。</NS_PawnLendQuestDescription>
+  <NS_PawnLendQuestCount>所需殖民者：{0} 人。</NS_PawnLendQuestCount>
+  <NS_PawnLendQuestDuration>借调时长：{0}。</NS_PawnLendQuestDuration>
+  <NS_InfestedQuestName>虫害聚落</NS_InfestedQuestName>
+  <NS_InfestedQuestDescription>你发现了一处被虫族占据的聚落。可以前往地图标记处调查，途中可能遭遇虫族。</NS_InfestedQuestDescription>
+  <NS_AncientStructureQuestName>古代设施</NS_AncientStructureQuestName>
+  <NS_AncientStructureQuestDescription>你发现了一处古代设施。可以前往遗址调查并搜寻物资，留意遗址内外的威胁。</NS_AncientStructureQuestDescription>
+  <NS_AncientComplexQuestName>古代遗迹</NS_AncientComplexQuestName>
+  <NS_AncientComplexQuestDescription>你发现了一处据说藏有物资的古代遗迹。可以进入搜寻，探索时可能触发危险或引来其他势力。</NS_AncientComplexQuestDescription>
+  <NS_AncientMercenariesQuestName>远古佣兵</NS_AncientMercenariesQuestName>
+  <NS_AncientMercenariesQuestDescription>你发现了一支远古佣兵的所在位置。可以前往地图标记处与他们交战。</NS_AncientMercenariesQuestDescription>
+  <NS_BanditCampQuestName>匪徒营地</NS_BanditCampQuestName>
+  <NS_BanditCampQuestDescription>你发现了一处匪徒营地。可以进攻营地并搜寻现场物资。</NS_BanditCampQuestDescription>
+  <NS_ItemStashQuestName>物资贮藏点</NS_ItemStashQuestName>
+  <NS_ItemStashQuestDescription>你发现了一处物资贮藏点。可以前往地图标记处取回物资，留意现场的守卫或危险。</NS_ItemStashQuestDescription>
+</LanguageData>

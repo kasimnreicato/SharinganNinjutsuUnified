@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NBC_CommissionOffer>实得：{1} 两（80%）</NBC_CommissionOffer>
+  <NBC_CommissionSupplies>物资奖励：{0}</NBC_CommissionSupplies>
+  <NBC_CommissionBreakdown>任务赏金 {0} 两；工资 {1} 两；殖民地实得 {3} 两（80%）。</NBC_CommissionBreakdown>
+  <NBC_CommissionTerms>铜钱扣除20%工资，殖民地实得80%；押金全额返还。</NBC_CommissionTerms>
+  <NBC_RescueRetired>营救委托已取消</NBC_RescueRetired>
+  <NBC_RescueRetiredDetail>此类营救委托已停用，任务自动取消，不扣信誉或好感。尚待原额退还的押金：{0} 两；建有悬赏榜且可放置钱堆时自动退还。已进入地图的小人和现场人员保留，可正常撤离。</NBC_RescueRetiredDetail>
+</LanguageData>

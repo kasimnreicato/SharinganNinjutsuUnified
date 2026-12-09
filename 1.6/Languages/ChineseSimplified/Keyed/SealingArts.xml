@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NSE_Group>封印术</NSE_Group>
+  <NSE_Sealed>查克拉或灵魂已被封印，无法施放此术。</NSE_Sealed>
+  <NSE_OriginalOnly>此禁术只能由本体手动施放，分身无法代付生命与灵魂。</NSE_OriginalOnly>
+  <NSE_NoBeastSystem>尚未接入尾兽系统，当前没有可剥离的尾兽宿主。</NSE_NoBeastSystem>
+  <NSE_NoSouls>当前没有尸鬼封尽封印的灵魂可解放。</NSE_NoSouls>
+  <NSE_LivingTarget>需要同地图上仍存活的血肉生物。</NSE_LivingTarget>
+  <NSE_RealSoulTarget>尸鬼封尽需要本体以外的真实生命，不能封印分身。</NSE_RealSoulTarget>
+  <NSE_NoChakraTarget>目标没有可封印的查克拉。</NSE_NoChakraTarget>
+  <NSE_SoulsReleased>已解除{0}组尸鬼封尽的灵魂封印；死者仍需另行复活。</NSE_SoulsReleased>
+</LanguageData>

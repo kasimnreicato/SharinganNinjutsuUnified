@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <HediffDef Name="NS_BeastSignatureFullStatus" Abstract="True">
+    <hediffClass>HediffWithComps</hediffClass>
+    <initialSeverity>1</initialSeverity>
+    <isBad>true</isBad>
+  </HediffDef>
+
+  <HediffDef ParentName="NS_BeastSignatureFullStatus">
+    <defName>NS_BeastSignatureSandRoot</defName>
+    <label>砂缚</label>
+    <description>砂子缠住四肢，暂时无法移动。</description>
+    <comps><li Class="HediffCompProperties_Disappears"><disappearsAfterTicks>480</disappearsAfterTicks></li></comps>
+  </HediffDef>
+  <HediffDef ParentName="NS_BeastSignatureFullStatus">
+    <defName>NS_BeastSignatureSandSeal</defName>
+    <label>砂缚封印</label>
+    <description>砂缚压住查克拉经络，暂时无法施放查克拉忍术。</description>
+    <comps><li Class="HediffCompProperties_Disappears"><disappearsAfterTicks>300</disappearsAfterTicks></li></comps>
+  </HediffDef>
+  <HediffDef ParentName="NS_BeastSignatureFullStatus">
+    <defName>NS_BeastSignatureBlueBurn</defName>
+    <label>蓝焰灼烧</label>
+    <description>蓝色查克拉火焰持续烧灼身体。</description>
+    <comps><li Class="HediffCompProperties_Disappears"><disappearsAfterTicks>361</disappearsAfterTicks></li></comps>
+  </HediffDef>
+  <HediffDef ParentName="NS_BeastSignatureFullStatus">
+    <defName>NS_BeastSignatureLavaSlow</defName>
+    <label>熔岩黏滞</label>
+    <description>黏稠的熔岩拖慢移动。</description>
+    <stages><li><statFactors><MoveSpeed>0.45</MoveSpeed></statFactors></li></stages>
+    <comps><li Class="HediffCompProperties_Disappears"><disappearsAfterTicks>16</disappearsAfterTicks></li></comps>
+  </HediffDef>
+  <HediffDef ParentName="NS_BeastSignatureFullStatus">
+    <defName>NS_BeastSignatureAcidArmor</defName>
+    <label>泡沫腐蚀</label>
+    <description>腐蚀泡沫使身体和护具的钝击及锐器护甲降低 60 个百分点。</description>
+    <stages><li><statOffsets><ArmorRating_Sharp>-0.60</ArmorRating_Sharp><ArmorRating_Blunt>-0.60</ArmorRating_Blunt></statOffsets></li></stages>
+    <comps><li Class="HediffCompProperties_Disappears"><disappearsAfterTicks>16</disappearsAfterTicks></li></comps>
+  </HediffDef>
+  <HediffDef ParentName="NS_BeastSignatureFullStatus">
+    <defName>NS_BeastSignaturePowderAim</defName>
+    <label>鳞粉遮蔽</label>
+    <description>空气中的鳞粉干扰瞄准，射击精度降至原来的 35%。</description>
+    <stages><li><statFactors><ShootingAccuracyPawn>0.35</ShootingAccuracyPawn></statFactors></li></stages>
+    <comps><li Class="HediffCompProperties_Disappears"><disappearsAfterTicks>16</disappearsAfterTicks></li></comps>
+  </HediffDef>
+  <HediffDef ParentName="NS_BeastSignatureFullStatus">
+    <defName>NS_BeastSignatureInkSlow</defName>
+    <label>墨缚迟滞</label>
+    <description>墨缚分身散开的墨汁黏住肢体，移动速度降低 80%。</description>
+    <stages><li><statFactors><MoveSpeed>0.20</MoveSpeed></statFactors></li></stages>
+    <comps><li Class="HediffCompProperties_Disappears"><disappearsAfterTicks>480</disappearsAfterTicks></li></comps>
+  </HediffDef>
+  <HediffDef ParentName="NS_BeastSignatureFullStatus">
+    <defName>NS_BeastSignatureBoilSpeed</defName>
+    <label>沸遁冲锋</label>
+    <description>沸腾的查克拉推动施术者沿可通行路径高速冲向目标。</description>
+    <isBad>false</isBad>
+    <stages><li><statFactors><MoveSpeed>1.6</MoveSpeed></statFactors></li></stages>
+    <comps><li Class="HediffCompProperties_Disappears"><disappearsAfterTicks>300</disappearsAfterTicks></li></comps>
+  </HediffDef>
+
+  <JobDef>
+    <defName>NS_BeastSignatureBoilRush</defName>
+    <driverClass>NinjutsuSystem.JobDriver_BeastSignatureBoilRush</driverClass>
+    <reportString>正以沸遁冲向 TargetA。</reportString>
+    <casualInterruptible>false</casualInterruptible>
+    <checkOverrideOnDamage>Never</checkOverrideOnDamage>
+  </JobDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>NS_BeastSignaturePowderProjectile</defName>
+    <label>鳞粉风弹</label>
+    <thingClass>NinjutsuSystem.Projectile_BeastSignaturePowder</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Charge_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(140, 234, 138)</color>
+    </graphicData>
+    <projectile>
+      <damageDef>Blunt</damageDef>
+      <damageAmountBase>190</damageAmountBase>
+      <speed>100</speed>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>NS_BeastSignatureInkDecoy</defName>
+    <label>墨缚分身</label>
+    <description>牛鬼的墨汁聚成的临时实体，吸引附近敌人的火力。分身散去时喷出使敌人减速的墨汁。</description>
+    <thingClass>NinjutsuSystem.Building_BeastSignatureInkDecoy</thingClass>
+    <altitudeLayer>Pawn</altitudeLayer>
+    <tickerType>Normal</tickerType>
+    <drawerType>RealtimeOnly</drawerType>
+    <graphicData>
+      <texPath>Things/Pawn/TailedBeasts/Gyuki/Gyuki</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <color>(37, 29, 63)</color>
+      <drawSize>(2.1, 2.1)</drawSize>
+    </graphicData>
+    <passability>Standable</passability>
+    <rotatable>false</rotatable>
+    <useHitPoints>true</useHitPoints>
+    <selectable>true</selectable>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <statBases>
+      <MaxHitPoints>550</MaxHitPoints>
+      <Flammability>0</Flammability>
+      <MarketValue>0</MarketValue>
+    </statBases>
+    <building>
+      <claimable>false</claimable>
+      <deconstructible>false</deconstructible>
+      <isInert>true</isInert>
+    </building>
+  </ThingDef>
+</Defs>

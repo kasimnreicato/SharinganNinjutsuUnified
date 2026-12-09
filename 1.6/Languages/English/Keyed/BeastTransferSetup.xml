@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NBT_Uninterruptible>{0} has an uninterruptible task. Finish it before retrying.</NBT_Uninterruptible>
+  <NBT_ReserveFailed>Transfer did not start: {0} could not reserve a bed, ritual position or participant. Clear the bed area and retry.</NBT_ReserveFailed>
+  <NBT_StartFailed>Transfer did not start: {0} did not enter the ritual job. The beast remains sealed in the original host. Retry the operation.</NBT_StartFailed>
+  <NBT_JobStopped>Transfer preparation cancelled: the ritual job of {0} ended ({1}). The beast remains sealed in the original host.</NBT_JobStopped>
+  <NBT_SetupInvalid>Transfer preparation cancelled: a participant, medical bed, seal or ritual job is no longer valid. The beast remains sealed in the original host.</NBT_SetupInvalid>
+  <NBT_SetupTimeout>Transfer preparation timed out before everyone arrived. Check paths, bed occupancy and adjacent space, then retry.</NBT_SetupTimeout>
+  <NBT_Status>Original host: {0}
+New host: {1}
+Sealer: {2}
+Channel progress: {3}</NBT_Status>
+  <NBT_AtPlace>In position</NBT_AtPlace>
+  <NBT_Walking>Moving to ritual position</NBT_Walking>
+</LanguageData>

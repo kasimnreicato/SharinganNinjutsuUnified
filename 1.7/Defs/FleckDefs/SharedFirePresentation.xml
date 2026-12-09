@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <FleckDef ParentName="FleckBase">
+    <defName>NS_SharedFireGlow</defName>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <graphicData>
+      <texPath>Things/Mote/FireGlow</texPath>
+      <shaderType>MoteGlow</shaderType>
+      <color>(1,0.42,0.08,0.18)</color>
+      <renderInstanced>true</renderInstanced>
+    </graphicData>
+    <fadeInTime>0.025</fadeInTime><solidTime>0.06</solidTime><fadeOutTime>0.24</fadeOutTime>
+  </FleckDef>
+  <FleckDef ParentName="FleckBase">
+    <defName>NS_SharedFireFlame</defName>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <graphicData>
+      <texPath>Things/Mote/BlastFlame</texPath>
+      <shaderType>TransparentPostLight</shaderType>
+      <color>(1,0.85,0.58,1)</color>
+      <renderInstanced>true</renderInstanced>
+    </graphicData>
+    <fadeInTime>0.02</fadeInTime><solidTime>0.08</solidTime><fadeOutTime>0.28</fadeOutTime>
+  </FleckDef>
+</Defs>

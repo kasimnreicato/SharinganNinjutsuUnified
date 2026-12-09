@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <EDR_CategoryBasic>Basic and support ninjutsu</EDR_CategoryBasic>
+  <EDR_CategorySpace>Space-time ninjutsu</EDR_CategorySpace>
+  <EDR_CategoryBody>Taijutsu</EDR_CategoryBody>
+  <EDR_CategorySealing>Sealing arts</EDR_CategorySealing>
+  <EDR_CategoryBeast>Tailed beast abilities</EDR_CategoryBeast>
+  <EDR_CategoryHelp>Open the ability list. Existing cast levels, targeting and shared clone ability rules still apply.</EDR_CategoryHelp>
+  <EDR_ReleaseOther>Release another reanimation: let the soul depart</EDR_ReleaseOther>
+  <EDR_ReleaseSelf>Release yourself: break control and become living</EDR_ReleaseSelf>
+  <EDR_NeedBody>Requires an active reanimated person within 16 cells.</EDR_NeedBody>
+  <EDR_RecallName>Recall reanimation: {0}</EDR_RecallName>
+  <EDR_Recalled>{0} has been stored in the prepared list and can be summoned again.</EDR_Recalled>
+  <EDR_Living>{0} broke the binding and returned to an ordinary living body.</EDR_Living>
+  <EDR_SoulReleased>{0}'s soul departed, leaving the reanimated body's corpse.</EDR_SoulReleased>
+  <EDR_BodyLimits>Reanimated body: needs do not decline and worn apparel durability is locked. Ordinary ninjutsu is capped at cast level 3 and deals ×0.6 damage. Ocular techniques and taijutsu are exempt.</EDR_BodyLimits>
+</LanguageData>

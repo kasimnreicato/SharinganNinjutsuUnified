@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NEAI_Tab162>战斗 AI</NEAI_Tab162>
+  <NEAI_Help162>仅调整敌方忍者。精英突袭固定两人，正常作战，不绑架、不生成营救任务。</NEAI_Help162>
+  <NEAI_Attack162>使用攻击忍术</NEAI_Attack162>
+  <NEAI_Area162>使用范围忍术</NEAI_Area162>
+  <NEAI_Move162>战术换位与后撤</NEAI_Move162>
+  <NEAI_Heal162>安全时使用掌仙术治疗</NEAI_Heal162>
+  <NEAI_Interval162>攻击忍术间隔</NEAI_Interval162>
+  <NEAI_IntervalHelp162>0.5× 更频繁，1× 默认，2× 更克制。保留技能自身冷却与查克拉消耗。</NEAI_IntervalHelp162>
+  <NEAI_LegacyTitle162>旧追捕事件已取消</NEAI_LegacyTitle162>
+  <NEAI_LegacyCancelled162>旧追捕事件已取消，不再执行营救倒计时或尾兽抽取。</NEAI_LegacyCancelled162>
+  <NEAI_LegacyReturned162>旧追捕事件已取消，{0}已安全返回殖民地。原人物、装备与体内尾兽均保留。</NEAI_LegacyReturned162>
+</LanguageData>

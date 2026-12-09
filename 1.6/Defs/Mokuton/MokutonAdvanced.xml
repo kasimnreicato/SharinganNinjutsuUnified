@@ -1,0 +1,320 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <HediffDef>
+    <defName>NS_MokutonBeastSeal</defName>
+    <label>木遁·尾兽查克拉压制</label>
+    <description>尾兽模式被暂时封锁。压制结束后恢复正常资格。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_WoodBeastSeal" />
+    </comps>
+  </HediffDef>
+  <ThinkTreeDef>
+    <defName>NS_WoodSummonThink</defName>
+    <thinkRoot Class="ThinkNode_Priority">
+      <subNodes>
+        <li Class="ThinkNode_QueuedJob" />
+        <li Class="NinjutsuSystem.JobGiver_WoodSummon" />
+      </subNodes>
+    </thinkRoot>
+  </ThinkTreeDef>
+  <ThinkTreeDef>
+    <defName>NS_WoodSummonConstant</defName>
+    <thinkRoot Class="ThinkNode_Priority">
+      <subNodes />
+    </thinkRoot>
+  </ThinkTreeDef>
+  <JobDef>
+    <defName>NS_WoodSummonStrike</defName>
+    <driverClass>NinjutsuSystem.JobDriver_WoodSummonStrike</driverClass>
+    <reportString>正在操控木质巨臂攻击 TargetA。</reportString>
+  </JobDef>
+  <ThingDef ParentName="AnimalThingBase">
+    <defName>NS_WoodDragonPawn</defName>
+    <label>木遁木龙</label>
+    <description>由木遁形成的临时战斗召唤物。具有独立耐久、寻路和控制指令；解除不留下可回收资源。</description>
+    <thingClass>NinjutsuSystem.Pawn_WoodSummon</thingClass>
+    <!-- Mechanoid validation requires an entry. Zero prevents salvage. -->
+    <butcherProducts Inherit="False">
+      <WoodLog>0</WoodLog>
+    </butcherProducts>
+    <tradeability>None</tradeability>
+    <statBases>
+      <MoveSpeed>10</MoveSpeed>
+      <Mass>500</Mass>
+      <MarketValue>0</MarketValue>
+      <MeatAmount>0</MeatAmount>
+      <LeatherAmount>0</LeatherAmount>
+      <Flammability>1</Flammability>
+      <ArmorRating_Sharp>0.6</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.45</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.15</ArmorRating_Heat>
+      <IncomingDamageFactor>0.5</IncomingDamageFactor>
+      <ComfyTemperatureMin>-100</ComfyTemperatureMin>
+      <ComfyTemperatureMax>200</ComfyTemperatureMax>
+    </statBases>
+    <race>
+      <body>Scyther</body>
+      <fleshType>Mechanoid</fleshType>
+      <intelligence>Animal</intelligence>
+      <hasGenders>false</hasGenders>
+      <baseBodySize>4</baseBodySize>
+      <baseHealthScale>1</baseHealthScale>
+      <baseHungerRate>0</baseHungerRate>
+      <foodType>None</foodType>
+      <lifeExpectancy>10000</lifeExpectancy>
+      <trainability>None</trainability>
+      <thinkTreeMain>NS_WoodSummonThink</thinkTreeMain>
+      <thinkTreeConstant>NS_WoodSummonConstant</thinkTreeConstant>
+      <hediffGiverSets Inherit="False" />
+      <lifeStageAges Inherit="False">
+        <li>
+          <def>AnimalAdult</def>
+          <minAge>0</minAge>
+        </li>
+      </lifeStageAges>
+      <renderTree>NS_WoodSummonRender</renderTree>
+      <ageGenerationCurve Inherit="False">
+        <points>
+          <li>(1, 0)</li>
+          <li>(1.5, 1)</li>
+          <li>(2, 0)</li>
+        </points>
+      </ageGenerationCurve>
+    </race>
+    <recipes Inherit="False" />
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_WoodConstruct" />
+    </comps>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>NS_WoodDragonPawn</defName>
+    <label>木遁木龙</label>
+    <race>NS_WoodDragonPawn</race>
+    <combatPower>500</combatPower>
+    <ecoSystemWeight>0</ecoSystemWeight>
+    <canArriveManhunter>false</canArriveManhunter>
+    <allowOldAgeInjuries>false</allowOldAgeInjuries>
+    <minGenerationAge>1</minGenerationAge>
+    <maxGenerationAge>2</maxGenerationAge>
+    <showInDebugSpawner>true</showInDebugSpawner>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Mokuton/World/WoodDragon</texPath>
+          <graphicClass>Graphic_Single</graphicClass>
+          <drawSize>4</drawSize>
+          <color>(1,1,1,1)</color>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <texPath>Things/Mokuton/World/WoodDragon</texPath>
+          <graphicClass>Graphic_Single</graphicClass>
+          <drawSize>4</drawSize>
+          <color>(1,1,1,1)</color>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+    <canBeScattered>false</canBeScattered>
+    <appearsRandomlyInCombatGroups>false</appearsRandomlyInCombatGroups>
+    <allowInMechClusters>false</allowInMechClusters>
+  </PawnKindDef>
+  <ThingDef ParentName="AnimalThingBase">
+    <defName>NS_WoodGolemEntity</defName>
+    <label>木遁木人</label>
+    <description>由木遁形成的临时战斗召唤物。具有独立耐久、寻路和控制指令；解除不留下可回收资源。</description>
+    <thingClass>NinjutsuSystem.Pawn_WoodSummon</thingClass>
+    <!-- Mechanoid validation requires an entry. Zero prevents salvage. -->
+    <butcherProducts Inherit="False">
+      <WoodLog>0</WoodLog>
+    </butcherProducts>
+    <tradeability>None</tradeability>
+    <statBases>
+      <MoveSpeed>6</MoveSpeed>
+      <Mass>500</Mass>
+      <MarketValue>0</MarketValue>
+      <MeatAmount>0</MeatAmount>
+      <LeatherAmount>0</LeatherAmount>
+      <Flammability>1</Flammability>
+      <ArmorRating_Sharp>0.6</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.45</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.15</ArmorRating_Heat>
+      <IncomingDamageFactor>0.5</IncomingDamageFactor>
+      <ComfyTemperatureMin>-100</ComfyTemperatureMin>
+      <ComfyTemperatureMax>200</ComfyTemperatureMax>
+    </statBases>
+    <race>
+      <body>Scyther</body>
+      <fleshType>Mechanoid</fleshType>
+      <intelligence>Animal</intelligence>
+      <hasGenders>false</hasGenders>
+      <baseBodySize>5</baseBodySize>
+      <baseHealthScale>1</baseHealthScale>
+      <baseHungerRate>0</baseHungerRate>
+      <foodType>None</foodType>
+      <lifeExpectancy>10000</lifeExpectancy>
+      <trainability>None</trainability>
+      <thinkTreeMain>NS_WoodSummonThink</thinkTreeMain>
+      <thinkTreeConstant>NS_WoodSummonConstant</thinkTreeConstant>
+      <hediffGiverSets Inherit="False" />
+      <lifeStageAges Inherit="False">
+        <li>
+          <def>AnimalAdult</def>
+          <minAge>0</minAge>
+        </li>
+      </lifeStageAges>
+      <renderTree>NS_WoodSummonRender</renderTree>
+      <ageGenerationCurve Inherit="False">
+        <points>
+          <li>(1, 0)</li>
+          <li>(1.5, 1)</li>
+          <li>(2, 0)</li>
+        </points>
+      </ageGenerationCurve>
+    </race>
+    <recipes Inherit="False" />
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_WoodConstruct" />
+    </comps>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>NS_WoodGolemEntity</defName>
+    <label>木遁木人</label>
+    <race>NS_WoodGolemEntity</race>
+    <combatPower>500</combatPower>
+    <ecoSystemWeight>0</ecoSystemWeight>
+    <canArriveManhunter>false</canArriveManhunter>
+    <allowOldAgeInjuries>false</allowOldAgeInjuries>
+    <minGenerationAge>1</minGenerationAge>
+    <maxGenerationAge>2</maxGenerationAge>
+    <showInDebugSpawner>true</showInDebugSpawner>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Mokuton/World/WoodGolem</texPath>
+          <graphicClass>Graphic_Single</graphicClass>
+          <drawSize>5</drawSize>
+          <color>(1,1,1,1)</color>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <texPath>Things/Mokuton/World/WoodGolem</texPath>
+          <graphicClass>Graphic_Single</graphicClass>
+          <drawSize>5</drawSize>
+          <color>(1,1,1,1)</color>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+    <canBeScattered>false</canBeScattered>
+    <appearsRandomlyInCombatGroups>false</appearsRandomlyInCombatGroups>
+    <allowInMechClusters>false</allowInMechClusters>
+  </PawnKindDef>
+  <ThingDef ParentName="AnimalThingBase">
+    <defName>NS_WoodBuddhaEntity</defName>
+    <label>真数千手</label>
+    <description>由木遁形成的临时战斗召唤物。具有独立耐久、寻路和控制指令；解除不留下可回收资源。</description>
+    <thingClass>NinjutsuSystem.Pawn_WoodSummon</thingClass>
+    <!-- Mechanoid validation requires an entry. Zero prevents salvage. -->
+    <butcherProducts Inherit="False">
+      <WoodLog>0</WoodLog>
+    </butcherProducts>
+    <tradeability>None</tradeability>
+    <statBases>
+      <MoveSpeed>3</MoveSpeed>
+      <Mass>500</Mass>
+      <MarketValue>0</MarketValue>
+      <MeatAmount>0</MeatAmount>
+      <LeatherAmount>0</LeatherAmount>
+      <Flammability>1</Flammability>
+      <ArmorRating_Sharp>0.6</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.45</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.15</ArmorRating_Heat>
+      <IncomingDamageFactor>0.5</IncomingDamageFactor>
+      <ComfyTemperatureMin>-100</ComfyTemperatureMin>
+      <ComfyTemperatureMax>200</ComfyTemperatureMax>
+    </statBases>
+    <race>
+      <body>Scyther</body>
+      <fleshType>Mechanoid</fleshType>
+      <intelligence>Animal</intelligence>
+      <hasGenders>false</hasGenders>
+      <baseBodySize>9</baseBodySize>
+      <baseHealthScale>1</baseHealthScale>
+      <baseHungerRate>0</baseHungerRate>
+      <foodType>None</foodType>
+      <lifeExpectancy>10000</lifeExpectancy>
+      <trainability>None</trainability>
+      <thinkTreeMain>NS_WoodSummonThink</thinkTreeMain>
+      <thinkTreeConstant>NS_WoodSummonConstant</thinkTreeConstant>
+      <hediffGiverSets Inherit="False" />
+      <lifeStageAges Inherit="False">
+        <li>
+          <def>AnimalAdult</def>
+          <minAge>0</minAge>
+        </li>
+      </lifeStageAges>
+      <renderTree>NS_WoodSummonRender</renderTree>
+      <ageGenerationCurve Inherit="False">
+        <points>
+          <li>(1, 0)</li>
+          <li>(1.5, 1)</li>
+          <li>(2, 0)</li>
+        </points>
+      </ageGenerationCurve>
+    </race>
+    <recipes Inherit="False" />
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_WoodConstruct" />
+    </comps>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>NS_WoodBuddhaEntity</defName>
+    <label>真数千手</label>
+    <race>NS_WoodBuddhaEntity</race>
+    <combatPower>500</combatPower>
+    <ecoSystemWeight>0</ecoSystemWeight>
+    <canArriveManhunter>false</canArriveManhunter>
+    <allowOldAgeInjuries>false</allowOldAgeInjuries>
+    <minGenerationAge>1</minGenerationAge>
+    <maxGenerationAge>2</maxGenerationAge>
+    <showInDebugSpawner>true</showInDebugSpawner>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Mokuton/World/WoodBuddha</texPath>
+          <graphicClass>Graphic_Single</graphicClass>
+          <drawSize>9</drawSize>
+          <color>(1,1,1,1)</color>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <texPath>Things/Mokuton/World/WoodBuddha</texPath>
+          <graphicClass>Graphic_Single</graphicClass>
+          <drawSize>9</drawSize>
+          <color>(1,1,1,1)</color>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+    <canBeScattered>false</canBeScattered>
+    <appearsRandomlyInCombatGroups>false</appearsRandomlyInCombatGroups>
+    <allowInMechClusters>false</allowInMechClusters>
+  </PawnKindDef>
+  <ThingDef>
+    <defName>NS_WoodCloneDebris</defName>
+    <label>临时木质残骸</label>
+    <thingClass>ThingWithComps</thingClass>
+    <category>Ethereal</category>
+    <tickerType>Normal</tickerType>
+    <altitudeLayer>Filth</altitudeLayer>
+    <drawerType>None</drawerType>
+    <selectable>false</selectable>
+    <useHitPoints>false</useHitPoints>
+    <graphicData>
+      <texPath>Things/Mokuton/SC_WoodClone</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.7</drawSize>
+      <color>(1,1,1,1)</color>
+    </graphicData>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_WoodConstruct" />
+    </comps>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SC_MakeSingleTomoeEye.label>制作单勾玉写轮眼义体</SC_MakeSingleTomoeEye.label>
+  <SC_MakeSingleTomoeEye.description>旧存档兼容配方，已停用。写轮眼无法制作，需要取得现成的眼睛后进行安装。</SC_MakeSingleTomoeEye.description>
+  <SC_InstallSingleTomoeEye.label>安装单勾玉写轮眼义体</SC_InstallSingleTomoeEye.label>
+  <SC_InstallDoubleTomoeEye.label>安装双勾玉写轮眼义体</SC_InstallDoubleTomoeEye.label>
+  <SC_InstallTripleTomoeEye.label>安装三勾玉写轮眼义体</SC_InstallTripleTomoeEye.label>
+  <SC_InstallMangekyoEye.label>安装万花筒写轮眼义体</SC_InstallMangekyoEye.label>
+</LanguageData>

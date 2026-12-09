@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NS_BeastTransferWeakness.label>post-transfer debilitation</NS_BeastTransferWeakness.label>
+  <NS_BeastTransferWeakness.description>Severe weakness for five days after gentle extraction. No wounds or organ damage are inflicted.</NS_BeastTransferWeakness.description>
+  <NS_BeastTransferShock.label>tailed beast mental shock</NS_BeastTransferShock.label>
+  <NS_BeastTransferShock.description>The beast's will overwhelms the new host. Shock lasts one day, distress three days, and immediate berserk chance is 5%.</NS_BeastTransferShock.description>
+</LanguageData>

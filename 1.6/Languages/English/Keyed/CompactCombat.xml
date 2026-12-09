@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NCP_Stamina>Stamina {0:0}/{1:0}</NCP_Stamina>
+  <NCP_Chakra>Chakra {0:0}/{1:0}</NCP_Chakra>
+  <NCP_Natural>Nature energy {0:0}/{1:0}</NCP_Natural>
+  <NCP_Beast>Beast chakra {0:0}/{1:0}</NCP_Beast>
+  <NCP_Rage>Beast rage {0:0.#}/{1:0}</NCP_Rage>
+  <NCP_Rampage>Rampaging {0:0.#}/{1:0}</NCP_Rampage>
+  <NCP_SelectedTotal>Combined resources of {0} selected ninja.</NCP_SelectedTotal>
+  <NCP_BombSingle>Single Beast Ball</NCP_BombSingle>
+  <NCP_BombBurst>Three-ball volley</NCP_BombBurst>
+  <NCP_BombChoiceHelp>Choose a single shot or volley. Kurama charges the first in 12 s and each following shot in 1 s. Range 120 cells with a minimum safe distance. Costs 500 beast chakra per shot.</NCP_BombChoiceHelp>
+</LanguageData>

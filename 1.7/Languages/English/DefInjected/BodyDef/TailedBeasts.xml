@@ -1,0 +1,259 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NS_TailedBeast_Shukaku_Body.label>One-Tail Shukaku body</NS_TailedBeast_Shukaku_Body.label>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.0.customLabel>left clavicle</NS_TailedBeast_Shukaku_Body.corePart.parts.0.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.1.customLabel>right clavicle</NS_TailedBeast_Shukaku_Body.corePart.parts.1.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.8.customLabel>left lung</NS_TailedBeast_Shukaku_Body.corePart.parts.8.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.9.customLabel>right lung</NS_TailedBeast_Shukaku_Body.corePart.parts.9.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.10.customLabel>left kidney</NS_TailedBeast_Shukaku_Body.corePart.parts.10.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.11.customLabel>right kidney</NS_TailedBeast_Shukaku_Body.corePart.parts.11.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.13.parts.0.parts.1.customLabel>left eye</NS_TailedBeast_Shukaku_Body.corePart.parts.13.parts.0.parts.1.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.13.parts.0.parts.2.customLabel>right eye</NS_TailedBeast_Shukaku_Body.corePart.parts.13.parts.0.parts.2.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.13.parts.0.parts.3.customLabel>left ear</NS_TailedBeast_Shukaku_Body.corePart.parts.13.parts.0.parts.3.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.13.parts.0.parts.4.customLabel>right ear</NS_TailedBeast_Shukaku_Body.corePart.parts.13.parts.0.parts.4.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.14.customLabel>left shoulder</NS_TailedBeast_Shukaku_Body.corePart.parts.14.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.14.parts.0.customLabel>left arm</NS_TailedBeast_Shukaku_Body.corePart.parts.14.parts.0.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.14.parts.0.parts.0.customLabel>left humerus</NS_TailedBeast_Shukaku_Body.corePart.parts.14.parts.0.parts.0.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.14.parts.0.parts.1.customLabel>left radius</NS_TailedBeast_Shukaku_Body.corePart.parts.14.parts.0.parts.1.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.14.parts.0.parts.2.customLabel>left hand</NS_TailedBeast_Shukaku_Body.corePart.parts.14.parts.0.parts.2.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.14.parts.0.parts.2.parts.0.customLabel>left pinky</NS_TailedBeast_Shukaku_Body.corePart.parts.14.parts.0.parts.2.parts.0.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.14.parts.0.parts.2.parts.1.customLabel>left ring finger</NS_TailedBeast_Shukaku_Body.corePart.parts.14.parts.0.parts.2.parts.1.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.14.parts.0.parts.2.parts.2.customLabel>left middle finger</NS_TailedBeast_Shukaku_Body.corePart.parts.14.parts.0.parts.2.parts.2.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.14.parts.0.parts.2.parts.3.customLabel>left index finger</NS_TailedBeast_Shukaku_Body.corePart.parts.14.parts.0.parts.2.parts.3.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.14.parts.0.parts.2.parts.4.customLabel>left thumb</NS_TailedBeast_Shukaku_Body.corePart.parts.14.parts.0.parts.2.parts.4.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.15.customLabel>right shoulder</NS_TailedBeast_Shukaku_Body.corePart.parts.15.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.15.parts.0.customLabel>right arm</NS_TailedBeast_Shukaku_Body.corePart.parts.15.parts.0.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.15.parts.0.parts.0.customLabel>right humerus</NS_TailedBeast_Shukaku_Body.corePart.parts.15.parts.0.parts.0.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.15.parts.0.parts.1.customLabel>right radius</NS_TailedBeast_Shukaku_Body.corePart.parts.15.parts.0.parts.1.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.15.parts.0.parts.2.customLabel>right hand</NS_TailedBeast_Shukaku_Body.corePart.parts.15.parts.0.parts.2.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.15.parts.0.parts.2.parts.0.customLabel>right pinky</NS_TailedBeast_Shukaku_Body.corePart.parts.15.parts.0.parts.2.parts.0.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.15.parts.0.parts.2.parts.1.customLabel>right ring finger</NS_TailedBeast_Shukaku_Body.corePart.parts.15.parts.0.parts.2.parts.1.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.15.parts.0.parts.2.parts.2.customLabel>right middle finger</NS_TailedBeast_Shukaku_Body.corePart.parts.15.parts.0.parts.2.parts.2.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.15.parts.0.parts.2.parts.3.customLabel>right index finger</NS_TailedBeast_Shukaku_Body.corePart.parts.15.parts.0.parts.2.parts.3.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.15.parts.0.parts.2.parts.4.customLabel>right thumb</NS_TailedBeast_Shukaku_Body.corePart.parts.15.parts.0.parts.2.parts.4.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.16.customLabel>left leg</NS_TailedBeast_Shukaku_Body.corePart.parts.16.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.16.parts.0.customLabel>left femur</NS_TailedBeast_Shukaku_Body.corePart.parts.16.parts.0.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.16.parts.1.customLabel>left tibia</NS_TailedBeast_Shukaku_Body.corePart.parts.16.parts.1.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.16.parts.2.customLabel>left foot</NS_TailedBeast_Shukaku_Body.corePart.parts.16.parts.2.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.16.parts.2.parts.0.customLabel>left little toe</NS_TailedBeast_Shukaku_Body.corePart.parts.16.parts.2.parts.0.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.16.parts.2.parts.1.customLabel>left fourth toe</NS_TailedBeast_Shukaku_Body.corePart.parts.16.parts.2.parts.1.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.16.parts.2.parts.2.customLabel>left middle toe</NS_TailedBeast_Shukaku_Body.corePart.parts.16.parts.2.parts.2.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.16.parts.2.parts.3.customLabel>left second toe</NS_TailedBeast_Shukaku_Body.corePart.parts.16.parts.2.parts.3.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.16.parts.2.parts.4.customLabel>left big toe</NS_TailedBeast_Shukaku_Body.corePart.parts.16.parts.2.parts.4.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.17.customLabel>right leg</NS_TailedBeast_Shukaku_Body.corePart.parts.17.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.17.parts.0.customLabel>right femur</NS_TailedBeast_Shukaku_Body.corePart.parts.17.parts.0.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.17.parts.1.customLabel>right tibia</NS_TailedBeast_Shukaku_Body.corePart.parts.17.parts.1.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.17.parts.2.customLabel>right foot</NS_TailedBeast_Shukaku_Body.corePart.parts.17.parts.2.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.17.parts.2.parts.0.customLabel>right little toe</NS_TailedBeast_Shukaku_Body.corePart.parts.17.parts.2.parts.0.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.17.parts.2.parts.1.customLabel>right fourth toe</NS_TailedBeast_Shukaku_Body.corePart.parts.17.parts.2.parts.1.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.17.parts.2.parts.2.customLabel>right middle toe</NS_TailedBeast_Shukaku_Body.corePart.parts.17.parts.2.parts.2.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.17.parts.2.parts.3.customLabel>right second toe</NS_TailedBeast_Shukaku_Body.corePart.parts.17.parts.2.parts.3.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.17.parts.2.parts.4.customLabel>right big toe</NS_TailedBeast_Shukaku_Body.corePart.parts.17.parts.2.parts.4.customLabel>
+  <NS_TailedBeast_Shukaku_Body.corePart.parts.18.customLabel>tail 1</NS_TailedBeast_Shukaku_Body.corePart.parts.18.customLabel>
+  <NS_TailedBeast_Matatabi_Body.label>Two-Tails Matatabi body</NS_TailedBeast_Matatabi_Body.label>
+  <NS_TailedBeast_Matatabi_Body.corePart.parts.3.customLabel>left lung</NS_TailedBeast_Matatabi_Body.corePart.parts.3.customLabel>
+  <NS_TailedBeast_Matatabi_Body.corePart.parts.4.customLabel>right lung</NS_TailedBeast_Matatabi_Body.corePart.parts.4.customLabel>
+  <NS_TailedBeast_Matatabi_Body.corePart.parts.5.customLabel>left kidney</NS_TailedBeast_Matatabi_Body.corePart.parts.5.customLabel>
+  <NS_TailedBeast_Matatabi_Body.corePart.parts.6.customLabel>right kidney</NS_TailedBeast_Matatabi_Body.corePart.parts.6.customLabel>
+  <NS_TailedBeast_Matatabi_Body.corePart.parts.8.parts.0.parts.1.customLabel>left eye</NS_TailedBeast_Matatabi_Body.corePart.parts.8.parts.0.parts.1.customLabel>
+  <NS_TailedBeast_Matatabi_Body.corePart.parts.8.parts.0.parts.2.customLabel>right eye</NS_TailedBeast_Matatabi_Body.corePart.parts.8.parts.0.parts.2.customLabel>
+  <NS_TailedBeast_Matatabi_Body.corePart.parts.8.parts.0.parts.3.customLabel>left ear</NS_TailedBeast_Matatabi_Body.corePart.parts.8.parts.0.parts.3.customLabel>
+  <NS_TailedBeast_Matatabi_Body.corePart.parts.8.parts.0.parts.4.customLabel>right ear</NS_TailedBeast_Matatabi_Body.corePart.parts.8.parts.0.parts.4.customLabel>
+  <NS_TailedBeast_Matatabi_Body.corePart.parts.9.customLabel>front left leg</NS_TailedBeast_Matatabi_Body.corePart.parts.9.customLabel>
+  <NS_TailedBeast_Matatabi_Body.corePart.parts.9.parts.0.customLabel>front left paw</NS_TailedBeast_Matatabi_Body.corePart.parts.9.parts.0.customLabel>
+  <NS_TailedBeast_Matatabi_Body.corePart.parts.10.customLabel>front right leg</NS_TailedBeast_Matatabi_Body.corePart.parts.10.customLabel>
+  <NS_TailedBeast_Matatabi_Body.corePart.parts.10.parts.0.customLabel>front right paw</NS_TailedBeast_Matatabi_Body.corePart.parts.10.parts.0.customLabel>
+  <NS_TailedBeast_Matatabi_Body.corePart.parts.11.customLabel>rear left leg</NS_TailedBeast_Matatabi_Body.corePart.parts.11.customLabel>
+  <NS_TailedBeast_Matatabi_Body.corePart.parts.11.parts.0.customLabel>rear left paw</NS_TailedBeast_Matatabi_Body.corePart.parts.11.parts.0.customLabel>
+  <NS_TailedBeast_Matatabi_Body.corePart.parts.12.customLabel>rear right leg</NS_TailedBeast_Matatabi_Body.corePart.parts.12.customLabel>
+  <NS_TailedBeast_Matatabi_Body.corePart.parts.12.parts.0.customLabel>rear right paw</NS_TailedBeast_Matatabi_Body.corePart.parts.12.parts.0.customLabel>
+  <NS_TailedBeast_Matatabi_Body.corePart.parts.13.customLabel>tail 1</NS_TailedBeast_Matatabi_Body.corePart.parts.13.customLabel>
+  <NS_TailedBeast_Matatabi_Body.corePart.parts.14.customLabel>tail 2</NS_TailedBeast_Matatabi_Body.corePart.parts.14.customLabel>
+  <NS_TailedBeast_Isobu_Body.label>Three-Tails Isobu body</NS_TailedBeast_Isobu_Body.label>
+  <NS_TailedBeast_Isobu_Body.corePart.parts.4.customLabel>left lung</NS_TailedBeast_Isobu_Body.corePart.parts.4.customLabel>
+  <NS_TailedBeast_Isobu_Body.corePart.parts.5.customLabel>right lung</NS_TailedBeast_Isobu_Body.corePart.parts.5.customLabel>
+  <NS_TailedBeast_Isobu_Body.corePart.parts.6.customLabel>left kidney</NS_TailedBeast_Isobu_Body.corePart.parts.6.customLabel>
+  <NS_TailedBeast_Isobu_Body.corePart.parts.7.customLabel>right kidney</NS_TailedBeast_Isobu_Body.corePart.parts.7.customLabel>
+  <NS_TailedBeast_Isobu_Body.corePart.parts.9.parts.1.customLabel>left eye</NS_TailedBeast_Isobu_Body.corePart.parts.9.parts.1.customLabel>
+  <NS_TailedBeast_Isobu_Body.corePart.parts.9.parts.2.customLabel>right eye</NS_TailedBeast_Isobu_Body.corePart.parts.9.parts.2.customLabel>
+  <NS_TailedBeast_Isobu_Body.corePart.parts.10.customLabel>front left leg</NS_TailedBeast_Isobu_Body.corePart.parts.10.customLabel>
+  <NS_TailedBeast_Isobu_Body.corePart.parts.11.customLabel>front right leg</NS_TailedBeast_Isobu_Body.corePart.parts.11.customLabel>
+  <NS_TailedBeast_Isobu_Body.corePart.parts.12.customLabel>rear left leg</NS_TailedBeast_Isobu_Body.corePart.parts.12.customLabel>
+  <NS_TailedBeast_Isobu_Body.corePart.parts.13.customLabel>rear right leg</NS_TailedBeast_Isobu_Body.corePart.parts.13.customLabel>
+  <NS_TailedBeast_Isobu_Body.corePart.parts.14.customLabel>tail 1</NS_TailedBeast_Isobu_Body.corePart.parts.14.customLabel>
+  <NS_TailedBeast_Isobu_Body.corePart.parts.15.customLabel>tail 2</NS_TailedBeast_Isobu_Body.corePart.parts.15.customLabel>
+  <NS_TailedBeast_Isobu_Body.corePart.parts.16.customLabel>tail 3</NS_TailedBeast_Isobu_Body.corePart.parts.16.customLabel>
+  <NS_TailedBeast_SonGoku_Body.label>Four-Tails Son Goku body</NS_TailedBeast_SonGoku_Body.label>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.0.customLabel>left clavicle</NS_TailedBeast_SonGoku_Body.corePart.parts.0.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.1.customLabel>right clavicle</NS_TailedBeast_SonGoku_Body.corePart.parts.1.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.8.customLabel>left lung</NS_TailedBeast_SonGoku_Body.corePart.parts.8.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.9.customLabel>right lung</NS_TailedBeast_SonGoku_Body.corePart.parts.9.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.10.customLabel>left kidney</NS_TailedBeast_SonGoku_Body.corePart.parts.10.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.11.customLabel>right kidney</NS_TailedBeast_SonGoku_Body.corePart.parts.11.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.13.parts.0.parts.1.customLabel>left eye</NS_TailedBeast_SonGoku_Body.corePart.parts.13.parts.0.parts.1.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.13.parts.0.parts.2.customLabel>right eye</NS_TailedBeast_SonGoku_Body.corePart.parts.13.parts.0.parts.2.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.13.parts.0.parts.3.customLabel>left ear</NS_TailedBeast_SonGoku_Body.corePart.parts.13.parts.0.parts.3.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.13.parts.0.parts.4.customLabel>right ear</NS_TailedBeast_SonGoku_Body.corePart.parts.13.parts.0.parts.4.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.14.customLabel>left shoulder</NS_TailedBeast_SonGoku_Body.corePart.parts.14.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.14.parts.0.customLabel>left arm</NS_TailedBeast_SonGoku_Body.corePart.parts.14.parts.0.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.14.parts.0.parts.0.customLabel>left humerus</NS_TailedBeast_SonGoku_Body.corePart.parts.14.parts.0.parts.0.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.14.parts.0.parts.1.customLabel>left radius</NS_TailedBeast_SonGoku_Body.corePart.parts.14.parts.0.parts.1.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.14.parts.0.parts.2.customLabel>left hand</NS_TailedBeast_SonGoku_Body.corePart.parts.14.parts.0.parts.2.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.14.parts.0.parts.2.parts.0.customLabel>left pinky</NS_TailedBeast_SonGoku_Body.corePart.parts.14.parts.0.parts.2.parts.0.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.14.parts.0.parts.2.parts.1.customLabel>left ring finger</NS_TailedBeast_SonGoku_Body.corePart.parts.14.parts.0.parts.2.parts.1.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.14.parts.0.parts.2.parts.2.customLabel>left middle finger</NS_TailedBeast_SonGoku_Body.corePart.parts.14.parts.0.parts.2.parts.2.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.14.parts.0.parts.2.parts.3.customLabel>left index finger</NS_TailedBeast_SonGoku_Body.corePart.parts.14.parts.0.parts.2.parts.3.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.14.parts.0.parts.2.parts.4.customLabel>left thumb</NS_TailedBeast_SonGoku_Body.corePart.parts.14.parts.0.parts.2.parts.4.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.15.customLabel>right shoulder</NS_TailedBeast_SonGoku_Body.corePart.parts.15.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.15.parts.0.customLabel>right arm</NS_TailedBeast_SonGoku_Body.corePart.parts.15.parts.0.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.15.parts.0.parts.0.customLabel>right humerus</NS_TailedBeast_SonGoku_Body.corePart.parts.15.parts.0.parts.0.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.15.parts.0.parts.1.customLabel>right radius</NS_TailedBeast_SonGoku_Body.corePart.parts.15.parts.0.parts.1.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.15.parts.0.parts.2.customLabel>right hand</NS_TailedBeast_SonGoku_Body.corePart.parts.15.parts.0.parts.2.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.15.parts.0.parts.2.parts.0.customLabel>right pinky</NS_TailedBeast_SonGoku_Body.corePart.parts.15.parts.0.parts.2.parts.0.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.15.parts.0.parts.2.parts.1.customLabel>right ring finger</NS_TailedBeast_SonGoku_Body.corePart.parts.15.parts.0.parts.2.parts.1.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.15.parts.0.parts.2.parts.2.customLabel>right middle finger</NS_TailedBeast_SonGoku_Body.corePart.parts.15.parts.0.parts.2.parts.2.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.15.parts.0.parts.2.parts.3.customLabel>right index finger</NS_TailedBeast_SonGoku_Body.corePart.parts.15.parts.0.parts.2.parts.3.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.15.parts.0.parts.2.parts.4.customLabel>right thumb</NS_TailedBeast_SonGoku_Body.corePart.parts.15.parts.0.parts.2.parts.4.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.16.customLabel>left leg</NS_TailedBeast_SonGoku_Body.corePart.parts.16.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.16.parts.0.customLabel>left femur</NS_TailedBeast_SonGoku_Body.corePart.parts.16.parts.0.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.16.parts.1.customLabel>left tibia</NS_TailedBeast_SonGoku_Body.corePart.parts.16.parts.1.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.16.parts.2.customLabel>left foot</NS_TailedBeast_SonGoku_Body.corePart.parts.16.parts.2.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.16.parts.2.parts.0.customLabel>left little toe</NS_TailedBeast_SonGoku_Body.corePart.parts.16.parts.2.parts.0.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.16.parts.2.parts.1.customLabel>left fourth toe</NS_TailedBeast_SonGoku_Body.corePart.parts.16.parts.2.parts.1.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.16.parts.2.parts.2.customLabel>left middle toe</NS_TailedBeast_SonGoku_Body.corePart.parts.16.parts.2.parts.2.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.16.parts.2.parts.3.customLabel>left second toe</NS_TailedBeast_SonGoku_Body.corePart.parts.16.parts.2.parts.3.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.16.parts.2.parts.4.customLabel>left big toe</NS_TailedBeast_SonGoku_Body.corePart.parts.16.parts.2.parts.4.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.17.customLabel>right leg</NS_TailedBeast_SonGoku_Body.corePart.parts.17.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.17.parts.0.customLabel>right femur</NS_TailedBeast_SonGoku_Body.corePart.parts.17.parts.0.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.17.parts.1.customLabel>right tibia</NS_TailedBeast_SonGoku_Body.corePart.parts.17.parts.1.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.17.parts.2.customLabel>right foot</NS_TailedBeast_SonGoku_Body.corePart.parts.17.parts.2.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.17.parts.2.parts.0.customLabel>right little toe</NS_TailedBeast_SonGoku_Body.corePart.parts.17.parts.2.parts.0.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.17.parts.2.parts.1.customLabel>right fourth toe</NS_TailedBeast_SonGoku_Body.corePart.parts.17.parts.2.parts.1.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.17.parts.2.parts.2.customLabel>right middle toe</NS_TailedBeast_SonGoku_Body.corePart.parts.17.parts.2.parts.2.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.17.parts.2.parts.3.customLabel>right second toe</NS_TailedBeast_SonGoku_Body.corePart.parts.17.parts.2.parts.3.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.17.parts.2.parts.4.customLabel>right big toe</NS_TailedBeast_SonGoku_Body.corePart.parts.17.parts.2.parts.4.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.18.customLabel>tail 1</NS_TailedBeast_SonGoku_Body.corePart.parts.18.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.19.customLabel>tail 2</NS_TailedBeast_SonGoku_Body.corePart.parts.19.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.20.customLabel>tail 3</NS_TailedBeast_SonGoku_Body.corePart.parts.20.customLabel>
+  <NS_TailedBeast_SonGoku_Body.corePart.parts.21.customLabel>tail 4</NS_TailedBeast_SonGoku_Body.corePart.parts.21.customLabel>
+  <NS_TailedBeast_Kokuo_Body.label>Five-Tails Kokuo body</NS_TailedBeast_Kokuo_Body.label>
+  <NS_TailedBeast_Kokuo_Body.corePart.parts.3.customLabel>left lung</NS_TailedBeast_Kokuo_Body.corePart.parts.3.customLabel>
+  <NS_TailedBeast_Kokuo_Body.corePart.parts.4.customLabel>right lung</NS_TailedBeast_Kokuo_Body.corePart.parts.4.customLabel>
+  <NS_TailedBeast_Kokuo_Body.corePart.parts.5.customLabel>left kidney</NS_TailedBeast_Kokuo_Body.corePart.parts.5.customLabel>
+  <NS_TailedBeast_Kokuo_Body.corePart.parts.6.customLabel>right kidney</NS_TailedBeast_Kokuo_Body.corePart.parts.6.customLabel>
+  <NS_TailedBeast_Kokuo_Body.corePart.parts.8.parts.0.parts.1.customLabel>left eye</NS_TailedBeast_Kokuo_Body.corePart.parts.8.parts.0.parts.1.customLabel>
+  <NS_TailedBeast_Kokuo_Body.corePart.parts.8.parts.0.parts.2.customLabel>right eye</NS_TailedBeast_Kokuo_Body.corePart.parts.8.parts.0.parts.2.customLabel>
+  <NS_TailedBeast_Kokuo_Body.corePart.parts.8.parts.0.parts.3.customLabel>left ear</NS_TailedBeast_Kokuo_Body.corePart.parts.8.parts.0.parts.3.customLabel>
+  <NS_TailedBeast_Kokuo_Body.corePart.parts.8.parts.0.parts.4.customLabel>right ear</NS_TailedBeast_Kokuo_Body.corePart.parts.8.parts.0.parts.4.customLabel>
+  <NS_TailedBeast_Kokuo_Body.corePart.parts.9.customLabel>front left leg</NS_TailedBeast_Kokuo_Body.corePart.parts.9.customLabel>
+  <NS_TailedBeast_Kokuo_Body.corePart.parts.9.parts.0.customLabel>front left hoof</NS_TailedBeast_Kokuo_Body.corePart.parts.9.parts.0.customLabel>
+  <NS_TailedBeast_Kokuo_Body.corePart.parts.10.customLabel>front right leg</NS_TailedBeast_Kokuo_Body.corePart.parts.10.customLabel>
+  <NS_TailedBeast_Kokuo_Body.corePart.parts.10.parts.0.customLabel>front right hoof</NS_TailedBeast_Kokuo_Body.corePart.parts.10.parts.0.customLabel>
+  <NS_TailedBeast_Kokuo_Body.corePart.parts.11.customLabel>rear left leg</NS_TailedBeast_Kokuo_Body.corePart.parts.11.customLabel>
+  <NS_TailedBeast_Kokuo_Body.corePart.parts.11.parts.0.customLabel>rear left hoof</NS_TailedBeast_Kokuo_Body.corePart.parts.11.parts.0.customLabel>
+  <NS_TailedBeast_Kokuo_Body.corePart.parts.12.customLabel>rear right leg</NS_TailedBeast_Kokuo_Body.corePart.parts.12.customLabel>
+  <NS_TailedBeast_Kokuo_Body.corePart.parts.12.parts.0.customLabel>rear right hoof</NS_TailedBeast_Kokuo_Body.corePart.parts.12.parts.0.customLabel>
+  <NS_TailedBeast_Kokuo_Body.corePart.parts.13.customLabel>tail 1</NS_TailedBeast_Kokuo_Body.corePart.parts.13.customLabel>
+  <NS_TailedBeast_Kokuo_Body.corePart.parts.14.customLabel>tail 2</NS_TailedBeast_Kokuo_Body.corePart.parts.14.customLabel>
+  <NS_TailedBeast_Kokuo_Body.corePart.parts.15.customLabel>tail 3</NS_TailedBeast_Kokuo_Body.corePart.parts.15.customLabel>
+  <NS_TailedBeast_Kokuo_Body.corePart.parts.16.customLabel>tail 4</NS_TailedBeast_Kokuo_Body.corePart.parts.16.customLabel>
+  <NS_TailedBeast_Kokuo_Body.corePart.parts.17.customLabel>tail 5</NS_TailedBeast_Kokuo_Body.corePart.parts.17.customLabel>
+  <NS_TailedBeast_Saiken_Body.label>Six-Tails Saiken body</NS_TailedBeast_Saiken_Body.label>
+  <NS_TailedBeast_Saiken_Body.corePart.parts.2.customLabel>left lung</NS_TailedBeast_Saiken_Body.corePart.parts.2.customLabel>
+  <NS_TailedBeast_Saiken_Body.corePart.parts.3.customLabel>right lung</NS_TailedBeast_Saiken_Body.corePart.parts.3.customLabel>
+  <NS_TailedBeast_Saiken_Body.corePart.parts.4.customLabel>left kidney</NS_TailedBeast_Saiken_Body.corePart.parts.4.customLabel>
+  <NS_TailedBeast_Saiken_Body.corePart.parts.5.customLabel>right kidney</NS_TailedBeast_Saiken_Body.corePart.parts.5.customLabel>
+  <NS_TailedBeast_Saiken_Body.corePart.parts.7.parts.1.customLabel>left eye</NS_TailedBeast_Saiken_Body.corePart.parts.7.parts.1.customLabel>
+  <NS_TailedBeast_Saiken_Body.corePart.parts.7.parts.2.customLabel>right eye</NS_TailedBeast_Saiken_Body.corePart.parts.7.parts.2.customLabel>
+  <NS_TailedBeast_Saiken_Body.corePart.parts.8.customLabel>tail 1</NS_TailedBeast_Saiken_Body.corePart.parts.8.customLabel>
+  <NS_TailedBeast_Saiken_Body.corePart.parts.9.customLabel>tail 2</NS_TailedBeast_Saiken_Body.corePart.parts.9.customLabel>
+  <NS_TailedBeast_Saiken_Body.corePart.parts.10.customLabel>tail 3</NS_TailedBeast_Saiken_Body.corePart.parts.10.customLabel>
+  <NS_TailedBeast_Saiken_Body.corePart.parts.11.customLabel>tail 4</NS_TailedBeast_Saiken_Body.corePart.parts.11.customLabel>
+  <NS_TailedBeast_Saiken_Body.corePart.parts.12.customLabel>tail 5</NS_TailedBeast_Saiken_Body.corePart.parts.12.customLabel>
+  <NS_TailedBeast_Saiken_Body.corePart.parts.13.customLabel>tail 6</NS_TailedBeast_Saiken_Body.corePart.parts.13.customLabel>
+  <NS_TailedBeast_Chomei_Body.label>Seven-Tails Chomei body</NS_TailedBeast_Chomei_Body.label>
+  <NS_TailedBeast_Chomei_Body.corePart.parts.0.customLabel>left elytra</NS_TailedBeast_Chomei_Body.corePart.parts.0.customLabel>
+  <NS_TailedBeast_Chomei_Body.corePart.parts.1.customLabel>right elytra</NS_TailedBeast_Chomei_Body.corePart.parts.1.customLabel>
+  <NS_TailedBeast_Chomei_Body.corePart.parts.4.parts.0.parts.1.customLabel>left eye</NS_TailedBeast_Chomei_Body.corePart.parts.4.parts.0.parts.1.customLabel>
+  <NS_TailedBeast_Chomei_Body.corePart.parts.4.parts.0.parts.2.customLabel>right eye</NS_TailedBeast_Chomei_Body.corePart.parts.4.parts.0.parts.2.customLabel>
+  <NS_TailedBeast_Chomei_Body.corePart.parts.4.parts.0.parts.3.customLabel>left antenna</NS_TailedBeast_Chomei_Body.corePart.parts.4.parts.0.parts.3.customLabel>
+  <NS_TailedBeast_Chomei_Body.corePart.parts.4.parts.0.parts.4.customLabel>right antenna</NS_TailedBeast_Chomei_Body.corePart.parts.4.parts.0.parts.4.customLabel>
+  <NS_TailedBeast_Chomei_Body.corePart.parts.5.customLabel>front left leg</NS_TailedBeast_Chomei_Body.corePart.parts.5.customLabel>
+  <NS_TailedBeast_Chomei_Body.corePart.parts.6.customLabel>front right leg</NS_TailedBeast_Chomei_Body.corePart.parts.6.customLabel>
+  <NS_TailedBeast_Chomei_Body.corePart.parts.7.customLabel>middle left leg</NS_TailedBeast_Chomei_Body.corePart.parts.7.customLabel>
+  <NS_TailedBeast_Chomei_Body.corePart.parts.8.customLabel>middle right leg</NS_TailedBeast_Chomei_Body.corePart.parts.8.customLabel>
+  <NS_TailedBeast_Chomei_Body.corePart.parts.9.customLabel>rear left leg</NS_TailedBeast_Chomei_Body.corePart.parts.9.customLabel>
+  <NS_TailedBeast_Chomei_Body.corePart.parts.10.customLabel>rear right leg</NS_TailedBeast_Chomei_Body.corePart.parts.10.customLabel>
+  <NS_TailedBeast_Chomei_Body.corePart.parts.11.customLabel>tail 1</NS_TailedBeast_Chomei_Body.corePart.parts.11.customLabel>
+  <NS_TailedBeast_Chomei_Body.corePart.parts.12.customLabel>wing tail 1</NS_TailedBeast_Chomei_Body.corePart.parts.12.customLabel>
+  <NS_TailedBeast_Chomei_Body.corePart.parts.13.customLabel>wing tail 2</NS_TailedBeast_Chomei_Body.corePart.parts.13.customLabel>
+  <NS_TailedBeast_Chomei_Body.corePart.parts.14.customLabel>wing tail 3</NS_TailedBeast_Chomei_Body.corePart.parts.14.customLabel>
+  <NS_TailedBeast_Chomei_Body.corePart.parts.15.customLabel>wing tail 4</NS_TailedBeast_Chomei_Body.corePart.parts.15.customLabel>
+  <NS_TailedBeast_Chomei_Body.corePart.parts.16.customLabel>wing tail 5</NS_TailedBeast_Chomei_Body.corePart.parts.16.customLabel>
+  <NS_TailedBeast_Chomei_Body.corePart.parts.17.customLabel>wing tail 6</NS_TailedBeast_Chomei_Body.corePart.parts.17.customLabel>
+  <NS_TailedBeast_Gyuki_Body.label>Eight-Tails Gyuki body</NS_TailedBeast_Gyuki_Body.label>
+  <NS_TailedBeast_Gyuki_Body.corePart.parts.0.customLabel>left clavicle</NS_TailedBeast_Gyuki_Body.corePart.parts.0.customLabel>
+  <NS_TailedBeast_Gyuki_Body.corePart.parts.1.customLabel>right clavicle</NS_TailedBeast_Gyuki_Body.corePart.parts.1.customLabel>
+  <NS_TailedBeast_Gyuki_Body.corePart.parts.8.customLabel>left lung</NS_TailedBeast_Gyuki_Body.corePart.parts.8.customLabel>
+  <NS_TailedBeast_Gyuki_Body.corePart.parts.9.customLabel>right lung</NS_TailedBeast_Gyuki_Body.corePart.parts.9.customLabel>
+  <NS_TailedBeast_Gyuki_Body.corePart.parts.10.customLabel>left kidney</NS_TailedBeast_Gyuki_Body.corePart.parts.10.customLabel>
+  <NS_TailedBeast_Gyuki_Body.corePart.parts.11.customLabel>right kidney</NS_TailedBeast_Gyuki_Body.corePart.parts.11.customLabel>
+  <NS_TailedBeast_Gyuki_Body.corePart.parts.13.parts.0.parts.1.customLabel>left eye</NS_TailedBeast_Gyuki_Body.corePart.parts.13.parts.0.parts.1.customLabel>
+  <NS_TailedBeast_Gyuki_Body.corePart.parts.13.parts.0.parts.2.customLabel>right eye</NS_TailedBeast_Gyuki_Body.corePart.parts.13.parts.0.parts.2.customLabel>
+  <NS_TailedBeast_Gyuki_Body.corePart.parts.13.parts.0.parts.3.customLabel>left ear</NS_TailedBeast_Gyuki_Body.corePart.parts.13.parts.0.parts.3.customLabel>
+  <NS_TailedBeast_Gyuki_Body.corePart.parts.13.parts.0.parts.4.customLabel>right ear</NS_TailedBeast_Gyuki_Body.corePart.parts.13.parts.0.parts.4.customLabel>
+  <NS_TailedBeast_Gyuki_Body.corePart.parts.14.customLabel>left shoulder</NS_TailedBeast_Gyuki_Body.corePart.parts.14.customLabel>
+  <NS_TailedBeast_Gyuki_Body.corePart.parts.14.parts.0.customLabel>left arm</NS_TailedBeast_Gyuki_Body.corePart.parts.14.parts.0.customLabel>
+  <NS_TailedBeast_Gyuki_Body.corePart.parts.14.parts.0.parts.0.customLabel>left humerus</NS_TailedBeast_Gyuki_Body.corePart.parts.14.parts.0.parts.0.customLabel>
+  <NS_TailedBeast_Gyuki_Body.corePart.parts.14.parts.0.parts.1.customLabel>left radius</NS_TailedBeast_Gyuki_Body.corePart.parts.14.parts.0.parts.1.customLabel>
+  <NS_TailedBeast_Gyuki_Body.corePart.parts.14.parts.0.parts.2.customLabel>left hand</NS_TailedBeast_Gyuki_Body.corePart.parts.14.parts.0.parts.2.customLabel>
+  <NS_TailedBeast_Gyuki_Body.corePart.parts.14.parts.0.parts.2.parts.0.customLabel>left pinky</NS_TailedBeast_Gyuki_Body.corePart.parts.14.parts.0.parts.2.parts.0.customLabel>
+  <NS_TailedBeast_Gyuki_Body.corePart.parts.14.parts.0.parts.2.parts.1.customLabel>left ring finger</NS_TailedBeast_Gyuki_Body.corePart.parts.14.parts.0.parts.2.parts.1.customLabel>
+  <NS_TailedBeast_Gyuki_Body.corePart.parts.14.parts.0.parts.2.parts.2.customLabel>left middle finger</NS_TailedBeast_Gyuki_Body.corePart.parts.14.parts.0.parts.2.parts.2.customLabel>
+  <NS_TailedBeast_Gyuki_Body.corePart.parts.14.parts.0.parts.2.parts.3.customLabel>left index finger</NS_TailedBeast_Gyuki_Body.corePart.parts.14.parts.0.parts.2.parts.3.customLabel>
+  <NS_TailedBeast_Gyuki_Body.corePart.parts.14.parts.0.parts.2.parts.4.customLabel>left thumb</NS_TailedBeast_Gyuki_Body.corePart.parts.14.parts.0.parts.2.parts.4.customLabel>
+  <NS_TailedBeast_Gyuki_Body.corePart.parts.15.customLabel>right shoulder</NS_TailedBeast_Gyuki_Body.corePart.parts.15.customLabel>
+  <NS_TailedBeast_Gyuki_Body.corePart.parts.15.parts.0.customLabel>right arm</NS_TailedBeast_Gyuki_Body.corePart.parts.15.parts.0.customLabel>
+  <NS_TailedBeast_Gyuki_Body.corePart.parts.15.parts.0.parts.0.customLabel>right humerus</NS_TailedBeast_Gyuki_Body.corePart.parts.15.parts.0.parts.0.customLabel>
+  <NS_TailedBeast_Gyuki_Body.corePart.parts.15.parts.0.parts.1.customLabel>right radius</NS_TailedBeast_Gyuki_Body.corePart.parts.15.parts.0.parts.1.customLabel>
+  <NS_TailedBeast_Gyuki_Body.corePart.parts.15.parts.0.parts.2.customLabel>right hand</NS_TailedBeast_Gyuki_Body.corePart.parts.15.parts.0.parts.2.customLabel>
+  <NS_TailedBeast_Gyuki_Body.corePart.parts.15.parts.0.parts.2.parts.0.customLabel>right pinky</NS_TailedBeast_Gyuki_Body.corePart.parts.15.parts.0.parts.2.parts.0.customLabel>
+  <NS_TailedBeast_Gyuki_Body.corePart.parts.15.parts.0.parts.2.parts.1.customLabel>right ring finger</NS_TailedBeast_Gyuki_Body.corePart.parts.15.parts.0.parts.2.parts.1.customLabel>
+  <NS_TailedBeast_Gyuki_Body.corePart.parts.15.parts.0.parts.2.parts.2.customLabel>right middle finger</NS_TailedBeast_Gyuki_Body.corePart.parts.15.parts.0.parts.2.parts.2.customLabel>
+  <NS_TailedBeast_Gyuki_Body.corePart.parts.15.parts.0.parts.2.parts.3.customLabel>right index finger</NS_TailedBeast_Gyuki_Body.corePart.parts.15.parts.0.parts.2.parts.3.customLabel>
+  <NS_TailedBeast_Gyuki_Body.corePart.parts.15.parts.0.parts.2.parts.4.customLabel>right thumb</NS_TailedBeast_Gyuki_Body.corePart.parts.15.parts.0.parts.2.parts.4.customLabel>
+  <NS_TailedBeast_Gyuki_Body.corePart.parts.16.customLabel>tentacle 1</NS_TailedBeast_Gyuki_Body.corePart.parts.16.customLabel>
+  <NS_TailedBeast_Gyuki_Body.corePart.parts.17.customLabel>tentacle 2</NS_TailedBeast_Gyuki_Body.corePart.parts.17.customLabel>
+  <NS_TailedBeast_Gyuki_Body.corePart.parts.18.customLabel>tentacle 3</NS_TailedBeast_Gyuki_Body.corePart.parts.18.customLabel>
+  <NS_TailedBeast_Gyuki_Body.corePart.parts.19.customLabel>tentacle 4</NS_TailedBeast_Gyuki_Body.corePart.parts.19.customLabel>
+  <NS_TailedBeast_Gyuki_Body.corePart.parts.20.customLabel>tentacle 5</NS_TailedBeast_Gyuki_Body.corePart.parts.20.customLabel>
+  <NS_TailedBeast_Gyuki_Body.corePart.parts.21.customLabel>tentacle 6</NS_TailedBeast_Gyuki_Body.corePart.parts.21.customLabel>
+  <NS_TailedBeast_Gyuki_Body.corePart.parts.22.customLabel>tentacle 7</NS_TailedBeast_Gyuki_Body.corePart.parts.22.customLabel>
+  <NS_TailedBeast_Gyuki_Body.corePart.parts.23.customLabel>tentacle 8</NS_TailedBeast_Gyuki_Body.corePart.parts.23.customLabel>
+  <NS_TailedBeast_Kurama_Body.label>Nine-Tails Kurama body</NS_TailedBeast_Kurama_Body.label>
+  <NS_TailedBeast_Kurama_Body.corePart.parts.3.customLabel>left lung</NS_TailedBeast_Kurama_Body.corePart.parts.3.customLabel>
+  <NS_TailedBeast_Kurama_Body.corePart.parts.4.customLabel>right lung</NS_TailedBeast_Kurama_Body.corePart.parts.4.customLabel>
+  <NS_TailedBeast_Kurama_Body.corePart.parts.5.customLabel>left kidney</NS_TailedBeast_Kurama_Body.corePart.parts.5.customLabel>
+  <NS_TailedBeast_Kurama_Body.corePart.parts.6.customLabel>right kidney</NS_TailedBeast_Kurama_Body.corePart.parts.6.customLabel>
+  <NS_TailedBeast_Kurama_Body.corePart.parts.8.parts.0.parts.1.customLabel>left eye</NS_TailedBeast_Kurama_Body.corePart.parts.8.parts.0.parts.1.customLabel>
+  <NS_TailedBeast_Kurama_Body.corePart.parts.8.parts.0.parts.2.customLabel>right eye</NS_TailedBeast_Kurama_Body.corePart.parts.8.parts.0.parts.2.customLabel>
+  <NS_TailedBeast_Kurama_Body.corePart.parts.8.parts.0.parts.3.customLabel>left ear</NS_TailedBeast_Kurama_Body.corePart.parts.8.parts.0.parts.3.customLabel>
+  <NS_TailedBeast_Kurama_Body.corePart.parts.8.parts.0.parts.4.customLabel>right ear</NS_TailedBeast_Kurama_Body.corePart.parts.8.parts.0.parts.4.customLabel>
+  <NS_TailedBeast_Kurama_Body.corePart.parts.9.customLabel>front left leg</NS_TailedBeast_Kurama_Body.corePart.parts.9.customLabel>
+  <NS_TailedBeast_Kurama_Body.corePart.parts.9.parts.0.customLabel>front left paw</NS_TailedBeast_Kurama_Body.corePart.parts.9.parts.0.customLabel>
+  <NS_TailedBeast_Kurama_Body.corePart.parts.10.customLabel>front right leg</NS_TailedBeast_Kurama_Body.corePart.parts.10.customLabel>
+  <NS_TailedBeast_Kurama_Body.corePart.parts.10.parts.0.customLabel>front right paw</NS_TailedBeast_Kurama_Body.corePart.parts.10.parts.0.customLabel>
+  <NS_TailedBeast_Kurama_Body.corePart.parts.11.customLabel>rear left leg</NS_TailedBeast_Kurama_Body.corePart.parts.11.customLabel>
+  <NS_TailedBeast_Kurama_Body.corePart.parts.11.parts.0.customLabel>rear left paw</NS_TailedBeast_Kurama_Body.corePart.parts.11.parts.0.customLabel>
+  <NS_TailedBeast_Kurama_Body.corePart.parts.12.customLabel>rear right leg</NS_TailedBeast_Kurama_Body.corePart.parts.12.customLabel>
+  <NS_TailedBeast_Kurama_Body.corePart.parts.12.parts.0.customLabel>rear right paw</NS_TailedBeast_Kurama_Body.corePart.parts.12.parts.0.customLabel>
+  <NS_TailedBeast_Kurama_Body.corePart.parts.13.customLabel>tail 1</NS_TailedBeast_Kurama_Body.corePart.parts.13.customLabel>
+  <NS_TailedBeast_Kurama_Body.corePart.parts.14.customLabel>tail 2</NS_TailedBeast_Kurama_Body.corePart.parts.14.customLabel>
+  <NS_TailedBeast_Kurama_Body.corePart.parts.15.customLabel>tail 3</NS_TailedBeast_Kurama_Body.corePart.parts.15.customLabel>
+  <NS_TailedBeast_Kurama_Body.corePart.parts.16.customLabel>tail 4</NS_TailedBeast_Kurama_Body.corePart.parts.16.customLabel>
+  <NS_TailedBeast_Kurama_Body.corePart.parts.17.customLabel>tail 5</NS_TailedBeast_Kurama_Body.corePart.parts.17.customLabel>
+  <NS_TailedBeast_Kurama_Body.corePart.parts.18.customLabel>tail 6</NS_TailedBeast_Kurama_Body.corePart.parts.18.customLabel>
+  <NS_TailedBeast_Kurama_Body.corePart.parts.19.customLabel>tail 7</NS_TailedBeast_Kurama_Body.corePart.parts.19.customLabel>
+  <NS_TailedBeast_Kurama_Body.corePart.parts.20.customLabel>tail 8</NS_TailedBeast_Kurama_Body.corePart.parts.20.customLabel>
+  <NS_TailedBeast_Kurama_Body.corePart.parts.21.customLabel>tail 9</NS_TailedBeast_Kurama_Body.corePart.parts.21.customLabel>
+</LanguageData>

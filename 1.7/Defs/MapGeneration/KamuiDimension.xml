@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <WorldObjectDef><defName>SC_KamuiDimension</defName><label>神威空间</label><worldObjectClass>SharinganCybernetics.KamuiMapParent</worldObjectClass><canBePlayerHome>false</canBePlayerHome></WorldObjectDef>
+  <BiomeDef ParentName="Biome_Underground"><defName>SC_KamuiVoid</defName><label>神威空间</label><description>与外界隔绝的神威异空间。空间内的攻击、杀人和内部敌意不会改变外界势力好感；被攻击一方可在空间内反抗，内部敌意不会延伸到空间外。</description><generatesNaturally>false</generatesNaturally><canExitMap>false</canExitMap><constantOutdoorTemperature>21</constantOutdoorTemperature><animalDensity>0</animalDensity><plantDensity>0</plantDensity><wildAnimalsCanWanderInto>false</wildAnimalsCanWanderInto><diseases Inherit="False" /><baseWeatherCommonalities Inherit="False"><Clear>1</Clear></baseWeatherCommonalities></BiomeDef>
+  <GenStepDef><defName>SC_KamuiChamber</defName><order>100</order><genStep Class="SharinganCybernetics.GenStep_KamuiDimension" /></GenStepDef>
+  <MapGeneratorDef><defName>SC_KamuiDimensionGenerator</defName><genSteps><li>SC_KamuiChamber</li></genSteps><pocketMapProperties><biome>SC_KamuiVoid</biome><temperature>21</temperature><destroyOnParentMapAbandoned>false</destroyOnParentMapAbandoned><preventPrisonerEscape>true</preventPrisonerEscape><canLaunchGravship>false</canLaunchGravship></pocketMapProperties><disableShadows>true</disableShadows><disableCallAid>true</disableCallAid><renderWorld>false</renderWorld></MapGeneratorDef>
+</Defs>

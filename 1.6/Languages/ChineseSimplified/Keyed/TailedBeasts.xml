@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NSTB_Duplicate>本存档已经存在{0}，不能生成第二只。</NSTB_Duplicate>
+  <NSTB_ArrivalTitle>尾兽现身</NSTB_ArrivalTitle>
+  <NSTB_ArrivalText>{0}出现在地图边缘。这是本存档中唯一的一只；它目前没有主动袭击殖民地，受到攻击后会反击。</NSTB_ArrivalText>
+  <NSTB_NoHost>目标体内没有封印尾兽。</NSTB_NoHost>
+  <NSTB_NoReleaseCell>目标身旁没有可供尾兽出现的位置。</NSTB_NoReleaseCell>
+  <NSTB_Contained>体内封印着{0}。解尾法印会释放同一只尾兽。</NSTB_Contained>
+</LanguageData>

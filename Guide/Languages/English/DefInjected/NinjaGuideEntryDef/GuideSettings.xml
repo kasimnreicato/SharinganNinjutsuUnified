@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NG_Preferences.label>Adjust chakra, progression, clones, and combat</NG_Preferences.label>
+  <NG_Preferences.description>Use mod settings to tune chakra, technique progression, taijutsu and gates, clones, ocular powers, combat AI, summons, and sprite positions. Read each tab before changing values. Reset the current tab at the bottom if needed.</NG_Preferences.description>
+  <NG_Sprites.label>Adjust sprites in four directions</NG_Sprites.label>
+  <NG_Sprites.description>In Sprite positions, pick a pawn, worn item, or weapon and inspect the four-direction preview. Adjust horizontal and vertical offsets for north, east, south, and west separately. The preview uses this mod's clothing and weapon. Zero uses the original position, and one is one cell.</NG_Sprites.description>
+  <NG_Troubleshooting.label>Troubleshoot a blocked action</NG_Troubleshooting.label>
+  <NG_Troubleshooting.description>Read the disabled button, scroll, or facility first. For casting, check resources, cooldown, signs, and targets. For learning, check attributes, natures, and prerequisites. For training, check the quota, schedule, and station. For old-save problems, record the version, exact ability or quest, and reproduction steps, then check the update notes.</NG_Troubleshooting.description>
+</LanguageData>

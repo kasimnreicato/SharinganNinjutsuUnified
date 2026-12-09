@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThinkTreeDef>
+    <defName>NS_DailyTrainingRequirement</defName>
+    <insertTag>Humanlike_PreMain</insertTag>
+    <insertPriority>50</insertPriority>
+    <thinkRoot Class="NinjutsuSystem.JobGiver_DailyTrainingRequirement" />
+  </ThinkTreeDef>
+</Defs>

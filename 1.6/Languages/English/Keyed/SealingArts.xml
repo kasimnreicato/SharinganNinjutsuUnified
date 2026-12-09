@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NSE_Group>Sealing Arts</NSE_Group>
+  <NSE_Sealed>Chakra or soul is sealed; this technique cannot be cast.</NSE_Sealed>
+  <NSE_OriginalOnly>Only an original body may cast this forbidden technique; clones cannot pay its life and soul cost.</NSE_OriginalOnly>
+  <NSE_NoBeastSystem>No tailed beast system is connected; no extractable host is available.</NSE_NoBeastSystem>
+  <NSE_NoSouls>There are no recorded Reaper-sealed souls to release.</NSE_NoSouls>
+  <NSE_LivingTarget>Requires a living flesh target on this map.</NSE_LivingTarget>
+  <NSE_RealSoulTarget>The Reaper requires another real living target, not the caster or a clone.</NSE_RealSoulTarget>
+  <NSE_NoChakraTarget>The target has no chakra to seal.</NSE_NoChakraTarget>
+  <NSE_SoulsReleased>Released {0} Reaper seal pairs; the dead still require resurrection.</NSE_SoulsReleased>
+</LanguageData>

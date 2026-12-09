@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <HediffDef MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_LightningChakraModeActive</defName>
+    <hediffClass>HediffWithComps</hediffClass>
+    <label>雷遁查克拉模式</label>
+    <description>雷属性查克拉形成高速流动的防护外衣。护甲结算后的伤害会优先消耗查克拉。</description>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="NinjutsuSystem.HediffCompProperties_LightningChakraMode"><drainPerSecond>1</drainPerSecond></li>
+    </comps>
+    <renderNodeProperties>
+      <li Class="PawnRenderNodeProperties">
+        <workerClass>PawnRenderNodeWorker_Hediff</workerClass>
+        <texPath>Things/Mote/LightningChakraAura</texPath>
+        <parentTagDef>Body</parentTagDef>
+        <drawSize>1.75</drawSize>
+        <drawData><defaultData><layer>98</layer><offset>(0, 0, 0)</offset></defaultData></drawData>
+      </li>
+    </renderNodeProperties>
+    <stages>
+      <li>
+        <capMods>
+          <li><capacity>Moving</capacity><offset>0.35</offset></li>
+          <li><capacity>Manipulation</capacity><offset>0.25</offset></li>
+        </capMods>
+        <statOffsets>
+          <MoveSpeed>1.5</MoveSpeed>
+          <MeleeDodgeChance>0.25</MeleeDodgeChance>
+          <MeleeHitChance>0.35</MeleeHitChance>
+        </statOffsets>
+        <statFactors>
+          <MeleeDamageFactor>1.35</MeleeDamageFactor>
+          <AimingDelayFactor>0.7</AimingDelayFactor>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+</Defs>

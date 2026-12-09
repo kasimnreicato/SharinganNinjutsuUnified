@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NCD_CloneCannotCreate>分身不能再使用任何分身术。</NCD_CloneCannotCreate>
+  <NCD_WallLayers>当前施法等级生成{0}层厚度的实体土流壁，向目标后方加厚。</NCD_WallLayers>
+  <NCD_SelectPawn>请先选中至少一名存活的小人，再使用忍者调试指令。</NCD_SelectPawn>
+  <NCD_Done>忍者调试指令：成功处理 {0}/{1} 名已选角色；不满足条件的角色已跳过。</NCD_Done>
+  <NCD_Title>忍者参数面板</NCD_Title>
+  <NCD_Applied>参数已应用。</NCD_Applied>
+  <NCD_Unavailable>此角色不满足条件：请检查查克拉体质、瞳术器官或体内尾兽。</NCD_Unavailable>
+  <NCD_Resources>查克拉 {0:0}/{1:0}    体力 {2:0}/{3:0}</NCD_Resources>
+  <NCD_Capacity>额外修炼查克拉上限（永久）</NCD_Capacity>
+  <NCD_Chakra>当前查克拉</NCD_Chakra>
+  <NCD_Natural>当前自然能量</NCD_Natural>
+  <NCD_Strength>体术：力量</NCD_Strength>
+  <NCD_Agility>体术：敏捷</NCD_Agility>
+  <NCD_Endurance>体术：耐力</NCD_Endurance>
+  <NCD_Control>忍（0～20）</NCD_Control>
+  <NCD_Intellect>贤（0～20）</NCD_Intellect>
+  <NCD_Apply>应用输入的参数</NCD_Apply>
+  <NCD_Full>全部资源回满</NCD_Full>
+  <NCD_Eyes>瞳力回满</NCD_Eyes>
+  <NCD_AddChakra>查克拉上限 +1000并回满</NCD_AddChakra>
+  <NCD_AddBody>力量、敏捷、耐力各 +100</NCD_AddBody>
+  <NCD_Learn>学习所有忍术</NCD_Learn>
+  <NCD_Master>已学忍术满级（最高5级）</NCD_Master>
+  <NCD_Bond>尾兽好感与羁绊拉满</NCD_Bond>
+  <NCD_Beast>尾兽查克拉回满</NCD_Beast>
+  <NCD_Cooldowns>忍术、瞳术冷却清零</NCD_Cooldowns>
+  <NCD_Natures>解锁五种查克拉性质</NCD_Natures>
+  <NCD_Hint>仅开发者模式可用。手动参数会保存；尾兽指令只作用于体内现有尾兽。学习忍术不会制造瞳术器官，分身禁令和秽土施法等级上限仍生效。</NCD_Hint>
+</LanguageData>

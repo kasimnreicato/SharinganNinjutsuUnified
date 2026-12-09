@@ -1,0 +1,10 @@
+<LanguageData>
+  <NR205_Enable>开启飞雷神战斗模式</NR205_Enable>
+  <NR205_Disable>关闭飞雷神战斗模式</NR205_Disable>
+  <NR205_Help>征召后自动用飞雷神苦无瞬移突袭或撤离，优先接螺旋丸。须学会飞雷神并携带苦无，自动施术保留至少 50% 查克拉。</NR205_Help>
+  <NR205_Volley>飞雷神苦无 · 多点投掷</NR205_Volley>
+  <NR205_VolleyHelp>左键连续选择地图位置，再点一次可移除。\n已选 {0} 处 / 随身 {1} 枚。点击投掷后统一发射。</NR205_VolleyHelp>
+  <NR205_Launch>投掷所选位置</NR205_Launch>
+</LanguageData>
+
+

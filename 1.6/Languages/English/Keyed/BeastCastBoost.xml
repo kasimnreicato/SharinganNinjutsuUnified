@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NBB_CastBoostOption> -&gt; Beast-boosted level {0}</NBB_CastBoostOption>
+  <NBB_CastBoostDetail>Borrowed beast chakra: +3 ninjutsu cast levels (base {0} -&gt; effective {1}).</NBB_CastBoostDetail>
+</LanguageData>

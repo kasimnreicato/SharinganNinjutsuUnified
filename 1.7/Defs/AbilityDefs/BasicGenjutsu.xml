@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_GenjutsuFear</defName>
+    <label>幻术·惊惧</label>
+    <description>令一名敌方人类沿可通行路线远离施术者，最多持续5秒。 消耗18点查克拉，C级。</description>
+    <level>0</level>
+    <abilityClass>Ability</abilityClass>
+    <iconPath>UI/Abilities/GenjutsuFear</iconPath>
+    <showPsycastEffects>false</showPsycastEffects>
+    <hostile>true</hostile>
+    <casterMustBeCapableOfViolence>true</casterMustBeCapableOfViolence>
+    <targetRequired>true</targetRequired>
+    <cooldownTicksRange>1200</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>12</range>
+      <targetParams>
+        <canTargetSelf>false</canTargetSelf>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetHumans>true</canTargetHumans>
+        <canTargetAnimals>false</canTargetAnimals>
+        <canTargetMechs>false</canTargetMechs>
+        <canTargetBuildings>false</canTargetBuildings>
+        <canTargetLocations>false</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+    <comps><li Class="NinjutsuSystem.CompProperties_FiveElementArt" /></comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_GenjutsuBlur</defName>
+    <label>幻术·迷目</label>
+    <description>令一名敌方人类的射击精度下降，持续8秒。 消耗16点查克拉，C级。</description>
+    <level>0</level>
+    <abilityClass>Ability</abilityClass>
+    <iconPath>UI/Abilities/GenjutsuBlur</iconPath>
+    <showPsycastEffects>false</showPsycastEffects>
+    <hostile>true</hostile>
+    <casterMustBeCapableOfViolence>true</casterMustBeCapableOfViolence>
+    <targetRequired>true</targetRequired>
+    <cooldownTicksRange>900</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>14</range>
+      <targetParams>
+        <canTargetSelf>false</canTargetSelf>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetHumans>true</canTargetHumans>
+        <canTargetAnimals>false</canTargetAnimals>
+        <canTargetMechs>false</canTargetMechs>
+        <canTargetBuildings>false</canTargetBuildings>
+        <canTargetLocations>false</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+    <comps><li Class="NinjutsuSystem.CompProperties_FiveElementArt" /></comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_GenjutsuRelease</defName>
+    <label>幻术·解</label>
+    <description>解除自身或同阵营角色身上的惊惧与迷目。 消耗12点查克拉，C级。</description>
+    <level>0</level>
+    <abilityClass>Ability</abilityClass>
+    <iconPath>UI/Abilities/GenjutsuRelease</iconPath>
+    <showPsycastEffects>false</showPsycastEffects>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <targetRequired>true</targetRequired>
+    <cooldownTicksRange>600</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>10</range>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetHumans>true</canTargetHumans>
+        <canTargetAnimals>false</canTargetAnimals>
+        <canTargetMechs>false</canTargetMechs>
+        <canTargetBuildings>false</canTargetBuildings>
+        <canTargetLocations>false</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+    <comps><li Class="NinjutsuSystem.CompProperties_FiveElementArt" /></comps>
+  </AbilityDef>
+</Defs>

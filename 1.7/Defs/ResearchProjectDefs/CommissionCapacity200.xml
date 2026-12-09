@@ -1,0 +1,41 @@
+<Defs>
+  <ResearchProjectDef>
+    <defName>NSR_CommissionCapacity1</defName>
+    <label>Commission coordination 1</label>
+    <description>Increase the maximum number of simultaneous active or unclaimed ninja commissions to 5. Existing commissions are retained.</description>
+    <baseCost>800</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>5</researchViewX>
+    <researchViewY>1.2</researchViewY>
+    <prerequisites>
+      <li>NSR_Commissions</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NSR_CommissionCapacity2</defName>
+    <label>Commission coordination 2</label>
+    <description>Increase the maximum number of simultaneous active or unclaimed ninja commissions to 7. Existing commissions are retained.</description>
+    <baseCost>1600</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>6</researchViewX>
+    <researchViewY>1.2</researchViewY>
+    <prerequisites>
+      <li>NSR_CommissionCapacity1</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NSR_CommissionCapacity3</defName>
+    <label>Commission coordination 3</label>
+    <description>Increase the maximum number of simultaneous active or unclaimed ninja commissions to 10. Existing commissions are retained.</description>
+    <baseCost>2800</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>7</researchViewX>
+    <researchViewY>1.2</researchViewY>
+    <prerequisites>
+      <li>NSR_CommissionCapacity2</li>
+    </prerequisites>
+  </ResearchProjectDef>
+</Defs>

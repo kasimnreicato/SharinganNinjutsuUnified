@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NT_FixedPrice>Fixed price: {0} ryo. Settled through the vanilla trade window.</NT_FixedPrice>
+  <NT_ConvertedPrice>Copper quote: {0} ryo, equal to the native silver quote ×1.8.</NT_ConvertedPrice>
+  <NT_SamehadaCharge>Samehada: {0}/5 charges; {1} damage absorbed. Full charge: next hit +30 damage, 60% penetration.</NT_SamehadaCharge>
+  <NT_UseInventoryTool>Use {0} (inventory)</NT_UseInventoryTool>
+  <NT_PickupTool>Pick up {0} into inventory</NT_PickupTool>
+  <NT_ToolOutOfRange>Choose a visible cell within 16 tiles.</NT_ToolOutOfRange>
+</LanguageData>

@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <HediffDef MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_EightGatesActive</defName>
+    <hediffClass>HediffWithComps</hediffClass>
+    <label>八门遁甲</label>
+    <description>解除身体限制后获得的爆发状态。层数越高，增幅与反噬越强。</description>
+    <isBad>false</isBad>
+    <maxSeverity>8</maxSeverity>
+    <comps><li Class="NinjutsuSystem.HediffCompProperties_EightGates" /></comps>
+    <stages>
+      <li><minSeverity>1</minSeverity><capMods><li><capacity>Moving</capacity><offset>0.16</offset></li></capMods><statOffsets><MoveSpeed>1.05</MoveSpeed><MeleeHitChance>0.16</MeleeHitChance></statOffsets><statFactors><MeleeDamageFactor>3.30</MeleeDamageFactor></statFactors></li>
+      <li><minSeverity>2</minSeverity><capMods><li><capacity>Moving</capacity><offset>0.28</offset></li><li><capacity>Manipulation</capacity><offset>0.16</offset></li></capMods><statOffsets><MoveSpeed>1.95</MoveSpeed><MeleeHitChance>0.24</MeleeHitChance></statOffsets><statFactors><MeleeDamageFactor>3.60</MeleeDamageFactor></statFactors></li>
+      <li><minSeverity>3</minSeverity><capMods><li><capacity>Moving</capacity><offset>0.44</offset></li><li><capacity>Manipulation</capacity><offset>0.28</offset></li></capMods><statOffsets><MoveSpeed>3.0</MoveSpeed><MeleeHitChance>0.36</MeleeHitChance><MeleeDodgeChance>0.20</MeleeDodgeChance></statOffsets><statFactors><MeleeDamageFactor>4.05</MeleeDamageFactor></statFactors></li>
+      <li><minSeverity>4</minSeverity><capMods><li><capacity>Moving</capacity><offset>0.64</offset></li><li><capacity>Manipulation</capacity><offset>0.40</offset></li></capMods><statOffsets><MoveSpeed>4.5</MoveSpeed><MeleeHitChance>0.50</MeleeHitChance><MeleeDodgeChance>0.36</MeleeDodgeChance></statOffsets><statFactors><MeleeDamageFactor>4.65</MeleeDamageFactor><AimingDelayFactor>0.70</AimingDelayFactor></statFactors></li>
+      <li><minSeverity>5</minSeverity><capMods><li><capacity>Moving</capacity><offset>0.90</offset></li><li><capacity>Manipulation</capacity><offset>0.56</offset></li></capMods><statOffsets><MoveSpeed>6.6</MoveSpeed><MeleeHitChance>0.70</MeleeHitChance><MeleeDodgeChance>0.56</MeleeDodgeChance></statOffsets><statFactors><MeleeDamageFactor>5.55</MeleeDamageFactor><AimingDelayFactor>0.44</AimingDelayFactor></statFactors></li>
+      <li><minSeverity>6</minSeverity><capMods><li><capacity>Moving</capacity><offset>1.20</offset></li><li><capacity>Manipulation</capacity><offset>0.76</offset></li></capMods><statOffsets><MoveSpeed>9.6</MoveSpeed><MeleeHitChance>1.00</MeleeHitChance><MeleeDodgeChance>0.84</MeleeDodgeChance></statOffsets><statFactors><MeleeDamageFactor>6.75</MeleeDamageFactor><AimingDelayFactor>0.16</AimingDelayFactor></statFactors></li>
+      <li><minSeverity>7</minSeverity><capMods><li><capacity>Moving</capacity><offset>1.70</offset></li><li><capacity>Manipulation</capacity><offset>1.10</offset></li></capMods><statOffsets><MoveSpeed>13.8</MoveSpeed><MeleeHitChance>1.50</MeleeHitChance><MeleeDodgeChance>1.30</MeleeDodgeChance></statOffsets><statFactors><MeleeDamageFactor>9.0</MeleeDamageFactor><AimingDelayFactor>0.10</AimingDelayFactor></statFactors></li>
+      <li><minSeverity>8</minSeverity><capMods><li><capacity>Moving</capacity><offset>2.50</offset></li><li><capacity>Manipulation</capacity><offset>1.70</offset></li><li><capacity>Consciousness</capacity><offset>1.30</offset></li></capMods><statOffsets><MoveSpeed>21.0</MoveSpeed><MeleeHitChance>2.40</MeleeHitChance><MeleeDodgeChance>2.00</MeleeDodgeChance></statOffsets><statFactors><MeleeDamageFactor>15.0</MeleeDamageFactor><MeleeCooldownFactor>0.10</MeleeCooldownFactor><AimingDelayFactor>0.10</AimingDelayFactor></statFactors></li>
+    </stages>
+  </HediffDef>
+  <HediffDef MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_EightGatesAuraGreen</defName><hediffClass>HediffWithComps</hediffClass><label>八门绿色气焰</label><description>第一至第六门的绿色气焰贴合穿着后的身体外轮廓，沿身体边缘升腾并缓缓消散。</description><isBad>false</isBad>
+  </HediffDef>
+  <HediffDef MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_EightGatesAuraBlue</defName><hediffClass>HediffWithComps</hediffClass><label>八门蓝色气焰</label><description>第七门的蓝白蒸汽贴合身体外轮廓，从身体边缘升腾并缓缓消散。</description><isBad>false</isBad>
+  </HediffDef>
+  <HediffDef MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_EightGatesAuraRed</defName><hediffClass>HediffWithComps</hediffClass><label>八门红色气焰</label><description>第八门的红色蒸汽贴合身体外轮廓，从身体边缘升腾并缓缓消散。</description><isBad>false</isBad>
+  </HediffDef>
+</Defs>

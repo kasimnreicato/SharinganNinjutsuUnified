@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Native dry-ground water spray textures. The native WaterSplash shader alone only draws over water terrain. -->
+  <FleckDef ParentName="FleckBase_RandomGraphic_Thrown">
+    <defName>NS_WaterArtFlow</defName>
+    <randomGraphics>
+      <li><graphicClass>Graphic_Fleck</graphicClass><texPath>Things/Mote/GroundSplash/GroundSplashA</texPath><shaderType>Transparent</shaderType><drawSize>(1,1)</drawSize><color>(0.34,0.71,0.87,0.69)</color></li>
+      <li><graphicClass>Graphic_Fleck</graphicClass><texPath>Things/Mote/GroundSplash/GroundSplashB</texPath><shaderType>Transparent</shaderType><drawSize>(1,1)</drawSize><color>(0.40,0.77,0.94,0.69)</color></li>
+    </randomGraphics>
+    <altitudeLayer>MoteLow</altitudeLayer>
+    <fadeInTime>0.03</fadeInTime><solidTime>0.15</solidTime><fadeOutTime>0.70</fadeOutTime><growthRate>0.3</growthRate>
+  </FleckDef>
+  <FleckDef ParentName="FleckBase">
+    <defName>NS_WaterArtFoam</defName><fleckSystemClass>FleckSystemThrown</fleckSystemClass>
+    <graphicData><graphicClass>Graphic_Fleck</graphicClass><texPath>Things/Mote/WaterRipple</texPath><shaderType>Transparent</shaderType><drawSize>(1,1)</drawSize><color>(0.80,0.98,1,0.85)</color></graphicData>
+    <altitudeLayer>MoteLow</altitudeLayer>
+    <fadeInTime>0.03</fadeInTime><solidTime>0.10</solidTime><fadeOutTime>0.60</fadeOutTime><growthRate>0.7</growthRate>
+  </FleckDef>
+</Defs>

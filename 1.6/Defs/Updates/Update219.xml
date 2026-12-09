@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update219</defName>
+    <version>2.0.219</version>
+    <sections>
+      <li>
+        <title>修复进图闪退</title>
+        <body>地图生成只初始化蒸汽的计算数据。蒸汽特效开始绘制时才在游戏主线程创建并上传渲染网格，修复 RimWorld 1.6 进图闪退。</body>
+        <titleEnglish>Fix a map initialization crash</titleEnglish>
+        <bodyEnglish>Map initialization prepares only managed steam data. The render mesh is created and uploaded on the main thread when steam is first drawn, fixing a crash when entering a map in RimWorld 1.6.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+</Defs>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="NS_ScrollBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_ScrollGenjutsuFear</defName>
+    <label>卷轴：幻术·惊惧</label>
+    <description>令一名敌方人类沿可通行路线远离施术者，最多持续5秒。 消耗18点查克拉，C级。 右键研习。学会后消耗一份卷轴。</description>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <thingSetMakerTags Inherit="False" />
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers><li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+          <abilityDef>NS_GenjutsuFear</abilityDef>
+          <learningRequired>3500</learningRequired>
+        </li></doers>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_ScrollGenjutsuBlur</defName>
+    <label>卷轴：幻术·迷目</label>
+    <description>令一名敌方人类的射击精度下降，持续8秒。 消耗16点查克拉，C级。 右键研习。学会后消耗一份卷轴。</description>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <thingSetMakerTags Inherit="False" />
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers><li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+          <abilityDef>NS_GenjutsuBlur</abilityDef>
+          <learningRequired>3500</learningRequired>
+        </li></doers>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_ScrollGenjutsuRelease</defName>
+    <label>卷轴：幻术·解</label>
+    <description>解除自身或同阵营角色身上的惊惧与迷目。 消耗12点查克拉，C级。 右键研习。学会后消耗一份卷轴。</description>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <thingSetMakerTags Inherit="False" />
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers><li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+          <abilityDef>NS_GenjutsuRelease</abilityDef>
+          <learningRequired>3500</learningRequired>
+        </li></doers>
+      </li>
+    </comps>
+  </ThingDef>
+</Defs>

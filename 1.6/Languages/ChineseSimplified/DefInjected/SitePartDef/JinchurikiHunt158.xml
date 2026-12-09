@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NS_HostageCamp158.label>人柱力囚禁营地</NS_HostageCamp158.label>
+  <NS_HostageCamp158.description>在抽取期限之前解救原有人柱力。</NS_HostageCamp158.description>
+  <NS_HostageCamp158.arrivedLetter>找到被囚禁的人柱力，用殖民者右键选择解除束缚。离开营地不会暂停十天期限。</NS_HostageCamp158.arrivedLetter>
+  <NS_HostageCamp158.arrivedLetterLabelPart>解救人柱力行动</NS_HostageCamp158.arrivedLetterLabelPart>
+</LanguageData>

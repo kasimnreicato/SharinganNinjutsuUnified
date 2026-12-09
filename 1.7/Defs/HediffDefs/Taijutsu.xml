@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <HediffDef>
+    <defName>NS_TaijutsuBody</defName>
+    <label>体术体能</label>
+    <description>独立于查克拉的体力与身体训练记录。</description>
+    <hediffClass>NinjutsuSystem.Hediff_Taijutsu</hediffClass>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="NinjutsuSystem.HediffCompProperties_Taijutsu" />
+    </comps>
+    <keepOnBodyPartRestoration>true</keepOnBodyPartRestoration>
+    <everCurableByItem>false</everCurableByItem>
+  </HediffDef>
+</Defs>

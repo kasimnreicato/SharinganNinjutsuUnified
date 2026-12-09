@@ -1,0 +1,264 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="MealBase">
+    <defName>NS_RamenMiso</defName>
+    <label>一乐·味噌叉烧拉面</label>
+    <description>金黄色味噌汤底配筋道面条、叉烧、溏心蛋与葱花。 可由忍者商队购买，也可以在炉灶制作。</description>
+    <stackLimit>10</stackLimit>
+    <tradeability>All</tradeability>
+    <graphicData>
+      <texPath>Things/Item/NinjaFood/RamenMiso</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <Nutrition>1.05</Nutrition>
+      <MarketValue>34</MarketValue>
+      <WorkToMake>500</WorkToMake>
+      <Mass>0.5</Mass>
+    </statBases>
+    <ingestible>
+      <preferability>MealFine</preferability>
+      <ingestEffect>EatVegetarian</ingestEffect>
+      <ingestSound>Meal_Eat</ingestSound>
+      <tasteThought>NS_AteIchirakuRamen</tasteThought>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Rottable">
+        <daysToRotStart>2.5</daysToRotStart>
+        <rotDestroys>true</rotDestroys>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="MealBase">
+    <defName>NS_RamenTonkotsu</defName>
+    <label>一乐·豚骨叉烧拉面</label>
+    <description>浓白豚骨汤底，配叉烧、溏心蛋、木耳与葱花。 可由忍者商队购买，也可以在炉灶制作。</description>
+    <stackLimit>10</stackLimit>
+    <tradeability>All</tradeability>
+    <graphicData>
+      <texPath>Things/Item/NinjaFood/RamenTonkotsu</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <Nutrition>1.1</Nutrition>
+      <MarketValue>38</MarketValue>
+      <WorkToMake>550</WorkToMake>
+      <Mass>0.5</Mass>
+    </statBases>
+    <ingestible>
+      <preferability>MealFine</preferability>
+      <ingestEffect>EatVegetarian</ingestEffect>
+      <ingestSound>Meal_Eat</ingestSound>
+      <tasteThought>NS_AteIchirakuRamen</tasteThought>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Rottable">
+        <daysToRotStart>2.5</daysToRotStart>
+        <rotDestroys>true</rotDestroys>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="MealBase">
+    <defName>NS_RamenShoyu</defName>
+    <label>一乐·酱油鸡肉拉面</label>
+    <description>清澈酱油汤底，配鸡肉、笋片、溏心蛋和葱花。 可由忍者商队购买，也可以在炉灶制作。</description>
+    <stackLimit>10</stackLimit>
+    <tradeability>All</tradeability>
+    <graphicData>
+      <texPath>Things/Item/NinjaFood/RamenShoyu</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <Nutrition>1.0</Nutrition>
+      <MarketValue>30</MarketValue>
+      <WorkToMake>450</WorkToMake>
+      <Mass>0.5</Mass>
+    </statBases>
+    <ingestible>
+      <preferability>MealFine</preferability>
+      <ingestEffect>EatVegetarian</ingestEffect>
+      <ingestSound>Meal_Eat</ingestSound>
+      <tasteThought>NS_AteIchirakuRamen</tasteThought>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Rottable">
+        <daysToRotStart>2.5</daysToRotStart>
+        <rotDestroys>true</rotDestroys>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="MealBase">
+    <defName>NS_RamenSeafood</defName>
+    <label>一乐·海鲜盐味拉面</label>
+    <description>清爽盐味汤底，配鲜虾、鱼片、海苔与葱花。 可由忍者商队购买，也可以在炉灶制作。</description>
+    <stackLimit>10</stackLimit>
+    <tradeability>All</tradeability>
+    <graphicData>
+      <texPath>Things/Item/NinjaFood/RamenSeafood</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <Nutrition>1.05</Nutrition>
+      <MarketValue>37</MarketValue>
+      <WorkToMake>550</WorkToMake>
+      <Mass>0.5</Mass>
+    </statBases>
+    <ingestible>
+      <preferability>MealFine</preferability>
+      <ingestEffect>EatVegetarian</ingestEffect>
+      <ingestSound>Meal_Eat</ingestSound>
+      <tasteThought>NS_AteIchirakuRamen</tasteThought>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Rottable">
+        <daysToRotStart>2.0</daysToRotStart>
+        <rotDestroys>true</rotDestroys>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="MealBase">
+    <defName>NS_Dango</defName>
+    <label>三色团子</label>
+    <description>粉、白、绿三色糯米团子依次串起，柔软香甜。 可由忍者商队购买，也可以在炉灶制作。</description>
+    <stackLimit>10</stackLimit>
+    <tradeability>All</tradeability>
+    <graphicData>
+      <texPath>Things/Item/NinjaFood/Dango</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <Nutrition>0.3</Nutrition>
+      <MarketValue>10</MarketValue>
+      <WorkToMake>300</WorkToMake>
+      <Mass>0.18</Mass>
+    </statBases>
+    <ingestible>
+      <preferability>MealSimple</preferability>
+      <ingestEffect>EatVegetarian</ingestEffect>
+      <ingestSound>Meal_Eat</ingestSound>
+      <tasteThought>NS_AteNinjaSnack</tasteThought>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Rottable">
+        <daysToRotStart>3.0</daysToRotStart>
+        <rotDestroys>true</rotDestroys>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="MealBase">
+    <defName>NS_Onigiri</defName>
+    <label>饭团</label>
+    <description>以米饭捏成三角形，包着一片海苔，方便携带。 可由忍者商队购买，也可以在炉灶制作。</description>
+    <stackLimit>10</stackLimit>
+    <tradeability>All</tradeability>
+    <graphicData>
+      <texPath>Things/Item/NinjaFood/Onigiri</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <Nutrition>0.5</Nutrition>
+      <MarketValue>12</MarketValue>
+      <WorkToMake>240</WorkToMake>
+      <Mass>0.18</Mass>
+    </statBases>
+    <ingestible>
+      <preferability>MealSimple</preferability>
+      <ingestEffect>EatVegetarian</ingestEffect>
+      <ingestSound>Meal_Eat</ingestSound>
+      <tasteThought>NS_AteNinjaSnack</tasteThought>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Rottable">
+        <daysToRotStart>3.0</daysToRotStart>
+        <rotDestroys>true</rotDestroys>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="MealBase">
+    <defName>NS_Daifuku</defName>
+    <label>麻薯大福</label>
+    <description>柔软糯米外皮裹着甜红豆馅，表面薄撒米粉。 可由忍者商队购买，也可以在炉灶制作。 默认使用原版莓果替代红豆原料。</description>
+    <stackLimit>10</stackLimit>
+    <tradeability>All</tradeability>
+    <graphicData>
+      <texPath>Things/Item/NinjaFood/Daifuku</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <Nutrition>0.3</Nutrition>
+      <MarketValue>12</MarketValue>
+      <WorkToMake>350</WorkToMake>
+      <Mass>0.18</Mass>
+    </statBases>
+    <ingestible>
+      <preferability>MealSimple</preferability>
+      <ingestEffect>EatVegetarian</ingestEffect>
+      <ingestSound>Meal_Eat</ingestSound>
+      <tasteThought>NS_AteNinjaSnack</tasteThought>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Rottable">
+        <daysToRotStart>4.0</daysToRotStart>
+        <rotDestroys>true</rotDestroys>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="MealBase">
+    <defName>NS_RedBeanSoup</defName>
+    <label>红豆汤</label>
+    <description>熬得软糯香甜的热红豆汤。 可由忍者商队购买，也可以在炉灶制作。 默认使用原版莓果替代红豆原料。</description>
+    <stackLimit>10</stackLimit>
+    <tradeability>All</tradeability>
+    <graphicData>
+      <texPath>Things/Item/NinjaFood/RedBeanSoup</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <Nutrition>0.45</Nutrition>
+      <MarketValue>14</MarketValue>
+      <WorkToMake>330</WorkToMake>
+      <Mass>0.18</Mass>
+    </statBases>
+    <ingestible>
+      <preferability>MealSimple</preferability>
+      <ingestEffect>EatVegetarian</ingestEffect>
+      <ingestSound>Meal_Eat</ingestSound>
+      <tasteThought>NS_AteNinjaSnack</tasteThought>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Rottable">
+        <daysToRotStart>2.0</daysToRotStart>
+        <rotDestroys>true</rotDestroys>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="MealBase">
+    <defName>NS_RedBeanCake</defName>
+    <label>红豆年糕</label>
+    <description>香甜红豆配柔韧的糯米年糕，饱腹而温暖。 可由忍者商队购买，也可以在炉灶制作。 默认使用原版莓果替代红豆原料。</description>
+    <stackLimit>10</stackLimit>
+    <tradeability>All</tradeability>
+    <graphicData>
+      <texPath>Things/Item/NinjaFood/RedBeanCake</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <Nutrition>0.5</Nutrition>
+      <MarketValue>16</MarketValue>
+      <WorkToMake>400</WorkToMake>
+      <Mass>0.18</Mass>
+    </statBases>
+    <ingestible>
+      <preferability>MealSimple</preferability>
+      <ingestEffect>EatVegetarian</ingestEffect>
+      <ingestSound>Meal_Eat</ingestSound>
+      <tasteThought>NS_AteNinjaSnack</tasteThought>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Rottable">
+        <daysToRotStart>3.0</daysToRotStart>
+        <rotDestroys>true</rotDestroys>
+      </li>
+    </comps>
+  </ThingDef>
+</Defs>

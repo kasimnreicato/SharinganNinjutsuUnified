@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef>
+    <defName>NS_LightningPillarFence</defName>
+    <label>四柱雷电栅栏</label>
+    <description>四柱束缚产生的临时雷电栅栏。阻止通行，接触会触电、麻痹并流失查克拉，十二秒后消散。</description>
+    <thingClass>NinjutsuSystem.Building_LightningPillarFence</thingClass>
+    <category>Building</category>
+    <tickerType>Normal</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Impassable</passability>
+    <fillPercent>0.25</fillPercent>
+    <pathCost>100</pathCost>
+    <selectable>false</selectable>
+    <useHitPoints>true</useHitPoints>
+    <statBases><MaxHitPoints>90</MaxHitPoints><Flammability>0</Flammability></statBases>
+    <graphicData>
+      <texPath>Things/Mote/ElectricalSpark</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Transparent</shaderType>
+      <color>(0.65,0.85,1,0.9)</color>
+      <drawSize>(1.1,1.7)</drawSize>
+    </graphicData>
+    <building><isEdifice>true</isEdifice></building>
+  </ThingDef>
+  <HediffDef>
+    <defName>NS_LightningFangsActive</defName>
+    <label>雷牙附魔</label>
+    <description>雷属性查克拉包裹近战武器。近战命中附加电击与麻痹，斩击向前七格传导电弧。持续三十秒。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="HediffCompProperties_Disappears"><disappearsAfterTicks>1800</disappearsAfterTicks></li>
+      <li Class="NinjutsuSystem.HediffCompProperties_LightningFangsVisual" />
+    </comps>
+  </HediffDef>
+</Defs>

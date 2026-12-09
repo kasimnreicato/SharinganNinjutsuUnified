@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NDK_Title>Ninja commands</NDK_Title>
+  <NDK_OpenHelp>Left-click to open; right-click to choose among selected pawns.</NDK_OpenHelp>
+  <NDK_Unavailable>This pawn or item cannot perform that action.</NDK_Unavailable>
+  <NDK_AttackWith>Use</NDK_AttackWith>
+  <NDK_Equip>Equip</NDK_Equip>
+  <NDK_Pin>Pin to main bar</NDK_Pin>
+  <NDK_Unpin>Unpin from main bar</NDK_Unpin>
+  <NDK_Favorite>Add to favorites</NDK_Favorite>
+  <NDK_Unfavorite>Remove favorite</NDK_Unfavorite>
+  <NDK_DefaultFolder>Restore default category</NDK_DefaultFolder>
+  <NDK_MoveTo>Move to folder</NDK_MoveTo>
+  <NDK_SkillInfo>Ability details</NDK_SkillInfo>
+  <NDK_TrainingLine>Known skills {0} · Training today {1}/{2}</NDK_TrainingLine>
+  <NDK_Training>Training plan</NDK_Training>
+  <NDK_Collapse>Less detail</NDK_Collapse>
+  <NDK_Details>Training details</NDK_Details>
+  <NDK_Favorites>Favorites</NDK_Favorites>
+  <NDK_All>All</NDK_All>
+  <NDK_Arts>Ninjutsu</NDK_Arts>
+  <NDK_Body>Taijutsu</NDK_Body>
+  <NDK_Eyes>Ocular</NDK_Eyes>
+  <NDK_Switches>Controls</NDK_Switches>
+  <NDK_Tools>Equipment</NDK_Tools>
+  <NDK_Summons>Summons</NDK_Summons>
+  <NDK_Organize>Organize</NDK_Organize>
+  <NDK_Done>Done</NDK_Done>
+  <NDK_Folder>New folder</NDK_Folder>
+  <NDK_RenameFolder>Rename folder</NDK_RenameFolder>
+  <NDK_RemoveFolder>Delete folder (keep jutsu)</NDK_RemoveFolder>
+  <NDK_Save>Save</NDK_Save>
+  <NDK_FolderInvalid>Use a unique nonempty name of up to 24 characters.</NDK_FolderInvalid>
+  <NDK_NoTools>No carried tools or weapons available.</NDK_NoTools>
+  <NDK_Empty>No skills here. Right-click an icon to favorite, pin or organize it.</NDK_Empty>
+  <NDK_NoSummons>No contracted animals. Animal contracts are not enabled yet.</NDK_NoSummons>
+  <NDK_Recall>Recall</NDK_Recall>
+  <NDK_Summon>Summon</NDK_Summon>
+  <NDK_Equipped>Equipped</NDK_Equipped>
+  <NDK_Help>Right-click: favorite / pin / organize · Left-click: use · Drag title to move; bottom-right corner to resize</NDK_Help>
+  <NDK_DragHelp>Drag icons to reorder or onto a folder tab to file them. Click Done to cast again.</NDK_DragHelp>
+  <NDK_Categories>Categories</NDK_Categories>
+  <NDK_HideCategory>Hide category (keep skills)</NDK_HideCategory>
+  <NDK_RestoreCategories>Restore default categories</NDK_RestoreCategories>
+  <NDK_AutoRestock>Restock outside combat</NDK_AutoRestock>
+  <NDK_RestockNow>Restock now</NDK_RestockNow>
+  <NDK_LoadoutHelp>Current / target quantities. +/- changes target; hold Shift for 10. Zero disables that item. Auto-restock collects reachable stock while idle and undrafted, with no nearby enemies.</NDK_LoadoutHelp>
+  <NDK_NoStock>No reachable stock is needed or this pawn cannot restock now.</NDK_NoStock>
+  <NDK_DefaultLevel>Default cast level</NDK_DefaultLevel>
+</LanguageData>

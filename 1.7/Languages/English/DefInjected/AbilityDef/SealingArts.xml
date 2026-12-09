@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NS_ReaperDeathSeal.label>Reaper Death Seal</NS_ReaperDeathSeal.label>
+  <NS_ReaperDeathSeal.description>Downs the target by default. With nonlethal jutsu disabled, it kills both and seals their souls until released. Manual cast by the original caster only. Costs 150 chakra.</NS_ReaperDeathSeal.description>
+  <NS_ReaperDeathSealRelease.label>Reaper Death Seal: Release</NS_ReaperDeathSealRelease.label>
+  <NS_ReaperDeathSealRelease.description>Releases every recorded Reaper Death Seal in this game, allowing later resurrection without reviving anyone directly. Costs the caster their life. Original bodies and manual casting only. Costs 120 chakra; grade S scroll.</NS_ReaperDeathSealRelease.description>
+  <NS_FourSymbolsSeal.label>Four Symbols Seal</NS_FourSymbolsSeal.label>
+  <NS_FourSymbolsSeal.description>Cast on a tailed beast controlled by Mangekyo genjutsu, then choose an allied human host within 6 cells to seal the original beast inside. Clones cannot be hosts. Ordinary ninja targets are still limited to 35% chakra for 2.4 in-game hours; a second seal upgrades to Eight Trigrams Seal. Costs 50 chakra; grade A scroll.</NS_FourSymbolsSeal.description>
+  <NS_EightTrigramsSeal.label>Eight Trigrams Seal</NS_EightTrigramsSeal.label>
+  <NS_EightTrigramsSeal.description>Limits chakra to 10% of capacity, blocks ninjutsu and ocular techniques, and dispels prepared Rasengan and chakra enhancements for 6 in-game hours. Physical attacks and taijutsu remain available. Manual casting. Costs 70 chakra; grade A scroll.</NS_EightTrigramsSeal.description>
+  <NS_TailedBeastRelease.label>Tailed Beast Extraction Seal</NS_TailedBeastRelease.label>
+  <NS_TailedBeastRelease.description>Breaks a jinchuriki seal and extracts the original registered beast. Only a host with a beast actually sealed inside is valid; no duplicate is generated. Unsealed pawns cannot be targeted. Manual casting. Costs 100 chakra; grade S scroll.</NS_TailedBeastRelease.description>
+  <NS_FiveElementsSeal.label>Five Elements Seal</NS_FiveElementsSeal.label>
+  <NS_FiveElementsSeal.description>Disrupts chakra flow, interrupts casting, blocks ninjutsu and ocular techniques, and dispels chakra enhancements for 6 in-game hours. Physical attacks and taijutsu remain available. Manual casting. Costs 60 chakra; grade A scroll.</NS_FiveElementsSeal.description>
+  <NS_ContractSeal.label>Contract Seal</NS_ContractSeal.label>
+  <NS_ContractSeal.description>Severs clone contracts, dispelling existing shadow, water and wood clones and preventing resummoning for 12 in-game hours. Casting on a clone traces the contract to its original body. Manual casting. Costs 45 chakra; grade A scroll.</NS_ContractSeal.description>
+</LanguageData>

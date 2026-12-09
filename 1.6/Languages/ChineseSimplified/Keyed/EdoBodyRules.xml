@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <EDR_CategoryBasic>基础与辅助忍术</EDR_CategoryBasic>
+  <EDR_CategorySpace>时空间忍术</EDR_CategorySpace>
+  <EDR_CategoryBody>体术</EDR_CategoryBody>
+  <EDR_CategorySealing>封印术</EDR_CategorySealing>
+  <EDR_CategoryBeast>尾兽能力</EDR_CategoryBeast>
+  <EDR_CategoryHelp>点击展开技能列表；保留原来的施法等级、目标选取和分身共同技能规则。</EDR_CategoryHelp>
+  <EDR_ReleaseOther>解：灵魂归天（对其他秽土体）</EDR_ReleaseOther>
+  <EDR_ReleaseSelf>解：挣脱控制，恢复活人（对自己）</EDR_ReleaseSelf>
+  <EDR_NeedBody>需要16格内的活动秽土体。</EDR_NeedBody>
+  <EDR_RecallName>收纳秽土体：{0}</EDR_RecallName>
+  <EDR_Recalled>{0}已收纳至待召唤列表，可再次召唤。</EDR_Recalled>
+  <EDR_Living>{0}解除了秽土控制，已恢复为正常活人。</EDR_Living>
+  <EDR_SoulReleased>{0}的灵魂已归天，留下了原秽土身体的遗体。</EDR_SoulReleased>
+  <EDR_BodyLimits>秽土之躯：所有需求不降低；所穿衣物耐久锁定。普通忍术最高3级，伤害×0.6；瞳术、体术不受此限制。</EDR_BodyLimits>
+</LanguageData>

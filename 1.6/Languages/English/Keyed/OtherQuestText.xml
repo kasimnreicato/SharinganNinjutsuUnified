@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NS_DiscoveryQuestMethod>You discovered</NS_DiscoveryQuestMethod>
+  <NS_DiscoveryQuestLocation>Location: {0}</NS_DiscoveryQuestLocation>
+  <NS_MonumentQuestName>Build a monument</NS_MonumentQuestName>
+  <NS_MonumentQuestDescription>Build the monument within the time limit. The monument marker shows the required structures and materials. The reward is granted when construction finishes.</NS_MonumentQuestDescription>
+  <NS_MonumentQuestSize>Monument size: {0} × {1} tiles.</NS_MonumentQuestSize>
+  <NS_MonumentQuestDeadline>Construction time limit after accepting: {0}.</NS_MonumentQuestDeadline>
+  <NS_MonumentQuestProtection>Protect the monument for {0} after construction. Damage to it can trigger the client's retaliation.</NS_MonumentQuestProtection>
+  <NS_MonumentQuestKeep>Keep the monument intact for {0} after construction to avoid losing goodwill.</NS_MonumentQuestKeep>
+  <NS_MonumentQuestProtectAfterCompletion>Protect the completed monument until the protection period ends.</NS_MonumentQuestProtectAfterCompletion>
+  <NS_BloodMeetingQuestName>Host a sanguophage meeting</NS_BloodMeetingQuestName>
+  <NS_BloodMeetingQuestDescription>A group of sanguophages will travel to your colony for a private meeting. Let them finish the meeting and leave to receive the reward. You can also turn on them. A downed sanguophage can be forced to turn a colonist.</NS_BloodMeetingQuestDescription>
+  <NS_BloodMeetingQuestDuration>Planned meeting duration: {0}.</NS_BloodMeetingQuestDuration>
+  <NS_PawnLendQuestName>Lend colonists</NS_PawnLendQuestName>
+  <NS_PawnLendQuestDescription>Send eligible colonists on the client's shuttle. They will return when the assignment ends.</NS_PawnLendQuestDescription>
+  <NS_PawnLendQuestCount>Colonists required: {0}.</NS_PawnLendQuestCount>
+  <NS_PawnLendQuestDuration>Assignment duration: {0}.</NS_PawnLendQuestDuration>
+  <NS_InfestedQuestName>Infested settlement</NS_InfestedQuestName>
+  <NS_InfestedQuestDescription>You discovered a settlement overrun by insects. Travel to the marked site to investigate. Prepare for insect activity.</NS_InfestedQuestDescription>
+  <NS_AncientStructureQuestName>Ancient structure</NS_AncientStructureQuestName>
+  <NS_AncientStructureQuestDescription>You discovered an ancient facility. Travel to the site to investigate and recover any useful supplies. Prepare for threats in and around the ruins.</NS_AncientStructureQuestDescription>
+  <NS_AncientComplexQuestName>Ancient complex</NS_AncientComplexQuestName>
+  <NS_AncientComplexQuestDescription>You discovered an ancient complex said to contain supplies. You can break in and search it. Exploring the complex may activate hazards or draw unwanted attention.</NS_AncientComplexQuestDescription>
+  <NS_AncientMercenariesQuestName>Ancient mercenaries</NS_AncientMercenariesQuestName>
+  <NS_AncientMercenariesQuestDescription>You discovered the location of a band of ancient mercenaries. Visit the marked site if you want to confront them.</NS_AncientMercenariesQuestDescription>
+  <NS_BanditCampQuestName>Bandit camp</NS_BanditCampQuestName>
+  <NS_BanditCampQuestDescription>You discovered a bandit camp. You can attack the camp and recover any supplies there.</NS_BanditCampQuestDescription>
+  <NS_ItemStashQuestName>Item stash</NS_ItemStashQuestName>
+  <NS_ItemStashQuestDescription>You discovered a stash of supplies. You can travel to the marked site and retrieve them. Be prepared for any guards or hazards.</NS_ItemStashQuestDescription>
+</LanguageData>

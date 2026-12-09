@@ -1,0 +1,124 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <MW_Tab>木遁</MW_Tab>
+  <EDR_CategoryWood>木遁</EDR_CategoryWood>
+  <MW_NoPawn>没有合法施术者。</MW_NoPawn>
+  <MW_Active>已觉醒</MW_Active>
+  <MW_Inactive>条件不足，暂时禁用</MW_Inactive>
+  <MW_RequireNatures>木遁需要同时掌握水与土属性查克拉。</MW_RequireNatures>
+  <MW_RequireCells>还需要通过手术植入柱间细胞。</MW_RequireCells>
+  <MW_BloodlineHelp>水＋土与柱间细胞结合形成的血继限界。失去条件时保留学习和熟练度，恢复条件后可继续使用。</MW_BloodlineHelp>
+  <MW_UnknownArt>没有对应的木遁技能定义。</MW_UnknownArt>
+  <MW_RequireSage>此忍术需要处于仙人模式。</MW_RequireSage>
+  <MW_LifeDisabled>木遁生活技能已在设置中关闭。</MW_LifeDisabled>
+  <MW_CostUnavailable>需要查克拉 {0}，当前 {1}；木遁不可透支。</MW_CostUnavailable>
+  <MW_InvalidPlacement>没有合法的生成位置，未消耗查克拉。</MW_InvalidPlacement>
+  <MW_CreationFailed>生成失败并已回滚，未消耗查克拉。</MW_CreationFailed>
+  <MW_SettingsHelp>木遁是水＋土形成的血继限界，不是第六种基础属性。消耗按最大查克拉计算。恢复默认会重新采用 XML 配置。</MW_SettingsHelp>
+  <MW_Damage>木遁伤害倍率</MW_Damage>
+  <MW_Cost>木遁查克拉消耗倍率</MW_Cost>
+  <MW_Health>造物耐久倍率</MW_Health>
+  <MW_Duration>造物持续时间倍率</MW_Duration>
+  <MW_CellsCapacity>柱间细胞容量倍率（1.7＝提高70%）</MW_CellsCapacity>
+  <MW_CellsRecovery>柱间细胞恢复倍率</MW_CellsRecovery>
+  <MW_CellsHealing>柱间细胞自然伤口愈合倍率</MW_CellsHealing>
+  <MW_CloneLimit>最大木分身数量</MW_CloneLimit>
+  <MW_GiantLimit>最大巨型召唤物数量</MW_GiantLimit>
+  <MW_ForestRadius>树界最大半径</MW_ForestRadius>
+  <MW_TreeLimit>单次最多生成树木</MW_TreeLimit>
+  <MW_PollenDuration>花粉持续时间倍率</MW_PollenDuration>
+  <MW_DragonDrain>木龙每秒吸收最大查克拉比例</MW_DragonDrain>
+  <MW_CreationCost>每单位木材的最大查克拉消耗比例</MW_CreationCost>
+  <MW_CreationLimit>创造之术最大单次数量</MW_CreationLimit>
+  <MW_CloneWork>允许木分身执行日常工作</MW_CloneWork>
+  <MW_LifeArts>启用原创生活类木遁</MW_LifeArts>
+  <MW_NpcAI>启用木遁专属战斗AI</MW_NpcAI>
+  <MW_VisualQuality>木遁特效质量（0低／1中／2高）</MW_VisualQuality>
+  <MW_AtCloneLimit>当前木分身数量已达上限。</MW_AtCloneLimit>
+  <NUI_Wood>木遁</NUI_Wood>
+  <MW_All>全部分支</MW_All>
+  <MW_Reservoir>当前查克拉 {0}／{1}；所有费用以最大容量为基准。</MW_Reservoir>
+  <MW_CatalogMetrics>查克拉 {0}｜距离 {1}｜基础冷却 {2}秒｜基础持续 {3}秒</MW_CatalogMetrics>
+  <MW_RequiresLearning>满足条件后，通过对应卷轴或师徒教学学习。</MW_RequiresLearning>
+  <MW_ArtReady>已掌握；从木遁指令栏施放。</MW_ArtReady>
+  <MW_BranchAttack>攻击系</MW_BranchAttack>
+  <MW_BranchControl>控制系</MW_BranchControl>
+  <MW_BranchDefense>防御系</MW_BranchDefense>
+  <MW_BranchSuppression>查克拉压制系</MW_BranchSuppression>
+  <MW_BranchTerrain>战场改造系</MW_BranchTerrain>
+  <MW_BranchClones>分身系</MW_BranchClones>
+  <MW_BranchConstruction>建筑创造系</MW_BranchConstruction>
+  <MW_BranchLife>生活辅助系</MW_BranchLife>
+  <MW_BranchUltimate>仙法终极系</MW_BranchUltimate>
+  <MW_ConstructStatus>木遁：{0}｜Lv.{1}
+剩余 {2} 秒｜耐久 {3}／{4}</MW_ConstructStatus>
+  <MW_Dismiss>解除木遁造物</MW_Dismiss>
+  <MW_DismissHelp>解除临时造物并释放与它关联的束缚。永久木质建筑和物品不会消失。</MW_DismissHelp>
+  <MW_ConstructHealth>木遁造物耐久</MW_ConstructHealth>
+  <MW_ChakraBound>木遁根须压制了查克拉，暂时无法施术。</MW_ChakraBound>
+  <MW_CasterUnavailable>施术者必须在地图上存活且未倒地。</MW_CasterUnavailable>
+  <MW_ArtTooltip>等级：{0}
+查克拉消耗：{1}
+范围：{2}
+持续：{3}秒
+冷却：{4}秒</MW_ArtTooltip>
+  <MW_AtGiantLimit>已达到大型木遁召唤物上限。</MW_AtGiantLimit>
+  <MW_BuddhaUnavailable>需要现存且仍有攻击次数的真数千手；正在轰击时不能重复发动。</MW_BuddhaUnavailable>
+  <MW_SummonAttack>指定攻击目标</MW_SummonAttack>
+  <MW_SummonAttackHelp>让召唤物独立寻路并攻击指定目标。</MW_SummonAttackHelp>
+  <MW_BuddhaAssault>顶上化佛</MW_BuddhaAssault>
+  <MW_BuddhaAssaultHelp>操控千手佛像进行连续区域打击。剩余次数：{0}。</MW_BuddhaAssaultHelp>
+  <MW_PlacementRange>放置位置超出施术距离。</MW_PlacementRange>
+  <MW_CreationLimitCost>本次创造超出查克拉比例上限，请减少数量或选择较小模板。物品上限为最大查克拉的90%。</MW_CreationLimitCost>
+  <MW_CreationQuantity>创造数量超出允许范围。</MW_CreationQuantity>
+  <MW_UsePlacement>建筑需要先进入位置预览，再确认放置。</MW_UsePlacement>
+  <MW_SelectTemplate>木遁·连柱家：选择建筑模板</MW_SelectTemplate>
+  <MW_TemplateCost>占地：{0}×{1}｜查克拉：{2}</MW_TemplateCost>
+  <MW_PlacePreview>预览放置</MW_PlacePreview>
+  <MW_CreationTitle>木遁·创造之术</MW_CreationTitle>
+  <MW_NoWoodProducts>没有符合条件的木制品。</MW_NoWoodProducts>
+  <MW_ItemDetails>查看完整物品信息</MW_ItemDetails>
+  <MW_Quantity>创造数量</MW_Quantity>
+  <MW_CreationQuote>木材用量参考：{0}
+生成品质：{1}
+查克拉消耗：{2}
+当前查克拉：{3}</MW_CreationQuote>
+  <MW_NoQuality>无品质属性</MW_NoQuality>
+  <MW_ConfirmCreation>确认创造</MW_ConfirmCreation>
+  <MW_PlaceHelp>移动鼠标预览；使用原版旋转快捷键调整方向，单击确认，右键或Esc取消。取消不消耗查克拉。</MW_PlaceHelp>
+  <MW_CreationSessionEnded>本次放置已结束，请重新使用技能。</MW_CreationSessionEnded>
+  <MW_CategoryFurniture>家具</MW_CategoryFurniture>
+  <MW_CategoryBuildings>建筑</MW_CategoryBuildings>
+  <MW_CategoryWeapons>武器</MW_CategoryWeapons>
+  <MW_CategoryEquipment>装备</MW_CategoryEquipment>
+  <MW_CategoryTools>工具</MW_CategoryTools>
+  <MW_CategoryMaterials>材料</MW_CategoryMaterials>
+  <MW_CategoryOther>其他</MW_CategoryOther>
+  <MW_PlacementQuote>查克拉消耗：{0}｜当前：{1}</MW_PlacementQuote>
+  <MW_CreationCooldown>技能正在冷却。</MW_CreationCooldown>
+  <MW_FurnitureOutside>家具超出房屋占地：{0}</MW_FurnitureOutside>
+  <MW_FurnitureOverlap>家具或墙体发生重叠：{0}</MW_FurnitureOverlap>
+  <MW_PawnInPlacement>放置位置有小人或动物。</MW_PawnInPlacement>
+  <MW_AllProducts>全部类别</MW_AllProducts>
+  <MW_OneBuilding>1（单座建筑）</MW_OneBuilding>
+  <MW_NotWoodProduct>此物品不属于允许创造的纯木质成品。</MW_NotWoodProduct>
+  <MW_StraightWall>直线木墙</MW_StraightWall>
+  <MW_RectangleWall>矩形木墙</MW_RectangleWall>
+  <MW_WoodenFence>直线木栅栏</MW_WoodenFence>
+  <MW_RectangleFence>矩形木栅栏</MW_RectangleFence>
+  <MW_RouteHelp>拖拽选择路线或矩形边界，释放鼠标确认；右键或Esc取消。整条路线合法后才生成并扣费。</MW_RouteHelp>
+  <MW_RouteQuote>长度：{0}格｜查克拉消耗：{1}</MW_RouteQuote>
+  <MW_InvalidBridge>整条路线必须适合架设木桥；不能跨越原版禁止架桥的深水或覆盖已有实体。</MW_InvalidBridge>
+  <MW_NoWoodToRepair>范围内没有可以修复的受损木质物品。</MW_NoWoodToRepair>
+  <MW_NoGrowingPlants>范围内没有需要催生的正常植物。</MW_NoGrowingPlants>
+  <MW_WoodTreeDurability>木遁生成树木的技能等级耐久加成</MW_WoodTreeDurability>
+  <MW_SenseEnemy>树根感知：发现敌对单位 {0}。</MW_SenseEnemy>
+  <MW_SensedPosition>根须感知位置</MW_SensedPosition>
+  <MW_WoodDetail>等级：Lv.{0}｜熟练度：{1:0}%
+查克拉消耗：{2:0.##}（最大容量比例）
+施术距离：{3:0.#}｜效果半径：{4:0.#}
+持续时间：{5:0.#} 秒｜冷却：{6:0.#} 秒
+准备时间：{7:0.##} 秒</MW_WoodDetail>
+  <MW_BuddhaMarch>真数千手·踏平</MW_BuddhaMarch>
+  <MW_BuddhaMarchHelp>指定地图上的一点。佛像沿直线前进并踏平挡路的墙和山岩。关闭建筑或墙体破坏时会穿过对应障碍。</MW_BuddhaMarchHelp>
+</LanguageData>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NSTI_Title224>Buy tailed beast intel</NSTI_Title224>
+  <NSTI_Help224>Pay {0} ryo for a specific tailed beast lead and receive a quest.</NSTI_Help224>
+  <NSTI_Intro224>Each lead costs {0} ryo; {1} ryo available. Select a beast, confirm payment, then accept the quest and travel to its location. Existing leads, sealed beasts and beasts still reforming cannot be purchased. Failed generation is not charged.</NSTI_Intro224>
+  <NSTI_Buy224>Buy intel on {0} ({1} ryo)</NSTI_Buy224>
+  <NSTI_Confirm224>Pay {1} ryo for a lead on {0}? A matching quest will appear in the quest tab.</NSTI_Confirm224>
+  <NSTI_Success224>Intel on {0} acquired. Check the quest tab.</NSTI_Success224>
+  <NSTI_NoHome224>Purchase intel from a bounty board in a player home colony.</NSTI_NoHome224>
+  <NSTI_Busy224>Another intel purchase is being processed.</NSTI_Busy224>
+  <NSTI_Failed224>No reliable quest location could be found. No intel fee was charged.</NSTI_Failed224>
+  <NSTI_Reserved224>A quest for this beast already exists. Check the quest tab.</NSTI_Reserved224>
+  <NSTI_Occupied224>This beast has already manifested or been sealed. A duplicate lead is unavailable.</NSTI_Occupied224>
+  <NSTI_Reforming224>This beast is still reforming. Reliable intel is not yet available.</NSTI_Reforming224>
+  <NSTI_Money224>Not enough accessible ryo.</NSTI_Money224>
+</LanguageData>

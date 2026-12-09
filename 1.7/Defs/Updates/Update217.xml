@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update217</defName>
+    <version>2.0.217</version>
+    <sections>
+      <li>
+        <title>施放中的流体性能优化</title>
+        <body>复用障碍边界、压力邻接数量、水面插值和落水位置数据，合并相同位置的流场采样，减少重复数学运算与空集合分配。保留原有流体分辨率、压力迭代、碰撞步数、视觉质量和技能数值；拆墙后刷新对应缓存。</body>
+        <titleEnglish>Active fluid performance</titleEnglish>
+        <bodyEnglish>Reuse obstacle boundaries, pressure adjacency, surface interpolation and landing data. Share flow samples and avoid duplicate math and empty collection allocations. Fluid resolution, pressure iterations, collision substeps, visual quality and gameplay values are preserved. Obstacle caches refresh when walls change.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+</Defs>

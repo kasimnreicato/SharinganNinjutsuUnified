@@ -1,0 +1,234 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef Name="SC_SharinganBase" Abstract="True">
+    <thingClass>ThingWithComps</thingClass>
+    <category>Item</category>
+    <selectable>true</selectable>
+    <alwaysHaulable>true</alwaysHaulable>
+    <stackLimit>10</stackLimit>
+    <rotatable>false</rotatable>
+    <useHitPoints>true</useHitPoints>
+    <drawGUIOverlay>true</drawGUIOverlay>
+    <thingCategories>
+      <li>BodyPartsBionic</li>
+    </thingCategories>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>60</MaxHitPoints>
+      <Mass>0.15</Mass>
+      <Flammability>0.5</Flammability>
+      <DeteriorationRate>2</DeteriorationRate>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Forbiddable" />
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="SC_SharinganBase">
+    <defName>SC_SingleTomoeEye</defName>
+    <label>single-tomoe sharingan eye</label>
+    <description>An artificial eye with one predictive processing node. Even this early design grants exceptional perception and combat awareness.</description>
+    <graphicData>
+      <texPath>Things/Items/SingleTomoeEye</texPath>
+    </graphicData>
+    <statBases>
+      <MarketValue>1800</MarketValue>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="SC_SharinganBase">
+    <defName>SC_DoubleTomoeEye</defName>
+    <label>double-tomoe sharingan eye</label>
+    <description>An advanced artificial eye with two synchronized prediction loops.</description>
+    <graphicData>
+      <texPath>Things/Items/DoubleTomoeEye</texPath>
+    </graphicData>
+    <statBases>
+      <MarketValue>3200</MarketValue>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="SC_SharinganBase">
+    <defName>SC_TripleTomoeEye</defName>
+    <label>triple-tomoe sharingan eye</label>
+    <description>A mature sharingan implant capable of reading movement and intent with extreme precision.</description>
+    <graphicData>
+      <texPath>Things/Items/TripleTomoeEye</texPath>
+    </graphicData>
+    <statBases>
+      <MarketValue>5500</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="SharinganCybernetics.CompProperties_TripleTomoeProvenance" />
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="SC_SharinganBase">
+    <defName>SC_MangekyoEye</defName>
+    <label>mangekyo sharingan eye</label>
+    <description>A high-energy ocular cognition engine that sharply accelerates its user's perception, learning and tactical decisions.</description>
+    <graphicData>
+      <texPath>Things/Items/MangekyoEye</texPath>
+    </graphicData>
+    <stackLimit>1</stackLimit>
+    <statBases>
+      <MarketValue>9000</MarketValue>
+    </statBases>
+    <comps Inherit="False">
+      <li Class="CompProperties_Forbiddable" />
+      <li Class="SharinganCybernetics.CompProperties_HarvestedEye" />
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="SC_SharinganBase">
+    <defName>SC_EternalMangekyoEye</defName>
+    <label>eternal mangekyo sharingan eye</label>
+    <description>The ultimate sharingan implant: a stable, self-correcting prediction engine of almost preternatural capability.</description>
+    <graphicData>
+      <texPath>Things/Items/EternalMangekyoEye</texPath>
+    </graphicData>
+    <statBases>
+      <MarketValue>16000</MarketValue>
+    </statBases>
+    <stackLimit>1</stackLimit>
+    <comps Inherit="False">
+      <li Class="CompProperties_Forbiddable" />
+      <li Class="SharinganCybernetics.CompProperties_HarvestedEye" />
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="SC_SharinganBase">
+    <defName>SC_RinneganEye</defName>
+    <label>轮回眼义体</label>
+    <description>凌驾于永恒万花筒之上的紫色同心圆眼瞳，能够操纵斥力、引力、空间与生死。</description>
+    <graphicData>
+      <texPath>Things/Items/RinneganEye</texPath>
+    </graphicData>
+    <stackLimit>1</stackLimit>
+    <statBases>
+      <MarketValue>40000</MarketValue>
+      <MaxHitPoints>100</MaxHitPoints>
+    </statBases>
+    <comps Inherit="False">
+      <li Class="CompProperties_Forbiddable" />
+      <li Class="SharinganCybernetics.CompProperties_RinneganData" />
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="SC_SharinganBase">
+    <defName>SC_HashiramaCells</defName>
+    <label>柱间细胞</label>
+    <description>稳定化柱间细胞。经手术植入后，最大查克拉提高70%，查克拉恢复提高50%，自然伤口愈合提高200%，并保留组织与肢体再生能力。还需同时掌握水与土属性才能解锁木遁；细胞本身不会赠送属性。</description>
+    <graphicData>
+      <texPath>Things/Items/HashiramaCells</texPath>
+    </graphicData>
+    <stackLimit>1</stackLimit>
+    <statBases>
+      <MarketValue>30000</MarketValue>
+      <MaxHitPoints>80</MaxHitPoints>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="BuildingBase">
+    <defName>SC_ChibakuCore</defName>
+    <label>地爆天星引力核心</label>
+    <description>核心吸入 16、24 或 32 格内的敌人和地表物体，约 20 秒成球。解除时巨球坠地造成碾压，随后释放被吸入的目标与建筑。</description>
+    <thingClass>SharinganCybernetics.Thing_ChibakuCore</thingClass>
+    <drawerType>RealtimeOnly</drawerType>
+    <category>Building</category>
+    <tickerType>Normal</tickerType>
+    <selectable>true</selectable>
+    <useHitPoints>true</useHitPoints>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Impassable</passability>
+    <fillPercent>1</fillPercent>
+    <size>(1,1)</size>
+    <graphicData>
+      <texPath>Things/Effects/ChibakuRock</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.6</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>5000</MaxHitPoints>
+      <Flammability>0</Flammability>
+    </statBases>
+    <comps>
+      <li Class="SharinganCybernetics.CompProperties_ChibakuCore" />
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="BuildingBase">
+    <defName>SC_WoodReleaseZone</defName>
+    <label>木遁减速区</label>
+    <description>木遁查克拉形成的减速区域，敌人在其中移动速度下降。可选中后主动解除。</description>
+    <thingClass>NinjutsuSystem.Building_MokutonConstruct</thingClass>
+    <category>Building</category>
+    <tickerType>Normal</tickerType>
+    <selectable>true</selectable>
+    <useHitPoints>true</useHitPoints>
+    <altitudeLayer>FloorEmplacement</altitudeLayer>
+    <passability>Standable</passability>
+    <fillPercent>.15</fillPercent>
+    <size>(1,1)</size>
+    <graphicData>
+      <texPath>Things/Mokuton/SC_WoodReleaseForest</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.6</drawSize>
+      <color>(.6,.38,.18,1)</color>
+    </graphicData>
+    <drawGUIOverlay>false</drawGUIOverlay>
+    <comps>
+      <li Class="SharinganCybernetics.CompProperties_WoodReleaseZone" />
+      <li Class="NinjutsuSystem.CompProperties_WoodConstruct" />
+    </comps>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <Flammability>1</Flammability>
+    </statBases>
+  </ThingDef>
+  <ThingDef>
+    <defName>SC_FlyingRaijinMark</defName>
+    <label>飞雷神术式标记</label>
+    <description>刻印在坐标上的飞雷神术式。标记者可以随时瞬移到这个位置。可选中后主动解除。</description>
+    <thingClass>Building</thingClass>
+    <category>Building</category>
+    <tickerType>Normal</tickerType>
+    <selectable>true</selectable>
+    <useHitPoints>false</useHitPoints>
+    <altitudeLayer>FloorEmplacement</altitudeLayer>
+    <passability>Standable</passability>
+    <fillPercent>0</fillPercent>
+    <size>(1,1)</size>
+    <graphicData>
+      <texPath>Things/Item/Raijin178/RaijinFormula178</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.3</drawSize>
+      <color>(1,1,1,1)</color>
+    </graphicData>
+    <drawGUIOverlay>false</drawGUIOverlay>
+    <comps>
+      <li Class="SharinganCybernetics.CompProperties_FlyingRaijinMarkThing" />
+    </comps>
+    <statBases>
+      <Flammability>0</Flammability>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>SC_AsakujakuProjectile</defName>
+    <label>朝孔雀火焰弹</label>
+    <thingClass>SharinganCybernetics.Projectile_Asakujaku</thingClass>
+    <graphicData>
+      <texPath>Things/Mote/FireGlow</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>MoteGlow</shaderType>
+      <drawSize>0.9</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Flame</damageDef>
+      <damageAmountBase>26</damageAmountBase>
+      <speed>60</speed>
+    </projectile>
+  </ThingDef>
+  <TerrainDef ParentName="BurnedFloorBase">
+    <defName>SC_ScorchedEarth</defName>
+    <label>烧焦的地面</label>
+    <renderPrecedence>250</renderPrecedence>
+    <description>被夜凯的巨龙烈焰烧毁的焦土。</description>
+    <texturePath>Terrain/Surfaces/BurnedWoodFloor</texturePath>
+    <edgeType>FadeRough</edgeType>
+  </TerrainDef>
+</Defs>

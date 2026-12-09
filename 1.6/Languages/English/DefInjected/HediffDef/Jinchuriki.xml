@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NS_TailedBeastRampage.label>beast rampage: host out of control</NS_TailedBeastRampage.label>
+  <NS_TailedBeastRampage.description>The beast's chakra takes the shape of red tails. Each tail increases speed, damage, and resistance. Tailed Beast Balls become available at four tails. Downing the host or using three-tomoe or stronger Sharingan genjutsu ends the rampage.</NS_TailedBeastRampage.description>
+  <NS_TailedBeastCharge.label>Boil Release charge</NS_TailedBeastCharge.label>
+  <NS_TailedBeastCharge.description>Boil Release chakra briefly doubles movement speed during a charge.</NS_TailedBeastCharge.description>
+</LanguageData>

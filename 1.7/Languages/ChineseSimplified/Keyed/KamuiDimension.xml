@@ -1,0 +1,28 @@
+<LanguageData>
+  <SC_KamuiRequiresEye>需要拥有神威瞳术。</SC_KamuiRequiresEye>
+  <SC_KamuiNoReturn>外界已没有可返回的地图。</SC_KamuiNoReturn>
+  <SC_KamuiCannotLeave>神威空间不能通过常规方式离开，请用神威·传送点击自己，或通过开启的神威传送门。</SC_KamuiCannotLeave>
+  <SC_KamuiTransferFailed>神威传送失败：没有安全落点或目标无法移动。</SC_KamuiTransferFailed>
+<SC_KamuiCannotAbsorbHere>请先用神威·传送点击自己返回外界，再吸入或释放目标。</SC_KamuiCannotAbsorbHere>
+<SC_KamuiFriendlyArrival>神威·友方落点</SC_KamuiFriendlyArrival>
+<SC_KamuiTargetArrival>神威·目标落点</SC_KamuiTargetArrival>
+<SC_KamuiSetFriendly>神威·标记友方落点</SC_KamuiSetFriendly>
+<SC_KamuiSetTarget>神威·标记目标落点</SC_KamuiSetTarget>
+<SC_KamuiSetArrivalDesc>从“万花筒 → 神威”菜单点选神威空间内的地面，刻下落点术式；再次标记会替换旧术式。友方标记用于自己、同阵营生物和传送门，目标标记用于其他被吸入者。可选中地面标记解除；未标记时使用安全入场位置，不显示固定圈。</SC_KamuiSetArrivalDesc>
+<SC_KamuiInvalidMarker>此处不能设置落点，请选择空间内可站立且不与另一落点重叠的位置。</SC_KamuiInvalidMarker>
+<SC_KamuiEnterPortal>进入神威传送门</SC_KamuiEnterPortal>
+<SC_KamuiPortalClosed>传送门已关闭或瞳力不足。</SC_KamuiPortalClosed>
+<SC_KamuiPortalNoPower>开启传送门至少需要0.1点瞳力，持续消耗100点/天。</SC_KamuiPortalNoPower>
+<SC_KamuiPortalInspect>维持者：{0}
+瞳力：{1:0.0}
+双向连接；每对门消耗100瞳力/天</SC_KamuiPortalInspect>
+<SC_KamuiPortalEnterDesc>选择殖民者走入传送门，也可选中殖民者后右键传送门。无需神威能力。</SC_KamuiPortalEnterDesc>
+<SC_KamuiViewOtherGate>查看传送门另一端</SC_KamuiViewOtherGate>
+<SC_KamuiClosePortal>关闭神威传送门</SC_KamuiClosePortal>
+<SC_KamuiClosePortalDesc>同时关闭两端传送门并停止瞳力消耗，空间内的生物和物品保留。</SC_KamuiClosePortalDesc>
+<SC_KamuiRemoveMark>解除神威标记</SC_KamuiRemoveMark>
+<SC_KamuiRemoveMarkDesc>解除这个地面术式。以后可重新标记落点；已进入空间的人和物不受影响。</SC_KamuiRemoveMarkDesc>
+<SC_KamuiMarkInspect>神威落点术式：({0}, {1})</SC_KamuiMarkInspect>
+<SC_KamuiSubmenu>神威</SC_KamuiSubmenu>
+<SC_KamuiPortalInvalidPlacement>请选择24.9格内可站立的空地，不能与人物、墙或另一扇门重叠。</SC_KamuiPortalInvalidPlacement>
+</LanguageData>

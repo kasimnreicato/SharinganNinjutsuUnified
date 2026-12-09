@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <IncidentDef>
+    <defName>NS_NinjaSupplies</defName>
+    <label>忍者卷轴援助</label>
+    <category>Misc</category>
+    <workerClass>NinjutsuSystem.IncidentWorker_NinjaSupplies</workerClass>
+    <baseChance>0</baseChance>
+    <earliestDay>3</earliestDay>
+    <minRefireDays>4</minRefireDays>
+    <targetTags>
+      <li>Map_PlayerHome</li>
+    </targetTags>
+  </IncidentDef>
+  <IncidentDef>
+    <defName>NS_NinjaMentor</defName>
+    <label>修行指点</label>
+    <category>Misc</category>
+    <workerClass>NinjutsuSystem.IncidentWorker_NinjaMentor</workerClass>
+    <baseChance>0</baseChance>
+    <earliestDay>5</earliestDay>
+    <minRefireDays>6</minRefireDays>
+    <targetTags>
+      <li>Map_PlayerHome</li>
+    </targetTags>
+  </IncidentDef>
+  <IncidentDef>
+    <defName>NS_NinjaRaid</defName>
+    <label>忍者袭击</label>
+    <category>ThreatBig</category>
+    <workerClass>NinjutsuSystem.IncidentWorker_NinjaRaid</workerClass>
+    <baseChance>0</baseChance>
+    <earliestDay>10</earliestDay>
+    <minRefireDays>5</minRefireDays>
+    <targetTags>
+      <li>Map_PlayerHome</li>
+    </targetTags>
+    <pointsScaleable>true</pointsScaleable>
+    <minThreatPoints>150</minThreatPoints>
+    <tale>Raid</tale>
+  </IncidentDef>
+</Defs>

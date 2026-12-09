@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SC_SusanooStage0>始形态·肋骨巨臂</SC_SusanooStage0>
+  <SC_SusanooStage1>第一形态·骷髅</SC_SusanooStage1>
+  <SC_SusanooStage2>第二形态·血肉</SC_SusanooStage2>
+  <SC_SusanooStage3>第三形态·天狗盔甲</SC_SusanooStage3>
+  <SC_SusanooStage4>第四形态 · 全身盔甲</SC_SusanooStage4>
+  <SC_SusanooStage5>完全体·武神</SC_SusanooStage5>
+  <SC_SusanooMature>已掌握完全体；可选择全部六阶段。</SC_SusanooMature>
+  <SC_SusanooGrowth>已掌握{0}；再成长{1}天解锁{2}。</SC_SusanooGrowth>
+  <SC_SusanooForming>{0}正在凝聚：{1}</SC_SusanooForming>
+  <SC_SusanooChoose>须佐形态</SC_SusanooChoose>
+  <SC_SusanooChooseDesc>选择已掌握的形态，独立播放紫焰包裹、膨胀、变形与凝实动画（约2.5至4.5秒）。切换不会修复受损护盾。</SC_SusanooChooseDesc>
+  <SC_SusanooDismiss>解除须佐能乎</SC_SusanooDismiss>
+  <SC_SusanooCombat>近战距离：{0}格；斩击基础伤害下限：{1}；建筑伤害下限：{2}；扇形角度：{3}度。</SC_SusanooCombat>
+  <SC_SusanooCleaveHelp>近战命中约0.2秒后追加扇形斩击和击退，范围与距离随形态增强。</SC_SusanooCleaveHelp>
+  <SC_SusanooBlastHelp>主目标与范围斩击在挥刀后延迟结算，随后从近到远分4批在扇形范围内引爆，留下可清扫灰烬。强化伤害可以击碎墙体；未被击碎的墙体仍遮挡。每次挥刀同一目标最多承受一次斩击和一次爆炸，保留友军保护。</SC_SusanooBlastHelp>
+  <SC_SusanooWaveHelp>挥刀后释放宽厚的弧形冲击波，在20格范围内持续飞行1.8秒，最后0.6秒边前进边淡出。主目标和沿途目标均在波前到达后受伤；5批爆炸随后向外扩散并留下灰烬。击碎墙体后继续推进，完整墙体仍遮挡。每挥最多一次波斩与一次爆炸。</SC_SusanooWaveHelp>
+  <SC_Majestic>威装·须佐能乎</SC_Majestic>
+  <SC_MajesticDismiss>解除威装</SC_MajesticDismiss>
+  <SC_MajesticDesc>完全体须佐为尾兽覆上铠甲，约 4.5 秒成形。沿用原护盾和完全体斩击。</SC_MajesticDesc>
+  <SC_MajesticLocked>需要开启完全体须佐，拥有完成羁绊并已完全尾兽化的人柱力，且尾兽查克拉充足。请先完成当前变身。</SC_MajesticLocked>
+</LanguageData>

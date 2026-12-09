@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NTR_Title>Daily training plan</NTR_Title>
+  <NTR_Chakra>Chakra</NTR_Chakra>
+  <NTR_Used>Trained today: {0:0.#}/10</NTR_Used>
+  <NTR_Category>{0} allocated · {1:0.#} trained</NTR_Category>
+  <NTR_Help>{0} points unallocated. This plan repeats daily. Editing it does not refund points already spent today. Train at the corresponding facility to earn growth.</NTR_Help>
+  <NTR_Click>Click to edit the daily training plan</NTR_Click>
+  <NTR_TaijutsuGroup>Taijutsu</NTR_TaijutsuGroup>
+  <NTR_StrengthHelp>Raises melee damage with diminishing bonuses. Current damage bonus: +{0:0.#}%.</NTR_StrengthHelp>
+  <NTR_AgilityHelp>Raises movement and melee attack speed with diminishing bonuses. Current movement +{0:0.#}% · melee attack speed +{1:0.#}%.</NTR_AgilityHelp>
+  <NTR_EnduranceHelp>Improves taijutsu and melee damage and penetration as well as stamina efficiency. Cost −{0:0.#}% · Recovery +{1:0.#}% · Armor penetration +{2:0.#} pp.</NTR_EnduranceHelp>
+  <NTR_BodyGrowthHelp>Each point actually trained in Strength, Agility or Endurance adds 1 base maximum stamina. Available Eight Gates depend on current remaining stamina.</NTR_BodyGrowthHelp>
+  <NTR_BodyUnlockHelp>Taijutsu techniques require Taijutsu and either Strength or Speed. Pawns without chakra can train them.</NTR_BodyUnlockHelp>
+  <NTR_BodyUnlockEntry>{0} · {1} · {2}</NTR_BodyUnlockEntry>
+  <NTR_Locked>Locked</NTR_Locked>
+  <NTR_Auto>Auto-allocate</NTR_Auto>
+  <NTR_AutoTip>Rebalance the remaining quota toward attributes with fewer training points. Points already spent today remain counted.</NTR_AutoTip>
+  <NTR_CopyPlan>Copy plan</NTR_CopyPlan>
+  <NTR_PastePlan>Paste plan</NTR_PastePlan>
+  <NTR_PlanCopied>Training plan copied.</NTR_PlanCopied>
+  <NTR_PlanPasted>Training plan applied. Today's spent points still count.</NTR_PlanPasted>
+  <NTR_PasteInvalid>The clipboard does not contain a valid training plan.</NTR_PasteInvalid>
+  <NTR_PasteNoChakra>This pawn cannot use a plan that requires chakra.</NTR_PasteNoChakra>
+  <NTR_PasteKnowledge>This pawn has already reached the knowledge cap.</NTR_PasteKnowledge>
+  <NTR_PasteLimit>The plan exceeds this pawn's training limits.</NTR_PasteLimit>
+  <NTR_Required>Required daily training</NTR_Required>
+  <NTR_RequiredTip>Train the points allocated in today's plan before ordinary work. Drafting, rescue, meals, sleep, and necessary treatment take priority. Training resumes when possible.</NTR_RequiredTip>
+  <NTR_RequiredAllOn>Enable for all</NTR_RequiredAllOn>
+  <NTR_RequiredAllOff>Disable for all</NTR_RequiredAllOff>
+  <NTR_RequiredEnabledCount>Enabled required daily training for {0} colonists.</NTR_RequiredEnabledCount>
+  <NTR_RequiredDisabledCount>Disabled required daily training for {0} colonists.</NTR_RequiredDisabledCount>
+  <NTR_RequiredOff>Required daily training is off</NTR_RequiredOff>
+  <NTR_RequiredOffMap>Training resumes upon returning to a map</NTR_RequiredOffMap>
+  <NTR_RequiredDrafted>Training resumes after undrafting</NTR_RequiredDrafted>
+  <NTR_RequiredMedical>Waiting for mobility or medical care</NTR_RequiredMedical>
+  <NTR_RequiredHungry>Waiting for a meal</NTR_RequiredHungry>
+  <NTR_RequiredRest>Waiting for rest</NTR_RequiredRest>
+  <NTR_RequiredUnavailable>This colonist cannot train yet</NTR_RequiredUnavailable>
+  <NTR_RequiredNoPlan>No training points allocated for today</NTR_RequiredNoPlan>
+  <NTR_RequiredDone>Today's allocated training is complete</NTR_RequiredDone>
+  <NTR_RequiredRescue>Training resumes after rescue</NTR_RequiredRescue>
+  <NTR_RequiredTraining>Training according to today's plan</NTR_RequiredTraining>
+  <NTR_RequiredStamina>Waiting for stamina recovery</NTR_RequiredStamina>
+  <NTR_RequiredNoChakra>Chakra training is currently unavailable</NTR_RequiredNoChakra>
+  <NTR_RequiredWaiting>Waiting for the next training session</NTR_RequiredWaiting>
+  <NTR_RequiredNoSpot>An available, reachable training facility is needed</NTR_RequiredNoSpot>
+  <NTR_RequiredEmergency>Training resumes after emergency work</NTR_RequiredEmergency>
+  <NTR_RequiredPlayerOrder>Training resumes after the current player order</NTR_RequiredPlayerOrder>
+</LanguageData>

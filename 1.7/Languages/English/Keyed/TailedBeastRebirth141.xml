@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NSTB_RebirthDispersed>{0} has died and its dispersed chakra is reforming. A new quest for this tailed beast is expected in {1}.</NSTB_RebirthDispersed>
+  <NSTB_RebirthOldBody>This old tailed-beast body has already yielded its chakra to a later incarnation and can no longer be resurrected. Await the new quest for this beast.</NSTB_RebirthOldBody>
+  <NSTB_RebirthRules>A tailed beast reforms for 15 days after its body dies, then its matching quest is offered automatically. Old saves use the corpse's death time when available; otherwise the timer starts when this version first loads. Each tailed beast retains only one active incarnation.</NSTB_RebirthRules>
+</LanguageData>

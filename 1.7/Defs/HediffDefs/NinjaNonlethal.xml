@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <DamageDef Name="NinjaImpactBase" Abstract="True">
+    <workerClass>NinjutsuSystem.DamageWorker_NinjaImpact</workerClass>
+    <harmsHealth>true</harmsHealth>
+    <externalViolence>true</externalViolence>
+    <isExplosive>false</isExplosive>
+    <defaultDamage>10</defaultDamage>
+  </DamageDef>
+  <DamageDef ParentName="NinjaImpactBase"><defName>NS_NinjaImpactSharp</defName><label>忍术冲击</label><armorCategory>Sharp</armorCategory></DamageDef>
+  <DamageDef ParentName="NinjaImpactBase"><defName>NS_NinjaImpactBlunt</defName><label>忍术冲击</label><armorCategory>Blunt</armorCategory></DamageDef>
+  <DamageDef ParentName="NinjaImpactBase"><defName>NS_NinjaImpactHeat</defName><label>忍术冲击</label><armorCategory>Heat</armorCategory></DamageDef>
+  <HediffDef>
+    <defName>NS_NinjaImpact</defName><label>忍术冲击</label>
+    <description>忍术造成的可恢复冲击，累计后使目标倒地，不会造成断肢、内脏毁坏或流血。满值约半天消退；押送期间暂停。</description>
+    <hediffClass>NinjutsuSystem.Hediff_NinjaImpact</hediffClass>
+    <isBad>true</isBad><initialSeverity>0.001</initialSeverity><minSeverity>0</minSeverity><maxSeverity>2</maxSeverity>
+    <comps><li Class="HediffCompProperties_SeverityPerDay"><severityPerDay>-2</severityPerDay></li></comps>
+    <stages>
+      <li><minSeverity>0</minSeverity></li>
+      <li><minSeverity>0.35</minSeverity><capMods><li><capacity>Consciousness</capacity><setMax>0.85</setMax></li></capMods></li>
+      <li><minSeverity>0.7</minSeverity><capMods><li><capacity>Consciousness</capacity><setMax>0.55</setMax></li></capMods></li>
+      <li><minSeverity>1</minSeverity><capMods><li><capacity>Consciousness</capacity><setMax>0.1</setMax></li><li><capacity>Moving</capacity><setMax>0.01</setMax></li></capMods></li>
+    </stages>
+  </HediffDef>
+</Defs>

@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NS_NinjaBountySite.label>ninja contract site</NS_NinjaBountySite.label>
+  <NS_NinjaBountySite.description>The actual site for the accepted contract. Only its registered objectives and targets count.</NS_NinjaBountySite.description>
+</LanguageData>

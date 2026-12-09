@@ -1,0 +1,437 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- All 11 base apparel defs also serve as ParentName="NS_*_Base198" for race-fitted outfits in RaceApparel198.xml,
+       so patching them here automatically propagates CE stats to Ratkin / MoeLotl / Wolfein variants. -->
+
+  <!-- 忍者护额 NS_NinjaHeadband -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_NinjaHeadband"]/statBases/StuffEffectMultiplierArmor</xpath>
+    <value>
+      <StuffEffectMultiplierArmor>2.0</StuffEffectMultiplierArmor>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_NinjaHeadband"]/statBases/ArmorRating_Sharp</xpath>
+    <value>
+      <ArmorRating_Sharp>5.0</ArmorRating_Sharp>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_NinjaHeadband"]/statBases/ArmorRating_Blunt</xpath>
+    <value>
+      <ArmorRating_Blunt>10.0</ArmorRating_Blunt>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_NinjaHeadband"]/statBases/ArmorRating_Heat</xpath>
+    <value>
+      <ArmorRating_Heat>0.20</ArmorRating_Heat>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="NS_NinjaHeadband"]/statBases</xpath>
+    <value>
+      <Bulk>1.0</Bulk>
+      <WornBulk>0.0</WornBulk>
+    </value>
+  </Operation>
+
+  <!-- 野外斗篷 NS_FieldCloak -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_FieldCloak"]/statBases/StuffEffectMultiplierArmor</xpath>
+    <value>
+      <StuffEffectMultiplierArmor>4.0</StuffEffectMultiplierArmor>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_FieldCloak"]/statBases/ArmorRating_Sharp</xpath>
+    <value>
+      <ArmorRating_Sharp>2.5</ArmorRating_Sharp>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_FieldCloak"]/statBases/ArmorRating_Blunt</xpath>
+    <value>
+      <ArmorRating_Blunt>5.0</ArmorRating_Blunt>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_FieldCloak"]/statBases/ArmorRating_Heat</xpath>
+    <value>
+      <ArmorRating_Heat>0.25</ArmorRating_Heat>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="NS_FieldCloak"]/statBases</xpath>
+    <value>
+      <Bulk>4.0</Bulk>
+      <WornBulk>1.0</WornBulk>
+    </value>
+  </Operation>
+
+  <!-- 忍者便服 NS_CasualWear -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_CasualWear"]/statBases/StuffEffectMultiplierArmor</xpath>
+    <value>
+      <StuffEffectMultiplierArmor>3.0</StuffEffectMultiplierArmor>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_CasualWear"]/statBases/ArmorRating_Sharp</xpath>
+    <value>
+      <ArmorRating_Sharp>1.5</ArmorRating_Sharp>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_CasualWear"]/statBases/ArmorRating_Blunt</xpath>
+    <value>
+      <ArmorRating_Blunt>3.0</ArmorRating_Blunt>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_CasualWear"]/statBases/ArmorRating_Heat</xpath>
+    <value>
+      <ArmorRating_Heat>0.15</ArmorRating_Heat>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="NS_CasualWear"]/statBases</xpath>
+    <value>
+      <Bulk>3.0</Bulk>
+      <WornBulk>0.5</WornBulk>
+    </value>
+  </Operation>
+
+  <!-- 修炼服 NS_TrainingWear -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_TrainingWear"]/statBases/StuffEffectMultiplierArmor</xpath>
+    <value>
+      <StuffEffectMultiplierArmor>3.0</StuffEffectMultiplierArmor>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_TrainingWear"]/statBases/ArmorRating_Sharp</xpath>
+    <value>
+      <ArmorRating_Sharp>1.8</ArmorRating_Sharp>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_TrainingWear"]/statBases/ArmorRating_Blunt</xpath>
+    <value>
+      <ArmorRating_Blunt>3.5</ArmorRating_Blunt>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_TrainingWear"]/statBases/ArmorRating_Heat</xpath>
+    <value>
+      <ArmorRating_Heat>0.15</ArmorRating_Heat>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="NS_TrainingWear"]/statBases</xpath>
+    <value>
+      <Bulk>3.0</Bulk>
+      <WornBulk>0.5</WornBulk>
+    </value>
+  </Operation>
+
+  <!-- 负重修炼服 NS_WeightedWear -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_WeightedWear"]/statBases/StuffEffectMultiplierArmor</xpath>
+    <value>
+      <StuffEffectMultiplierArmor>4.0</StuffEffectMultiplierArmor>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_WeightedWear"]/statBases/ArmorRating_Sharp</xpath>
+    <value>
+      <ArmorRating_Sharp>6.5</ArmorRating_Sharp>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_WeightedWear"]/statBases/ArmorRating_Blunt</xpath>
+    <value>
+      <ArmorRating_Blunt>16.0</ArmorRating_Blunt>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_WeightedWear"]/statBases/ArmorRating_Heat</xpath>
+    <value>
+      <ArmorRating_Heat>0.25</ArmorRating_Heat>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="NS_WeightedWear"]/statBases</xpath>
+    <value>
+      <Bulk>8.0</Bulk>
+      <WornBulk>4.0</WornBulk>
+    </value>
+  </Operation>
+
+  <!-- 忍者战术马甲 NS_TacticalVest -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_TacticalVest"]/statBases/StuffEffectMultiplierArmor</xpath>
+    <value>
+      <StuffEffectMultiplierArmor>5.0</StuffEffectMultiplierArmor>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_TacticalVest"]/statBases/ArmorRating_Sharp</xpath>
+    <value>
+      <ArmorRating_Sharp>9.5</ArmorRating_Sharp>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_TacticalVest"]/statBases/ArmorRating_Blunt</xpath>
+    <value>
+      <ArmorRating_Blunt>20.0</ArmorRating_Blunt>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_TacticalVest"]/statBases/ArmorRating_Heat</xpath>
+    <value>
+      <ArmorRating_Heat>0.35</ArmorRating_Heat>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="NS_TacticalVest"]/statBases</xpath>
+    <value>
+      <Bulk>6.0</Bulk>
+      <WornBulk>2.5</WornBulk>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="NS_TacticalVest"]/equippedStatOffsets</xpath>
+    <value>
+      <CarryBulk>20</CarryBulk>
+      <CarryWeight>10</CarryWeight>
+    </value>
+  </Operation>
+
+  <!-- 侦察作战服 NS_ScoutWear -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_ScoutWear"]/statBases/StuffEffectMultiplierArmor</xpath>
+    <value>
+      <StuffEffectMultiplierArmor>5.0</StuffEffectMultiplierArmor>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_ScoutWear"]/statBases/ArmorRating_Sharp</xpath>
+    <value>
+      <ArmorRating_Sharp>5.5</ArmorRating_Sharp>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_ScoutWear"]/statBases/ArmorRating_Blunt</xpath>
+    <value>
+      <ArmorRating_Blunt>11.0</ArmorRating_Blunt>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_ScoutWear"]/statBases/ArmorRating_Heat</xpath>
+    <value>
+      <ArmorRating_Heat>0.25</ArmorRating_Heat>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="NS_ScoutWear"]/statBases</xpath>
+    <value>
+      <Bulk>5.0</Bulk>
+      <WornBulk>1.5</WornBulk>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_ScoutWear"]/equippedStatOffsets/MeleeDodgeChance</xpath>
+    <value>
+      <MeleeDodgeChance>0.12</MeleeDodgeChance>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="NS_ScoutWear"]/equippedStatOffsets</xpath>
+    <value>
+      <CarryBulk>10</CarryBulk>
+    </value>
+  </Operation>
+
+  <!-- 医疗忍者制服 NS_MedicWear -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_MedicWear"]/statBases/StuffEffectMultiplierArmor</xpath>
+    <value>
+      <StuffEffectMultiplierArmor>4.0</StuffEffectMultiplierArmor>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_MedicWear"]/statBases/ArmorRating_Sharp</xpath>
+    <value>
+      <ArmorRating_Sharp>3.0</ArmorRating_Sharp>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_MedicWear"]/statBases/ArmorRating_Blunt</xpath>
+    <value>
+      <ArmorRating_Blunt>6.0</ArmorRating_Blunt>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_MedicWear"]/statBases/ArmorRating_Heat</xpath>
+    <value>
+      <ArmorRating_Heat>0.22</ArmorRating_Heat>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="NS_MedicWear"]/statBases</xpath>
+    <value>
+      <Bulk>4.0</Bulk>
+      <WornBulk>1.0</WornBulk>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="NS_MedicWear"]/equippedStatOffsets</xpath>
+    <value>
+      <CarryBulk>10</CarryBulk>
+    </value>
+  </Operation>
+
+  <!-- 暗部作战服 NS_AnbuWear -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_AnbuWear"]/statBases/StuffEffectMultiplierArmor</xpath>
+    <value>
+      <StuffEffectMultiplierArmor>6.0</StuffEffectMultiplierArmor>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_AnbuWear"]/statBases/ArmorRating_Sharp</xpath>
+    <value>
+      <ArmorRating_Sharp>14.5</ArmorRating_Sharp>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_AnbuWear"]/statBases/ArmorRating_Blunt</xpath>
+    <value>
+      <ArmorRating_Blunt>32.0</ArmorRating_Blunt>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_AnbuWear"]/statBases/ArmorRating_Heat</xpath>
+    <value>
+      <ArmorRating_Heat>0.50</ArmorRating_Heat>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="NS_AnbuWear"]/statBases</xpath>
+    <value>
+      <Bulk>10.0</Bulk>
+      <WornBulk>3.0</WornBulk>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_AnbuWear"]/equippedStatOffsets/MeleeDodgeChance</xpath>
+    <value>
+      <MeleeDodgeChance>0.18</MeleeDodgeChance>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="NS_AnbuWear"]/equippedStatOffsets</xpath>
+    <value>
+      <CarryBulk>15</CarryBulk>
+    </value>
+  </Operation>
+
+  <!-- 氏族长袍 NS_ClanRobe -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_ClanRobe"]/statBases/StuffEffectMultiplierArmor</xpath>
+    <value>
+      <StuffEffectMultiplierArmor>5.0</StuffEffectMultiplierArmor>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_ClanRobe"]/statBases/ArmorRating_Sharp</xpath>
+    <value>
+      <ArmorRating_Sharp>3.5</ArmorRating_Sharp>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_ClanRobe"]/statBases/ArmorRating_Blunt</xpath>
+    <value>
+      <ArmorRating_Blunt>7.0</ArmorRating_Blunt>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_ClanRobe"]/statBases/ArmorRating_Heat</xpath>
+    <value>
+      <ArmorRating_Heat>0.25</ArmorRating_Heat>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="NS_ClanRobe"]/statBases</xpath>
+    <value>
+      <Bulk>5.0</Bulk>
+      <WornBulk>1.5</WornBulk>
+    </value>
+  </Operation>
+
+  <!-- 叛忍长袍（晓袍）NS_RogueRobe -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_RogueRobe"]/statBases/StuffEffectMultiplierArmor</xpath>
+    <value>
+      <StuffEffectMultiplierArmor>6.0</StuffEffectMultiplierArmor>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_RogueRobe"]/statBases/ArmorRating_Sharp</xpath>
+    <value>
+      <ArmorRating_Sharp>8.0</ArmorRating_Sharp>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_RogueRobe"]/statBases/ArmorRating_Blunt</xpath>
+    <value>
+      <ArmorRating_Blunt>18.0</ArmorRating_Blunt>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_RogueRobe"]/statBases/ArmorRating_Heat</xpath>
+    <value>
+      <ArmorRating_Heat>0.45</ArmorRating_Heat>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="NS_RogueRobe"]/statBases</xpath>
+    <value>
+      <Bulk>6.0</Bulk>
+      <WornBulk>1.5</WornBulk>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="NS_RogueRobe"]/equippedStatOffsets/MeleeDodgeChance</xpath>
+    <value>
+      <MeleeDodgeChance>0.15</MeleeDodgeChance>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="NS_RogueRobe"]/equippedStatOffsets</xpath>
+    <value>
+      <CarryBulk>15</CarryBulk>
+    </value>
+  </Operation>
+
+  <!-- 日常补给品 Bulk -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="NS_MissionBento"]/statBases</xpath>
+    <value>
+      <Bulk>0.6</Bulk>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="NS_Ramune"]/statBases</xpath>
+    <value>
+      <Bulk>0.3</Bulk>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="NS_BandagePack"]/statBases</xpath>
+    <value>
+      <Bulk>0.2</Bulk>
+    </value>
+  </Operation>
+</Patch>

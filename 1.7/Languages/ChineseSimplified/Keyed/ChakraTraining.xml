@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NCT_Title>查克拉修炼</NCT_Title>
+  <NCT_Seals>印法掌控</NCT_Seals>
+  <NCT_Capacity>忍术控制</NCT_Capacity>
+  <NCT_Nature>性质精通</NCT_Nature>
+  <NCT_BudgetDone>此方向今日没有剩余分配点数</NCT_BudgetDone>
+  <NCT_MainPractice>主属性性质修炼</NCT_MainPractice>
+  <NCT_Directions>八个训练方向共用每日修炼额度。</NCT_Directions>
+  <NCT_Values>印法 {0:0.#} · 控制 {1:0.#} · 性质 {2:0.#}</NCT_Values>
+  <NCT_SealStats>前摇 −{0:0.#}% · 冷却 −{1:0.#}% · 受伤打断概率 −{2:0.#}%</NCT_SealStats>
+  <NCT_CapacityStats>修炼上限 +{0:0.#} · 消耗 −{1:0.#}% · 脱力恢复 ×{2:0.##}</NCT_CapacityStats>
+  <NCT_NatureStats>主属性·{0}：伤害 +{1:0.#}% · 范围 +{2:0.#}% · 破甲 +{3:0.#}个百分点</NCT_NatureStats>
+  <NCT_SealsHelp>印缩短结印和冷却，降低受伤打断概率。累计 2000 点可瞬发符合条件的已大成低阶小术，3000 点使已大成 A/S 级术免于普通受伤打断。</NCT_SealsHelp>
+  <NCT_CapacityHelp>每点增加1点查克拉上限，逐步减少单次忍术消耗和透支脱力强度。查克拉恢复到10%以上后，脱力消退更快。加成逐渐递减。</NCT_CapacityHelp>
+  <NCT_NatureHelp>提高忍术威力与范围。对已有性质还强化属性强度、破甲、克制和部分持续效果。修炼新性质使用忍的每日额度。</NCT_NatureHelp>
+  <NCT_Help>忍、体、幻、贤、力、速、精、印分别累计修炼进度，共用每日修炼额度。</NCT_Help>
+  <NCT_Reservoir>查克拉 {0:0.#}/{1:0.#} · 每日恢复 {2:0.#}</NCT_Reservoir>
+  <NCT_BatteryCharge>+{0:0} Wd</NCT_BatteryCharge>
+
+  <NCT_LegacyCapacity>旧档继承查克拉上限 +{0:0.#}</NCT_LegacyCapacity>
+</LanguageData>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <HediffDef>
+    <defName>NS_FireStrikeEnchant</defName><label>豪火灭杀附体</label>
+    <description>30秒内近战命中自动吐出小火团；战斗中也会每秒攻击3格内的敌人，命中累积灼烧。</description>
+    <hediffClass>NinjutsuSystem.Hediff_FireWindEnchant</hediffClass><isBad>false</isBad>
+  </HediffDef>
+  <HediffDef>
+    <defName>NS_WindBladeEnchant</defName><label>风手刀</label>
+    <description>30秒内近战附加高穿透风刃伤害与持续流血。</description>
+    <hediffClass>NinjutsuSystem.Hediff_FireWindEnchant</hediffClass><isBad>false</isBad>
+  </HediffDef>
+  <HediffDef>
+    <defName>NS_FireDragonClawEnchant</defName><label>火龙爪待发</label>
+    <description>30秒内下一次近战命中触发周身3格火焰爆发，使范围内除自身外的所有生物叠加灼烧。</description>
+    <hediffClass>NinjutsuSystem.Hediff_FireWindEnchant</hediffClass><isBad>false</isBad>
+  </HediffDef>
+  <FleckDef ParentName="FleckBase">
+    <defName>NS_FiveElementFireTrail</defName>
+    <graphicData><texPath>Things/Mote/FireGlow</texPath><shaderType>MoteGlow</shaderType><renderInstanced>true</renderInstanced></graphicData>
+    <altitudeLayer>MoteOverhead</altitudeLayer><solidTime>0.025</solidTime><fadeOutTime>0.12</fadeOutTime>
+  </FleckDef>
+  <FleckDef ParentName="FleckBase">
+    <defName>NS_FiveElementGroundFlame</defName>
+    <graphicData><texPath>Things/Mote/BlastFlame</texPath><shaderType>TransparentPostLight</shaderType><renderInstanced>true</renderInstanced></graphicData>
+    <altitudeLayer>MoteLow</altitudeLayer><fadeInTime>0.04</fadeInTime><solidTime>0.45</solidTime><fadeOutTime>0.18</fadeOutTime>
+  </FleckDef>
+  <FleckDef ParentName="FleckBase">
+    <defName>NS_FiveElementWindBlade</defName>
+    <graphicData><texPath>Things/Mote/AirPuff</texPath><shaderType>TransparentPostLight</shaderType><color>(0.85,0.95,1,0.85)</color><renderInstanced>true</renderInstanced></graphicData>
+    <altitudeLayer>MoteOverhead</altitudeLayer><solidTime>0.025</solidTime><fadeOutTime>0.10</fadeOutTime>
+  </FleckDef>
+  <FleckDef ParentName="FleckBase">
+    <defName>NS_FiveElementWindFront</defName>
+    <graphicData><texPath>Things/Mote/AirPuff</texPath><shaderType>TransparentPostLight</shaderType><renderInstanced>true</renderInstanced></graphicData>
+    <altitudeLayer>MoteOverhead</altitudeLayer><fadeInTime>0.015</fadeInTime><solidTime>0.025</solidTime><fadeOutTime>0.23</fadeOutTime>
+  </FleckDef>
+  <ThingDef>
+    <defName>NS_FiveElementFieldFire</defName><label>忍术火海</label>
+    <thingClass>NinjutsuSystem.FireWindGroundFlame</thingClass><category>Item</category><tickerType>Normal</tickerType>
+    <altitudeLayer>MoteOverhead</altitudeLayer><selectable>false</selectable><neverMultiSelect>true</neverMultiSelect><useHitPoints>false</useHitPoints>
+    <statBases><Flammability>0</Flammability></statBases>
+    <graphicData><texPath>Things/Special/Fire</texPath><graphicClass>Graphic_Flicker</graphicClass><shaderType>TransparentPostLight</shaderType><drawSize>1.65</drawSize></graphicData>
+  </ThingDef>
+</Defs>

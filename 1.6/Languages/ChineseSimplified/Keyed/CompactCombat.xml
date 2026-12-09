@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NCP_Stamina>体力 {0:0}/{1:0}</NCP_Stamina>
+  <NCP_Chakra>查克拉 {0:0}/{1:0}</NCP_Chakra>
+  <NCP_Natural>自然能量 {0:0}/{1:0}</NCP_Natural>
+  <NCP_Beast>尾兽查克拉 {0:0}/{1:0}</NCP_Beast>
+  <NCP_Rage>尾兽狂暴 {0:0.#}/{1:0}</NCP_Rage>
+  <NCP_Rampage>尾兽失控 {0:0.#}/{1:0}</NCP_Rampage>
+  <NCP_SelectedTotal>所选{0}名忍者的资源合计。</NCP_SelectedTotal>
+  <NCP_BombSingle>单发尾兽玉</NCP_BombSingle>
+  <NCP_BombBurst>尾兽玉·三连发</NCP_BombBurst>
+  <NCP_BombChoiceHelp>选择单发或三连发。九尾首发蓄力 12 秒，之后每发 1 秒。射程 120 格，须留安全距离。每发耗 500 尾兽查克拉。</NCP_BombChoiceHelp>
+</LanguageData>

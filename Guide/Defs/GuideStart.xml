@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <NinjutsuSystem.NinjaGuideEntryDef>
+    <defName>NG_FirstDay</defName>
+    <group>Start</group>
+    <order>10</order>
+    <label>开局先做什么</label>
+    <description>欢迎来到「重生，到了边缘世界当上最强忍者」。
+
+选中一名殖民者，打开「忍者信息」，查看先天查克拉、属性、已学术式和八维。研究「忍者基础训练」，建查克拉修炼点和体术训练木桩。先给一名主力安排少量忍、贤、精，再选一本他有资格学习的基础卷轴。
+
+有查克拉的小人可以走忍术路线。没有查克拉的小人也能走体术路线。</description>
+    <related>
+      <li>NSR_Basics</li>
+      <li>NS_ChakraTrainingSpot</li>
+      <li>NS_TaijutsuTrainingSpot</li>
+    </related>
+  </NinjutsuSystem.NinjaGuideEntryDef>
+  <NinjutsuSystem.NinjaGuideEntryDef>
+    <defName>NG_Information</defName>
+    <group>Start</group>
+    <order>20</order>
+    <label>看懂忍者信息和指令栏</label>
+    <description>鼠标悬停在八维上可看实际加成和累计修炼点。性质页看已掌握的属性和下一项进度，术式页看已学术式。在忍术指令栏用分类或搜索找技能，右键图标可收藏、固定或调整分类。选中多名忍者时，先确认指令会发给谁。</description>
+  </NinjutsuSystem.NinjaGuideEntryDef>
+  <NinjutsuSystem.NinjaGuideEntryDef>
+    <defName>NG_Origins</defName>
+    <group>Start</group>
+    <order>30</order>
+    <label>剧本、故事讲述者和血统</label>
+    <description>新开档时可从「开局与血统」查模组剧本、故事讲述者、特性和基因。剧本改变起始人物和资源，故事讲述者改变事件节奏，基因和特性会影响长成路线。进入存档后以角色信息页实际拥有的体质和能力为准。
+
+启用 Biotech 后，可在开局异种人中选择宇智波一族、漩涡一族、千手一族或日向一族。四种忍者血统互斥，同一人只能生效一种；旧角色保留的冲突基因会显示为覆盖停用。已觉醒或移植的眼睛不会因血统停用而被删除。</description>
+  </NinjutsuSystem.NinjaGuideEntryDef>
+  <NinjutsuSystem.NinjaGuideEntryDef>
+    <defName>NG_BloodlineFusion</defName>
+    <group>Start</group>
+    <order>35</order>
+    <label>血统融合与大筒木返祖</label>
+    <description>启用 Biotech 后，携带不同忍者血统（宇智波、漩涡、千手、日向）的父母繁衍后代时，新生儿有概率觉醒全新的二阶融合血统：
+• 宇智波 + 千手 → 六道因缘血统（6岁写轮眼、柱间细胞兼容、永恒万花筒可开启轮回眼）
+• 千手 + 漩涡 → 森涡圣体血统（先天木遁、超高查克拉与仙术吸收、断肢再生）
+• 宇智波 + 漩涡 → 赤瞳封躯血统（写轮眼反噬减半、封印亲和、大幅镇压尾兽暴走）
+• 日向 + 宇智波 → 阴阳双瞳血统（6岁觉醒一侧写轮眼 + 一侧白眼的异色双瞳）
+• 日向 + 漩涡 → 净眼潜质血统（超广白眼、半耗柔拳、先天看穿雾隐与敌方潜行）
+• 日向 + 千手 → 仙躯白眼血统（强力柔拳、八门遁甲损耗降低、仙术与持续自愈）
+
+即使当代未触发融合，子女也可能保留另一方亲代的零代谢「隐性血统因子」。当父母双方的显性与隐性血脉跨越世代汇聚齐「宇智波 + 日向 +（千手或漩涡）」三系时，后代将有概率触发终极三阶「大筒木返祖血统」。
+
+融合与返祖概率以及隐性因子开关均可在模组设置的「血统融合」页签中自由调节。</description>
+  </NinjutsuSystem.NinjaGuideEntryDef>
+  <NinjutsuSystem.NinjaGuideEntryDef>
+    <defName>NG_FindContent</defName>
+    <group>Start</group>
+    <order>40</order>
+    <label>查找术式、卷轴和制作方法</label>
+    <description>在类别菜单选「术式」查效果，选「卷轴」查等级和学习条件，选「研究」或「配方与手术」查解锁和制作。用某个小人打开教程，卷轴条目会显示他缺少的条件。条目底部的相关项目可直接跳转，「查看详情」会打开游戏原版信息卡。</description>
+  </NinjutsuSystem.NinjaGuideEntryDef>
+</Defs>

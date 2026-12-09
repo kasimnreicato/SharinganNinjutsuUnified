@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs><ThoughtDef><defName>NS_BeastTransferTrauma</defName><durationDays>3</durationDays><stackLimit>1</stackLimit><thoughtClass>Thought_Memory</thoughtClass><stages><li><label>尾兽意志冲击</label><description>那股庞大的意志涌入了我的身体，我还无法平静下来。</description><baseMoodEffect>-30</baseMoodEffect></li></stages></ThoughtDef></Defs>

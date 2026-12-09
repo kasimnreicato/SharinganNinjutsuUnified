@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NT_EmptyBook>这本通灵书没有封印物品。</NT_EmptyBook>
+  <NT_SealedItem>封印物品：{0}</NT_SealedItem>
+  <NT_BookHelp>使用后解封实际武器或装备；周围没有安全空位时不会消耗。</NT_BookHelp>
+  <NT_NoSummonSpace>无法解封：请留出小人身旁的安全空地。</NT_NoSummonSpace>
+  <NT_SealedValue>封印装备价值：+{0}</NT_SealedValue>
+</LanguageData>

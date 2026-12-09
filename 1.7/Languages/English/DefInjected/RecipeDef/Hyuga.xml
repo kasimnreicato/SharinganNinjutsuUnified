@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SC_InstallByakugan.label>install Byakugan</SC_InstallByakugan.label>
+  <SC_InstallByakugan.jobString>Installing a Byakugan eye.</SC_InstallByakugan.jobString>
+  <SC_InstallByakugan.description>Install one Byakugan eye in the chosen socket.</SC_InstallByakugan.description>
+  <SC_HarvestByakugan.label>harvest Byakugan</SC_HarvestByakugan.label>
+  <SC_HarvestByakugan.description>Harvest an eye naturally awakened in a member of the Hyuga.</SC_HarvestByakugan.description>
+  <SC_HarvestByakugan.jobString>Harvesting Byakugan.</SC_HarvestByakugan.jobString>
+</LanguageData>

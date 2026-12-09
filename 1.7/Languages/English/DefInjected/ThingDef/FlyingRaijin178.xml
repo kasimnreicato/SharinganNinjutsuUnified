@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SC_FlyingRaijinKunaiTool.label>Flying Raijin kunai</SC_FlyingRaijinKunaiTool.label>
+  <SC_FlyingRaijinKunaiTool.description>A three-pronged kunai inscribed with the Flying Raijin formula. After learning the technique, convert an ordinary kunai and ready it in the Ninja Command Deck equipment tab. Throw it to establish a recoverable teleport anchor.</SC_FlyingRaijinKunaiTool.description>
+  <SC_FlyingRaijinKunaiLodged.label>planted Flying Raijin kunai</SC_FlyingRaijinKunaiLodged.label>
+  <SC_FlyingRaijinKunaiLodged.description>A thrown kunai serving as its caster's teleport anchor. Recovering it removes the anchor.</SC_FlyingRaijinKunaiLodged.description>
+  <SC_FlyingRaijinKunaiProjectile.label>Flying Raijin kunai</SC_FlyingRaijinKunaiProjectile.label>
+</LanguageData>

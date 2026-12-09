@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_EdoTenseiRelease</defName><label>秽土转生·解</label>
+    <description>对其他秽土体施放，让灵魂归天并留下遗体与装备。对自身施放可恢复活人。射程 16 格。</description>
+    <abilityClass>Ability</abilityClass><gizmoClass>NinjutsuSystem.Command_EdoRelease</gizmoClass>
+    <level>0</level><iconPath>UI/Abilities/EdoTensei</iconPath>
+    <hostile>false</hostile><showPsycastEffects>false</showPsycastEffects>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <cooldownTicksRange>120</cooldownTicksRange>
+    <statBases><Ability_EntropyGain>0</Ability_EntropyGain><Ability_PsyfocusCost>0</Ability_PsyfocusCost></statBases>
+    <verbProperties><warmupTime>1</warmupTime><range>16</range>
+      <targetParams><canTargetPawns>true</canTargetPawns><canTargetSelf>true</canTargetSelf>
+        <canTargetHumans>true</canTargetHumans><canTargetAnimals>true</canTargetAnimals>
+        <canTargetMechs>false</canTargetMechs><canTargetBuildings>false</canTargetBuildings>
+        <canTargetLocations>false</canTargetLocations><mapObjectTargetsMustBeAutoAttackable>false</mapObjectTargetsMustBeAutoAttackable>
+      </targetParams>
+    </verbProperties>
+    <comps><li Class="NinjutsuSystem.CompProperties_EdoRelease" /></comps>
+  </AbilityDef>
+</Defs>

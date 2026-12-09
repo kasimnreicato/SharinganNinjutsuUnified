@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NAR_CastLevelOption>释放等级 {0} — {1}</NAR_CastLevelOption>
+  <NAR_CastLevelLocked>达到对应熟练度后才能选择该释放等级。</NAR_CastLevelLocked>
+  <NAR_CastLevelHint>保存该忍术的默认施放等级，左键直接按此等级选目标。等级影响射程和效果范围，仍受自身熟练度限制。</NAR_CastLevelHint>
+</LanguageData>

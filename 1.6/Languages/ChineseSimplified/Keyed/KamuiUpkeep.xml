@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SC_KamuiEnd>解除虚化</SC_KamuiEnd>
+  <SC_KamuiEndDesc>立即结束神威·虚化及其瞳力消耗。</SC_KamuiEndDesc>
+  <SC_KamuiAlreadyActive>正在虚化。选择「解除虚化」可提前结束。</SC_KamuiAlreadyActive>
+  <SC_KamuiPowerEnded>{0}的瞳力耗尽，神威·虚化已解除。</SC_KamuiPowerEnded>
+</LanguageData>

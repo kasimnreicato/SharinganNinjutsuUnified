@@ -1,0 +1,8 @@
+<Defs>
+  <ThingDef ParentName="Wall">
+    <defName>NS_EarthStyleWall</defName><label>土流壁</label><description>忍术形成的土墙，强度随施术者查克拉与忍术威力增长。受损会出现裂纹，破碎留下扬尘和碎石。</description>
+    <thingClass>NinjutsuSystem.Building_EarthStyleWall</thingClass>
+    <designationCategory IsNull="True"/><researchPrerequisites Inherit="False"/>
+    <noRightClickDraftAttack>false</noRightClickDraftAttack>
+  </ThingDef>
+</Defs>

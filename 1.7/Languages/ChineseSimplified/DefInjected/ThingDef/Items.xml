@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SC_SingleTomoeEye.label>单勾玉写轮眼义体</SC_SingleTomoeEye.label>
+  <SC_SingleTomoeEye.description>拥有一个预测处理节点的人工眼。即便是最初级的设计，也能显著增强感知、战斗意识与学习能力。</SC_SingleTomoeEye.description>
+  <SC_DoubleTomoeEye.label>双勾玉写轮眼义体</SC_DoubleTomoeEye.label>
+  <SC_DoubleTomoeEye.description>拥有两组同步预测回路的高级人工眼。</SC_DoubleTomoeEye.description>
+  <SC_TripleTomoeEye.label>三勾玉写轮眼义体</SC_TripleTomoeEye.label>
+  <SC_TripleTomoeEye.description>成熟的写轮眼义体，能够以极高精度解读动作与意图。</SC_TripleTomoeEye.description>
+  <SC_MangekyoEye.label>万花筒写轮眼义体</SC_MangekyoEye.label>
+  <SC_MangekyoEye.description>高能眼部认知引擎，能够大幅加速佩戴者的感知、学习和战术决策。</SC_MangekyoEye.description>
+  <SC_EternalMangekyoEye.label>永恒万花筒写轮眼义体</SC_EternalMangekyoEye.label>
+  <SC_EternalMangekyoEye.description>写轮眼义体的最终形态：稳定且具备自我修正能力的超级预测引擎。</SC_EternalMangekyoEye.description>
+</LanguageData>

@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="NS_AdvancedScrollBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_ScrollFlyingRaijin</defName>
+    <label>卷轴：飞雷神之术</label>
+    <description>S级时空间忍术。需要忍16级、贤10级，并具有查克拉经络。完成研习后同时掌握飞雷神的术式标记与瞬移。无查克拉者无法研习。</description>
+    <statBases>
+      <MarketValue>6000</MarketValue>
+    </statBases>
+    <generateCommonality>0.003</generateCommonality>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>SC_FlyingRaijinMark</abilityDef>
+            <learningRequired>12000</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+  </ThingDef>
+</Defs>

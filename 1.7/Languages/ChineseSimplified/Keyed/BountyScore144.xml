@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NBC_RequiredScore144>任务需求评分：{0} 分</NBC_RequiredScore144>
+  <NBC_ScoreShortRule144>队伍评分逐人相加；不足需求也可执行，铜钱和物资奖励按比例减少。达标领取完整基础奖励。</NBC_ScoreShortRule144>
+  <NBC_ScoreResult144>任务需求：{0} 分；接取时队伍总分：{1}；结算评分：{2}；奖励比例：{3}%。</NBC_ScoreResult144>
+  <NBC_LegacyRatingHelp144>队伍评分逐人相加；不足按比例减奖。铜钱实得80%，押金全退。</NBC_LegacyRatingHelp144>
+</LanguageData>

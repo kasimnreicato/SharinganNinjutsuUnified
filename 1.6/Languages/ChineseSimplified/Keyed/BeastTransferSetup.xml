@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NBT_Uninterruptible>{0}当前正在执行不可打断的任务，请结束后重试。</NBT_Uninterruptible>
+  <NBT_ReserveFailed>尾兽转移未开始：{0}无法预留医疗床、仪式站位或参与者。请清空床边并重试。</NBT_ReserveFailed>
+  <NBT_StartFailed>尾兽转移未开始：{0}未能进入仪式任务。尾兽仍在原宿主体内，请重试。</NBT_StartFailed>
+  <NBT_JobStopped>尾兽转移准备已取消：{0}的仪式任务结束（{1}）。尾兽仍在原宿主体内。</NBT_JobStopped>
+  <NBT_SetupInvalid>尾兽转移准备已取消：参与者、医疗床、封印或仪式任务已不再符合条件。尾兽仍在原宿主体内。</NBT_SetupInvalid>
+  <NBT_SetupTimeout>尾兽转移准备超时：三人未能全部到位。请检查通路、床位和床边空位后重试。</NBT_SetupTimeout>
+  <NBT_Status>原人柱力：{0}
+新宿主：{1}
+封印师：{2}
+引导进度：{3}</NBT_Status>
+  <NBT_AtPlace>已到位</NBT_AtPlace>
+  <NBT_Walking>正在前往仪式位置</NBT_Walking>
+</LanguageData>

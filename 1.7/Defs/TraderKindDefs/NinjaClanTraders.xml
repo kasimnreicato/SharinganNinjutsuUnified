@@ -1,0 +1,511 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <TraderKindDef>
+    <defName>SC_UchihaTraderKind</defName>
+    <label>宇智波卷轴商队</label>
+    <faction>SC_UchihaFaction</faction>
+    <commonality>1</commonality>
+    <stockGenerators>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollWaterWalking</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollTransformation</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollBodyFlicker</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollGreatFireball</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollPhoenixFire</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollGreatFireAnnihilation</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollFlameBullet</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollFireDragonFlame</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollGreatFireDestruction</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollChidori</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="SharinganCybernetics.StockGenerator_NinjaMerchandise">
+        <clan>Uchiha</clan>
+      </li>
+    </stockGenerators>
+  </TraderKindDef>
+  <TraderKindDef>
+    <defName>SC_UzumakiTraderKind</defName>
+    <label>漩涡卷轴商队</label>
+    <faction>SC_UzumakiFaction</faction>
+    <commonality>1</commonality>
+    <stockGenerators>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollWaterWalking</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollTransformation</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollBodyFlicker</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollWindBreakthrough</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollWaterBullet</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollRasengan</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollRasenshuriken</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollShadowClone</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollMultiShadowClone</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollEightTrigramsSeal</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollFourSymbolsSeal</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="SharinganCybernetics.StockGenerator_NinjaMerchandise">
+        <clan>Uzumaki</clan>
+      </li>
+    </stockGenerators>
+  </TraderKindDef>
+  <TraderKindDef>
+    <defName>SC_SenjuTraderKind</defName>
+    <label>千手卷轴商队</label>
+    <faction>SC_SenjuFaction</faction>
+    <commonality>1</commonality>
+    <stockGenerators>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollWaterWalking</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollTransformation</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollBodyFlicker</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollEarthBullet</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollWaterBullet</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollMysticalPalm</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollEarthWall</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollWaterWall</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollEarthFist</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollWaterCuttingWave</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollGreatWaterfall</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollSageMode</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="SharinganCybernetics.StockGenerator_NinjaMerchandise">
+        <clan>Senju</clan>
+      </li>
+    </stockGenerators>
+  </TraderKindDef>
+  <TraderKindDef>
+    <defName>SC_KamakuraTraderKind</defName>
+    <label>镰仓氏族商队</label>
+    <faction>SC_KamakuraFaction</faction>
+    <commonality>1</commonality>
+    <stockGenerators>
+      <li Class="SharinganCybernetics.StockGenerator_NinjaMerchandise">
+        <clan>Kamakura</clan>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollWaterWalking</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollTransformation</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollBodyFlicker</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollEarthWall</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+    </stockGenerators>
+  </TraderKindDef>
+  <TraderKindDef>
+    <defName>SC_ShiomiTraderKind</defName>
+    <label>汐见氏族商队</label>
+    <faction>SC_ShiomiFaction</faction>
+    <commonality>1</commonality>
+    <stockGenerators>
+      <li Class="SharinganCybernetics.StockGenerator_NinjaMerchandise">
+        <clan>Shiomi</clan>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollWaterWalking</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollTransformation</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollBodyFlicker</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollWaterBullet</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollWaterCuttingWave</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollWaterWall</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollGreatWaterfall</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+    </stockGenerators>
+  </TraderKindDef>
+  <TraderKindDef>
+    <defName>SC_TsubakiTraderKind</defName>
+    <label>椿氏族商队</label>
+    <faction>SC_TsubakiFaction</faction>
+    <commonality>1</commonality>
+    <stockGenerators>
+      <li Class="SharinganCybernetics.StockGenerator_NinjaMerchandise">
+        <clan>Tsubaki</clan>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollWaterWalking</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollTransformation</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollBodyFlicker</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollMysticalPalm</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollEarthWall</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+    </stockGenerators>
+  </TraderKindDef>
+  <TraderKindDef>
+    <defName>SC_KazamakiTraderKind</defName>
+    <label>风卷氏族商队</label>
+    <faction>SC_KazamakiFaction</faction>
+    <commonality>1</commonality>
+    <stockGenerators>
+      <li Class="SharinganCybernetics.StockGenerator_NinjaMerchandise">
+        <clan>Kazamaki</clan>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollWaterWalking</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollTransformation</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollBodyFlicker</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollWindBreakthrough</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollRasenshuriken</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+    </stockGenerators>
+  </TraderKindDef>
+  <TraderKindDef>
+    <defName>SC_ToishiTraderKind</defName>
+    <label>砥石氏族商队</label>
+    <faction>SC_ToishiFaction</faction>
+    <commonality>1</commonality>
+    <stockGenerators>
+      <li Class="SharinganCybernetics.StockGenerator_NinjaMerchandise">
+        <clan>Toishi</clan>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollWaterWalking</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollTransformation</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollBodyFlicker</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollFlameBullet</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+    </stockGenerators>
+  </TraderKindDef>
+  <TraderKindDef>
+    <defName>SC_UchihaEmberTraderKind</defName>
+    <label>宇智波卷轴商队</label>
+    <faction>SC_UchihaEmberFaction</faction>
+    <commonality>1</commonality>
+    <stockGenerators>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollWaterWalking</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollTransformation</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollBodyFlicker</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollGreatFireball</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollPhoenixFire</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollGreatFireAnnihilation</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollFlameBullet</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollFireDragonFlame</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollGreatFireDestruction</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollChidori</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="SharinganCybernetics.StockGenerator_NinjaMerchandise">
+        <clan>Uchiha</clan>
+      </li>
+    </stockGenerators>
+  </TraderKindDef>
+  <TraderKindDef>
+    <defName>SC_UchihaRenegadeTraderKind</defName>
+    <label>宇智波卷轴商队</label>
+    <faction>SC_UchihaRenegadeFaction</faction>
+    <commonality>1</commonality>
+    <stockGenerators>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollWaterWalking</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollTransformation</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollBodyFlicker</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollGreatFireball</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollPhoenixFire</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollGreatFireAnnihilation</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollFlameBullet</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollFireDragonFlame</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollGreatFireDestruction</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollChidori</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="SharinganCybernetics.StockGenerator_NinjaMerchandise">
+        <clan>Uchiha</clan>
+      </li>
+    </stockGenerators>
+  </TraderKindDef>
+  <TraderKindDef>
+    <defName>SC_UzumakiTideTraderKind</defName>
+    <label>漩涡卷轴商队</label>
+    <faction>SC_UzumakiTideFaction</faction>
+    <commonality>1</commonality>
+    <stockGenerators>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollWaterWalking</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollTransformation</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollBodyFlicker</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollWindBreakthrough</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollWaterBullet</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollRasengan</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollRasenshuriken</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollShadowClone</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollMultiShadowClone</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollEightTrigramsSeal</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollFourSymbolsSeal</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="SharinganCybernetics.StockGenerator_NinjaMerchandise">
+        <clan>Uzumaki</clan>
+      </li>
+    </stockGenerators>
+  </TraderKindDef>
+  <TraderKindDef>
+    <defName>SC_KazamakiRenegadeTraderKind</defName>
+    <label>风卷氏族商队</label>
+    <faction>SC_KazamakiRenegadeFaction</faction>
+    <commonality>1</commonality>
+    <stockGenerators>
+      <li Class="SharinganCybernetics.StockGenerator_NinjaMerchandise">
+        <clan>Kazamaki</clan>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollWaterWalking</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollTransformation</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollBodyFlicker</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollWindBreakthrough</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollRasenshuriken</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+    </stockGenerators>
+  </TraderKindDef>
+</Defs>

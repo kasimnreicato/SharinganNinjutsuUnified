@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <HediffDef><defName>NS_TailedBeastRampage</defName><label>尾兽暴走·人柱力失控</label><description>尾兽查克拉化为红色尾巴。尾数越多，移动越快、伤害和减伤越高。四尾起会释放尾兽玉。倒地或被三勾玉及以上的写轮眼幻术压制时解除。</description><hediffClass>HediffWithComps</hediffClass><isBad>true</isBad><initialSeverity>1</initialSeverity></HediffDef>
+  <HediffDef><defName>NS_TailedBeastCharge</defName><label>沸遁·冲锋</label><description>穆王的沸遁查克拉短暂提高冲锋速度。</description><hediffClass>HediffWithComps</hediffClass><isBad>false</isBad><initialSeverity>1</initialSeverity><stages><li><statFactors><MoveSpeed>2</MoveSpeed></statFactors></li></stages><comps><li Class="HediffCompProperties_Disappears"><disappearsAfterTicks>240</disappearsAfterTicks></li></comps></HediffDef>
+</Defs>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NWC_Name>水分身</NWC_Name>
+  <NWC_RequiresWater>须站在天然水域或仍有效的水遁水域中。当前脚下地形：{0}。</NWC_RequiresWater>
+  <NWC_Busy>正在准备分身，请等待当前施术完成。</NWC_Busy>
+  <NWC_NeedChakra>查克拉不足：至少需要{0}点（含本体保留量）。</NWC_NeedChakra>
+  <NWC_NoSpace>附近没有可生成水分身的空水域。</NWC_NoSpace>
+  <NWC_WaterLanding>水分身只能移动到水域中的空位。</NWC_WaterLanding>
+  <NWC_NotReady>施术者必须存活、未倒地并在地图上。</NWC_NotReady>
+  <NWC_UnknownTerrain>未知地形</NWC_UnknownTerrain>
+</LanguageData>

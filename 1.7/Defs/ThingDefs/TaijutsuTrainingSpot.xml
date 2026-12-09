@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>NS_TaijutsuTrainingSpot</defName>
+    <thingClass>NinjutsuSystem.Building_TaijutsuTrainingSpot</thingClass>
+    <label>体术训练木桩</label>
+    <description>按每日分配修炼体术类属性，可满足娱乐需求。</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/WoodLog</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+      <color>(255,255,255)</color>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <statBases>
+      <WorkToBuild>0</WorkToBuild>
+    </statBases>
+    <rotatable>false</rotatable>
+    <scatterableOnMapGen>false</scatterableOnMapGen>
+    <useHitPoints>false</useHitPoints>
+    <designationCategory>Misc</designationCategory>
+    <uiOrder>2002</uiOrder>
+    <passability>Standable</passability>
+    <building>
+      <joyKind>Gaming_Dexterity</joyKind>
+      <ai_chillDestination>false</ai_chillDestination>
+      <wakeDormantPawnsOnConstruction>false</wakeDormantPawnsOnConstruction>
+      <artificialForMeditationPurposes>false</artificialForMeditationPurposes>
+    </building>
+    <drawerType>RealtimeOnly</drawerType>
+    <researchPrerequisites>
+      <li>NSR_Basics</li>
+    </researchPrerequisites>
+  </ThingDef>
+</Defs>

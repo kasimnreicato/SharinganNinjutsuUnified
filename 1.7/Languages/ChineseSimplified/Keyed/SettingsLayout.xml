@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NUI_PageTraining>修炼与学习</NUI_PageTraining>
+  <NUI_PageBody>体力与八门</NUI_PageBody>
+  <NUI_PageCombat>战斗与破坏</NUI_PageCombat>
+  <NUI_PageAutomaticCombat>自动战斗</NUI_PageAutomaticCombat>
+  <NUI_PageEyes>瞳术与进化</NUI_PageEyes>
+  <NUI_PageDisplay>特效与界面</NUI_PageDisplay>
+  <NUI_FriendlyAutomaticCombat>己方自动施术</NUI_FriendlyAutomaticCombat>
+  <NUI_EnemyTactics>敌方战术</NUI_EnemyTactics>
+  <NUI_OpenUpdateNotes>查看更新说明</NUI_OpenUpdateNotes>
+  <NUI_LearningSpeedHelp>影响阅读卷轴和师徒传授忍术的速度。</NUI_LearningSpeedHelp>
+  <NUI_MasterySpeedHelp>影响使用忍术时获得的熟练度。</NUI_MasterySpeedHelp>
+  <NUI_EyesAppearance>眼睛外观</NUI_EyesAppearance>
+  <NUI_RareEnemyNinjas>稀有敌方忍者</NUI_RareEnemyNinjas>
+  <NUI_EyeEvolution>进化与伊邪那岐</NUI_EyeEvolution>
+  <NUI_EyeImplants>义体与须佐能乎</NUI_EyeImplants>
+  <NUI_WoodBalance>伤害与消耗</NUI_WoodBalance>
+  <NUI_WoodCells>柱间细胞</NUI_WoodCells>
+  <NUI_WoodSummons>召唤与分身</NUI_WoodSummons>
+  <NUI_WoodField>植被与控制</NUI_WoodField>
+  <NUI_WoodProduction>建造与生产</NUI_WoodProduction>
+  <NUI_WoodAIAndEffects>自动施术与特效</NUI_WoodAIAndEffects>
+</LanguageData>

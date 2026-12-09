@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NG_Contracts.label>Summoning contracts, calling, and returning</NG_Contracts.label>
+  <NG_Contracts.description>Choose an eligible tamed animal and bind it to a ninja using the contract command. Use the summons category to see that ninja's roster, availability, and return controls. Hover over a disabled action for costs and limits.</NG_Contracts.description>
+  <NG_SummonGrowth.label>Summon growth, recovery, and release</NG_SummonGrowth.label>
+  <NG_SummonGrowth.description>Check summon growth settings and the animal's state for its tier, recovery, and care needs. After a fight, return the animal and allow it to rest or heal. Use the contract management release action to end the arrangement permanently.</NG_SummonGrowth.description>
+  <NG_Puppet.label>Craft, bind, and deploy puppets</NG_Puppet.label>
+  <NG_Puppet.description>Research puppetry and craft components and scrolls at a puppet workshop. Select the scroll and bind it to a puppeteer. The scroll is stored while bound. Deploy and recall through the puppeteer's commands, and unbind to recover the scroll. Check the separate recipes for human and Six Paths puppets.</NG_Puppet.description>
+  <NG_PuppetControl.label>Puppet control, gear, and maintenance</NG_PuppetControl.label>
+  <NG_PuppetControl.description>Select a bound puppet in the puppeteer's panel for control, support, and automation. Use its equipment controls to swap gear. After combat, inspect the damage and parts and use the appropriate workshop or repair option before redeploying.</NG_PuppetControl.description>
+  <NG_TailedBeasts.label>Find, battle, and seal a tailed beast</NG_TailedBeasts.label>
+  <NG_TailedBeasts.description>Check the location and timer of the beast event. Bring a squad, an eligible vessel, and a caster with the right sealing technique. Follow the Four Symbols or Eight Trigrams instructions for target selection. Confirm the seal in Health and the beast panel.</NG_TailedBeasts.description>
+  <NG_Jinchuriki.label>Build a bond and use tailed-beast forms</NG_Jinchuriki.label>
+  <NG_Jinchuriki.description>Communicate through the jinchuriki's beast panel to build time together, completed conversations, and trust. The panel shows the next milestone. Eligible pawns can draw reserve chakra or enter Chakra Mode, Cloak, or full transformation. Watch rage and check each mode's upkeep and Beast Ball controls.</NG_Jinchuriki.description>
+  <NG_BeastTransfer.label>Transfer a tailed beast to a new vessel</NG_BeastTransfer.label>
+  <NG_BeastTransfer.description>For a gentle transfer, prepare the current host, the new host, and an eligible sealing specialist. Ensure everyone can attend and choose the participants. The old host needs recovery, and the new host may suffer mental shock and must rebuild the bond.</NG_BeastTransfer.description>
+  <NG_Edo.label>Reanimation, storage, and release</NG_Edo.label>
+  <NG_Edo.description>Prepare a humanoid corpse, one humanoid sacrifice (living or dead), and 150 chakra. Choose immediate reanimation or store the target for a coffin summon. The caster must have a larger chakra capacity than the deceased to control them. Recall and summon again, or use Reanimation Release to end it.</NG_Edo.description>
+  <NG_HostRescue.label>Rescue a hunted jinchuriki</NG_HostRescue.label>
+  <NG_HostRescue.description>Check the raid letter and map marker for the target. If the host is captured, send a rescue party to the prison site before the deadline. Secure the site, use the captive's rescue action, then extract the squad.</NG_HostRescue.description>
+</LanguageData>

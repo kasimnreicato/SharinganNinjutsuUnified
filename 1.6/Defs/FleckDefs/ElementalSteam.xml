@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <FleckDef ParentName="FleckBase">
+    <defName>NS_ElementalSteam</defName><fleckSystemClass>FleckSystemThrown</fleckSystemClass>
+    <graphicData><graphicClass>Graphic_Fleck</graphicClass><texPath>Things/Mote/Smoke</texPath><shaderType>Transparent</shaderType><color>(0.88,0.93,0.96,0.65)</color></graphicData>
+    <altitudeLayer>MoteOverhead</altitudeLayer><fadeInTime>0.1</fadeInTime><solidTime>0.2</solidTime><fadeOutTime>4</fadeOutTime><growthRate>1.4</growthRate>
+  </FleckDef>
+</Defs>

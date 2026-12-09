@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SC_MakeSingleTomoeEye.label>make single-tomoe Sharingan eye</SC_MakeSingleTomoeEye.label>
+  <SC_MakeSingleTomoeEye.description>Retired recipe for old saves. Sharingan eyes cannot be fabricated; recover an existing eye to install it.</SC_MakeSingleTomoeEye.description>
+  <SC_InstallSingleTomoeEye.label>install single-tomoe Sharingan eye</SC_InstallSingleTomoeEye.label>
+  <SC_InstallDoubleTomoeEye.label>install double-tomoe Sharingan eye</SC_InstallDoubleTomoeEye.label>
+  <SC_InstallTripleTomoeEye.label>install triple-tomoe Sharingan eye</SC_InstallTripleTomoeEye.label>
+  <SC_InstallMangekyoEye.label>install Mangekyo Sharingan eye</SC_InstallMangekyoEye.label>
+</LanguageData>

@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="MealBaseIngredientless">
+    <defName>NS_SoldierPill</defName>
+    <label>兵粮丸</label>
+    <description>手动服用，首颗恢复约 70% 查克拉和休息，饱食 1 天。三天内再服恢复递减，第三颗起有停药反应，第四颗起可能休克。每颗用 30 素菜和 30 肉制作。</description>
+    <graphicData><texPath>Things/Item/SoldierPill</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.8</drawSize></graphicData>
+    <stackLimit>25</stackLimit>
+    <tradeability>All</tradeability>
+    <statBases><MarketValue>180</MarketValue><Mass>0.05</Mass><Nutrition>0.9</Nutrition><DeteriorationRate>0.2</DeteriorationRate></statBases>
+    <ingestible>
+      <preferability>NeverForNutrition</preferability><foodType>Processed</foodType><baseIngestTicks>60</baseIngestTicks><ingestEffect>EatVegetarian</ingestEffect><ingestSound>Meal_Eat</ingestSound><maxNumToIngestAtOnce>1</maxNumToIngestAtOnce><defaultNumToIngestAtOnce>1</defaultNumToIngestAtOnce>
+      <outcomeDoers><li Class="NinjutsuSystem.IngestionOutcomeDoer_RestoreChakra"><chakraFraction>0.7</chakraFraction></li></outcomeDoers>
+    </ingestible>
+  </ThingDef>
+</Defs>

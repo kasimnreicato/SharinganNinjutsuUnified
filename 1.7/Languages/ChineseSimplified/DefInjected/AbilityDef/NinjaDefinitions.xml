@@ -1,0 +1,173 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NS_BodyFlicker.description>瞬间高速移动到视线范围内的指定位置。消耗15点查克拉。</NS_BodyFlicker.description>
+  <NS_BodyFlicker.label>瞬身术</NS_BodyFlicker.label>
+  <NS_Chidori.description>锁定一个具体目标并凝聚雷属性查克拉，随后持续追踪其当前位置高速冲锋，贴身造成高穿透切割伤害。耗 50 查克拉。可为电池及使用电池组件的储能建筑充电，每次施术共提供最多600 Wd；多块电池共享这次充电量，对充电目标不造成伤害或EMP。落雷类忍术不参与充电。</NS_Chidori.description>
+  <NS_Chidori.label>雷遁·千鸟</NS_Chidori.label>
+  <NS_EarthBoulder.description>掷出巨石，落地造成范围钝击，对建筑和炮台伤害更高。耗 80 查克拉。</NS_EarthBoulder.description>
+  <NS_EarthBoulder.label>土遁·土陵团子</NS_EarthBoulder.label>
+  <NS_EarthBullet.description>连射岩弹，落地造成小范围钝击。每枚基础范围伤害 5，破甲 25%。耗 25 查克拉。</NS_EarthBullet.description>
+  <NS_EarthBullet.label>土遁·土流弹</NS_EarthBullet.label>
+  <NS_EarthFist.description>强化双臂 30 秒，提高护甲与近战钝击伤害，并可重击墙体。耗 30 查克拉。</NS_EarthFist.description>
+  <NS_EarthFist.label>土遁·土拳</NS_EarthFist.label>
+  <NS_EarthFlowSurge.description>掀起向前推进的扇形岩浪，造成钝击并震飞敌人，目标落地后眩晕2秒；山地或岩石地面消耗降低20%。 消耗30点查克拉，C级卷轴。无需启灵等级。</NS_EarthFlowSurge.description>
+  <NS_EarthFlowSurge.label>土遁·土流冲之术</NS_EarthFlowSurge.label>
+  <NS_EarthPrisonArt.description>将单个目标禁锢12秒，无法移动或施术，每秒遭受钝击；高温火遁能打破牢笼。 消耗45点查克拉，B级卷轴。无需启灵等级。</NS_EarthPrisonArt.description>
+  <NS_EarthPrisonArt.label>土遁·土牢之术</NS_EarthPrisonArt.label>
+  <NS_EarthWall.description>在指定位置从中间向两端升起宽阔的月牙形实体土墙，两端向施术者收拢。墙身随等级加宽加厚。消耗30点查克拉。</NS_EarthWall.description>
+  <NS_EarthWall.label>土遁·土流壁</NS_EarthWall.label>
+  <NS_EightGates.description>读卷轴解锁八门。一至八门需要当前体力 40、80、140、220、320、440、1000、1300。开门耗门槛的 25%，维持每秒耗 1/40。死门开启后无法关闭。</NS_EightGates.description>
+  <NS_EightGates.label>八门遁甲</NS_EightGates.label>
+  <NS_FalseDarkness.description>向前方扇形区域降下多道雷电，麻痹命中单位；钢板和金属地面扩大电击连锁。 消耗55点查克拉，A级卷轴。无需启灵等级。</NS_FalseDarkness.description>
+  <NS_FalseDarkness.label>雷遁·伪暗</NS_FalseDarkness.label>
+  <NS_FireAnnihilationStrike.description>强化近战30秒，近战命中或战斗中靠近3格内敌人时自动射出小火团，叠加灼烧并每秒造成火焰伤害。 消耗25点查克拉，C级卷轴。无需启灵等级。</NS_FireAnnihilationStrike.description>
+  <NS_FireAnnihilationStrike.label>火遁·豪火灭杀之术</NS_FireAnnihilationStrike.label>
+  <NS_FireDragonClaw.description>强化近战30秒，下一次近战命中触发半径3格火焰爪击，使范围内除自身外的全部生物受到伤害并灼烧。 消耗30点查克拉，C级卷轴。无需启灵等级。</NS_FireDragonClaw.description>
+  <NS_FireDragonClaw.label>火遁·火龙爪之术</NS_FireDragonClaw.label>
+  <NS_FireDragonFlame.description>沿超长直线贯穿生物与障碍，沿途引燃可燃物并留下原版火焰，燃烧与蔓延遵循原版规则。 消耗70点查克拉，A级卷轴。无需启灵等级。</NS_FireDragonFlame.description>
+  <NS_FireDragonFlame.label>火遁·火龙炎弹之术</NS_FireDragonFlame.label>
+  <NS_FlameBullet.description>高速发射高爆发火焰弹，贯穿第一个生物后继续飞行，落点大范围引燃。 消耗40点查克拉，B级卷轴。无需启灵等级。</NS_FlameBullet.description>
+  <NS_FlameBullet.label>火遁·火焰弹之术</NS_FlameBullet.label>
+  <NS_FourPillarBind.description>在目标区域生成四道临时雷电栅栏，束缚3格内的敌人，持续触电、麻痹并消耗查克拉。 消耗55点查克拉，B级卷轴。无需启灵等级。</NS_FourPillarBind.description>
+  <NS_FourPillarBind.label>雷遁·四柱束缚</NS_FourPillarBind.label>
+  <NS_GreatFireAnnihilation.description>喷出宽度惊人的超大范围火焰洪流，覆盖并点燃前方大片区域。消耗65点查克拉。</NS_GreatFireAnnihilation.description>
+  <NS_GreatFireAnnihilation.label>火遁·豪火灭却</NS_GreatFireAnnihilation.label>
+  <NS_GreatFireDestruction.description>在远处爆发大型火海并引燃可燃物，留下会自然蔓延的原版火焰；雨天爆发伤害和半径减弱，后续火焰可被水遁扑灭。 耗 90 查克拉，S级卷轴。无需启灵等级。基础火海半径5格，随修炼成长并受雨天削弱。</NS_GreatFireDestruction.description>
+  <NS_GreatFireDestruction.label>火遁·豪火灭失之术</NS_GreatFireDestruction.label>
+  <NS_GreatFireball.description>结印后发射一颗大火球，在落点引燃小范围区域。约100点上限、入门时射程10格，落地火海直径约5格；约1000点上限、大成时射程55格，火海直径约20格。火球外观随成长放大。耗 30 查克拉。</NS_GreatFireball.description>
+  <NS_GreatFireball.label>火遁·豪火球之术</NS_GreatFireball.label>
+  <NS_GreatVacuumBullet.description>生成较大的风压球，沿途卷走生物、尸体和散落物品，带向选定落点；抵达后爆发范围风压伤害。耗 65 查克拉，A级忍术，需要忍12、贤7，通过卷轴学习。</NS_GreatVacuumBullet.description>
+  <NS_GreatVacuumBullet.label>风遁·真空大玉</NS_GreatVacuumBullet.label>
+  <NS_GreatWaterfall.description>巨型水幕冲击大范围敌人并冲飞小型生物；河道、沼泽等水域地形消耗减半，范围扩大。 消耗80点查克拉，A级卷轴。无需启灵等级。</NS_GreatWaterfall.description>
+  <NS_GreatWaterfall.label>水遁·大瀑布之术</NS_GreatWaterfall.label>
+  <NS_GroundLightning.description>雷电沿地面命中目标后，最多再跳 5 个目标。对水属性额外伤害。可为电池充电，每次最多 600 Wd，多个电池平分。耗 40 查克拉。</NS_GroundLightning.description>
+  <NS_GroundLightning.label>雷遁·地走</NS_GroundLightning.label>
+  <NS_Kirin.description>远处降下大范围雷电爆发，主雷击对小人、动物和机械族连续结算三次、基础总伤害152，后续落雷基础伤害24；雨天伤害提高50%、效果半径提高20%，后续落雷增多，金属建筑和地面形成连锁，机械族短时间停机。 耗 100 查克拉，S级卷轴。无需启灵等级。</NS_Kirin.description>
+  <NS_Kirin.label>雷遁·麒麟</NS_Kirin.label>
+  <NS_LightningChakraMode.description>将雷属性查克拉包裹全身。伤害先经过护甲削减，剩余伤害再由查克拉护盾吸收；查克拉耗尽时自动解除。开启耗 10 查克拉，维持期间持续消耗查克拉。再次点击可主动关闭。</NS_LightningChakraMode.description>
+  <NS_LightningChakraMode.label>雷遁查克拉模式（A级）</NS_LightningChakraMode.label>
+  <NS_LightningFangs.description>强化近战武器30秒，普攻附带雷电、麻痹和中距离导电劈斩。 消耗40点查克拉，B级卷轴。无需启灵等级。</NS_LightningFangs.description>
+  <NS_LightningFangs.label>雷遁·雷牙</NS_LightningFangs.label>
+  <NS_LightningPulse.description>高速雷电光球命中造成电击，机械目标受到电路瘫痪，短时间无法移动或开火。 耗 40 查克拉，B级卷轴。无需启灵等级。可为电池及使用电池组件的储能建筑充电，每次施术共提供最多600 Wd；多块电池共享这次充电量，对充电目标不造成伤害或EMP。落雷类忍术不参与充电。</NS_LightningPulse.description>
+  <NS_LightningPulse.label>雷遁·雷遁脉冲弹</NS_LightningPulse.label>
+  <NS_MultiShadowClone.description>保留本体至少 50 查克拉，余量每 20 点召唤 1 个分身，最多 15 个。分身继承忍术与体术。手动解除返还剩余能量，致命伤消散不返还。</NS_MultiShadowClone.description>
+  <NS_MultiShadowClone.label>多重影分身之术（A级）</NS_MultiShadowClone.label>
+  <NS_MysticalPalm.description>将查克拉集中于手掌，按入门、初学、熟手、娴熟、大成，依次治疗目标最严重的1、2、3、4、5个非永久伤口。耗 25 查克拉。 若目标仍被天照黑炎灼烧，治疗时也会解除黑炎。</NS_MysticalPalm.description>
+  <NS_MysticalPalm.label>掌仙术</NS_MysticalPalm.label>
+  <NS_PhoenixFire.description>结印约2秒后连续吐出至少十枚小型火球，集中打击目标区域，每枚落点造成小范围火焰伤害。消耗25点查克拉。</NS_PhoenixFire.description>
+  <NS_PhoenixFire.label>火遁·凤仙火之术</NS_PhoenixFire.label>
+  <NS_Raikiri.description>高速突进至目标身边，造成高穿透伤害和麻痹，对机械族造成双倍伤害。 耗 60 查克拉，A级卷轴。无需启灵等级。可为电池及使用电池组件的储能建筑充电，每次施术共提供最多600 Wd；多块电池共享这次充电量，对充电目标不造成伤害或EMP。落雷类忍术不参与充电。</NS_Raikiri.description>
+  <NS_Raikiri.label>雷遁·雷切</NS_Raikiri.label>
+  <NS_Rasengan.description>可在移动中结印凝聚旋转的螺旋丸，跟随角色移动。下一次成功近战命中提高80%普攻伤害并释放冲击伤害，球体随后消失。伤害命中附带轻微冲击波、约1格击退与0.75秒眩晕。基础耗 35 查克拉；达到大成后自动解锁大玉螺旋丸。</NS_Rasengan.description>
+  <NS_Rasengan.label>螺旋丸（A级）</NS_Rasengan.label>
+  <NS_Rasenshuriken.description>选择一个地面位置后原地凝聚4秒，凝聚期间显示螺旋手里剑贴图。普通状态下完成后高速冲向选定位置并贴身释放；仙人模式下自动转化为仙法·风遁螺旋手里剑，直接投向最初选定的位置，不会追踪移动目标。到达点位后生成持续5秒的切割领域。耗 80 查克拉。</NS_Rasenshuriken.description>
+  <NS_Rasenshuriken.label>风遁·螺旋手里剑</NS_Rasenshuriken.label>
+  <NS_SageMode.description>静止汲取自然能量。再次点击或攒满时开启仙人模式，强化感知、体术、忍术和恢复。移动中断蓄力，模式可手动关闭。</NS_SageMode.description>
+  <NS_SageMode.label>仙人模式</NS_SageMode.label>
+  <NS_ShadowClone.description>保留本体至少 50 查克拉，余量每 30 点召唤 1 个分身，最多 5 个。分身继承忍术与体术。手动解除返还剩余能量，致命伤消散不返还。</NS_ShadowClone.description>
+  <NS_ShadowClone.label>影分身之术（B级）</NS_ShadowClone.label>
+  <NS_SlashingDance.description>半径6格的环形风刃，30%护甲穿透，造成流血并驱散敌人的火焰强化和小型属性屏障。 消耗30点查克拉，C级卷轴。无需启灵等级。</NS_SlashingDance.description>
+  <NS_SlashingDance.label>风遁·斩斩舞之术</NS_SlashingDance.label>
+  <NS_Swamp.description>在目标位置制造持续30秒的泥沼，范围内单位会被严重减速。消耗45点查克拉。</NS_Swamp.description>
+  <NS_Swamp.label>土遁·黄泉沼</NS_Swamp.label>
+  <NS_Transformation.description>在40格内选择人或动物，可隔墙施放。结印约1.5秒后复制外形；目标阵营暂时将施术者视为同伴，并清除旧攻击锁定。已经飞出的攻击仍会命中；主动攻击会暴露。基础耗 10 查克拉。</NS_Transformation.description>
+  <NS_Transformation.label>变身术（D级）</NS_Transformation.label>
+  <NS_VacuumBullets.description>连续发射六发约一格宽的高速高压空气炮，在选定目标周围两格内随机落地，对命中的生物、树木、岩块和墙体造成切割伤害。空气炮贯穿开阔路径，被未摧毁的厚实墙体阻挡。</NS_VacuumBullets.description>
+  <NS_VacuumBullets.label>风遁·真空玉</NS_VacuumBullets.label>
+  <NS_WaterBullet.description>高速远程单发高压水炮，命中造成高额水属性钝击，清除全部灼烧并浸湿目标。消耗40点查克拉。</NS_WaterBullet.description>
+  <NS_WaterBullet.label>水遁·水弹之术</NS_WaterBullet.label>
+  <NS_WaterCuttingWave.description>近距离高压细水流切割目标，造成穿透伤害和高额流血，并立即清除全部灼烧。 消耗30点查克拉，B级卷轴。无需启灵等级。</NS_WaterCuttingWave.description>
+  <NS_WaterCuttingWave.label>水遁·水断波之术</NS_WaterCuttingWave.label>
+  <NS_WaterPrisonArt.description>水球禁锢单个目标10秒，无法移动、攻击或结印并持续窒息受伤；雷遁击穿后额外电击。 消耗45点查克拉，B级卷轴。无需启灵等级。</NS_WaterPrisonArt.description>
+  <NS_WaterPrisonArt.label>水遁·水牢之术</NS_WaterPrisonArt.label>
+  <NS_WaterShockwave.description>结印后以自身为中心掀起向四周逐圈扩散的大范围水浪，冲击并推开敌人、施加潮湿、熄灭普通火焰，并将沿途地面暂时变为浅水。约6小时后，地形会从中心向外逐圈恢复为原始状态。耗 70 查克拉。</NS_WaterShockwave.description>
+  <NS_WaterShockwave.label>水遁·水冲波</NS_WaterShockwave.label>
+  <NS_WaterVortex.description>制造跟随自身的半径3格水域领域，敌人移速减半，清除火焰与灼烧，领域内火遁伤害减半。 消耗40点查克拉，B级卷轴。无需启灵等级。</NS_WaterVortex.description>
+  <NS_WaterVortex.label>水遁·水流涡之术</NS_WaterVortex.label>
+  <NS_WaterWalking.description>永久被动。掌握后能够稳定地将查克拉附着于脚底，无视水面造成的移动减速，自由通过浅水与其他可通行水域。</NS_WaterWalking.description>
+  <NS_WaterWalking.label>水上行走（D级）</NS_WaterWalking.label>
+  <NS_WaterWall.description>在目标位置升起朝向施术者的水阵壁，持续15秒，宽度随忍术成长提高。水墙熄灭接触的普通火焰，按施放时的查克拉强度与火遁较量：挡住较弱火遁，遇到足够强的火遁会被蒸发。雷遁可沿水墙传导。耗 35 查克拉。</NS_WaterWall.description>
+  <NS_WaterWall.label>水遁·水阵壁</NS_WaterWall.label>
+  <NS_WaterWildWave.description>大范围扇形喷水，浸湿目标、扑灭经过的火焰，拦截同强度或更弱的豪火球。 消耗45点查克拉，B级卷轴。无需启灵等级。</NS_WaterWildWave.description>
+  <NS_WaterWildWave.label>水遁·水乱波之术</NS_WaterWildWave.label>
+  <NS_WindBlades.description>发射多道高速薄刃，优先打击选定区域中护甲较高的敌人。 消耗40点查克拉，B级卷轴。无需启灵等级。</NS_WindBlades.description>
+  <NS_WindBlades.label>风遁·风刃</NS_WindBlades.label>
+  <NS_WindBreakthrough.description>向前方释放可见的锥形风压，射程与覆盖宽度均为原先两倍，伤害并击退范围内目标；遇到火焰时会增强火势并向周围扩散。消耗25点查克拉。</NS_WindBreakthrough.description>
+  <NS_WindBreakthrough.label>风遁·大突破</NS_WindBreakthrough.label>
+  <NS_WindHandBlade.description>强化近战30秒，附加50%护甲穿透的风刃切割与高额流血。 消耗25点查克拉，C级卷轴。无需启灵等级。</NS_WindHandBlade.description>
+  <NS_WindHandBlade.label>风遁·风手刀之术</NS_WindHandBlade.label>
+  <SC_Amaterasu.description>在目标身上点燃不向周围蔓延的黑炎，每秒造成相当于目标最大耐久 4% 的灼烧伤害。神罗天征或超神罗天征扫过时可以吹散黑炎，也可对着火的小人施放掌仙术解除黑炎。对已被天照点燃的目标再施放一次，可熄灭目标身上的黑炎。</SC_Amaterasu.description>
+  <SC_Amaterasu.label>天照</SC_Amaterasu.label>
+  <SC_Amenotejikara.description>瞬间交换自身与视线内一个人或物体的位置。只有由继承天照的永恒万花筒进化出的轮回眼可以使用。</SC_Amenotejikara.description>
+  <SC_Amenotejikara.label>天手力</SC_Amenotejikara.label>
+  <SC_Asakujaku.description>第六门·景门奥义。连续释放十轮火焰弹，每轮十发；每发落地造成一格火焰爆炸并点燃地面。无累计解锁、施放次数和静养限制，仅需开启对应门数。</SC_Asakujaku.description>
+  <SC_Asakujaku.label>朝孔雀</SC_Asakujaku.label>
+  <SC_BanshoTenin.description>先选择目标A，再选择终点B，将A强行拉向B。B可以是施术者、其他目标、物体或墙壁；撞击墙壁会造成伤害。</SC_BanshoTenin.description>
+  <SC_BanshoTenin.label>万象天引</SC_BanshoTenin.label>
+  <SC_ChibakuTensei.description>发射引力核心，吸入 16、24 或 32 格内的敌人和地表物体。约 20 秒成球。解除后坠地造成范围碾压，随后释放被吸入的目标。</SC_ChibakuTensei.description>
+  <SC_ChibakuTensei.label>地爆天星</SC_ChibakuTensei.label>
+  <SC_DustReleaseGenkai.description>仅用于读取旧存档；载入后会自动从角色身上移除。</SC_DustReleaseGenkai.description>
+  <SC_DustReleaseGenkai.label>已移除的尘遁技能</SC_DustReleaseGenkai.label>
+  <SC_DustReleaseKengai.description>仅用于读取旧存档；载入后会自动从角色身上移除。</SC_DustReleaseKengai.description>
+  <SC_DustReleaseKengai.label>已移除的尘遁技能</SC_DustReleaseKengai.label>
+  <SC_FlyingRaijinBlink.description>瞬移到同阵营共享的飞雷神标记。瞬发、无冷却，可在其他忍术结印中使用。</SC_FlyingRaijinBlink.description>
+  <SC_FlyingRaijinBlink.label>飞雷神·瞬移</SC_FlyingRaijinBlink.label>
+  <SC_FlyingRaijinMark.description>时空间忍术·飞雷神之术的术式刻印。可以在任意坐标刻下术式标记，也可以标记在队友或生物身上。之后可以通过「飞雷神·瞬移」随时传送到任一标记处。标记数量不限，永久存在，可手动解除。 同阵营已掌握飞雷神的忍者共享地面坐标与生物标记。本体及其分身共享标记，分身新建的标记归本体所有。</SC_FlyingRaijinMark.description>
+  <SC_FlyingRaijinMark.label>飞雷神·术式标记</SC_FlyingRaijinMark.label>
+  <SC_Hirudora.description>第七门·惊门奥义。压缩空气波带着厚重扬尘向前推进，并推动沿途生物；抵达目标引发半径15格爆炸，再向目标后方扩散二十四格，造成衍射冲击伤害。无累计解锁、施放次数和静养限制，仅需开启对应门数。</SC_Hirudora.description>
+  <SC_Hirudora.label>昼虎</SC_Hirudora.label>
+  <SC_HypnosisEye.description>以三勾玉写轮眼篡改敌人的判断，使其暂时加入己方并接受玩家控制。效果结束后恢复原阵营。 对尾兽需要万花筒或更高等级写轮眼，成功后可控制100秒。 对友好或中立派系的成员及其动物使用属于敌对施法，控制生效前对原派系结算，基础好感损失 75 点，实际数值遵循原版外交修正。</SC_HypnosisEye.description>
+  <SC_HypnosisEye.label>催眠眼</SC_HypnosisEye.label>
+  <SC_HypnosisEyeDual.description>双眼写轮眼施加强力催眠，使敌人更长时间加入己方并接受玩家控制。效果结束后恢复原阵营。 对尾兽需要万花筒或更高等级写轮眼，成功后可控制100秒。 对友好或中立派系的成员及其动物使用属于敌对施法，控制生效前对原派系结算，基础好感损失 75 点，实际数值遵循原版外交修正。</SC_HypnosisEyeDual.description>
+  <SC_HypnosisEyeDual.label>双眼·催眠眼</SC_HypnosisEyeDual.label>
+  <SC_InsightMode.description>集中瞳力驱动三勾玉写轮眼，在短时间内大幅提高瞄准、命中、闪避和移动能力。装备两只成熟写轮眼时会自动强化。</SC_InsightMode.description>
+  <SC_InsightMode.label>洞察模式</SC_InsightMode.label>
+  <SC_InsightModeDual.description>两只成熟写轮眼同步运转，获得更强、更持久的战斗预判能力。</SC_InsightModeDual.description>
+  <SC_InsightModeDual.label>双眼·洞察模式</SC_InsightModeDual.label>
+  <SC_Izanagi.description>持有已觉醒伊邪那岐且可用的眼睛时，死亡可按设定概率自动发动。复活成功后优先消耗一只备用眼，否则使提供伊邪那岐的眼睛永久失明。</SC_Izanagi.description>
+  <SC_Izanagi.label>伊邪那岐</SC_Izanagi.label>
+  <SC_KamuiIntangibility.description>将自身肉体转入异空间，虚化最多持续 5 分钟（正常速度），可提前解除。每游戏小时耗 10 瞳力，耗尽时立即解除。虚化期间免疫直接伤害。每次发动会消耗万花筒视力。</SC_KamuiIntangibility.description>
+  <SC_KamuiIntangibility.label>神威·虚化</SC_KamuiIntangibility.label>
+  <SC_KamuiRelease.description>将神威空间中被吸入的生物和物品放回当前地图；主动进入空间的人与后来建造的设施不会被传出。不能在空间内部释放。</SC_KamuiRelease.description>
+  <SC_KamuiRelease.label>神威·释放物体</SC_KamuiRelease.label>
+  <SC_KamuiTransport.description>对自己使用可往返神威空间。对生物、遗体、物品使用可单独传入或传出，出口在进入神威前的位置附近。 成功将友好或中立派系的成员或商队动物传入异空间，视为攻击原派系，基础好感损失75点。</SC_KamuiTransport.description>
+  <SC_KamuiTransport.label>神威·传送</SC_KamuiTransport.label>
+  <SC_KamuiWarp.description>远程扭曲生物所在空间，造成无视大部分护甲的严重撕裂伤害。 对友好或中立派系的成员和动物使用视为敌对攻击，按伤害结算好感损失。</SC_KamuiWarp.description>
+  <SC_KamuiWarp.label>神威·空间扭曲</SC_KamuiWarp.label>
+  <SC_Kotoamatsukami.description>永久使敌人加入殖民地。每只拥有别天神的眼睛独立冷却 10 天，双眼可用两次。对尾兽控制 100 秒。 对友好或中立派系的成员及其动物使用属于敌对施法，控制生效前对原派系结算，基础好感损失 75 点，实际数值遵循原版外交修正。</SC_Kotoamatsukami.description>
+  <SC_Kotoamatsukami.label>别天神</SC_Kotoamatsukami.label>
+  <SC_NightGuy.description>死门奥义。蓄力约 3 秒后裹着红色蒸汽冲锋，终点爆发冲击波。中心伤害最高，可波及 20 格。施放后双腿重创。</SC_NightGuy.description>
+  <SC_NightGuy.label>夜凯</SC_NightGuy.label>
+  <SC_NingendoSoulExtract.description>近身夺取目标最擅长技能的经验，或击倒目标。关闭留活口后，抽取灵魂会致死。机械体免疫。</SC_NingendoSoulExtract.description>
+  <SC_NingendoSoulExtract.label>人间道·灵魂抽取</SC_NingendoSoulExtract.label>
+  <SC_RinneTensei.description>选择地点后复活范围内数名死者，人数越多消耗越高；一次复活20人会令施术者死亡。</SC_RinneTensei.description>
+  <SC_RinneTensei.label>轮回天生之术</SC_RinneTensei.label>
+  <SC_Sekizo.description>死门奥义。换位连续打出五道空气炮，伤害逐击递增。每击间隔 1 秒。</SC_Sekizo.description>
+  <SC_Sekizo.label>夕象</SC_Sekizo.label>
+  <SC_SharinganGenjutsu.description>通过目光向目标施加精神干扰，使其短暂失去行动能力。装备两只成熟写轮眼时效果更强。 对尾兽需要万花筒或更高等级写轮眼，成功后可控制100秒。 对友好或中立派系的成员及其动物使用属于敌对施法，控制生效前对原派系结算，基础好感损失 15 点，实际数值遵循原版外交修正。</SC_SharinganGenjutsu.description>
+  <SC_SharinganGenjutsu.label>写轮眼幻术</SC_SharinganGenjutsu.label>
+  <SC_SharinganGenjutsuDual.description>双眼写轮眼共同压制目标意识，使其陷入更持久的精神停滞。 对尾兽需要万花筒或更高等级写轮眼，成功后可控制100秒。 对友好或中立派系的成员及其动物使用属于敌对施法，控制生效前对原派系结算，基础好感损失 15 点，实际数值遵循原版外交修正。</SC_SharinganGenjutsuDual.description>
+  <SC_SharinganGenjutsuDual.label>双眼·写轮眼幻术</SC_SharinganGenjutsuDual.label>
+  <SC_ShriRaGuard.description>开关受击反应。敌对弹射物即将命中或敌人真正发动近战攻击时，以自身为中心自动释放半径4.5格的小型神罗天征。触发后维持1.5秒防御窗口以拦截连发攻击，并进入共用5秒冷却。敌人仅仅靠近不会触发。</SC_ShriRaGuard.description>
+  <SC_ShriRaGuard.label>神罗天征·自动防御</SC_ShriRaGuard.label>
+  <SC_ShriRaTensei.description>以施术者释放时的位置为起点，朝目标方向发射扩散斥力波。攻击推进距离由24格扩大至48格，波宽同步翻倍，沿途弹开敌人、物体与弹射物。冲击波超过攻击边缘后仍继续向外推进约24格，并在1.5秒内减速、逐渐消散。不消耗精神力和心灵熵。</SC_ShriRaTensei.description>
+  <SC_ShriRaTensei.label>神罗天征</SC_ShriRaTensei.label>
+  <SC_SuperShinraTensei.description>原地吟唱10秒，随后以自身为中心释放向外扩散的巨大斥力波。50格内保持完整威力，之后逐渐衰减至60格；冲击波摧毁大部分人造建筑，击退并伤害经过的生物，同时卷起大量扬尘。吟唱期间不能移动，移动、倒地或失去轮回眼会打断施术。</SC_SuperShinraTensei.description>
+  <SC_SuperShinraTensei.label>超神罗天征</SC_SuperShinraTensei.label>
+  <SC_Susanoo.description>紫色火焰先包裹施术者，再膨胀并变形成所选须佐能乎的轮廓，最后凝实。每个形态独立播放约2.5至4.5秒，不重播较低阶段。觉醒后第0/2/10/16/23/30天解锁六阶段；切换不会修复受损护盾。</SC_Susanoo.description>
+  <SC_Susanoo.label>须佐能乎</SC_Susanoo.label>
+  <SC_TengaiShinsei.description>召唤巨型陨石，碾压落点 24 格并在 50 格内击退。可能波及友军。耗 120 查克拉和 120 瞳力。倒地、死亡或失去轮回眼会中断。</SC_TengaiShinsei.description>
+  <SC_TengaiShinsei.label>天碍震星</SC_TengaiShinsei.label>
+  <SC_Tsukuyomi.description>按心灵敏感度使目标精神崩溃、倒地或迟滞。万花筒及以上可控制尾兽 100 秒。 对友好或中立派系的成员及其动物使用属于敌对施法，控制生效前对原派系结算，基础好感损失 75 点，实际数值遵循原版外交修正。</SC_Tsukuyomi.description>
+  <SC_Tsukuyomi.label>月读</SC_Tsukuyomi.label>
+  <SC_WoodClone.description>每个木分身消耗最大查克拉的20%，随本术等级降低。复制外貌、基础工作技能和允许继承的术式，沿用独立耐久与解除规则；分身不能再次制造分身。</SC_WoodClone.description>
+  <SC_WoodClone.label>木遁·木分身之术</SC_WoodClone.label>
+  <SC_WoodReleaseForest.description>水与土结合的木遁血继限界。消耗最大查克拉的50%，随本术等级降低费用并增加范围。在合法土壤上逐渐形成真实树木和控制区域；不能覆盖建筑或重要物品。</SC_WoodReleaseForest.description>
+  <SC_WoodReleaseForest.label>木遁·树界降诞</SC_WoodReleaseForest.label>
+  <NS_OdamaRasengan.label>大玉螺旋丸（A级）</NS_OdamaRasengan.label>
+  <NS_OdamaRasengan.description>螺旋丸大成后解锁。可边走边凝聚，下一次近战命中造成强化普攻和范围冲击，附带击退与眩晕。基础耗 70 查克拉。</NS_OdamaRasengan.description>
+  <SC_KamuiTravel.label>神威·空间传送</SC_KamuiTravel.label>
+  <SC_KamuiTravel.description>将自身传送至60×60的神威空间，再次使用返回进入前的位置。若原地图已不存在，返回其他仍存在的普通地图。只有具有神威瞳术的人才能自行进出；空间内的生物正常活动、进食和战斗，不能从边缘或远行队离开。</SC_KamuiTravel.description>
+  <SC_KamuiPortal.label>神威·传送门</SC_KamuiPortal.label>
+  <SC_KamuiPortal.description>点选24.9格内的空地放置双向神威传送门。外界放门连接神威友方落点，空间内放门连接先前的返回位置。已开启时在“万花筒 → 神威”菜单直接关闭。殖民者可以右键进入；每对门约耗 100 瞳力/游戏天。</SC_KamuiPortal.description>
+</LanguageData>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NS_FourSymbolsSealed.label>Four Symbols Seal</NS_FourSymbolsSealed.label>
+  <NS_FourSymbolsSealed.description>Available chakra is limited to 35% of capacity.</NS_FourSymbolsSealed.description>
+  <NS_EightTrigramsSealed.label>Eight Trigrams Seal</NS_EightTrigramsSealed.label>
+  <NS_EightTrigramsSealed.description>Chakra is limited to 10%; ninjutsu and ocular techniques are blocked. Taijutsu remains available.</NS_EightTrigramsSealed.description>
+  <NS_FiveElementsSealed.label>Five Elements Seal</NS_FiveElementsSealed.label>
+  <NS_FiveElementsSealed.description>Disrupted chakra flow blocks ninjutsu and ocular techniques. Physical attacks and taijutsu remain available.</NS_FiveElementsSealed.description>
+  <NS_ContractSealed.label>Contract Seal</NS_ContractSealed.label>
+  <NS_ContractSealed.description>Clone contracts are severed. Shadow, water and wood clones cannot be summoned.</NS_ContractSealed.description>
+  <NS_ReaperSoulSealed.label>Reaper Soul Seal</NS_ReaperSoulSealed.label>
+  <NS_ReaperSoulSealed.description>The soul is sealed by the Reaper Death Seal and cannot be resurrected until released.</NS_ReaperSoulSealed.description>
+</LanguageData>

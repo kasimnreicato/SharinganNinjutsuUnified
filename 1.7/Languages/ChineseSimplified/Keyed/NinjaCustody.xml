@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NBC_CaptureCarry>俘虏并装入背包：{0}</NBC_CaptureCarry>
+  <NBC_ReleaseCustody>取出到地面（仍为俘虏）</NBC_ReleaseCustody>
+  <NBC_EmptyCustody>没有押送目标。</NBC_EmptyCustody>
+  <NBC_CustodyHelp>背包俘虏：{0}。选择携带者的“取出背包俘虏”，可送往牢床或放到地面；取出后使用原版俘虏操作。收纳期间暂停健康变化。</NBC_CustodyHelp>
+  <NN_Nonlethal>忍术对血肉生物只击倒（默认关闭）</NN_Nonlethal>
+  <NN_NonlethalHelp>开启后，忍术对血肉生物使用可恢复冲击，适合抓捕；对机械单位正常造成部件损伤。未过期的讨伐登记目标仍使用致命伤害。</NN_NonlethalHelp>
+  <NBC_PlaceCustody>取出并送往牢床：{0}</NBC_PlaceCustody>
+  <NBC_PlaceCustodyCommand>取出背包俘虏</NBC_PlaceCustodyCommand>
+  <NBC_PlaceCustodyDesc>选择背包中的俘虏，可送往牢床，或直接放到身旁。放到地面不需要空牢床，保留俘虏本人、伤势、关系及俘虏身份。</NBC_PlaceCustodyDesc>
+  <NBC_NoPrisonBed>需要一张可到达且空闲的监狱床。俘虏仍保留在押送收纳中。</NBC_NoPrisonBed>
+<NBC_CaptureToBed182>俘虏并送往牢床：{0}</NBC_CaptureToBed182><NBC_CannotCaptureToBed182>无法俘虏并送往牢床</NBC_CannotCaptureToBed182><NBC_UnpackNamed182>取出到地面：{0}（仍为俘虏）</NBC_UnpackNamed182></LanguageData>

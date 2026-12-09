@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="ResourceBase">
+    <defName>SC_Ryo</defName>
+    <label>两</label>
+    <description>悬赏与氏族商队交易使用的铜钱，每格最多2000两。1为单枚，2至199为钱堆，200至599为数堆，600至1399为钱袋，1400至2000为钱箱。氏族使用原版商队交易窗口，以铜钱结算；其他商队仍使用各自原有货币。</description>
+    <thingClass>ThingWithComps</thingClass>
+    <stackLimit>2000</stackLimit>
+    <graphicData>
+      <texPath>Things/Item/Ryo</texPath>
+      <graphicClass>NinjutsuSystem.Graphic_RyoStack</graphicClass>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>1</MarketValue>
+      <Mass>0.008</Mass>
+      <MaxHitPoints>100</MaxHitPoints>
+      <Flammability>0</Flammability>
+      <DeteriorationRate>0</DeteriorationRate>
+    </statBases>
+    <thingCategories>
+      <li>ResourcesRaw</li>
+    </thingCategories>
+    <tradeability>All</tradeability>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <HediffDef><defName>NS_ChakraSystem</defName><label>查克拉经络</label><description>储存并循环忍术所需的查克拉。</description><hediffClass>HediffWithComps</hediffClass><isBad>false</isBad><comps><li Class="NinjutsuSystem.HediffCompProperties_Chakra"/></comps></HediffDef>
+  <HediffDef><defName>NS_ChakraExhaustion</defName><label>查克拉衰竭</label><description>过度消耗甚至透支查克拉造成的全身性衰竭。</description><isBad>true</isBad><stages><li><minSeverity>0.1</minSeverity><capMods><li><capacity>Consciousness</capacity><offset>-0.08</offset></li><li><capacity>Moving</capacity><offset>-0.12</offset></li><li><capacity>Manipulation</capacity><offset>-0.1</offset></li></capMods></li><li><minSeverity>0.6</minSeverity><capMods><li><capacity>Consciousness</capacity><offset>-0.25</offset></li><li><capacity>Moving</capacity><offset>-0.35</offset></li><li><capacity>Manipulation</capacity><offset>-0.3</offset></li></capMods></li></stages></HediffDef>
+  <HediffDef><defName>NS_SwampSlow</defName><label>陷入黄泉沼</label><description>黏稠泥沼拖慢脚步，移动速度降低90%。离开泥沼后效果短暂残留。</description><hediffClass>HediffWithComps</hediffClass><isBad>true</isBad><comps><li Class="HediffCompProperties_Disappears"><disappearsAfterTicks>180</disappearsAfterTicks></li></comps><stages><li><statFactors><MoveSpeed>0.10</MoveSpeed></statFactors></li></stages></HediffDef>
+  <HediffDef><defName>NS_Wet</defName><label>潮湿</label><description>全身被水遁浸湿。火遁伤害降低，但雷遁伤害和扩散效果增强。</description><hediffClass>HediffWithComps</hediffClass><isBad>true</isBad><comps><li Class="HediffCompProperties_Disappears"><disappearsAfterTicks>900</disappearsAfterTicks></li></comps></HediffDef>
+  <HediffDef><defName>NS_TransformationHediff</defName><label>变身术</label><description>正以查克拉复制目标外形与阵营气息；主动攻击会立即解除。</description><hediffClass>HediffWithComps</hediffClass><isBad>false</isBad><scenarioCanAdd>false</scenarioCanAdd><comps><li Class="NinjutsuSystem.HediffCompProperties_Transformation" /></comps></HediffDef>
+</Defs>
+  

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NS_UchihaClan.label>Uchiha Clan</NS_UchihaClan.label>
+  <NS_UchihaClan.description>Uchiha Clan preset with the matching inheritable ninja bloodline. Normal human appearance. Mutually exclusive with the other ninja clan bloodlines.</NS_UchihaClan.description>
+  <NS_UchihaClan.descriptionShort>Uchiha Clan bloodline preset, selectable during pawn creation.</NS_UchihaClan.descriptionShort>
+  <NS_UzumakiClan.label>Uzumaki Clan</NS_UzumakiClan.label>
+  <NS_UzumakiClan.description>An Uzumaki Clan preset with inheritable Uzumaki bloodline and distinctive deep-red hair genes. Mutually exclusive with the other ninja clan bloodlines.</NS_UzumakiClan.description>
+  <NS_UzumakiClan.descriptionShort>An Uzumaki bloodline and deep-red hair preset, selectable during pawn creation.</NS_UzumakiClan.descriptionShort>
+  <NS_SenjuClan.label>Senju Clan</NS_SenjuClan.label>
+  <NS_SenjuClan.description>Senju Clan preset with the matching inheritable ninja bloodline. Normal human appearance. Mutually exclusive with the other ninja clan bloodlines.</NS_SenjuClan.description>
+  <NS_SenjuClan.descriptionShort>Senju Clan bloodline preset, selectable during pawn creation.</NS_SenjuClan.descriptionShort>
+  <NS_HyugaClan.label>Hyuga Clan</NS_HyugaClan.label>
+  <NS_HyugaClan.description>Hyuga Clan preset with the inheritable Hyuga bloodline. At age six, up to two intact natural eyes awaken the Byakugan. Mutually exclusive with Uchiha, Uzumaki and Senju; only one ninja bloodline can be active.</NS_HyugaClan.description>
+  <NS_HyugaClan.descriptionShort>Hyuga bloodline and Byakugan awakening preset, selectable during pawn creation.</NS_HyugaClan.descriptionShort>
+</LanguageData>

@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <DrawStyleCategoryDef>
+    <defName>NS_WoodLine</defName>
+    <styles>
+      <li>Line</li>
+      <li>AngledLine</li>
+    </styles>
+  </DrawStyleCategoryDef>
+  <DrawStyleCategoryDef>
+    <defName>NS_WoodRectangle</defName>
+    <styles>
+      <li>EmptyRectangle</li>
+    </styles>
+  </DrawStyleCategoryDef>
+</Defs>

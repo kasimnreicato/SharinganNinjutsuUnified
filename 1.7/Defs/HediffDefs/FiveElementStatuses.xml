@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <HediffDef Name="NS_ElementalStatusBase" Abstract="True"><hediffClass>NinjutsuSystem.Hediff_FiveElementStatus</hediffClass><isBad>true</isBad><initialSeverity>1</initialSeverity><maxSeverity>10</maxSeverity><tendable>false</tendable></HediffDef>
+  <HediffDef ParentName="NS_ElementalStatusBase"><defName>NS_ElementalBurn</defName><label>灼烧</label><description>火遁叠加的持续灼烧，每层每秒造成火焰伤害。水遁可清除，雨水会逐渐削弱。</description></HediffDef>
+  <HediffDef ParentName="NS_ElementalStatusBase"><defName>NS_ElementalBleeding</defName><label>风刃撕裂</label><description>风刃或高压水流造成的持续流血。</description></HediffDef>
+  <HediffDef ParentName="NS_ElementalStatusBase"><defName>NS_ElementalParalysis</defName><label>麻痹</label><description>雷电影响神经和肌肉，移动速度降低70%，近战攻击间隔延长。</description><stages><li><statFactors><MoveSpeed>0.3</MoveSpeed><MeleeWeapon_CooldownMultiplier>2</MeleeWeapon_CooldownMultiplier></statFactors></li></stages></HediffDef>
+  <HediffDef ParentName="NS_ElementalStatusBase"><defName>NS_CircuitShutdown</defName><label>电路瘫痪</label><description>电路受到雷遁冲击，暂时无法移动、攻击或开火。</description><stages><li><statFactors><MoveSpeed>0</MoveSpeed></statFactors></li></stages></HediffDef>
+  <HediffDef ParentName="NS_ElementalStatusBase"><defName>NS_EarthPrison</defName><label>土牢禁锢</label><description>岩石牢笼阻止移动、攻击和施术，每秒造成钝击。高温火遁能够打破。</description><stages><li><statFactors><MoveSpeed>0</MoveSpeed></statFactors></li></stages></HediffDef>
+  <HediffDef ParentName="NS_ElementalStatusBase"><defName>NS_WaterPrison</defName><label>水牢窒息</label><description>无法移动、攻击或结印，持续受到窒息伤害。雷遁击穿水牢时会造成额外电击。</description><stages><li><statFactors><MoveSpeed>0</MoveSpeed></statFactors></li></stages></HediffDef>
+  <HediffDef ParentName="NS_ElementalStatusBase"><defName>NS_WaterVortexSlow</defName><label>水涡阻力</label><description>身处水流涡，移动速度降低50%。离开领域后迅速消退。</description><stages><li><statFactors><MoveSpeed>0.5</MoveSpeed></statFactors></li></stages></HediffDef>
+</Defs>

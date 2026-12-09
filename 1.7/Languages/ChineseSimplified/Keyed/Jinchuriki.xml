@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NBH_Summary>封印：{0}
+查克拉 {1:0}/{2:0} · 恢复 {3:0.#}/秒 · 狂暴 {4:0.#}/100</NBH_Summary>
+  <NBH_Stats>移动速度 ×{0:0.##}，近战伤害 ×{1:0.##}
+利器防御 +{2:0}个百分点，钝器防御 +{3:0}个百分点</NBH_Stats>
+  <NBH_BombStats>尾兽玉每发由自身与尾兽各支付{0:0}查克拉，基础伤害{1:0}，爆炸半径{2:0.#}格，最多连发{3}枚。</NBH_BombStats>
+  <NBH_RageHelp>借用尾兽查克拉、受到伤害、心情低于 25% 持续 10 秒都会增加狂暴值。达到 40 时进入一尾暴走，每增加 7.5 可多显现一尾。从四尾开始会施放尾兽玉。</NBH_RageHelp>
+  <NBH_EnergyBar>尾兽查克拉 {0:0}/{1:0}</NBH_EnergyBar>
+  <NBH_RageBar>尾兽狂暴 {0:0.#}/100</NBH_RageBar>
+  <NBH_RageActiveBar>{0} 尾暴走　{1:0.#}/100</NBH_RageActiveBar>
+  <NBH_Tails>可断尾次数：{0}/8；每20秒恢复一条尾兽查克拉尾巴。</NBH_Tails>
+  <NBH_Borrow>调用尾兽查克拉</NBH_Borrow>
+  <NBH_BorrowHelp>初步认可后可调用。尾兽最多分担一半忍术消耗，调用时双方各耗 2 查克拉/秒并累积狂暴。有效时忍术 +3 级，最高 8 级。</NBH_BorrowHelp>
+  <NBH_Bomb>尾兽玉</NBH_Bomb>
+  <NBH_BombHelp>蓄力发射一颗尾兽玉，可波及友军。射程 120 格，落点须留安全距离。冷却 3 秒。</NBH_BombHelp>
+  <NBH_BombVolley>尾兽玉·连发</NBH_BombVolley>
+  <NBH_BombVolleyHelp>最多连发 3 枚，每枚伤害与范围为单发的 1/3。完全尾兽化时蓄力更快。冷却 3 秒。</NBH_BombVolleyHelp>
+  <NBH_BombFailed>暂时无法释放尾兽玉：请检查查克拉、蓄力或冷却；目标须在120格内、有视线且至少相距{0:0.#}格。</NBH_BombFailed>
+  <NBH_NotReady>自身或尾兽查克拉不足、冷却中、已有蓄力，或当前状态不允许。</NBH_NotReady>
+  <NBH_ShedTail>断尾再生</NBH_ShedTail>
+  <NBH_ShedTailHelp>耗 160 尾兽查克拉和一条尾巴，治疗最多 80 点伤势。冷却 10 秒，每 20 秒恢复一条尾巴。</NBH_ShedTailHelp>
+  <NBH_Rush>沸遁冲锋</NBH_Rush>
+  <NBH_RushHelp>耗 60 尾兽查克拉，向 30 格内可达目标冲锋。首击震晕周围敌人 1.5 秒并造成 50 钝击。冷却 10 秒。</NBH_RushHelp>
+  <NBH_WindShot>风遁·鳞粉风弹</NBH_WindShot>
+  <NBH_WindShotHelp>向 32 格内发射风弹，耗 35 尾兽查克拉。冷却 3 秒。封印重明时风遁威力 +30%。</NBH_WindShotHelp>
+  <NBH_Support>九尾查克拉支援</NBH_Support>
+  <NBH_SupportHelp>获得初步认可后，向12格内同阵营友方转移最多150查克拉并治疗2点伤势。转移量受双方储备和目标缺口限制，人柱力与尾兽各扣等量查克拉。</NBH_SupportHelp>
+  <NBH_Sense>感知善恶</NBH_Sense>
+  <NBH_SenseHelp>九喇嘛：感知32格内敌对或暴走生物，列出目标并可跳转查看。通过阵营敌意及狂暴状态判断威胁，不改变被感知者的阵营。</NBH_SenseHelp>
+  <NBH_NoEvil>附近32格内未感知到敌意或暴走生物。</NBH_NoEvil>
+  <NBH_Rampage>{0}进入一尾暴走！</NBH_Rampage>
+  <NBH_Recovered>{0}的尾兽暴走已被压制。</NBH_Recovered>
+  <NBH_Profile1>沙之守护提高防御。</NBH_Profile1>
+  <NBH_Profile2>近战每秒最多附加 8 点灼烧。</NBH_Profile2>
+  <NBH_Profile3>高护甲，移速较低。</NBH_Profile3>
+  <NBH_Profile4>近战每 2 秒最多附加 35 点爆发伤害。</NBH_Profile4>
+  <NBH_Profile5>可冲锋并震击周围敌人。</NBH_Profile5>
+  <NBH_Profile6>毒素抗性 +50 个百分点。</NBH_Profile6>
+  <NBH_Profile7>可用风属性和鳞粉风弹。</NBH_Profile7>
+  <NBH_Profile8>可断尾治疗，尾兽玉可连发。</NBH_Profile8>
+  <NBH_Profile9>每秒恢复 2 点伤势。获认可后可支援友军。</NBH_Profile9>
+  <NBH_RecognizedSummary>封印尾兽：{0}
+尾兽查克拉 {1:0}/{2:0}，自动恢复 {3:0.#}/秒</NBH_RecognizedSummary>
+  <NBH_RecognizedRageHelp>与尾兽完全羁绊后，新累积的狂暴不会令你失控。</NBH_RecognizedRageHelp>
+  <NBH_RampageStage>当前暴走尾数 {0}/{1}。被打到倒地，或受到三勾玉及以上的写轮眼幻术压制，才能恢复。</NBH_RampageStage>
+  <NBH_RampageEscalation>{0}的暴走已升至 {1} 尾！</NBH_RampageEscalation>
+  <NBH_RampageNeedsThreeTomoe>需要三勾玉及以上的写轮眼幻术才能压制暴走。</NBH_RampageNeedsThreeTomoe>
+</LanguageData>

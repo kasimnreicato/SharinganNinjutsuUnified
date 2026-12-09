@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <HediffDef>
+    <defName>SC_NinjaClanTraining</defName>
+    <label>氏族忍术训练</label>
+    <description>记录忍者所属传承和已经完成的忍术训练。</description>
+    <hediffClass>SharinganCybernetics.Hediff_NinjaClanTraining</hediffClass>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="SharinganCybernetics.HediffCompProperties_NinjaClanTraining" />
+    </comps>
+  </HediffDef>
+</Defs>

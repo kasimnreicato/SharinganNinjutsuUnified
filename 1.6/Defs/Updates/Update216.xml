@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update216</defName>
+    <version>2.0.216</version>
+    <sections>
+      <li>
+        <title>性能优化</title>
+        <body>减少查克拉容量、眼部加成、血统及分身来源查询的临时分配；自动战斗复用名单快照；启动参数只解析一次；空闲流体特效跳过无效计算。保留原有数值、即时状态更新与战斗轮询频率。</body>
+        <titleEnglish>Performance</titleEnglish>
+        <bodyEnglish>Reduce allocations and duplicate traversal in chakra, ocular, bloodline and clone lookups. Reuse combat snapshots, cache immutable launch flags, and skip empty fluid work. Existing values and tick cadence are preserved.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+</Defs>

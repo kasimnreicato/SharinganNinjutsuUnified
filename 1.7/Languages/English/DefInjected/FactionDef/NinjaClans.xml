@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SC_UchihaFaction.label>Uchiha Clan</SC_UchihaFaction.label>
+  <SC_UchihaFaction.fixedName>Uchiha Clan</SC_UchihaFaction.fixedName>
+  <SC_UchihaFaction.description>An independent ninja faction with Uchiha clan traditions, its own diplomacy, ninja techniques and specialized Ryo merchant stock.</SC_UchihaFaction.description>
+  <SC_UzumakiFaction.label>Uzumaki Clan</SC_UzumakiFaction.label>
+  <SC_UzumakiFaction.fixedName>Uzumaki Clan</SC_UzumakiFaction.fixedName>
+  <SC_UzumakiFaction.description>An independent ninja faction with Uzumaki clan traditions, its own diplomacy, ninja techniques and specialized Ryo merchant stock.</SC_UzumakiFaction.description>
+  <SC_SenjuFaction.label>Senju Clan</SC_SenjuFaction.label>
+  <SC_SenjuFaction.fixedName>Senju Clan</SC_SenjuFaction.fixedName>
+  <SC_SenjuFaction.description>An independent ninja faction with Senju clan traditions, its own diplomacy, ninja techniques and specialized Ryo merchant stock.</SC_SenjuFaction.description>
+  <SC_KamakuraFaction.label>Kamakura Clan</SC_KamakuraFaction.label>
+  <SC_KamakuraFaction.fixedName>Kamakura Clan</SC_KamakuraFaction.fixedName>
+  <SC_KamakuraFaction.description>An independent ninja faction with Kamakura clan traditions, its own diplomacy, ninja techniques and specialized Ryo merchant stock.</SC_KamakuraFaction.description>
+  <SC_ShiomiFaction.label>Shiomi Clan</SC_ShiomiFaction.label>
+  <SC_ShiomiFaction.fixedName>Shiomi Clan</SC_ShiomiFaction.fixedName>
+  <SC_ShiomiFaction.description>An independent ninja faction with Shiomi clan traditions, its own diplomacy, ninja techniques and specialized Ryo merchant stock.</SC_ShiomiFaction.description>
+  <SC_TsubakiFaction.label>Tsubaki Clan</SC_TsubakiFaction.label>
+  <SC_TsubakiFaction.fixedName>Tsubaki Clan</SC_TsubakiFaction.fixedName>
+  <SC_TsubakiFaction.description>An independent ninja faction with Tsubaki clan traditions, its own diplomacy, ninja techniques and specialized Ryo merchant stock.</SC_TsubakiFaction.description>
+  <SC_KazamakiFaction.label>Kazamaki Clan</SC_KazamakiFaction.label>
+  <SC_KazamakiFaction.fixedName>Kazamaki Clan</SC_KazamakiFaction.fixedName>
+  <SC_KazamakiFaction.description>An independent ninja faction with Kazamaki clan traditions, its own diplomacy, ninja techniques and specialized Ryo merchant stock.</SC_KazamakiFaction.description>
+  <SC_ToishiFaction.label>Toishi Clan</SC_ToishiFaction.label>
+  <SC_ToishiFaction.fixedName>Toishi Clan</SC_ToishiFaction.fixedName>
+  <SC_ToishiFaction.description>An independent ninja faction with Toishi clan traditions, its own diplomacy, ninja techniques and specialized Ryo merchant stock.</SC_ToishiFaction.description>
+  <SC_UchihaEmberFaction.label>Uchiha Ember Tribe</SC_UchihaEmberFaction.label>
+  <SC_UchihaEmberFaction.fixedName>Uchiha Ember Tribe</SC_UchihaEmberFaction.fixedName>
+  <SC_UchihaEmberFaction.description>An independent political faction sharing Uchiha clan heritage. Its diplomacy is separate from other branches of the clan.</SC_UchihaEmberFaction.description>
+  <SC_UchihaRenegadeFaction.label>Uchiha Red Moon Renegades</SC_UchihaRenegadeFaction.label>
+  <SC_UchihaRenegadeFaction.fixedName>Uchiha Red Moon Renegades</SC_UchihaRenegadeFaction.fixedName>
+  <SC_UchihaRenegadeFaction.description>An independent political faction sharing Uchiha clan heritage. Its diplomacy is separate from other branches of the clan.</SC_UchihaRenegadeFaction.description>
+  <SC_UzumakiTideFaction.label>Uzumaki Tide Remnants</SC_UzumakiTideFaction.label>
+  <SC_UzumakiTideFaction.fixedName>Uzumaki Tide Remnants</SC_UzumakiTideFaction.fixedName>
+  <SC_UzumakiTideFaction.description>An independent political faction sharing Uzumaki clan heritage. Its diplomacy is separate from other branches of the clan.</SC_UzumakiTideFaction.description>
+  <SC_KazamakiRenegadeFaction.label>Kazamaki Riven Wind Renegades</SC_KazamakiRenegadeFaction.label>
+  <SC_KazamakiRenegadeFaction.fixedName>Kazamaki Riven Wind Renegades</SC_KazamakiRenegadeFaction.fixedName>
+  <SC_KazamakiRenegadeFaction.description>An independent political faction sharing Kazamaki clan heritage. Its diplomacy is separate from other branches of the clan.</SC_KazamakiRenegadeFaction.description>
+</LanguageData>

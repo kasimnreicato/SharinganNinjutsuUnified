@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs><ThingDef ParentName="NS_AdvancedScrollBase"><defName>NS_ScrollSageMode</defName><label>卷轴：仙人模式</label><statBases><MarketValue>6000</MarketValue></statBases><generateCommonality>0.003</generateCommonality><comps><li Class="CompProperties_Book"><doers><li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu"><abilityDef>NS_SageMode</abilityDef><learningRequired>14000</learningRequired></li></doers></li></comps></ThingDef></Defs>

@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs><RecipeDef><defName>NS_GentleBeastTransfer</defName><label>温和转移尾兽（高阶封印转移术）</label><description>打开封印转移准备窗口，选择原人柱力、新宿主、封印师和医疗床。需要一名会八卦封印的封印师，以自身海量查克拉长时间引导。正式引导中断或失败会导致尾兽暴走。成功不会杀死原宿主，但会留下衰弱与精神冲击。</description><workerClass>NinjutsuSystem.Recipe_GentleBeastTransfer</workerClass><jobString>准备尾兽封印转移。</jobString><workAmount>1</workAmount><targetsBodyPart>false</targetsBodyPart><anesthetize>false</anesthetize><ingredients/><recipeUsers><li>Human</li></recipeUsers><workSkill>Intellectual</workSkill></RecipeDef></Defs>

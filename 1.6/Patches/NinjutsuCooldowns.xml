@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationSequence"><operations>
+    <li Class="PatchOperationAdd"><xpath>Defs/AbilityDef[defName="NS_GreatFireball"]</xpath><value><cooldownTicksRange>600</cooldownTicksRange></value></li>
+    <li Class="PatchOperationAdd"><xpath>Defs/AbilityDef[defName="NS_WaterBullet"]</xpath><value><cooldownTicksRange>480</cooldownTicksRange></value></li>
+    <li Class="PatchOperationAdd"><xpath>Defs/AbilityDef[defName="NS_BodyFlicker"]</xpath><value><cooldownTicksRange>300</cooldownTicksRange></value></li>
+    <li Class="PatchOperationAdd"><xpath>Defs/AbilityDef[defName="NS_MysticalPalm"]</xpath><value><cooldownTicksRange>900</cooldownTicksRange></value></li>
+    <li Class="PatchOperationAdd"><xpath>Defs/AbilityDef[defName="NS_ShadowClone"]</xpath><value><cooldownTicksRange>1800</cooldownTicksRange></value></li>
+    <li Class="PatchOperationAdd"><xpath>Defs/AbilityDef[defName="NS_MultiShadowClone"]</xpath><value><cooldownTicksRange>6000</cooldownTicksRange></value></li>
+    <li Class="PatchOperationAdd"><xpath>Defs/AbilityDef[defName="NS_Rasengan"]</xpath><value><cooldownTicksRange>1200</cooldownTicksRange></value></li>
+    <li Class="PatchOperationAdd"><xpath>Defs/AbilityDef[defName="NS_PhoenixFire"]</xpath><value><cooldownTicksRange>720</cooldownTicksRange></value></li>
+    <li Class="PatchOperationAdd"><xpath>Defs/AbilityDef[defName="NS_GreatFireAnnihilation"]</xpath><value><cooldownTicksRange>1800</cooldownTicksRange></value></li>
+    <li Class="PatchOperationAdd"><xpath>Defs/AbilityDef[defName="NS_EarthWall"]</xpath><value><cooldownTicksRange>900</cooldownTicksRange></value></li>
+    <li Class="PatchOperationAdd"><xpath>Defs/AbilityDef[defName="NS_EarthBullet"]</xpath><value><cooldownTicksRange>600</cooldownTicksRange></value></li>
+    <li Class="PatchOperationAdd"><xpath>Defs/AbilityDef[defName="NS_Rasenshuriken"]</xpath><value><cooldownTicksRange>2400</cooldownTicksRange></value></li>
+    <li Class="PatchOperationAdd"><xpath>Defs/AbilityDef[defName="NS_WaterWall"]</xpath><value><cooldownTicksRange>1200</cooldownTicksRange></value></li>
+    <li Class="PatchOperationAdd"><xpath>Defs/AbilityDef[defName="NS_Swamp"]</xpath><value><cooldownTicksRange>1800</cooldownTicksRange></value></li>
+    <li Class="PatchOperationAdd"><xpath>Defs/AbilityDef[defName="NS_WindBreakthrough"]</xpath><value><cooldownTicksRange>600</cooldownTicksRange></value></li>
+    <li Class="PatchOperationAdd"><xpath>Defs/AbilityDef[defName="NS_Chidori"]</xpath><value><cooldownTicksRange>1200</cooldownTicksRange></value></li>
+    <li Class="PatchOperationAdd"><xpath>Defs/AbilityDef[defName="NS_GroundLightning"]</xpath><value><cooldownTicksRange>900</cooldownTicksRange></value></li>
+  </operations></Operation>
+</Patch>

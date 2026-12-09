@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NG_Cast.label>Casting, hand signs, and interruptions</NG_Cast.label>
+  <NG_Cast.description>Select the ninja and technique, then choose a pawn, object, or location within the targeting overlay. Check chakra, stamina, or ocular power and let hand signs finish before moving. A disabled icon explains restrictions such as cooldown, stance, resources, target type, or line of sight.</NG_Cast.description>
+  <NG_Elements.label>Elemental and bloodline techniques</NG_Elements.label>
+  <NG_Elements.description>Check known natures, then choose your range, area, and terrain. Water and fire can interact, and obstacles change how fluid effects spread. Some inherited or composite abilities require specific bloodlines, natures, or prior abilities. See each technique and scroll.</NG_Elements.description>
+  <NG_Mist.label>Hidden Mist: sight and wind</NG_Mist.label>
+  <NG_Mist.description>Mist coverage grows with the casting level. The caster's side can see enemies entering the mist. Opponents cannot lock onto protected pawns inside it. Hostile mist applies the rule in reverse. Disperse it with Wind Release to recover targeting.</NG_Mist.description>
+  <NG_Genjutsu.label>Apply or dispel genjutsu</NG_Genjutsu.label>
+  <NG_Genjutsu.description>Check legal targets and effects, and choose tools for control, duration, or removal. Genjutsu affects strength, duration and resistance, while Knowledge helps qualify for study. Use Genjutsu Release to counter an illusion if the caster can still act.</NG_Genjutsu.description>
+  <NG_Movement.label>Body Flicker, Flying Raijin, and movement</NG_Movement.label>
+  <NG_Movement.description>For Body Flicker, choose a visible place with safe footing. It cannot pass through a wall. Automatic travel uses it only above half chakra. Flying Raijin needs an existing marked destination. Use the index to check Water Walking and other movement techniques.</NG_Movement.description>
+  <NG_Decoys.label>Clones, decoys, and transformation</NG_Decoys.label>
+  <NG_Decoys.description>Use clones to engage enemies or scout. Their actions, casting ability, and limits vary by type. Check the abilities and clone settings. Wood clones disperse on fatal damage. Transformation changes the appearance, and the Health tab shows whether it is active.</NG_Decoys.description>
+  <NG_LifeSupport.label>Healing, shields, and sealing</NG_LifeSupport.label>
+  <NG_LifeSupport.description>Choose the patient or caster according to the medical technique. Check the source of black flames, illusions, or other status effects before choosing a counter. Seals have different jobs. Consult each ability to see whether it binds a tailed beast, chakra, or another target.</NG_LifeSupport.description>
+  <NG_CombatAI.label>Configure combat AI</NG_CombatAI.label>
+  <NG_CombatAI.description>Open Tactics in Ninja Information or Combat AI in mod settings and tune each role. Allow automatic casting for abilities you want the AI to use, then check allies, range, and cost. Observe movement, hand signs, and targeting in a small fight.</NG_CombatAI.description>
+  <NG_Supplies.label>Loadouts, pills, and thrown tools</NG_Supplies.label>
+  <NG_Supplies.description>Use the command deck to check carried tools and consumables. Restock shuriken, kunai, explosives, and control tools as needed. Check the item and carried quantity before using it. Soldier pills restore resources. Check health effects and dose before taking another. Allow Items → Ninja tools and summoning books in stockpile or shelf storage filters to store summoning books, explosive tags and Flying Raijin kunai. Colonists assigned to Hauling can then move them into storage. Existing storage filters may need this category enabled manually.</NG_Supplies.description>
+  <NG_AdvancedCombos.label>Variants, combos, and conductive terrain</NG_AdvancedCombos.label>
+  <NG_AdvancedCombos.description>Rasengan variants and Flying Raijin combos have their own requirements. Check the corresponding technique and scroll. Before using Lightning Release near water or metal, consider allies in the conductive area. The index also lists lightning abilities that can charge batteries.</NG_AdvancedCombos.description>
+  <NG_DestructionSettings.label>Jutsu destruction switches</NG_DestructionSettings.label>
+  <NG_DestructionSettings.description>Open this mod's settings, then Ninjutsu growth and Jutsu destruction targets. Independently allow damage to corpses, weapons and apparel, and walls. All three default to enabled. Walls include doors, natural rock and jutsu barriers, and also follow the building-damage master switch. Disabling an option protects against jutsu damage, lingering fire, direct destruction and Chibaku absorption; enabling it restores destruction. Ordinary combat, normal fire and material costs keep their existing rules.</NG_DestructionSettings.description>
+  <NG_LightningModeToggle.label>Lightning Chakra Mode: enable, disable, and re-enable</NG_LightningModeToggle.label>
+  <NG_LightningModeToggle.description>After learning Lightning Chakra Mode, cast it to enable the aura. Opening costs 10 base chakra, followed by continuous upkeep. The active mode can be switched off without an opening lockout. Manual shutdown starts a base 10-second cooldown, with existing proficiency adjustments preserved; cast it again after the cooldown. Older saves stuck in an expired cooldown recover as the game ticks, without relearning.</NG_LightningModeToggle.description>
+</LanguageData>

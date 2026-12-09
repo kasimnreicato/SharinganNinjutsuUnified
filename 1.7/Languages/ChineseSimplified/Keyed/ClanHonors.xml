@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NS_ClanHonorReward>每名小队成员 +{0} 本族荣誉</NS_ClanHonorReward>
+  <NS_ClanPromotionTitle>{0}晋升为{1}</NS_ClanPromotionTitle>
+  <NS_ClanBestowingDescription>{0}认可了{1}的贡献，准备授予「{2}」头衔。\n\n本族授衔人和护卫会乘穿梭机抵达。到场后与授衔人交谈即可举行晋升仪式，无需接见厅。\n\n仪式完成后消耗 {3} 点本族荣誉。观礼者有机会获得心情加成，晋升者也可能获得额外荣誉。</NS_ClanBestowingDescription>
+  <NS_ClanInstantDescription>{0}认可了{1}的贡献，愿意授予「{2}」头衔。\n\n接取任务后立即获得此头衔，并消耗 {3} 点本族荣誉。</NS_ClanInstantDescription>
+  <NS_ClanPromotionUnavailable>晋升者目前未满足该头衔的授予条件。</NS_ClanPromotionUnavailable>
+</LanguageData>

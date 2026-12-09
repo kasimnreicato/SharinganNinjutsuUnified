@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <HediffDef>
+    <defName>SC_IzanagiReserveEye</defName>
+    <label>备用写轮眼</label>
+    <description>植入躯干的写轮眼。它只用来代替原眼承受一次伊邪那岐的代价。</description>
+    <hediffClass>SharinganCybernetics.Hediff_IzanagiReserveEye</hediffClass>
+    <isBad>false</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd>
+  </HediffDef>
+  <HediffDef>
+    <defName>SC_IzanagiBlindReserveEye</defName>
+    <label>失明写轮眼</label>
+    <description>已用来发动伊邪那岐，瞳力耗尽。</description>
+    <hediffClass>SharinganCybernetics.Hediff_IzanagiReserveEye</hediffClass>
+    <isBad>false</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd>
+  </HediffDef>
+</Defs>

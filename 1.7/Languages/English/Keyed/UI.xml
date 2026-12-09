@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SC_SettingsCategory>Reborn in RimWorld: Rise of the Strongest Shinobi</SC_SettingsCategory>
+  <SC_SettingsDrawEyeOverlays>Display Sharingan eye overlays on vanilla humans</SC_SettingsDrawEyeOverlays>
+  <SC_SettingsDrawEyeOverlaysTip>Disable this when using facial beautification or face-retexture mods. Passive bonuses, evolution and abilities remain fully functional.</SC_SettingsDrawEyeOverlaysTip>
+  <SC_SettingsRareRaiders>Allow an extremely small chance for hostile raiders to carry Sharingan</SC_SettingsRareRaiders>
+  <SC_SettingsRareRaidersTip>About 0.15% per hostile human by default; Mangekyo are much rarer.</SC_SettingsRareRaidersTip>
+  <SC_SettingsRareRaiderChance>Sharingan raider chance: {0}%</SC_SettingsRareRaiderChance>
+  <SC_SettingsAutoRinnegan>Hashirama cells automatically awaken Eternal Mangekyo into Rinnegan</SC_SettingsAutoRinnegan>
+  <SC_SettingsKillEvolution>Allow Sharingan to evolve entirely through kills</SC_SettingsKillEvolution>
+  <SC_SettingsKillEvolutionTip>Enable kill evolution. Two tomoe, three tomoe, Mangekyo and Eternal Mangekyo require 2, 12, 24 and 60 valid kills. Both eyes share progress, which survives disabling.</SC_SettingsKillEvolutionTip>
+  <SC_SettingsHashiramaHealing>Hashirama cell healing per second: {0}</SC_SettingsHashiramaHealing>
+  <SC_SettingsSusanooShield>Susanoo shield multiplier: {0}×</SC_SettingsSusanooShield>
+  <SC_SettingsSusanooDamage>Susanoo bonus melee damage multiplier: {0}×</SC_SettingsSusanooDamage>
+  <SC_RinneganOrigin>Original owner: {0}</SC_RinneganOrigin>
+  <SC_RinneganEyeSide>Eye: {0}</SC_RinneganEyeSide>
+  <SC_RinneganInheritedArts>Inherited ocular techniques: {0}</SC_RinneganInheritedArts>
+  <SC_RinneganSpecialAbility>Special ability: {0}</SC_RinneganSpecialAbility>
+  <SC_RinneganNoInheritedArts>No inherited Mangekyo technique</SC_RinneganNoInheritedArts>
+  <SC_NoRecord>No record</SC_NoRecord>
+  <SC_Unknown>Unknown</SC_Unknown>
+  <SC_LeftEye>Left eye</SC_LeftEye>
+  <SC_RightEye>Right eye</SC_RightEye>
+  <SC_AmenotejikaraName>Amenotejikara</SC_AmenotejikaraName>
+  <SC_TechniqueKotoamatsukami>Kotoamatsukami</SC_TechniqueKotoamatsukami>
+  <SC_TechniqueTsukuyomi>Tsukuyomi</SC_TechniqueTsukuyomi>
+  <SC_TechniqueKamui>Kamui</SC_TechniqueKamui>
+  <SC_TechniqueAmaterasu>Amaterasu</SC_TechniqueAmaterasu>
+  <SC_TechniqueIzanagi>Izanagi</SC_TechniqueIzanagi>
+  <SC_OcularPowerInspect>Current ocular power: {0}/{1}\nRecovery rate: {2}/day\nConsumed before psyfocus by ocular techniques</SC_OcularPowerInspect>
+  <SC_NotEnoughOcularOrPsyfocus>Not enough ocular power or psyfocus.</SC_NotEnoughOcularOrPsyfocus>
+  <SC_NotEnoughChakra>Not enough chakra. Requires {0} chakra.</SC_NotEnoughChakra>
+  <SC_OcularPower>Ocular power</SC_OcularPower>
+  <SC_RinneganWrongSide>Implantation failed: this Rinnegan came from the {0} and must be installed in the same-side eye socket.</SC_RinneganWrongSide>
+  <SC_SusanooComplete>complete body</SC_SusanooComplete>
+  <SC_SusanooHalf>half body</SC_SusanooHalf>
+  <SC_SusanooRibcage>nascent ribcage</SC_SusanooRibcage>
+  <SC_SusanooProgressComplete>Susanoo: complete body</SC_SusanooProgressComplete>
+  <SC_SusanooProgress>Susanoo: {0} (grown for {1} days; {2} days until the next stage)</SC_SusanooProgress>
+  <SC_HashiramaRegrewPart>{0}'s Hashirama cells regenerated {1}.</SC_HashiramaRegrewPart>
+  <SC_HashiramaInspect>Healing per second: {0}\nMissing-part regeneration: one attempt per day</SC_HashiramaInspect>
+  <SC_HashiramaImplanted>Hashirama cells were successfully implanted into {0}.</SC_HashiramaImplanted>
+  <SC_DonorInfoNone>Donor information: unrecorded</SC_DonorInfoNone>
+  <SC_DonorInfo>Donor: {0}\nSource: {1}\nOcular technique: {2}</SC_DonorInfo>
+  <SC_UnknownEyeSide>unknown eye</SC_UnknownEyeSide>
+  <SC_MangekyoInspect>Ocular technique: {0}\nSource: {1}</SC_MangekyoInspect>
+  <SC_NotAwakened>not yet awakened</SC_NotAwakened>
+  <SC_VisionStrain>Vision strain: {0}/10</SC_VisionStrain>
+  <SC_MangekyoAwakenedTechnique>{0}'s Mangekyo awakened the ocular technique {1}.</SC_MangekyoAwakenedTechnique>
+  <SC_MangekyoBlinded>One of {0}'s Mangekyo Sharingan went permanently blind from overuse.</SC_MangekyoBlinded>
+  <SC_IzanagiTriggered>{0}'s Izanagi activated automatically, rewriting death as an illusion.</SC_IzanagiTriggered>
+  <SC_KotoBothRecovering>Both Mangekyo Sharingan are still recovering Kotoamatsukami.</SC_KotoBothRecovering>
+  <SC_KotoConverted>Kotoamatsukami permanently rewrote {0}'s will. They have joined the colony.</SC_KotoConverted>
+  <SC_TsukuyomiImmune>{0} has almost no psychic sensitivity and is immune to Tsukuyomi.</SC_TsukuyomiImmune>
+  <SC_TsukuyomiBreak>Tsukuyomi dragged {0} into the mental world, causing {1}.</SC_TsukuyomiBreak>
+  <SC_TsukuyomiResisted>{0} resisted Tsukuyomi's mental-break effect.</SC_TsukuyomiResisted>
+  <SC_KamuiTorn>{0} was torn apart by Kamui's spatial distortion.</SC_KamuiTorn>
+  <SC_KamuiStored>{0} was stored in the Kamui dimension.</SC_KamuiStored>
+  <SC_AmaterasuIgnited>{0} was ignited by Amaterasu's inextinguishable black flames.</SC_AmaterasuIgnited>
+  <SC_SusanooShieldInspect>{0} shield: {1}/{2}</SC_SusanooShieldInspect>
+  <SC_SusanooShieldBroken>{0}'s Susanoo shield has shattered.</SC_SusanooShieldBroken>
+  <SC_SusanooDismissed>{0} dismissed Susanoo.</SC_SusanooDismissed>
+  <SC_RinneganAwakenedLabel>Rinnegan awakened</SC_RinneganAwakenedLabel>
+  <SC_RinneganAwakenedText>The Hashirama cells within {0} resonated with the Eternal Mangekyo, awakening the eyes into Rinnegan.</SC_RinneganAwakenedText>
+  <SC_RinneganNeedsHashirama>Rinnegan awakening failed: Hashirama cells must be implanted first.</SC_RinneganNeedsHashirama>
+  <SC_NotEnoughPsyfocusOrHeat>Insufficient psyfocus or neural heat capacity.</SC_NotEnoughPsyfocusOrHeat>
+  <SC_ShinraTenseiCast>{0} released Shinra Tensei.</SC_ShinraTenseiCast>
+  <SC_SelectGravityDestination>Select gravity destination B: the caster, another target, an object or a wall.</SC_SelectGravityDestination>
+  <SC_BanshoCollision>Bansho Tenin slammed {0} into {1}, dealing {2} impact damage.</SC_BanshoCollision>
+  <SC_SelectSwapSecondTarget>Select a second target to exchange with the first; select the caster to include them in the swap.</SC_SelectSwapSecondTarget>
+  <SC_ChibakuSmall>Small Chibaku Tensei (radius 16)</SC_ChibakuSmall>
+  <SC_ChibakuLarge>Large Chibaku Tensei (radius 24)</SC_ChibakuLarge>
+  <SC_ChibakuHuge>Massive Chibaku Tensei (radius 32)</SC_ChibakuHuge>
+  <SC_ChibakuInspect>Gravity radius: {0}\nAbsorbed matter: {1}\nPermanently sealed enemies: {2}</SC_ChibakuInspect>
+  <SC_ReleaseChibakuSeal>Release Chibaku Tensei seal</SC_ReleaseChibakuSeal>
+  <SC_ReleaseChibakuSealDesc>Release everyone sealed inside and dispel this gravity core.</SC_ReleaseChibakuSealDesc>
+  <SC_ChibakuReleased>The Chibaku Tensei seal was released, freeing {0} targets.</SC_ChibakuReleased>
+  <SC_NoHumanCorpses>There are no human corpses in range that can be resurrected.</SC_NoHumanCorpses>
+  <SC_ReviveOption>Revive {0} people (psyfocus {1}, neural heat {2})</SC_ReviveOption>
+  <SC_RinneRebirthRevived>Rinne Rebirth resurrected {0} people.</SC_RinneRebirthRevived>
+  <SC_EvolutionProgress>Evolution progress: {0}/{1}</SC_EvolutionProgress>
+  <SC_HypnosisControlledMessage>{0} is now controlled by the Hypnotic Eye.</SC_HypnosisControlledMessage>
+  <SC_SharinganEvolutionLabel>Sharingan evolution</SC_SharinganEvolutionLabel>
+  <SC_SharinganEvolutionText>After experiencing {1}, {0}'s Sharingan evolved into {2}.</SC_SharinganEvolutionText>
+  <SC_ReasonNearDeath>a near-fatal injury</SC_ReasonNearDeath>
+  <SC_ReasonCompanionHurt>the shock of a close companion being gravely wounded</SC_ReasonCompanionHurt>
+  <SC_ReasonKilledEnemy>the discipline of defeating a powerful enemy</SC_ReasonKilledEnemy>
+  <SC_ReasonIntenseBattle>the discipline of intense combat</SC_ReasonIntenseBattle>
+  <SC_ReasonLovedOneDeath>the death of the beloved {0}</SC_ReasonLovedOneDeath>
+  <SC_MangekyoWrongSide>Implantation failed: this Mangekyo was removed from the {0} and must be installed in the same-side eye socket.</SC_MangekyoWrongSide>
+  <SC_FusionNeedsDonorRecord>Fusion failed: a blood relative's Mangekyo with donor records is required.</SC_FusionNeedsDonorRecord>
+  <SC_FusionWrongSide>Fusion failed: the donor eye came from the {0} and must be installed in the same-side eye socket.</SC_FusionWrongSide>
+  <SC_FusionNeedsBloodRelative>Eternal Mangekyo evolution failed: the fusion material must be a Mangekyo removed from this pawn's blood relative.</SC_FusionNeedsBloodRelative>
+  <SC_EternalMangekyoLabel>Eternal Mangekyo Sharingan</SC_EternalMangekyoLabel>
+  <SC_EternalMangekyoText>{0} fused their own Mangekyo power with that of a blood relative, evolving both eyes into Eternal Mangekyo Sharingan.</SC_EternalMangekyoText>
+  <SC_EvolutionKillEnabled>Kill evolution enabled: a kill from another faction counts once. Shadow and wood clone kills credit the original bearer; both eyes share progress in each stage.</SC_EvolutionKillEnabled>
+  <SC_EvolutionSingleRule>Evolves to double tomoe when a pawn with opinion 80+ is seriously injured within 20 cells (health 70% or lower, or current injuries totaling 20+).</SC_EvolutionSingleRule>
+  <SC_EvolutionDoubleRule>Evolves to triple tomoe when a pawn with opinion 80+ is downed within 20 cells.</SC_EvolutionDoubleRule>
+  <SC_EvolutionTripleRule>Awakens Mangekyo when the bearer is downed, enters a mental state, or receives psychic shock.</SC_EvolutionTripleRule>
+  <SC_EvolutionMangekyoRule>Eternal Mangekyo still requires the bearer’s own Mangekyo and a blood relative’s Mangekyo.</SC_EvolutionMangekyoRule>
+  <SC_EvolutionEyeCreditRule>Shared kill pool: each valid kill counts once, advancing both eyes together within their stage. Unequal eye stages use their own thresholds.</SC_EvolutionEyeCreditRule>
+  <SC_TsukuyomiFailed>Could not apply a Tsukuyomi condition to {0}.</SC_TsukuyomiFailed>
+  <SC_EvolutionSharedProgress231>Shared kill progress: {0}/{1}</SC_EvolutionSharedProgress231>
+</LanguageData>

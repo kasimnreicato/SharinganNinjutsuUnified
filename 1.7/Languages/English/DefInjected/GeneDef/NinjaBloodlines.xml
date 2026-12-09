@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NS_UchihaBloodline.label>uchiha bloodline</NS_UchihaBloodline.label>
+  <NS_UchihaBloodline.labelShortAdj>Uchiha</NS_UchihaBloodline.labelShortAdj>
+  <NS_UchihaBloodline.description>Hereditary Uchiha bloodline. At biological age 6, natural eyes awaken single-tomoe Sharingan. Existing advanced ocular powers, prostheses and missing eyes are preserved. Inheritable; approximately 2% of newly generated non-player baseliners. The most common of these three bloodlines. Mutually exclusive with the other ninja bloodlines, including Hyuga; only one can be active.</NS_UchihaBloodline.description>
+  <NS_UchihaBloodline.customEffectDescriptions.0>Awakens single-tomoe Sharingan between ages 4 and 15; preserves existing ocular powers</NS_UchihaBloodline.customEffectDescriptions.0>
+  <NS_UzumakiBloodline.label>uzumaki bloodline</NS_UzumakiBloodline.label>
+  <NS_UzumakiBloodline.labelShortAdj>Uzumaki</NS_UzumakiBloodline.labelShortAdj>
+  <NS_UzumakiBloodline.description>Hereditary Uzumaki bloodline. +1000 chakra capacity, chakra recovery ×4 even while active, body health ×2.5, natural wound healing ×4, immunity gain ×2.5 and incoming damage ×0.8. Inheritable; approximately 0.8% of newly generated non-player baseliners. Rarer and more valuable than Uchiha, below Senju. Mutually exclusive with the other ninja bloodlines, including Hyuga; only one can be active.</NS_UzumakiBloodline.description>
+  <NS_UzumakiBloodline.customEffectDescriptions.0>Chakra capacity +1000</NS_UzumakiBloodline.customEffectDescriptions.0>
+  <NS_UzumakiBloodline.customEffectDescriptions.1>Chakra recovery ×4, including while active</NS_UzumakiBloodline.customEffectDescriptions.1>
+  <NS_UzumakiBloodline.customEffectDescriptions.2>Body health ×2.5</NS_UzumakiBloodline.customEffectDescriptions.2>
+  <NS_SenjuBloodline.label>senju bloodline</NS_SenjuBloodline.label>
+  <NS_SenjuBloodline.labelShortAdj>Senju</NS_SenjuBloodline.labelShortAdj>
+  <NS_SenjuBloodline.description>An exceptionally rare hereditary Senju bloodline. +3000 chakra capacity, chakra recovery ×6 even while active, body health ×4, natural wound healing ×12, immunity gain ×4 and incoming damage ×0.5. Automatically heals up to six worst wounds by 2 HP each second, including scars. Regrows at most one missing body part per game day, preserving prostheses; cannot resurrect the dead. Inheritable; approximately 0.2% of newly generated non-player baseliners. Rarest and most valuable of the three. Mutually exclusive with the other ninja bloodlines, including Hyuga; only one can be active.</NS_SenjuBloodline.description>
+  <NS_SenjuBloodline.customEffectDescriptions.0>Chakra capacity +3000</NS_SenjuBloodline.customEffectDescriptions.0>
+  <NS_SenjuBloodline.customEffectDescriptions.1>Chakra recovery ×6, including while active</NS_SenjuBloodline.customEffectDescriptions.1>
+  <NS_SenjuBloodline.customEffectDescriptions.2>Body health ×4</NS_SenjuBloodline.customEffectDescriptions.2>
+  <NS_SenjuBloodline.customEffectDescriptions.3>Heals up to six wounds by 2 HP each second, including scars</NS_SenjuBloodline.customEffectDescriptions.3>
+  <NS_SenjuBloodline.customEffectDescriptions.4>Regrows at most one missing body part per game day</NS_SenjuBloodline.customEffectDescriptions.4>
+  <NS_Bloodline_RikudoFate.label>six paths lineage</NS_Bloodline_RikudoFate.label>
+  <NS_Bloodline_RikudoFate.labelShortAdj>Six Paths</NS_Bloodline_RikudoFate.labelShortAdj>
+  <NS_Bloodline_RikudoFate.description>A rare fused bloodline born from the union of Uchiha and Senju lineages. Combining Indra's ocular prowess with Asura's vitality, it awakens single-tomoe Sharingan between ages 4 and 15, grants innate Hashirama-cell compatibility for Rinnegan awakening with Eternal Mangekyo, and unlocks Wood Release eligibility. Awakens only through breeding. Mutually exclusive with other ninja bloodlines.</NS_Bloodline_RikudoFate.description>
+  <NS_Bloodline_RikudoFate.customEffectDescriptions.0>Chakra capacity +2000, recovery ×5 (including active), body health ×3</NS_Bloodline_RikudoFate.customEffectDescriptions.0>
+  <NS_Bloodline_RikudoFate.customEffectDescriptions.1>Awakens Sharingan between ages 4 and 15; ocular capacity ×1.2, recovery ×1.5, half cost, strain -30%</NS_Bloodline_RikudoFate.customEffectDescriptions.1>
+  <NS_Bloodline_RikudoFate.customEffectDescriptions.2>Innate Hashirama compatibility: Rinnegan awakening from Eternal Mangekyo and Wood Release eligibility</NS_Bloodline_RikudoFate.customEffectDescriptions.2>
+  <NS_Bloodline_RikudoFate.customEffectDescriptions.3>Heals up to 3 wounds by 1.2 HP/s; sage intake ×1.25, bijuu rampage -30%, elemental learning ×1.2</NS_Bloodline_RikudoFate.customEffectDescriptions.3>
+  <NS_Bloodline_SenjuUzumaki.label>forest-vortex sage body</NS_Bloodline_SenjuUzumaki.label>
+  <NS_Bloodline_SenjuUzumaki.labelShortAdj>Sage Body</NS_Bloodline_SenjuUzumaki.labelShortAdj>
+  <NS_Bloodline_SenjuUzumaki.description>A pinnacle sage-body bloodline forged by reuniting Senju and Uzumaki lineages. Confers innate Wood Release, Hashirama compatibility, Uzumaki sealing affinity, vast chakra reserves, accelerated natural energy intake and full wound and limb regeneration. Awakens only through breeding. Mutually exclusive with other ninja bloodlines.</NS_Bloodline_SenjuUzumaki.description>
+  <NS_Bloodline_SenjuUzumaki.customEffectDescriptions.0>Chakra capacity +3500, recovery ×7 (including active), body health ×4.5</NS_Bloodline_SenjuUzumaki.customEffectDescriptions.0>
+  <NS_Bloodline_SenjuUzumaki.customEffectDescriptions.1>Innate Wood Release kekkei genkai, Hashirama compatibility and Uzumaki sealing affinity</NS_Bloodline_SenjuUzumaki.customEffectDescriptions.1>
+  <NS_Bloodline_SenjuUzumaki.customEffectDescriptions.2>Sage natural energy intake ×1.6, bijuu rampage -30%, elemental learning ×1.2</NS_Bloodline_SenjuUzumaki.customEffectDescriptions.2>
+  <NS_Bloodline_SenjuUzumaki.customEffectDescriptions.3>Heals up to 6 wounds by 2 HP/s (including scars); regrows up to 1 missing body part per day</NS_Bloodline_SenjuUzumaki.customEffectDescriptions.3>
+  <NS_Bloodline_UchihaUzumaki.label>crimson seal vessel</NS_Bloodline_UchihaUzumaki.label>
+  <NS_Bloodline_UchihaUzumaki.labelShortAdj>Crimson Seal</NS_Bloodline_UchihaUzumaki.labelShortAdj>
+  <NS_Bloodline_UchihaUzumaki.description>A fused bloodline merging Uchiha ocular power with Uzumaki vitality and sealing aptitude. Awakens single-tomoe Sharingan between ages 4 and 15, halves Mangekyo ocular strain, boosts ocular capacity and recovery, and halves jinchuriki rampage buildup. Awakens only through breeding. Mutually exclusive with other ninja bloodlines.</NS_Bloodline_UchihaUzumaki.description>
+  <NS_Bloodline_UchihaUzumaki.customEffectDescriptions.0>Chakra capacity +1200, recovery ×4 (including active), body health ×2.5</NS_Bloodline_UchihaUzumaki.customEffectDescriptions.0>
+  <NS_Bloodline_UchihaUzumaki.customEffectDescriptions.1>Awakens Sharingan between ages 4 and 15; ocular capacity ×1.35, recovery ×1.5, half cost, strain -50%</NS_Bloodline_UchihaUzumaki.customEffectDescriptions.1>
+  <NS_Bloodline_UchihaUzumaki.customEffectDescriptions.2>Uzumaki sealing affinity; jinchuriki rampage pressure -50%</NS_Bloodline_UchihaUzumaki.customEffectDescriptions.2>
+  <NS_Bloodline_YinYangEyes.label>yin-yang twin dojutsu</NS_Bloodline_YinYangEyes.label>
+  <NS_Bloodline_YinYangEyes.labelShortAdj>Twin Dojutsu</NS_Bloodline_YinYangEyes.labelShortAdj>
+  <NS_Bloodline_YinYangEyes.description>A rare heterochromatic ocular bloodline born from Uchiha and Hyuga parents. Between ages 4 and 15, awakens single-tomoe Sharingan in one natural eye and Byakugan in the other, uniting both clans' ocular and Gentle Fist paths. Awakens only through breeding. Mutually exclusive with other ninja bloodlines.</NS_Bloodline_YinYangEyes.description>
+  <NS_Bloodline_YinYangEyes.customEffectDescriptions.0>Chakra capacity +600, recovery ×2.5 (including active), body health ×1.5</NS_Bloodline_YinYangEyes.customEffectDescriptions.0>
+  <NS_Bloodline_YinYangEyes.customEffectDescriptions.1>Awakens heterochromatic eyes between ages 4 and 15 (Sharingan + Byakugan, preserving existing ocular powers)</NS_Bloodline_YinYangEyes.customEffectDescriptions.1>
+  <NS_Bloodline_YinYangEyes.customEffectDescriptions.2>Uchiha ocular affinity (half cost) and Hyuga heritage; Byakugan range ×1.2, Gentle Fist damage ×1.15</NS_Bloodline_YinYangEyes.customEffectDescriptions.2>
+  <NS_Bloodline_JoganVessel.label>pure eye lineage</NS_Bloodline_JoganVessel.label>
+  <NS_Bloodline_JoganVessel.labelShortAdj>Pure Eye</NS_Bloodline_JoganVessel.labelShortAdj>
+  <NS_Bloodline_JoganVessel.description>A luminous perception bloodline uniting Hyuga Byakugan with Uzumaki chakra. Awakens bilateral Byakugan between ages 4 and 15 with greatly extended range and halved chakra costs, pierces Hidden Mist and enemy infiltration stealth, and inherits Uzumaki sealing affinity. Awakens only through breeding. Mutually exclusive with other ninja bloodlines.</NS_Bloodline_JoganVessel.description>
+  <NS_Bloodline_JoganVessel.customEffectDescriptions.0>Chakra capacity +1000, recovery ×4 (including active), body health ×2.5</NS_Bloodline_JoganVessel.customEffectDescriptions.0>
+  <NS_Bloodline_JoganVessel.customEffectDescriptions.1>Awakens Byakugan between ages 4 and 15; Byakugan range ×1.35, Byakugan &amp; Gentle Fist cost -50%, damage ×1.25</NS_Bloodline_JoganVessel.customEffectDescriptions.1>
+  <NS_Bloodline_JoganVessel.customEffectDescriptions.2>Innate sight: pierces Hidden Mist obscuration and enemy stealth; inherits Uzumaki sealing affinity</NS_Bloodline_JoganVessel.customEffectDescriptions.2>
+  <NS_Bloodline_SageByakugan.label>sage body byakugan</NS_Bloodline_SageByakugan.label>
+  <NS_Bloodline_SageByakugan.labelShortAdj>Sage Byakugan</NS_Bloodline_SageByakugan.labelShortAdj>
+  <NS_Bloodline_SageByakugan.description>A formidable martial bloodline uniting Hyuga Byakugan with Senju physique. Awakens bilateral Byakugan between ages 4 and 15, amplifies Gentle Fist damage, reduces Eight Gates body drain, boosts sage natural energy intake and provides continuous wound healing. Awakens only through breeding. Mutually exclusive with other ninja bloodlines.</NS_Bloodline_SageByakugan.description>
+  <NS_Bloodline_SageByakugan.customEffectDescriptions.0>Chakra capacity +2200, recovery ×5 (including active), body health ×3.5</NS_Bloodline_SageByakugan.customEffectDescriptions.0>
+  <NS_Bloodline_SageByakugan.customEffectDescriptions.1>Awakens Byakugan between ages 4 and 15; Byakugan range ×1.2, Byakugan &amp; Gentle Fist cost -25%, damage ×1.35</NS_Bloodline_SageByakugan.customEffectDescriptions.1>
+  <NS_Bloodline_SageByakugan.customEffectDescriptions.2>Sage intake ×1.25, Eight Gates drain -30%; heals up to 4 wounds by 1.5 HP/s</NS_Bloodline_SageByakugan.customEffectDescriptions.2>
+  <NS_Bloodline_Otsutsuki.label>otsutsuki atavism</NS_Bloodline_Otsutsuki.label>
+  <NS_Bloodline_Otsutsuki.labelShortAdj>Otsutsuki</NS_Bloodline_Otsutsuki.labelShortAdj>
+  <NS_Bloodline_Otsutsuki.description>An extraordinary multi-generation atavistic bloodline triggered when Uchiha, Hyuga, and Senju or Uzumaki lineages converge. Unites heterochromatic twin dojutsu, direct Rinnegan eligibility, innate Wood Release, sage physique, sealing mastery and supreme regeneration. Awakens only through multi-generation breeding. Mutually exclusive with other ninja bloodlines.</NS_Bloodline_Otsutsuki.description>
+  <NS_Bloodline_Otsutsuki.customEffectDescriptions.0>Chakra capacity +5000, recovery ×8 (including active), body health ×5</NS_Bloodline_Otsutsuki.customEffectDescriptions.0>
+  <NS_Bloodline_Otsutsuki.customEffectDescriptions.1>Awakens heterochromatic Sharingan + Byakugan between ages 4 and 15; Rinnegan eligible with Eternal Mangekyo</NS_Bloodline_Otsutsuki.customEffectDescriptions.1>
+  <NS_Bloodline_Otsutsuki.customEffectDescriptions.2>Ocular capacity ×1.5, recovery ×2, cost ×0.4, strain -65%; Byakugan range ×1.35, half cost, Gentle Fist ×1.35, pierces stealth</NS_Bloodline_Otsutsuki.customEffectDescriptions.2>
+  <NS_Bloodline_Otsutsuki.customEffectDescriptions.3>Innate Wood Release, Hashirama compat &amp; sealing affinity; sage intake ×1.8, elemental learning ×1.5, Eight Gates -30%, rampage -60%</NS_Bloodline_Otsutsuki.customEffectDescriptions.3>
+  <NS_Bloodline_Otsutsuki.customEffectDescriptions.4>Heals up to 6 wounds by 2 HP/s (including scars); regrows up to 1 missing body part per day</NS_Bloodline_Otsutsuki.customEffectDescriptions.4>
+  <NS_Recessive_Uchiha.label>recessive uchiha carrier</NS_Recessive_Uchiha.label>
+  <NS_Recessive_Uchiha.labelShortAdj>Uchiha carrier</NS_Recessive_Uchiha.labelShortAdj>
+  <NS_Recessive_Uchiha.description>An unexpressed recessive Uchiha bloodline carrier. Grants no direct stats and costs no metabolism, but enables cross-generation bloodline fusion and Otsutsuki atavism when having children with other shinobi lineages.</NS_Recessive_Uchiha.description>
+  <NS_Recessive_Uchiha.customEffectDescriptions.0>No direct stats or metabolism cost; participates in cross-generation bloodline fusion and Otsutsuki atavism</NS_Recessive_Uchiha.customEffectDescriptions.0>
+  <NS_Recessive_Uzumaki.label>recessive uzumaki carrier</NS_Recessive_Uzumaki.label>
+  <NS_Recessive_Uzumaki.labelShortAdj>Uzumaki carrier</NS_Recessive_Uzumaki.labelShortAdj>
+  <NS_Recessive_Uzumaki.description>An unexpressed recessive Uzumaki bloodline carrier. Grants no direct stats and costs no metabolism, but enables cross-generation bloodline fusion and Otsutsuki atavism when having children with other shinobi lineages.</NS_Recessive_Uzumaki.description>
+  <NS_Recessive_Uzumaki.customEffectDescriptions.0>No direct stats or metabolism cost; participates in cross-generation bloodline fusion and Otsutsuki atavism</NS_Recessive_Uzumaki.customEffectDescriptions.0>
+  <NS_Recessive_Senju.label>recessive senju carrier</NS_Recessive_Senju.label>
+  <NS_Recessive_Senju.labelShortAdj>Senju carrier</NS_Recessive_Senju.labelShortAdj>
+  <NS_Recessive_Senju.description>An unexpressed recessive Senju bloodline carrier. Grants no direct stats and costs no metabolism, but enables cross-generation bloodline fusion and Otsutsuki atavism when having children with other shinobi lineages.</NS_Recessive_Senju.description>
+  <NS_Recessive_Senju.customEffectDescriptions.0>No direct stats or metabolism cost; participates in cross-generation bloodline fusion and Otsutsuki atavism</NS_Recessive_Senju.customEffectDescriptions.0>
+  <NS_Recessive_Hyuga.label>recessive hyuga carrier</NS_Recessive_Hyuga.label>
+  <NS_Recessive_Hyuga.labelShortAdj>Hyuga carrier</NS_Recessive_Hyuga.labelShortAdj>
+  <NS_Recessive_Hyuga.description>An unexpressed recessive Hyuga bloodline carrier. Grants no direct stats and costs no metabolism, but enables cross-generation bloodline fusion and Otsutsuki atavism when having children with other shinobi lineages.</NS_Recessive_Hyuga.description>
+  <NS_Recessive_Hyuga.customEffectDescriptions.0>No direct stats or metabolism cost; participates in cross-generation bloodline fusion and Otsutsuki atavism</NS_Recessive_Hyuga.customEffectDescriptions.0>
+</LanguageData>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RoyalTitleDef Name="NS_ClanRankBase" Abstract="True" MayRequire="Ludeon.RimWorld.Royalty">
+    <tags><li>NS_ClanRank</li></tags>
+    <awardThought>GainedTitle</awardThought>
+    <lostThought>LostTitle</lostThought>
+    <commonality>0</commonality>
+    <changeHeirQuestPoints>1000</changeHeirQuestPoints>
+    <canBeInherited>false</canBeInherited>
+    <allowDignifiedMeditationFocus>false</allowDignifiedMeditationFocus>
+  </RoyalTitleDef>
+  <RoyalTitleDef ParentName="NS_ClanRankBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_ClanRank_Genin</defName>
+    <label>下忍</label>
+    <description>得到氏族正式认可的初阶忍者，开始随队执行基础委托。晋升本级消耗 4 点授衔氏族荣誉。接取晋升任务后立即授予头衔。</description>
+    <seniority>10</seniority>
+    <favorCost>4</favorCost>
+  </RoyalTitleDef>
+  <RoyalTitleDef ParentName="NS_ClanRankBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_ClanRank_Chunin</defName>
+    <label>中忍</label>
+    <description>有独立执行委托经验的忍者，能在行动中带领下忍协作。晋升本级消耗 8 点授衔氏族荣誉。接取晋升任务后立即授予头衔。</description>
+    <seniority>11</seniority>
+    <favorCost>8</favorCost>
+  </RoyalTitleDef>
+  <RoyalTitleDef ParentName="NS_ClanRankBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_ClanRank_SpecialJonin</defName>
+    <label>特别上忍</label>
+    <description>在追踪、医疗、情报或其他专长上取得认可的忍者。晋升本级消耗 12 点授衔氏族荣誉。接取晋升任务后立即授予头衔。</description>
+    <seniority>12</seniority>
+    <favorCost>12</favorCost>
+  </RoyalTitleDef>
+  <RoyalTitleDef ParentName="NS_ClanRankBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_ClanRank_Jonin</defName>
+    <label>上忍</label>
+    <description>能独立应对高危委托并指挥小队的资深忍者。晋升本级消耗 18 点授衔氏族荣誉。授衔人抵达后举行晋升仪式，无需接见厅。</description>
+    <seniority>13</seniority>
+    <favorCost>18</favorCost>
+  </RoyalTitleDef>
+  <RoyalTitleDef ParentName="NS_ClanRankBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_ClanRank_EliteJonin</defName>
+    <label>精英上忍</label>
+    <description>凭多次重大功绩获氏族认可的上忍，常在关键行动中担任主力。晋升本级消耗 25 点授衔氏族荣誉。授衔人抵达后举行晋升仪式，无需接见厅。</description>
+    <seniority>14</seniority>
+    <favorCost>25</favorCost>
+  </RoyalTitleDef>
+  <RoyalTitleDef ParentName="NS_ClanRankBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_ClanRank_LesserKage</defName>
+    <label>弱影</label>
+    <description>战绩已达到影级门槛的忍者，足以承担关系氏族安危的任务。晋升本级消耗 35 点授衔氏族荣誉。授衔人抵达后举行晋升仪式，无需接见厅。</description>
+    <seniority>15</seniority>
+    <favorCost>35</favorCost>
+  </RoyalTitleDef>
+  <RoyalTitleDef ParentName="NS_ClanRankBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_ClanRank_Kage</defName>
+    <label>影</label>
+    <description>由氏族授予的影级头衔，表彰足以左右重大战局的功绩。晋升本级消耗 50 点授衔氏族荣誉。授衔人抵达后举行晋升仪式，无需接见厅。</description>
+    <seniority>16</seniority>
+    <favorCost>50</favorCost>
+  </RoyalTitleDef>
+  <RoyalTitleDef ParentName="NS_ClanRankBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_ClanRank_GreaterKage</defName>
+    <label>强影</label>
+    <description>功绩与声望卓著的影级忍者，常在涉及多个聚落的行动中担任主力。晋升本级消耗 70 点授衔氏族荣誉。授衔人抵达后举行晋升仪式，无需接见厅。</description>
+    <seniority>17</seniority>
+    <favorCost>70</favorCost>
+  </RoyalTitleDef>
+  <RoyalTitleDef ParentName="NS_ClanRankBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_ClanRank_SuperKage</defName>
+    <label>超影</label>
+    <description>三大氏族授予忍者的最高头衔，表彰足以改变忍界局势的功绩。晋升本级消耗 95 点授衔氏族荣誉。授衔人抵达后举行晋升仪式，无需接见厅。</description>
+    <seniority>18</seniority>
+    <favorCost>95</favorCost>
+  </RoyalTitleDef>
+</Defs>

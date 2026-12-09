@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <QuestScriptDef MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_ClanPromotionCeremony</defName>
+    <rootSelectionWeight>0</rootSelectionWeight>
+    <questNameRules><rulesStrings><li>questName->Clan promotion</li></rulesStrings></questNameRules>
+    <questDescriptionRules><rulesStrings><li>questDescription->A clan envoy will arrive to conduct the promotion.</li></rulesStrings></questDescriptionRules>
+    <root Class="QuestNode_Root_BestowingCeremony" />
+  </QuestScriptDef>
+  <QuestScriptDef MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_ClanInstantPromotion</defName>
+    <rootSelectionWeight>0</rootSelectionWeight>
+    <questNameRules><rulesStrings><li>questName->Clan promotion</li></rulesStrings></questNameRules>
+    <questDescriptionRules><rulesStrings><li>questDescription->Accept the new rank from the clan.</li></rulesStrings></questDescriptionRules>
+    <root Class="NinjutsuSystem.QuestNode_ClanInstantPromotion" />
+  </QuestScriptDef>
+</Defs>

@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="utf-8"?><Defs><HediffDef><defName>SC_ChibakuCaptiveRelations</defName><label>地爆天星封印记录</label><description>保存被封印者原有的派系身份，解除封印后恢复。</description><hediffClass>SharinganCybernetics.Hediff_ChibakuCaptiveRelations</hediffClass><isBad>false</isBad></HediffDef></Defs>

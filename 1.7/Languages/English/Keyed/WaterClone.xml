@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NWC_Name>Water Clone</NWC_Name>
+  <NWC_RequiresWater>Stand in natural water or an active water-ninjutsu field. Current terrain: {0}.</NWC_RequiresWater>
+  <NWC_Busy>Already preparing clones. Wait for the current cast.</NWC_Busy>
+  <NWC_NeedChakra>Requires at least {0} chakra, including the original reserve.</NWC_NeedChakra>
+  <NWC_NoSpace>No free water cell nearby for a clone.</NWC_NoSpace>
+  <NWC_WaterLanding>Water clones can only land on a free water cell.</NWC_WaterLanding>
+  <NWC_NotReady>The caster must be alive, standing and present on the map.</NWC_NotReady>
+  <NWC_UnknownTerrain>unknown terrain</NWC_UnknownTerrain>
+</LanguageData>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NSTI_Title224>购买尾兽情报</NSTI_Title224>
+  <NSTI_Help224>支付 {0} 两购买指定尾兽的踪迹，生成可接受的尾兽任务。</NSTI_Help224>
+  <NSTI_Intro224>每份情报 {0} 两；当前可用 {1} 两。选择目标后确认付款，前往任务地点寻找尾兽。已有任务、已封印或尚未复苏的尾兽不会重复出售情报。任务生成失败不收费。</NSTI_Intro224>
+  <NSTI_Buy224>购买 {0} 的情报（{1} 两）</NSTI_Buy224>
+  <NSTI_Confirm224>支付 {1} 两购买 {0} 的踪迹？付款成功后，任务栏将出现对应尾兽任务。</NSTI_Confirm224>
+  <NSTI_Success224>已取得 {0} 的情报，请到任务栏查看。</NSTI_Success224>
+  <NSTI_NoHome224>请在玩家殖民地的悬赏榜购买情报。</NSTI_NoHome224>
+  <NSTI_Busy224>正在处理另一笔情报交易。</NSTI_Busy224>
+  <NSTI_Failed224>未能找到可靠的任务地点，未收取情报费。</NSTI_Failed224>
+  <NSTI_Reserved224>已有这只尾兽的任务，请查看任务栏。</NSTI_Reserved224>
+  <NSTI_Occupied224>这只尾兽已现身或已被封印，无法重复购买。</NSTI_Occupied224>
+  <NSTI_Reforming224>这只尾兽尚在复苏，暂时没有可靠情报。</NSTI_Reforming224>
+  <NSTI_Money224>可用的两不足。</NSTI_Money224>
+</LanguageData>

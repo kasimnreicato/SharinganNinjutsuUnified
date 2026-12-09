@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NE214_InnerTrauma>自身遭受强烈精神冲击或被击倒</NE214_InnerTrauma>
+  <NE214_FriendInjured>目睹{0}受到重伤</NE214_FriendInjured>
+  <NE214_FriendDowned>目睹{0}倒地</NE214_FriendDowned>
+  <NE214_EvolutionSettings>默认通过重伤、倒地与精神冲击觉醒；可开启击杀一路进化，双眼共用击杀池。</NE214_EvolutionSettings>
+  <NE214_ForeignEyeHelp>非宇智波血脉持有写轮眼：最大查克拉−30%，心情−5；多只眼睛不重复扣除。</NE214_ForeignEyeHelp>
+  <NE214_AutoTalk>自动尾兽交流</NE214_AutoTalk>
+  <NE214_AutoTalkHelp>空闲且状态良好时，自动与体内尾兽交流。遵守每日交流冷却，不打断手动命令、睡眠或附近的战斗。</NE214_AutoTalkHelp>
+  <NE214_BuildingDamage>允许忍术对建筑造成伤害</NE214_BuildingDamage>
+  <NE214_DamageHelp>仅调整本模组忍术和忍具造成的伤害，适用于敌我双方。关闭后墙体仍能阻挡攻击。</NE214_DamageHelp>
+  <NE214_BuildingMultiplier>对建筑伤害倍率</NE214_BuildingMultiplier>
+  <NE214_HumanMultiplier>对人类及类人种族伤害倍率</NE214_HumanMultiplier>
+  <NE214_MechMultiplier>对机械族伤害倍率</NE214_MechMultiplier>
+  <NE214_ScrollName>卷轴：{0}</NE214_ScrollName>
+  <NE214_LibraryUnavailable>当前无法在封印之书学习</NE214_LibraryUnavailable>
+  <NE214_LibraryUnreachable>无法抵达封印之书</NE214_LibraryUnreachable>
+  <NE214_LibraryStudy>学习柜内忍术</NE214_LibraryStudy>
+  <NE214_LibraryHelp>存放 10 张 D–A 级五遁卷轴。安排忍者修炼可自动研习。柜内卷轴可复用，其余卷轴需另行研习。</NE214_LibraryHelp>
+  <NE214_SelectStudent>选择学员</NE214_SelectStudent>
+  <NE214_LibraryEmpty>柜内尚无合格卷轴。请在储存设置中允许卷轴，再由小人搬入。</NE214_LibraryEmpty>
+</LanguageData>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NS_ClanHonorReward>+{0} clan honor per squad member</NS_ClanHonorReward>
+  <NS_ClanPromotionTitle>{0}'s promotion to {1}</NS_ClanPromotionTitle>
+  <NS_ClanBestowingDescription>{0} recognizes {1}'s service and is ready to confer the rank of {2}.\n\nA clan envoy and escort will arrive by shuttle. Speak to the envoy after arrival to hold the ceremony. No throne room is required.\n\nPromotion costs {3} honor with this clan. Attendees may gain mood and the recipient may earn additional honor.</NS_ClanBestowingDescription>
+  <NS_ClanInstantDescription>{0} recognizes {1}'s service and offers the rank of {2}.\n\nAccept the quest to receive this rank immediately. It costs {3} honor with this clan.</NS_ClanInstantDescription>
+  <NS_ClanPromotionUnavailable>The recipient is currently ineligible for the offered rank.</NS_ClanPromotionUnavailable>
+</LanguageData>

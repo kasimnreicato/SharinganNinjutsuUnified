@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs><StatDef><defName>NS_SteamAccuracyFactor</defName><label>蒸汽射击系数</label><description>蒸汽对最终射击准度的影响。</description><category>PawnCombat</category><defaultBaseValue>1</defaultBaseValue><hideAtValue>1</hideAtValue><toStringStyle>PercentZero</toStringStyle><minValue>0</minValue><maxValue>1</maxValue></StatDef></Defs>

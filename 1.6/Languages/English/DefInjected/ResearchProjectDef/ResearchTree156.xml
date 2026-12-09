@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NSR_Basics.label>Ninja basic training</NSR_Basics.label>
+  <NSR_Basics.description>Unlock chakra training spots and taijutsu training posts.</NSR_Basics.description>
+  <NSR_Commissions.label>Ninja commission system</NSR_Commissions.label>
+  <NSR_Commissions.description>Unlock bounty boards and ninja caravan contacts.</NSR_Commissions.description>
+  <NSR_ChakraTheory1.label>Chakra theory 1</NSR_ChakraTheory1.label>
+  <NSR_ChakraTheory1.description>Chakra facility training speed +15%.</NSR_ChakraTheory1.description>
+  <NSR_ChakraTheory2.label>Chakra theory 2</NSR_ChakraTheory2.label>
+  <NSR_ChakraTheory2.description>Chakra facility training speed +30% total.</NSR_ChakraTheory2.description>
+  <NSR_ChakraTheory3.label>Chakra theory 3</NSR_ChakraTheory3.label>
+  <NSR_ChakraTheory3.description>Chakra facility training speed +50% total.</NSR_ChakraTheory3.description>
+  <NSR_DeepTraining1.label>Advanced chakra training 1</NSR_DeepTraining1.label>
+  <NSR_DeepTraining1.description>Daily chakra training allowance +2, earned by facility training.</NSR_DeepTraining1.description>
+  <NSR_DeepTraining2.label>Advanced chakra training 2</NSR_DeepTraining2.label>
+  <NSR_DeepTraining2.description>Daily chakra training allowance +4 total.</NSR_DeepTraining2.description>
+  <NSR_DeepTraining3.label>Advanced chakra training 3</NSR_DeepTraining3.label>
+  <NSR_DeepTraining3.description>Daily chakra training allowance +6 total.</NSR_DeepTraining3.description>
+  <NSR_Taijutsu1.label>Taijutsu course 1</NSR_Taijutsu1.label>
+  <NSR_Taijutsu1.description>Post training speed +15%; daily body allowance +1.</NSR_Taijutsu1.description>
+  <NSR_Taijutsu2.label>Taijutsu course 2</NSR_Taijutsu2.label>
+  <NSR_Taijutsu2.description>Post training speed +30%; daily body allowance +2 total.</NSR_Taijutsu2.description>
+  <NSR_Taijutsu3.label>Taijutsu course 3</NSR_Taijutsu3.label>
+  <NSR_Taijutsu3.description>Post training speed +50%; daily body allowance +3 total.</NSR_Taijutsu3.description>
+  <NSR_Medical1.label>Chakra medicine 1</NSR_Medical1.label>
+  <NSR_Medical1.description>Understanding: Mystic Palm restores up to 18 on one ordinary injury; 9 without this research.</NSR_Medical1.description>
+  <NSR_Medical2.label>Chakra medicine 2</NSR_Medical2.label>
+  <NSR_Medical2.description>Mastery: treat up to three ordinary injuries, up to 18 each.</NSR_Medical2.description>
+  <NSR_Medical3.label>Chakra medicine 3</NSR_Medical3.label>
+  <NSR_Medical3.description>Perfection: fully heal ordinary injuries, paying additional chakra by healing amount. No limb regrowth, permanent scars or diseases.</NSR_Medical3.description>
+  <SC_SharinganCybernetics.label>Sharingan mechanism analysis</SC_SharinganCybernetics.label>
+  <SC_SharinganCybernetics.description>Unlock harvesting and implant surgery for this eye tier. Requires a physical eye.</SC_SharinganCybernetics.description>
+  <NSR_DoubleTomoe.label>Double-tomoe technology</NSR_DoubleTomoe.label>
+  <NSR_DoubleTomoe.description>Unlock harvesting and implant surgery for this eye tier. Requires a physical eye.</NSR_DoubleTomoe.description>
+  <NSR_TripleTomoe.label>Triple-tomoe technology</NSR_TripleTomoe.label>
+  <NSR_TripleTomoe.description>Unlock harvesting and implant surgery for this eye tier. Requires a physical eye.</NSR_TripleTomoe.description>
+  <SC_MangekyoCybernetics.label>Mangekyo ocular architecture</SC_MangekyoCybernetics.label>
+  <SC_MangekyoCybernetics.description>Unlock harvesting and implant surgery for this eye tier. Requires a physical eye.</SC_MangekyoCybernetics.description>
+  <NSR_EternalMangekyo.label>Eternal Mangekyo fusion</NSR_EternalMangekyo.label>
+  <NSR_EternalMangekyo.description>Unlock harvesting and implant surgery for this eye tier. Requires a physical eye.</NSR_EternalMangekyo.description>
+  <NSR_Rinnegan.label>Rinnegan mechanism analysis</NSR_Rinnegan.label>
+  <NSR_Rinnegan.description>Unlock harvesting and implant surgery for this eye tier. Requires a physical eye.</NSR_Rinnegan.description>
+  <NSR_OcularCapacity1.label>Ocular reserve research 1</NSR_OcularCapacity1.label>
+  <NSR_OcularCapacity1.description>Ocular capacity +10%.</NSR_OcularCapacity1.description>
+  <NSR_OcularCapacity2.label>Ocular reserve research 2</NSR_OcularCapacity2.label>
+  <NSR_OcularCapacity2.description>Ocular capacity +20% total.</NSR_OcularCapacity2.description>
+  <NSR_OcularCapacity3.label>Ocular reserve research 3</NSR_OcularCapacity3.label>
+  <NSR_OcularCapacity3.description>Ocular capacity +30% total.</NSR_OcularCapacity3.description>
+  <NSR_Bookkeeping1.label>Ninja bookkeeping 1</NSR_Bookkeeping1.label>
+  <NSR_Bookkeeping1.description>Task gross cash +2% total before the 20% wage. Deposits and captive hand-ins excluded.</NSR_Bookkeeping1.description>
+  <NSR_Bookkeeping2.label>Ninja bookkeeping 2</NSR_Bookkeeping2.label>
+  <NSR_Bookkeeping2.description>Task gross cash +4% total before the 20% wage. Deposits and captive hand-ins excluded.</NSR_Bookkeeping2.description>
+  <NSR_Bookkeeping3.label>Ninja bookkeeping 3</NSR_Bookkeeping3.label>
+  <NSR_Bookkeeping3.description>Task gross cash +6% total before the 20% wage. Deposits and captive hand-ins excluded.</NSR_Bookkeeping3.description>
+  <NSR_Bookkeeping4.label>Ninja bookkeeping 4</NSR_Bookkeeping4.label>
+  <NSR_Bookkeeping4.description>Task gross cash +8% total before the 20% wage. Deposits and captive hand-ins excluded.</NSR_Bookkeeping4.description>
+  <NSR_Bookkeeping5.label>Ninja bookkeeping 5</NSR_Bookkeeping5.label>
+  <NSR_Bookkeeping5.description>Task gross cash +10% total before the 20% wage. Deposits and captive hand-ins excluded.</NSR_Bookkeeping5.description>
+  <NSR_Negotiation1.label>Negotiation research 1</NSR_Negotiation1.label>
+  <NSR_Negotiation1.description>Task goodwill +20%; goods purchased in ryo cost 3% less. Exchange rate unchanged.</NSR_Negotiation1.description>
+  <NSR_Negotiation2.label>Negotiation research 2</NSR_Negotiation2.label>
+  <NSR_Negotiation2.description>Task goodwill +40%; ryo goods discount 5% total. Exchange rate unchanged.</NSR_Negotiation2.description>
+  <NSR_Intelligence1.label>Intelligence gathering 1</NSR_Intelligence1.label>
+  <NSR_Intelligence1.description>Unlocked high-tier extra-offer weight +10%; reveal headcount and weapon composition.</NSR_Intelligence1.description>
+  <NSR_Intelligence2.label>Intelligence gathering 2</NSR_Intelligence2.label>
+  <NSR_Intelligence2.description>High-tier extra-offer weight +20% total; also reveal technique and advanced-eye intelligence.</NSR_Intelligence2.description>
+  <NSR_BountySystem1.label>Bounty system understanding 1</NSR_BountySystem1.label>
+  <NSR_BountySystem1.description>Independent rogue captive hand-in reward +10%. Once per captive.</NSR_BountySystem1.description>
+  <NSR_BountySystem2.label>Bounty system understanding 2</NSR_BountySystem2.label>
+  <NSR_BountySystem2.description>Independent rogue captive reward +20% total. Kill tasks still require kills.</NSR_BountySystem2.description>
+  <NSR_AwayLogistics1.label>Squad logistics 1</NSR_AwayLogistics1.label>
+  <NSR_AwayLogistics1.description>Gathering, delivery, escort and work duration -5%. Team score remains additive.</NSR_AwayLogistics1.description>
+  <NSR_AwayLogistics2.label>Squad logistics 2</NSR_AwayLogistics2.label>
+  <NSR_AwayLogistics2.description>Away task duration -10% total. Team score remains additive.</NSR_AwayLogistics2.description>
+  <NSR_ToolImprovement1.label>Tactical tool improvement 1</NSR_ToolImprovement1.label>
+  <NSR_ToolImprovement1.description>Smoke duration +25%; flash blindness duration +20%. Stun unchanged.</NSR_ToolImprovement1.description>
+  <NSR_ToolImprovement2.label>Tactical tool improvement 2</NSR_ToolImprovement2.label>
+  <NSR_ToolImprovement2.description>Smoke duration +40%; blindness duration +40% total. Stun unchanged.</NSR_ToolImprovement2.description>
+  <NSR_Recovery1.label>Chakra recuperation 1</NSR_Recovery1.label>
+  <NSR_Recovery1.description>Out-of-combat chakra recovery +10%.</NSR_Recovery1.description>
+  <NSR_Recovery2.label>Chakra recuperation 2</NSR_Recovery2.label>
+  <NSR_Recovery2.description>Out-of-combat chakra recovery +20% total.</NSR_Recovery2.description>
+  <NSR_OcularTolerance1.label>Ocular tolerance 1</NSR_OcularTolerance1.label>
+  <NSR_OcularTolerance1.description>Mangekyo blindness accumulation -10%; blindness remains possible.</NSR_OcularTolerance1.description>
+  <NSR_OcularTolerance2.label>Ocular tolerance 2</NSR_OcularTolerance2.label>
+  <NSR_OcularTolerance2.description>Mangekyo blindness accumulation -20% total; blindness remains possible.</NSR_OcularTolerance2.description>
+</LanguageData>

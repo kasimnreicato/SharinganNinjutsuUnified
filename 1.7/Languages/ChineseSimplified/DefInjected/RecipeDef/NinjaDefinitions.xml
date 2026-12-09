@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NS_MakeSoldierPill.description>用30个素食原料和30个肉类制作1颗兵粮丸。</NS_MakeSoldierPill.description>
+  <NS_MakeSoldierPill.jobString>正在制作兵粮丸。</NS_MakeSoldierPill.jobString>
+  <NS_MakeSoldierPill.label>制作兵粮丸</NS_MakeSoldierPill.label>
+  <NS_MakeSoldierPillBulk.description>用150个素食原料和150个肉类制作5颗兵粮丸。</NS_MakeSoldierPillBulk.description>
+  <NS_MakeSoldierPillBulk.jobString>正在制作五颗兵粮丸。</NS_MakeSoldierPillBulk.jobString>
+  <NS_MakeSoldierPillBulk.label>制作兵粮丸 ×5</NS_MakeSoldierPillBulk.label>
+  <SC_EvolveRinnegan.description>逐眼改造永恒万花筒。若该眼继承了天照，生成的轮回眼将永久解锁天手力。</SC_EvolveRinnegan.description>
+  <SC_EvolveRinnegan.jobString>正在进行轮回眼进化手术。</SC_EvolveRinnegan.jobString>
+  <SC_EvolveRinnegan.label>将永恒万花筒进化为轮回眼</SC_EvolveRinnegan.label>
+  <SC_FuseBloodMangekyoEye.description>将从血亲同一侧眼窝取下的万花筒植入空眼窝，使自身保留的万花筒与血亲瞳力融合，双眼进化为永恒万花筒。</SC_FuseBloodMangekyoEye.description>
+  <SC_FuseBloodMangekyoEye.jobString>正在融合血亲万花筒写轮眼。</SC_FuseBloodMangekyoEye.jobString>
+  <SC_FuseBloodMangekyoEye.label>融合血亲万花筒写轮眼</SC_FuseBloodMangekyoEye.label>
+  <SC_InstallHashiramaCells.description>将稳定化柱间细胞植入宿主体内，获得极强再生能力。</SC_InstallHashiramaCells.description>
+  <SC_InstallHashiramaCells.jobString>正在植入柱间细胞。</SC_InstallHashiramaCells.jobString>
+  <SC_InstallHashiramaCells.label>植入柱间细胞义体</SC_InstallHashiramaCells.label>
+  <SC_InstallRinneganEye.description>将摘取的轮回眼植入眼窝。</SC_InstallRinneganEye.description>
+  <SC_InstallRinneganEye.jobString>正在植入轮回眼。</SC_InstallRinneganEye.jobString>
+  <SC_InstallRinneganEye.label>植入轮回眼义体</SC_InstallRinneganEye.label>
+  <SC_MakeHashiramaCells.description>使用极其昂贵的先进材料培育并稳定柱间细胞。</SC_MakeHashiramaCells.description>
+  <SC_MakeHashiramaCells.jobString>正在培育柱间细胞义体。</SC_MakeHashiramaCells.jobString>
+  <SC_MakeHashiramaCells.label>培育柱间细胞义体</SC_MakeHashiramaCells.label>
+</LanguageData>

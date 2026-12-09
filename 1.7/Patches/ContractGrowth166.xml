@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- 伤害在Thing.TakeDamage统一处理，此处只修饰DPS显示和实际移动速度。 -->
+  <Operation Class="PatchOperationSequence"><operations>
+    <li Class="PatchOperationConditional"><xpath>Defs/StatDef[defName="MeleeDPS"]/parts</xpath>
+      <nomatch Class="PatchOperationAdd"><xpath>Defs/StatDef[defName="MeleeDPS"]</xpath><value><parts /></value></nomatch>
+    </li>
+    <li Class="PatchOperationAdd"><xpath>Defs/StatDef[defName="MeleeDPS"]/parts</xpath><value><li Class="NinjutsuSystem.StatPart_ContractGrowth166"><kind>damage</kind></li></value></li>
+    <li Class="PatchOperationAdd"><xpath>Defs/StatDef[defName="MoveSpeed"]/parts</xpath><value><li Class="NinjutsuSystem.StatPart_ContractGrowth166"><kind>speed</kind></li></value></li>
+  </operations></Operation>
+</Patch>

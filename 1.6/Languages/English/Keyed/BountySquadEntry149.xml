@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NBC_UnknownMember149>unknown member</NBC_UnknownMember149>
+  <NBC_EntryNoRoster149>This mission has no assigned squad. Entry denied.</NBC_EntryNoRoster149>
+  <NBC_EntryRoster149>Use exactly the squad selected when accepting: {0}.</NBC_EntryRoster149>
+  <NBC_EntryMissing149>Missing: {0}</NBC_EntryMissing149>
+  <NBC_EntryExtra149>Not assigned: {0}</NBC_EntryExtra149>
+  <NBC_EntryUnknown149>Mission record unavailable. Entry denied.</NBC_EntryUnknown149>
+  <NBC_EntryWorldFallback149>Mission squad mismatch. The passengers and cargo remain together in a world caravan.</NBC_EntryWorldFallback149>
+  <NBC_EntryAssigned149>Assigned squad: {0}</NBC_EntryAssigned149>
+</LanguageData>

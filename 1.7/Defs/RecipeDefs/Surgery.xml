@@ -1,0 +1,301 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <RecipeDef Name="SC_InstallEyeBase" ParentName="SurgeryInstallBodyPartArtificialBase" Abstract="True">
+    <workerClass>SharinganCybernetics.Recipe_InstallSharinganEye</workerClass>
+    <workAmount>2500</workAmount>
+    <anesthetize>true</anesthetize>
+    <workSkill>Medicine</workSkill>
+    <appliedOnFixedBodyParts>
+      <li>Eye</li>
+    </appliedOnFixedBodyParts>
+    <ingredients>
+      <li>
+        <filter>
+          <categories>
+            <li>Medicine</li>
+          </categories>
+        </filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
+    <defName>SC_InstallHashiramaCells</defName>
+    <label>植入柱间细胞义体</label>
+    <description>将稳定化柱间细胞植入宿主体内，获得极强再生能力。</description>
+    <jobString>正在植入柱间细胞。</jobString>
+    <workerClass>SharinganCybernetics.Recipe_InstallHashiramaCells</workerClass>
+    <addsHediff>SC_HashiramaCellsHediff</addsHediff>
+    <appliedOnFixedBodyParts>
+      <li>Torso</li>
+    </appliedOnFixedBodyParts>
+    <researchPrerequisite>SC_HashiramaCellsResearch</researchPrerequisite>
+    <workAmount>8000</workAmount>
+    <skillRequirements>
+      <Medicine>16</Medicine>
+    </skillRequirements>
+    <ingredients Inherit="False">
+      <li>
+        <filter>
+          <thingDefs>
+            <li>SC_HashiramaCells</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>MedicineUltratech</li>
+          </thingDefs>
+        </filter>
+        <count>4</count>
+      </li>
+    </ingredients>
+  </RecipeDef>
+  <RecipeDef ParentName="SC_InstallEyeBase">
+    <defName>SC_InstallSingleTomoeEye</defName>
+    <label>install single-tomoe sharingan eye</label>
+    <description>Install a single-tomoe sharingan implant in one eye socket.</description>
+    <jobString>Installing a single-tomoe sharingan eye.</jobString>
+    <addsHediff>SC_SingleTomoeHediff</addsHediff>
+    <researchPrerequisite>SC_SharinganCybernetics</researchPrerequisite>
+    <skillRequirements>
+      <Medicine>6</Medicine>
+    </skillRequirements>
+    <ingredients Inherit="False">
+      <li>
+        <filter>
+          <thingDefs>
+            <li>SC_SingleTomoeEye</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter>
+          <categories>
+            <li>Medicine</li>
+          </categories>
+        </filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+  </RecipeDef>
+  <RecipeDef ParentName="SC_InstallEyeBase">
+    <defName>SC_InstallDoubleTomoeEye</defName>
+    <label>install double-tomoe sharingan eye</label>
+    <description>Install a double-tomoe sharingan implant in one eye socket.</description>
+    <jobString>Installing a double-tomoe sharingan eye.</jobString>
+    <addsHediff>SC_DoubleTomoeHediff</addsHediff>
+    <researchPrerequisite>NSR_DoubleTomoe</researchPrerequisite>
+    <skillRequirements>
+      <Medicine>8</Medicine>
+    </skillRequirements>
+    <ingredients Inherit="False">
+      <li>
+        <filter>
+          <thingDefs>
+            <li>SC_DoubleTomoeEye</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter>
+          <categories>
+            <li>Medicine</li>
+          </categories>
+        </filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+  </RecipeDef>
+  <RecipeDef ParentName="SC_InstallEyeBase">
+    <defName>SC_InstallTripleTomoeEye</defName>
+    <label>install triple-tomoe sharingan eye</label>
+    <description>Install a triple-tomoe sharingan implant in one eye socket.</description>
+    <jobString>Installing a triple-tomoe sharingan eye.</jobString>
+    <addsHediff>SC_TripleTomoeHediff</addsHediff>
+    <researchPrerequisite>NSR_TripleTomoe</researchPrerequisite>
+    <skillRequirements>
+      <Medicine>10</Medicine>
+    </skillRequirements>
+    <ingredients Inherit="False">
+      <li>
+        <filter>
+          <thingDefs>
+            <li>SC_TripleTomoeEye</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter>
+          <categories>
+            <li>Medicine</li>
+          </categories>
+        </filter>
+        <count>3</count>
+      </li>
+    </ingredients>
+  </RecipeDef>
+  <RecipeDef ParentName="SC_InstallEyeBase">
+    <defName>SC_InstallMangekyoEye</defName>
+    <label>install mangekyo sharingan eye</label>
+    <description>Install a mangekyo sharingan implant in one eye socket.</description>
+    <jobString>Installing a mangekyo sharingan eye.</jobString>
+    <addsHediff>SC_MangekyoHediff</addsHediff>
+    <workerClass>SharinganCybernetics.Recipe_InstallMangekyoEye</workerClass>
+    <researchPrerequisite>SC_MangekyoCybernetics</researchPrerequisite>
+    <skillRequirements>
+      <Medicine>12</Medicine>
+    </skillRequirements>
+    <ingredients Inherit="False">
+      <li>
+        <filter>
+          <thingDefs>
+            <li>SC_MangekyoEye</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter>
+          <categories>
+            <li>Medicine</li>
+          </categories>
+        </filter>
+        <count>4</count>
+      </li>
+    </ingredients>
+  </RecipeDef>
+  <RecipeDef ParentName="SC_InstallEyeBase">
+    <defName>SC_InstallEternalMangekyoEye</defName>
+    <label>install eternal mangekyo sharingan eye</label>
+    <description>Transplant an existing eternal mangekyo eye, preserving its inherited techniques.</description>
+    <jobString>Installing an eternal mangekyo eye.</jobString>
+    <addsHediff>SC_EternalMangekyoHediff</addsHediff>
+    <workerClass>SharinganCybernetics.Recipe_InstallMangekyoEye</workerClass>
+    <researchPrerequisite>NSR_EternalMangekyo</researchPrerequisite>
+    <skillRequirements>
+      <Medicine>15</Medicine>
+    </skillRequirements>
+    <ingredients Inherit="False">
+      <li>
+        <filter>
+          <thingDefs>
+            <li>SC_EternalMangekyoEye</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter>
+          <categories>
+            <li>Medicine</li>
+          </categories>
+        </filter>
+        <count>5</count>
+      </li>
+    </ingredients>
+  </RecipeDef>
+  <RecipeDef ParentName="SC_InstallEyeBase">
+    <defName>SC_FuseBloodMangekyoEye</defName>
+    <label>融合血亲万花筒写轮眼</label>
+    <description>将从血亲同一侧眼窝取下的万花筒植入空眼窝，使自身保留的万花筒与血亲瞳力融合，双眼进化为永恒万花筒。</description>
+    <jobString>正在融合血亲万花筒写轮眼。</jobString>
+    <workerClass>SharinganCybernetics.Recipe_FuseBloodMangekyo</workerClass>
+    <addsHediff>SC_MangekyoHediff</addsHediff>
+    <researchPrerequisite>NSR_EternalMangekyo</researchPrerequisite>
+    <skillRequirements>
+      <Medicine>15</Medicine>
+    </skillRequirements>
+    <ingredients Inherit="False">
+      <li>
+        <filter>
+          <thingDefs>
+            <li>SC_MangekyoEye</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter>
+          <categories>
+            <li>Medicine</li>
+          </categories>
+        </filter>
+        <count>5</count>
+      </li>
+    </ingredients>
+  </RecipeDef>
+  <RecipeDef ParentName="SC_InstallEyeBase">
+    <defName>SC_EvolveRinnegan</defName>
+    <label>将万花筒进化为轮回眼</label>
+    <description>逐眼改造万花筒或永恒万花筒（需具备柱间细胞或千手兼容血统）。若该眼继承了天照，生成的轮回眼将永久解锁天手力。</description>
+    <jobString>正在进行轮回眼进化手术。</jobString>
+    <workerClass>SharinganCybernetics.Recipe_EvolveRinnegan</workerClass>
+    <addsHediff>SC_RinneganHediff</addsHediff>
+    <researchPrerequisite>NSR_Rinnegan</researchPrerequisite>
+    <skillRequirements>
+      <Medicine>18</Medicine>
+    </skillRequirements>
+    <ingredients Inherit="False">
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentSpacer</li>
+          </thingDefs>
+        </filter>
+        <count>4</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Plasteel</li>
+          </thingDefs>
+        </filter>
+        <count>30</count>
+      </li>
+      <li>
+        <filter>
+          <categories>
+            <li>Medicine</li>
+          </categories>
+        </filter>
+        <count>6</count>
+      </li>
+    </ingredients>
+  </RecipeDef>
+  <RecipeDef ParentName="SC_InstallEyeBase">
+    <defName>SC_InstallRinneganEye</defName>
+    <label>植入轮回眼义体</label>
+    <description>将摘取的轮回眼植入眼窝。</description>
+    <jobString>正在植入轮回眼。</jobString>
+    <addsHediff>SC_RinneganHediff</addsHediff>
+    <workerClass>SharinganCybernetics.Recipe_InstallRinneganEye</workerClass>
+    <researchPrerequisite>NSR_Rinnegan</researchPrerequisite>
+    <skillRequirements>
+      <Medicine>18</Medicine>
+    </skillRequirements>
+    <ingredients Inherit="False">
+      <li>
+        <filter>
+          <thingDefs>
+            <li>SC_RinneganEye</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter>
+          <categories>
+            <li>Medicine</li>
+          </categories>
+        </filter>
+        <count>5</count>
+      </li>
+    </ingredients>
+  </RecipeDef>
+</Defs>

@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NS_TailedBeastManifestation.questNameRules.rulesStrings.0>questName-&gt;尾兽现身：[beastName]</NS_TailedBeastManifestation.questNameRules.rulesStrings.0>
+  <NS_TailedBeastManifestation.questDescriptionRules.rulesStrings.0>questDescription-&gt;据点附近发现了[beastName]。接受任务，前往标记的独立地图；每个任务只有一只尾兽。\n\n无法驯服，驯服或攻击会引发暴走。尾兽普攻有范围伤害，移速快、生命力强。使用万花筒及以上写轮眼幻术控制，再以四象封印选择尾兽6格内的己方人类宿主。封印成功后任务完成。\n\n尾兽本体死亡后，查克拉会在15天内重新凝聚，随后自动出现对应尾兽任务。尸体有死亡时间时，旧档按原死亡时间计算；死亡时间已丢失时，从首次载入此版本开始计时。每种尾兽始终只有一个有效实体。</NS_TailedBeastManifestation.questDescriptionRules.rulesStrings.0>
+</LanguageData>

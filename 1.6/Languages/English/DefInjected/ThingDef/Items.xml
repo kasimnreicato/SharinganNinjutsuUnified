@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SC_SingleTomoeEye.label>single-tomoe Sharingan eye</SC_SingleTomoeEye.label>
+  <SC_SingleTomoeEye.description>An artificial eye with one predictive node. Even this early form grants exceptional perception and combat awareness.</SC_SingleTomoeEye.description>
+  <SC_DoubleTomoeEye.label>double-tomoe Sharingan eye</SC_DoubleTomoeEye.label>
+  <SC_DoubleTomoeEye.description>An advanced artificial eye with two synchronized prediction loops.</SC_DoubleTomoeEye.description>
+  <SC_TripleTomoeEye.label>triple-tomoe Sharingan eye</SC_TripleTomoeEye.label>
+  <SC_TripleTomoeEye.description>A mature Sharingan implant capable of reading movement and intent with extreme precision.</SC_TripleTomoeEye.description>
+  <SC_MangekyoEye.label>Mangekyo Sharingan eye</SC_MangekyoEye.label>
+  <SC_MangekyoEye.description>A high-energy ocular cognition engine that sharply accelerates perception, learning and tactical decisions.</SC_MangekyoEye.description>
+  <SC_EternalMangekyoEye.label>Eternal Mangekyo Sharingan eye</SC_EternalMangekyoEye.label>
+  <SC_EternalMangekyoEye.description>The ultimate Sharingan implant: a stable, self-correcting prediction engine of almost preternatural capability.</SC_EternalMangekyoEye.description>
+</LanguageData>

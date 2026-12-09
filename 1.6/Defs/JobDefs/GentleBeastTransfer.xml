@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <JobDef>
+    <defName>NS_BeastTransferChannel</defName>
+    <driverClass>NinjutsuSystem.JobDriver_BeastTransferChannel</driverClass>
+    <reportString>正在引导尾兽封印转移。</reportString>
+    <allowOpportunisticPrefix>false</allowOpportunisticPrefix>
+  </JobDef>
+  <JobDef>
+    <defName>NS_BeastTransferPatient</defName>
+    <driverClass>NinjutsuSystem.JobDriver_BeastTransferPatient</driverClass>
+    <reportString>正在接受尾兽封印转移。</reportString>
+    <allowOpportunisticPrefix>false</allowOpportunisticPrefix>
+  </JobDef>
+</Defs>

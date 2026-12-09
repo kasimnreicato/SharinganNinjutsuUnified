@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NRC_Requires>Requires learned Flying Raijin and Rasengan.</NRC_Requires>
+  <NRC_Unavailable>Flying Raijin: Second Step cannot be performed now.</NRC_Unavailable>
+  <NRC_Combat>Requires being drafted and capable of melee combat.</NRC_Combat>
+  <NRC_Busy>Already performing Flying Raijin: Second Step.</NRC_Busy>
+  <NRC_Resources>Requires an available Rasengan and enough chakra for one teleport.</NRC_Resources>
+  <NRC_Target>Select an enemy within marking range or one already bearing a shared Flying Raijin mark.</NRC_Target>
+  <NRC_Cost>Expected combo cost: {0} chakra, including one teleport.</NRC_Cost>
+  <NRC_Priority>Automatic balanced/melee combat can choose this combo. Raising its priority makes it compete ahead of lower-priority ready attacks. Disabling marking, blink or a sphere prevents automatic use of that linked skill.</NRC_Priority>
+  <NRC_BusySphere>Already forming a Rasengan.</NRC_BusySphere>
+</LanguageData>

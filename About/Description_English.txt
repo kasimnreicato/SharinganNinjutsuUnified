@@ -1,0 +1,78 @@
+Reborn in RimWorld: Rise of the Strongest Shinobi
+Master ninjutsu, taijutsu, genjutsu and sealing arts in RimWorld. Build your own strongest shinobi, choose Uchiha, Uzumaki, Senju or Hyuga bloodline presets, and interact with ninja clans.
+
+Bounty boards and clan trade
+Build a board under Misc. Accept ranked supply/combat contracts, keep up to three open and earn physical ryo. Stacks hold 1,000 and change through five graphics from a coin to a full chest. Three clans sell distinct scrolls; caravan calls cost 50 ryo after arrival, with a three-day cooldown per clan/map. Clan NPCs cast real ninjutsu; some Uchiha have Sharingan and ocular techniques. Missing clans are added to existing saves.
+24 directional sprites. Each chosen form animates independently for 2.5-4.5 seconds, without replaying lower forms.
+Close techniques approach distant targets before casting. Developer tools can enter complete Susanoo.
+Train chakra, ninjutsu and clones, open the Eight Gates, master Sage Mode, evolve ocular powers and bond with tailed beasts.
+Two through Eight Tails have new sprites with corrected rear feet and Kokuo's dolphin face; Shukaku and Kurama retain their artwork.
+Beast chakra grants +3 cast levels (max 8). Beast bombs deal 3x damage at the same radius; fireballs travel 3x faster. Water Clone supports natural and active ninjutsu water.
+Kamui provides a persistent 60x60 space at 21C, chosen arrival marks and portals costing about 100 ocular power/day per pair, with subtle eye and target distortion effects.
+
+Version 2.0.134 | RimWorld 1.6 / 1.7 | Simplified Chinese / English
+This is the replacement Workshop listing. The original was accidentally deleted and Steam Support could not restore it. Previous subscribers need to subscribe here; future updates will use this listing.
+
+Storytellers, origins and clan presets
+Choose Qinglan the Mentor for training and aid, Chijin the Warlord for frequent conflict, or Fuyun the Unpredictable for random swings of fortune. Their dedicated events include scroll supplies, training advice and ninja assaults.
+Four origins: Ninja Squad (three novices), Uchiha Survivor (one pawn), An Unproven Jinchuriki (one pawn and a random unique beast with no recognition), and A Fallen Clan (two Uzumaki survivors). Starters know Transformation. Uchiha, Uzumaki and Senju also have selectable clan xenotype presets. Clan presets and the two clan-specific scenarios require Biotech.
+
+Requirements and installation
+
+• Required: Harmony and the Royalty DLC.
+• Optional: Biotech enables the three bloodline genes.
+• Includes version-specific content for RimWorld 1.6 and 1.7. Disable old standalone editions and duplicate copies of this mod.
+• Suggested order: Harmony, Core and DLC, then this mod. Keep a copy of your save before updating an existing game.
+
+
+Chakra, elemental techniques and shadow clones
+Train chakra capacity at training spots and recover through rest, food and soldier pills. Chakra and taijutsu share a 10-point daily training allowance. Learn ordinary techniques from scrolls using Chakra Control and Intellectual requirements; mastery and chakra development strengthen their effects.
+
+Fire, Wind, Lightning, Earth and Water interact through elemental counters, extinguishing, fire amplification, conduction and technique clashes. Earth walls gain physical thickness with casting level, up to five layers. Current wall durability is one quarter of its pre-2.0.106 value.
+
+Choose clone counts and issue group casting commands. Drafted clones select techniques and reposition automatically. Clones cannot create further clones. Clones created while the original wears a beast cloak inherit its appearance without creating another beast or reserve.
+
+Taijutsu, the Eight Gates and Sage Mode
+Train Strength, Agility and Endurance using a separate stamina system. Scrolls and progression unlock techniques including Leaf Whirlwind, Asakujaku, Hirudora, Sekizo and Night Guy. Gate aura follows the dressed pawn's silhouette: green through gate six, blue-white at seven and red at eight. Opening the Gate of Death is fatal. Natural energy and Sage Mode offer another growth route.
+
+Ocular evolution and Susanoo
+Progress through Sharingan, Mangekyo, Eternal Mangekyo and Rinnegan. Abilities unlock from the actual eyes and awakening state, including genjutsu, Amaterasu, Kamui, Kotoamatsukami, Tsukuyomi, Izanagi, Susanoo, Shinra Tensei, Chibaku Tensei, Tengai Shinsei and Rinne Tensei. Mangekyo use risks blindness. Eternal Mangekyo and Hashirama cells support further progression; Susanoo has its own growth and shield.
+
+Tailed beasts and jinchuriki bonds
+
+• Each of the nine beasts is unique within a save and appears through special quests. Control a beast with advanced Sharingan genjutsu, then choose a host using the Four Symbols Seal.
+• Each beast has its own reserve and abilities. Enabled beast borrowing pays eligible technique costs from that reserve before personal chakra.
+• Early borrowing builds rage. Long-term communication and recognition unlock chakra mode and remove the rage mechanic.
+• Early chakra mode gives 3x base movement speed and continuously drains a limited pool. The pool must be emptied before its recovery phase starts; exhaustion ends the mode.
+• Advanced Beast Mode is the chakra cloak: 6x base movement speed, stronger melee, taijutsu and ninjutsu, with beast chakra recovery during use.
+• Full transformation lets the host act as the beast and returns movement to its base multiplier. Kurama uses a golden form; other beasts keep their original appearance.
+• Transformations build aura and obscure the pawn before revealing the new form. Cloaks temporarily render hair, body and apparel in gold, then restore normal appearance on exit.
+• Beast Bombs have single and triple modes. Each triple-mode bomb has one third of the single bomb's damage and blast radius. Full transformation greatly accelerates charging. Kurama also provides chakra support and hostility sensing.
+
+
+Gentle beast transfer
+Start from the current host's surgery menu. Select a living new host, a medical bed and a sealer who knows the Eight Trigrams Seal. Intellectual and Chakra Control affect success. The ritual consumes substantial personal chakra and requires prolonged channeling; failure or interruption during channeling can cause a rampage.
+
+Success transfers the existing unique beast. The former host survives with five days of weakness; the new host receives no successful-transfer shock or -30 mood penalty.
+
+Edo Tensei and coffin storage
+Reanimate using remains and a vessel, with soul, paper and coffin effects. Reanimated pawns can be stored and summoned again. Edo grants special survival and chakra rules while imposing control and casting restrictions: ordinary ninjutsu is capped at casting level three and deals approximately 60% of its former damage; ocular techniques and taijutsu are exempt from that ordinary-ninjutsu level cap. Self-release restores a normal living pawn and removes Edo's unlimited chakra, immortality and locked needs.
+
+Bloodline genes - Biotech required
+The Uzumaki Clan preset also includes a separate inheritable crimson hair-color gene.
+
+• Uchiha: a one-time awakening of natural eyes into one-tomoe Sharingan at biological age six or later.
+• Uzumaki: a large chakra bonus, faster recovery, stronger body parts, healing and immunity.
+• Senju: enormous chakra, powerful healing, scar treatment and missing-part regeneration.
+• The three bloodlines are mutually exclusive. Rarity and value: Senju > Uzumaki > Uchiha.
+
+## Wood Release bloodline (2026-11-24)
+
+Adds 24 independent Wood Release arts and the Buddha Assault derivative. Ordinary ninjas need Water, Earth and implanted Hashirama Cells, in any order. Wood is a combined bloodline, not a sixth basic nature. Losing eligibility disables casting while retaining learned arts and mastery. Cells default to 1.7x capacity, 1.5x recovery and 3x natural wound healing, without duplicate stacking.
+
+Each art grows independently through levels 1–5 and costs a percentage of maximum chakra, with 100/95/90/85/80 percent level multipliers. The Ninja Information Wood page lists nine branches, requirements and live costs, range, cooldown and duration. All 25 commands have separately designed transparent icons. Major constructs have dedicated world sprites.
+
+House templates offer whole-footprint previews and rotation. Creation dynamically discovers legitimate pure-wood products from loaded definitions, with search, categories, quantity and quality previews. Puppet vessels and Chemfuel are excluded. Canceled, invalid or rolled-back creation is free; orders exceeding the 90-percent cap must be reduced. Houses, ordinary trees, bridges, walls and items persist independently of their caster.
+
+Temporary constructs have native durability, bindings, expiration and saved state. Pollen affects everyone except its caster; mechs resist pollen but not physical roots. Kamui removal releases associated bindings. Dragons use absorbed chakra for their own maintenance. NPC tactics consider enemies, allies, beast forms, reserves and cooldowns. Wood settings and developer-only tools are included.
+

@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SC_SusanooStage0>Initial · ribs and arms</SC_SusanooStage0>
+  <SC_SusanooStage1>First · skeleton</SC_SusanooStage1>
+  <SC_SusanooStage2>Second · flesh</SC_SusanooStage2>
+  <SC_SusanooStage3>Third · tengu armor</SC_SusanooStage3>
+  <SC_SusanooStage4>Fourth · full armor</SC_SusanooStage4>
+  <SC_SusanooStage5>Perfect · winged warrior</SC_SusanooStage5>
+  <SC_SusanooMature>Perfect Susanoo mastered. All six forms are available.</SC_SusanooMature>
+  <SC_SusanooGrowth>Mastered {0}. Unlock {2} after {1} more days.</SC_SusanooGrowth>
+  <SC_SusanooForming>{0} forming: {1}</SC_SusanooForming>
+  <SC_SusanooChoose>Susanoo form</SC_SusanooChoose>
+  <SC_SusanooChooseDesc>Select a mastered form and play its own flame-cocoon, expansion, silhouette morph and solid resolve (2.5–4.5 seconds). Switching never repairs shield damage.</SC_SusanooChooseDesc>
+  <SC_SusanooDismiss>Dismiss Susanoo</SC_SusanooDismiss>
+  <SC_SusanooCombat>Melee reach: {0} cells; strike damage floor: {1}; building damage floor: {2}; sector angle: {3} degrees.</SC_SusanooCombat>
+  <SC_SusanooCleaveHelp>Connected melee hits add a delayed sector slash and knockback after 0.2 seconds. Reach and width grow with the form.</SC_SusanooCleaveHelp>
+  <SC_SusanooBlastHelp>Primary and sector slash damage arrive after the swing delay, followed by four outward explosion batches and cleanable ash. Stronger damage can break walls; surviving walls still block it. One slash and one explosion per target per swing, retaining friendly protection.</SC_SusanooBlastHelp>
+  <SC_SusanooWaveHelp>Launches a broad curved shockwave travelling through its 20-cell reach for 1.8 seconds, continuing forward while fading over the final 0.6 seconds. Primary and sector targets take damage on wave arrival, followed by five outward explosion batches and ash. Broken walls allow continued travel; intact walls block it. One wave cut and one explosion per target per swing.</SC_SusanooWaveHelp>
+  <SC_Majestic>Majestic Attire: Susanoo</SC_Majestic>
+  <SC_MajesticDismiss>Dismiss majestic armor</SC_MajesticDismiss>
+  <SC_MajesticDesc>Clad your beast in complete Susanoo armor in about 4.5 s. Keeps the current shield and complete-form slashes.</SC_MajesticDesc>
+  <SC_MajesticLocked>Requires active Perfect Susanoo, a fully bonded and fully manifested sealed beast, and available beast chakra. Finish any current transformation first.</SC_MajesticLocked>
+</LanguageData>

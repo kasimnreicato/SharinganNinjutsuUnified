@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <JobDef>
+    <defName>NS_GenjutsuRetreat</defName>
+    <driverClass>JobDriver_Goto</driverClass>
+    <reportString>受到幻术影响，正在撤退。</reportString>
+  </JobDef>
+</Defs>

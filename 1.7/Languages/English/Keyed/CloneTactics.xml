@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NCT_Menu>Clone tactics</NCT_Menu>
+  <NCT_TacticsHelp>Choose tactics for this original's shadow and wood clones. Manual orders take priority. Focus fire requires an enemy target.</NCT_TacticsHelp>
+  <NCT_Spread>Spread attacks</NCT_Spread>
+  <NCT_Guard>Guard original</NCT_Guard>
+  <NCT_Focus>Focus fire</NCT_Focus>
+  <NCT_Melee>Melee pressure</NCT_Melee>
+  <NCT_Economy>Conserve chakra</NCT_Economy>
+  <NCT_Encircle>Encircle</NCT_Encircle>
+  <NCT_Advance>Advance together</NCT_Advance>
+  <NCT_Teams>Squad assault</NCT_Teams>
+  <NCT_Formation>Battle formation</NCT_Formation>
+  <NCT_Spacing>Formation distance: {0} cells</NCT_Spacing>
+  <NCT_Cooperative>Enable coordinated squad casting</NCT_Cooperative>
+  <NCT_TeamSize>Clones per squad</NCT_TeamSize>
+  <NCT_TeamHelp>Nearby squad members cast compatible jutsu together. Other squads use single-target attacks. Manual orders take priority; clones fight independently when no volley is available.</NCT_TeamHelp>
+  <NCT_Priority>Automatic casting priority (click to cycle)</NCT_Priority>
+  <NCT_Priority0>Never auto-cast</NCT_Priority0>
+  <NCT_Priority1>Normal</NCT_Priority1>
+  <NCT_Priority2>Preferred</NCT_Priority2>
+  <NCT_Priority3>First choice</NCT_Priority3>
+  <NCT_Combination0>Same-jutsu volley</NCT_Combination0>
+  <NCT_Combination1>Wind + fire</NCT_Combination1>
+  <NCT_Combination2>Water then lightning</NCT_Combination2>
+</LanguageData>

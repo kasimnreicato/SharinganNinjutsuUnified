@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NS_BountyCustody.label>captive in custody</NS_BountyCustody.label>
+  <NS_BountyCustody.description>The original captive, carried in inventory. Health is paused while in custody, including bleeding, disease and hunger. Return to the bounty board map for direct handover. Cannot be traded. Right-click to release nearby.</NS_BountyCustody.description>
+</LanguageData>

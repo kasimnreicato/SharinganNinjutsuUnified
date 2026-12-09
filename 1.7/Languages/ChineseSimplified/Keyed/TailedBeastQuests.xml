@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NSTBQ_InvalidBeast>目标必须是同一地图上存活的尾兽。</NSTBQ_InvalidBeast>
+  <NSTBQ_EyeRequired>控制尾兽需要万花筒或更高等级的写轮眼。</NSTBQ_EyeRequired>
+  <NSTBQ_ControlFirst>必须先用万花筒级别的写轮眼幻术控制尾兽。</NSTBQ_ControlFirst>
+  <NSTBQ_NoReceiver>尾兽6格内需要一名己方人类宿主。分身不能成为宿主。</NSTBQ_NoReceiver>
+  <NSTBQ_ControlSuccess>{0}已受幻术控制，持续100秒。可下达移动/攻击命令，或使用四象封印选择宿主。</NSTBQ_ControlSuccess>
+  <NSTBQ_ControlTip>控制者：{0}；剩余约{1:0}秒。结束后恢复野生并再次暴走。</NSTBQ_ControlTip>
+  <NSTBQ_SealSelf>封入自身：{0}</NSTBQ_SealSelf>
+  <NSTBQ_SealOther>选择宿主：{0}</NSTBQ_SealOther>
+  <NSTBQ_SealSuccess>已将{0}封印进{1}体内。</NSTBQ_SealSuccess>
+  <NSTBQ_TameAnger>{0}无法驯服！试图驯服已将其激怒。</NSTBQ_TameAnger>
+  <NSTBQ_Move>幻术指令：移动</NSTBQ_Move>
+  <NSTBQ_Attack>幻术指令：攻击</NSTBQ_Attack>
+  <NSTBQ_ControlOrder>仅在尾兽受幻术控制期间有效。控制结束会停止命令并恢复暴走。</NSTBQ_ControlOrder>
+</LanguageData>

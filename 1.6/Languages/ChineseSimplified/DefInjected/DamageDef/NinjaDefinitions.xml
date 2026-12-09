@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SC_MolecularDisintegration.deathMessage>{0} 已被尘遁分子级分解，不留一丝残骸。</SC_MolecularDisintegration.deathMessage>
+  <SC_MolecularDisintegration.label>分子分解</SC_MolecularDisintegration.label>
+</LanguageData>

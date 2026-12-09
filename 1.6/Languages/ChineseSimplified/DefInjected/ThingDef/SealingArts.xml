@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NS_ScrollReaperDeathSeal.label>卷轴：尸鬼封尽</NS_ScrollReaperDeathSeal.label>
+  <NS_ScrollReaperDeathSeal.description>默认击倒目标。关闭留活口后，封印双方灵魂并使双方死亡，解封前不可复活。仅本体可手动施放。耗 150 查克拉。</NS_ScrollReaperDeathSeal.description>
+  <NS_ScrollReaperDeathSealRelease.label>卷轴：尸鬼封尽・解</NS_ScrollReaperDeathSealRelease.label>
+  <NS_ScrollReaperDeathSealRelease.description>解除本次游戏中由尸鬼封尽保存的全部灵魂封印，使其重新具备被复活的资格；不会直接复活死者。施术者付出生命代价。只能由本体手动施放。 耗 120 查克拉。</NS_ScrollReaperDeathSealRelease.description>
+  <NS_ScrollFourSymbolsSeal.label>卷轴：四象封印</NS_ScrollFourSymbolsSeal.label>
+  <NS_ScrollFourSymbolsSeal.description>封印受万花筒幻术控制的尾兽，宿主须为 6 格内己方非分身人类。对忍者限制查克拉至 35%，持续 2.4 游戏小时，重复施放升级八卦封印。耗 50 查克拉。</NS_ScrollFourSymbolsSeal.description>
+  <NS_ScrollEightTrigramsSeal.label>卷轴：八卦封印</NS_ScrollEightTrigramsSeal.label>
+  <NS_ScrollEightTrigramsSeal.description>将目标可保有的查克拉压制至上限的10%，并封锁忍术与瞳术、解除已凝聚的螺旋丸及查克拉强化状态，持续6个游戏小时；普通攻击与体术仍可使用。手动施放。 耗 70 查克拉。</NS_ScrollEightTrigramsSeal.description>
+  <NS_ScrollTailedBeastRelease.label>卷轴：解尾法印</NS_ScrollTailedBeastRelease.label>
+  <NS_ScrollTailedBeastRelease.description>解除人柱力的封印并释放尾兽。手动施放，耗 100 查克拉。</NS_ScrollTailedBeastRelease.description>
+  <NS_ScrollFiveElementsSeal.label>卷轴：五行封印</NS_ScrollFiveElementsSeal.label>
+  <NS_ScrollFiveElementsSeal.description>扰乱查克拉循环，打断当前结印，封锁忍术与瞳术并解除查克拉强化状态，持续6个游戏小时。普通攻击与体术仍可使用。手动施放。 消耗60点查克拉。</NS_ScrollFiveElementsSeal.description>
+  <NS_ScrollContractSeal.label>卷轴：契约封印</NS_ScrollContractSeal.label>
+  <NS_ScrollContractSeal.description>切断目标的分身契约，使其现有影分身、水分身与木分身消散，并在12个游戏小时内禁止重新召唤。对分身使用时追溯并封印其本体的契约。手动施放。 耗 45 查克拉。</NS_ScrollContractSeal.description>
+</LanguageData>

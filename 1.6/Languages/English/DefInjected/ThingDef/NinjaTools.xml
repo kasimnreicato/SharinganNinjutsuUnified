@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NS_Kunai.label>kunai</NS_Kunai.label>
+  <NS_NinjaSword.label>ninja sword</NS_NinjaSword.label>
+  <NS_NinjaTanto.label>ninja tanto</NS_NinjaTanto.label>
+  <NS_Tachi.label>tachi</NS_Tachi.label>
+  <NS_ExecutionerBlade.label>executioner's blade</NS_ExecutionerBlade.label>
+  <NS_Samehada.label>Samehada</NS_Samehada.label>
+  <NS_ChakraBlade.label>chakra blade</NS_ChakraBlade.label>
+  <NS_Kusanagi.label>Kusanagi sword</NS_Kusanagi.label>
+  <NS_Shuriken.label>shuriken</NS_Shuriken.label>
+  <NS_FumaShuriken.label>Fuma shuriken</NS_FumaShuriken.label>
+  <NS_SmokeBomb.label>smoke bombs</NS_SmokeBomb.label>
+  <NS_FlashBomb.label>flash bombs</NS_FlashBomb.label>
+  <NS_ExplosiveTag.label>explosive tag</NS_ExplosiveTag.label>
+  <NS_ExplosiveTagTrap.label>explosive tag trap</NS_ExplosiveTagTrap.label>
+  <NS_SummoningBook.label>summoning book</NS_SummoningBook.label>
+  <NS_ExplosiveTag.description>Single-use explosive tag. Place directly from inventory without a construction blueprint. Each placement consumes one tag. Touch-triggered 2.2-tile blast with heavy explosive damage and ignition; can harm allies. Complete a C-rank contract to unlock.</NS_ExplosiveTag.description>
+  <NS_ExplosiveTagTrap.description>Placed touch-triggered explosive tag. A short fuse precedes a 2.2-tile explosion and ignition. Can damage any nearby unit.</NS_ExplosiveTagTrap.description>
+  <NS_SummoningBook.description>A single-use scroll containing one real weapon or apparel item. Its exact contents persist in saves. Use with a pawn to release the equipment nearby; compatible loaded mod equipment is supported.</NS_SummoningBook.description>
+  <NS_Kunai.description>Reusable infinite throwing kunai, also usable in fast melee cut and stab strikes. Throwing does not consume the weapon.</NS_Kunai.description>
+  <NS_NinjaSword.description>Light, fast straight ninja sword: damage 17 cut / 16 stab, penetration 34%/40%, move speed +0.10, melee dodge +4.</NS_NinjaSword.description>
+  <NS_NinjaTanto.description>Agile entry-level ninja tanto: damage 12 cut / 14 stab, fast 1.15s cooldown, penetration 25%/32%, melee dodge +3.</NS_NinjaTanto.description>
+  <NS_Tachi.description>Balanced masterwork ninja tachi: damage 23 cut / 20 stab, penetration 42%/48%, melee dodge +3.</NS_Tachi.description>
+  <NS_ExecutionerBlade.description>Endgame heavy blade: damage 34, cooldown 2.0s, penetration 58%. Killing a pawn heals 6-10 recoverable injury severity on the wielder. Move speed -0.04. B-tier shop.</NS_ExecutionerBlade.description>
+  <NS_Samehada.description>Endgame defensive blade: damage 33, cooldown 1.85s, penetration 52%. Absorbs 30% of each unblocked hostile melee hit, gaining one charge up to five. At five charges, the next hit consumes all charges for +40 damage, 75% penetration, and +25 chakra. Move speed -0.04. A-tier shops have a 25% stock chance.</NS_Samehada.description>
+  <NS_ChakraBlade.description>Intermediate chakra-conductive blade: damage 20 cut / 19 stab, penetration 45%/52%, melee dodge +4. Each hit can spend 4 chakra for 10 extra high-AP cutting damage.</NS_ChakraBlade.description>
+  <NS_Kusanagi.description>Legendary armor-piercing blade: damage 38 cut / 35 stab, penetration 95%/115%, move speed +0.10, melee dodge +5. A damaging hit on a living flesh target has a 25% chance to inflict a bleeding laceration for 10 seconds. S-tier shops have a 15% stock chance.</NS_Kusanagi.description>
+  <NS_Shuriken.description>Reusable infinite throwing shuriken with a melee edge. Throws fast 14-damage stars one at a time, rotating in flight.</NS_Shuriken.description>
+  <NS_FumaShuriken.description>Heavy reusable Fuma shuriken. Direct hit 24 damage (42% AP); nearby secondary targets touched by its 1.0-tile splash receive 14 cutting damage. Can hit allies. C-tier shop.</NS_FumaShuriken.description>
+  <NS_SmokeBomb.description>Single-use smoke bomb, usable directly from inventory or equipped. Consumes one per throw. Radius 3.5 tiles, duration 12-16 seconds; heavily reduces accuracy of shots through smoke, including mechanoids. No damage or stun. Complete a D-rank contract to unlock permanent shop stock.</NS_SmokeBomb.description>
+  <NS_FlashBomb.description>Single-use flash bomb, usable directly from inventory or equipped. Consumes one per throw. Within 3.5 tiles and line of sight, flesh targets suffer six seconds of blindness and slowing plus 2.0-3.0 seconds of stun. Mechanoids are immune. Complete a C-rank contract to unlock.</NS_FlashBomb.description>
+</LanguageData>

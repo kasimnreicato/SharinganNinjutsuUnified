@@ -1,0 +1,214 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_ReaperDeathSeal</defName>
+    <label>尸鬼封尽</label>
+    <description>默认击倒目标。关闭留活口后，封印双方灵魂并使双方死亡，解封前不可复活。仅本体可手动施放。耗 150 查克拉。</description>
+    <level>0</level>
+    <abilityClass>Ability</abilityClass>
+    <iconPath>UI/Abilities/SealReaperDeathSeal</iconPath>
+    <showPsycastEffects>false</showPsycastEffects>
+    <targetRequired>true</targetRequired>
+    <cooldownTicksRange>60000</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>8</range>
+      <targetParams>
+        <canTargetSelf>false</canTargetSelf>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetHumans>true</canTargetHumans>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetMechs>false</canTargetMechs>
+        <canTargetBuildings>false</canTargetBuildings>
+        <canTargetLocations>false</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_FiveElementArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_ReaperDeathSealRelease</defName>
+    <label>尸鬼封尽・解</label>
+    <description>解除本次游戏中由尸鬼封尽保存的全部灵魂封印，使其重新具备被复活的资格；不会直接复活死者。施术者付出生命代价。只能由本体手动施放。 耗 120 查克拉，S级卷轴。</description>
+    <level>0</level>
+    <abilityClass>Ability</abilityClass>
+    <iconPath>UI/Abilities/SealReaperDeathSealRelease</iconPath>
+    <showPsycastEffects>false</showPsycastEffects>
+    <targetRequired>false</targetRequired>
+    <cooldownTicksRange>60000</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>0</range>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_FiveElementArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_FourSymbolsSeal</defName>
+    <label>四象封印</label>
+    <description>对受万花筒幻术控制的尾兽施放，结印完成后选择6格内的己方人类宿主，将原尾兽封印入体；分身不能作为宿主。对普通忍者仍限制查克拉至35%，持续2.4个游戏小时，再次施加升级为八卦封印。消耗50查克拉，A级卷轴。</description>
+    <level>0</level>
+    <abilityClass>Ability</abilityClass>
+    <iconPath>UI/Abilities/SealFourSymbolsSeal</iconPath>
+    <showPsycastEffects>false</showPsycastEffects>
+    <targetRequired>true</targetRequired>
+    <cooldownTicksRange>1200</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>3</range>
+      <targetParams>
+        <canTargetSelf>false</canTargetSelf>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetHumans>true</canTargetHumans>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetMechs>false</canTargetMechs>
+        <canTargetBuildings>false</canTargetBuildings>
+        <canTargetLocations>false</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_FiveElementArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_EightTrigramsSeal</defName>
+    <label>八卦封印</label>
+    <description>将目标可保有的查克拉压制至上限的10%，并封锁忍术与瞳术、解除已凝聚的螺旋丸及查克拉强化状态，持续6个游戏小时；普通攻击与体术仍可使用。手动施放。 耗 70 查克拉，A级卷轴。</description>
+    <level>0</level>
+    <abilityClass>Ability</abilityClass>
+    <iconPath>UI/Abilities/SealEightTrigramsSeal</iconPath>
+    <showPsycastEffects>false</showPsycastEffects>
+    <targetRequired>true</targetRequired>
+    <cooldownTicksRange>1800</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>3</range>
+      <targetParams>
+        <canTargetSelf>false</canTargetSelf>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetHumans>true</canTargetHumans>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetMechs>false</canTargetMechs>
+        <canTargetBuildings>false</canTargetBuildings>
+        <canTargetLocations>false</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_FiveElementArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_TailedBeastRelease</defName>
+    <label>解尾法印</label>
+    <description>解除人柱力体内尾兽封印并强制剥离尾兽。只对体内确实封印着尾兽的宿主有效，释放原来的同一只尾兽，不生成副本。普通角色无法成为目标。手动施放。耗 100 查克拉，S级卷轴。</description>
+    <level>0</level>
+    <abilityClass>Ability</abilityClass>
+    <iconPath>UI/Abilities/SealTailedBeastRelease</iconPath>
+    <showPsycastEffects>false</showPsycastEffects>
+    <targetRequired>true</targetRequired>
+    <cooldownTicksRange>3000</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>3</range>
+      <targetParams>
+        <canTargetSelf>false</canTargetSelf>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetHumans>true</canTargetHumans>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetMechs>false</canTargetMechs>
+        <canTargetBuildings>false</canTargetBuildings>
+        <canTargetLocations>false</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_FiveElementArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_FiveElementsSeal</defName>
+    <label>五行封印</label>
+    <description>扰乱查克拉循环，打断当前结印，封锁忍术与瞳术并解除查克拉强化状态，持续6个游戏小时。普通攻击与体术仍可使用。手动施放。 耗 60 查克拉，A级卷轴。</description>
+    <level>0</level>
+    <abilityClass>Ability</abilityClass>
+    <iconPath>UI/Abilities/SealFiveElementsSeal</iconPath>
+    <showPsycastEffects>false</showPsycastEffects>
+    <targetRequired>true</targetRequired>
+    <cooldownTicksRange>1800</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>3</range>
+      <targetParams>
+        <canTargetSelf>false</canTargetSelf>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetHumans>true</canTargetHumans>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetMechs>false</canTargetMechs>
+        <canTargetBuildings>false</canTargetBuildings>
+        <canTargetLocations>false</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_FiveElementArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_ContractSeal</defName>
+    <label>契约封印</label>
+    <description>切断目标的分身契约，使其现有影分身、水分身与木分身消散，并在12个游戏小时内禁止重新召唤。对分身使用时追溯并封印其本体的契约。手动施放。 耗 45 查克拉，A级卷轴。</description>
+    <level>0</level>
+    <abilityClass>Ability</abilityClass>
+    <iconPath>UI/Abilities/SealContractSeal</iconPath>
+    <showPsycastEffects>false</showPsycastEffects>
+    <targetRequired>true</targetRequired>
+    <cooldownTicksRange>1800</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>3</range>
+      <targetParams>
+        <canTargetSelf>false</canTargetSelf>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetHumans>true</canTargetHumans>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetMechs>false</canTargetMechs>
+        <canTargetBuildings>false</canTargetBuildings>
+        <canTargetLocations>false</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_FiveElementArt" />
+    </comps>
+  </AbilityDef>
+</Defs>

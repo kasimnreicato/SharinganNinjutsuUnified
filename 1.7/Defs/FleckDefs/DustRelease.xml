@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+
+  <!-- 尘遁结界：半透明白色晶状微光 -->
+  <FleckDef>
+    <defName>SC_DustCubeGlow</defName>
+    <fleckSystemClass>FleckSystemStatic</fleckSystemClass>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <drawGUIOverlay>false</drawGUIOverlay>
+    <graphicData>
+      <texPath>Things/Mote/DustDissolve</texPath>
+      <graphicClass>Graphic_Fleck</graphicClass>
+      <shaderType>MoteGlow</shaderType>
+      <color>(235,248,255,225)</color>
+      <drawSize>1.1</drawSize>
+    </graphicData>
+    <fadeInTime>0.08</fadeInTime>
+    <solidTime>0.3</solidTime>
+    <fadeOutTime>0.4</fadeOutTime>
+  </FleckDef>
+
+  <!-- 尘遁分解：物体变白后原地消散 -->
+  <FleckDef>
+    <defName>SC_DustVanish</defName>
+    <fleckSystemClass>FleckSystemStatic</fleckSystemClass>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <drawGUIOverlay>false</drawGUIOverlay>
+    <graphicData>
+      <texPath>Things/Mote/DustDissolve</texPath>
+      <graphicClass>Graphic_Fleck</graphicClass>
+      <shaderType>MoteGlow</shaderType>
+      <color>(255,255,255,205)</color>
+      <drawSize>1.9</drawSize>
+    </graphicData>
+    <fadeInTime>0.05</fadeInTime>
+    <solidTime>0.15</solidTime>
+    <fadeOutTime>0.55</fadeOutTime>
+  </FleckDef>
+
+</Defs>

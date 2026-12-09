@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SC_HyugaSealedPoints.description>Chakra cannot be used or naturally recovered until the seal wears off.</SC_HyugaSealedPoints.description>
+  <SC_ByakuganModeActive.label>Byakugan Mode</SC_ByakuganModeActive.label>
+  <SC_ByakuganHediff.label>Byakugan</SC_ByakuganHediff.label>
+  <SC_ByakuganModeActive.description>One eye: melee damage +30%, movement +20%, attack interval -20%, marking radius 24 cells. Two eyes: +50%, +30%, -30%, 36 cells. Deal 50% more damage to enemies marked by your own active Byakugan. Facing a marked enemy grants another 20% movement and attack speed. Extra dodge against bullet-type projectiles fired by marked enemies equals the average Taijutsu/Speed/Strength level divided by 20, multiplied by 70%, capped at 70%. Activation costs 20 chakra; upkeep is 2 per second.</SC_ByakuganModeActive.description>
+  <SC_HyugaSealedPoints.label>Sealed chakra points</SC_HyugaSealedPoints.label>
+  <SC_ByakuganHediff.description>A Hyuga eye with 140% part efficiency that unlocks Byakugan techniques.</SC_ByakuganHediff.description>
+  <SC_HyugaPalmChain.label>Gentle Fist combo</SC_HyugaPalmChain.label>
+  <SC_HyugaRotationGuard.label>Rotation guard</SC_HyugaRotationGuard.label>
+  <SC_HyugaRotationGuard.description>Spin rapidly to push away nearby enemies and reflect ranged attacks.</SC_HyugaRotationGuard.description>
+  <SC_HyugaTwinLionsActive.label>Twin Lion Fists</SC_HyugaTwinLionsActive.label>
+  <SC_HyugaTwinLionsActive.description>Melee damage increases by 35%, and ordinary melee hits seal chakra.</SC_HyugaTwinLionsActive.description>
+</LanguageData>

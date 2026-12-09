@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ScenPartDef>
+    <defName>NS_NinjaOrigin</defName>
+    <label>忍者出身</label>
+    <description>为本局选中的初始殖民者提供忍者训练与对应开局效果。</description>
+    <scenPartClass>NinjutsuSystem.ScenPart_NinjaOrigin</scenPartClass>
+    <category>Fixed</category>
+    <canBeRandomlyAdded>false</canBeRandomlyAdded>
+    <canBePlayerAddedRemoved>false</canBePlayerAddedRemoved>
+    <maxUses>1</maxUses>
+  </ScenPartDef>
+</Defs>

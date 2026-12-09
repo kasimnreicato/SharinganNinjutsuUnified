@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>NS_BountyWorkStation</defName>
+    <label>委托工棚</label>
+    <description>异地图帮工委托的工作点。选定小人右键此处开始帮工。</description>
+    <thingClass>NinjutsuSystem.Building_BountyWorkStation</thingClass>
+    <category>Building</category>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <rotatable>false</rotatable>
+    <size>(1,1)</size>
+    <selectable>true</selectable>
+    <graphicData>
+      <texPath>Things/Building/BountyBoard</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.5,1.5)</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <Flammability>0</Flammability>
+    </statBases>
+  </ThingDef>
+  <JobDef>
+    <defName>NS_BountyWork</defName>
+    <driverClass>NinjutsuSystem.JobDriver_BountyWork</driverClass>
+    <reportString>正在委托工棚帮工。</reportString>
+    <playerInterruptible>true</playerInterruptible>
+  </JobDef>
+  <ThingDef ParentName="BuildingBase">
+    <defName>NS_BountyExtraction</defName>
+    <label>委托撤离点</label>
+    <description>护送商队或营救目标到此处。小队必须随行；到达后目标返回委托方。</description>
+    <thingClass>Building</thingClass>
+    <category>Building</category>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Standable</passability>
+    <rotatable>false</rotatable>
+    <size>(1,1)</size>
+    <selectable>true</selectable>
+    <graphicData>
+      <texPath>UI/Bounty/ClanCall</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>1000</MaxHitPoints>
+      <Flammability>0</Flammability>
+    </statBases>
+  </ThingDef>
+  <JobDef>
+    <defName>NS_BountyDepart</defName>
+    <driverClass>NinjutsuSystem.JobDriver_BountyDepart</driverClass>
+    <reportString>正在出发执行外派委托。</reportString>
+    <playerInterruptible>true</playerInterruptible>
+  </JobDef>
+</Defs>

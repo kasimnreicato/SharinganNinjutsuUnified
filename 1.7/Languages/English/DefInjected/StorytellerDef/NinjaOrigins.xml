@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NS_Qinglan.label>Qinglan, the Mentor</NS_Qinglan.label>
+  <NS_Qinglan.description>Qinglan is an Uzumaki with distinctive deep-crimson hair. Qinglan gives ninja time to grow. Longer quiet periods and fewer major threats accompany frequent scroll supplies and training advice. Suited to colony building, training and family stories. Threats still occur, and the chosen difficulty controls their strength.</NS_Qinglan.description>
+  <NS_Chijin.label>Chijin, the Warlord</NS_Chijin.label>
+  <NS_Chijin.description>Chijin tempers ninja in battle. Major threats arrive more frequently, minor threats are more common, and hostile ninja teams periodically attack. Assistance is scarce. Suited to players ready to use the combat systems.</NS_Chijin.description>
+  <NS_Fuyun.label>Fuyun, the Unpredictable</NS_Fuyun.label>
+  <NS_Fuyun.description>Fuyun is a Senju, wearing classical Japanese kosode, haori and hakama. Fuyun lets fate drift with the wind. Random events, widely varying threat points, supplies, opportunities and ninja assaults alternate unpredictably. Events can overlap, with no guaranteed recovery period.</NS_Fuyun.description>
+</LanguageData>

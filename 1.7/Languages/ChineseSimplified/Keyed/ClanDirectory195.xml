@@ -1,0 +1,31 @@
+<LanguageData>
+  <NCC_All195>全部</NCC_All195>
+  <NCC_Apparel195>服装</NCC_Apparel195>
+  <NCC_Call195>联络商队 · {0}两</NCC_Call195>
+  <NCC_CanContact195>可联络商队</NCC_CanContact195>
+  <NCC_Cooperation195>委托合作评价 {0}</NCC_Cooperation195>
+  <NCC_Defeated195>已覆灭，无法联络商队</NCC_Defeated195>
+  <NCC_HiddenHelp195>隐藏氏族的委托合作评价按信任×3换算，最高100；这不等于原版派系好感。商店等级取好感、信任及已完成任务等级中的最高结果。</NCC_HiddenHelp195>
+  <NCC_Hostile195>敌对，无法联络商队</NCC_Hostile195>
+  <NCC_InPool195>可出售 · 随机携带</NCC_InPool195>
+  <NCC_Locked195>未解锁</NCC_Locked195>
+  <NCC_NoClans195>当前世界尚无氏族资料，请稍后重新打开。</NCC_NoClans195>
+  <NCC_NoProducts195>没有匹配的商品。</NCC_NoProducts195>
+  <NCC_OpenHelp195>查看各氏族好感、委托信任、解锁进度及商队商品货池。</NCC_OpenHelp195>
+  <NCC_PoolHelp195>共{0}类商品。这里显示货池，并非本趟现货；高阶商品需解锁。另有随机装备通灵书及5银↔9两兑换。</NCC_PoolHelp195>
+  <NCC_PoolHint195>商队生成时随机携带；卷轴仍需满足原有学习条件。</NCC_PoolHint195>
+  <NCC_RankProgress195>{0}级委托：{1} · D/C完成 {2}/{3} · 信任 {4}/{5} · 评价 {6}/{7}</NCC_RankProgress195>
+  <NCC_RankProgressS195>{0}级委托：{1} · B/A完成 {2}/{3} · 信任 {4}/{5} · 评价 {6}/{7}</NCC_RankProgressS195>
+  <NCC_Rare195>已解锁 · 概率出现</NCC_Rare195>
+  <NCC_Relations195>好感 {0}   委托信任 {1}   商店 {2}级</NCC_Relations195>
+  <NCC_RelationsHelp195>好感是当前氏族与殖民地的原版关系值；委托信任来自成功完成并领取的委托。商店等级同时考虑好感、信任及已完成任务等级。</NCC_RelationsHelp195>
+  <NCC_RelationsShort195>好感 {0} · 信任 {1}</NCC_RelationsShort195>
+  <NCC_RequireC195>为该氏族完成并领取C级或以上委托后出售。</NCC_RequireC195>
+  <NCC_RequireD195>完成并领取至少一次D级或以上委托后出售。</NCC_RequireD195>
+  <NCC_RequireTier195>需要{0}级商店：好感或信任×3达到{1}，或为该氏族完成对应等级委托。</NCC_RequireTier195>
+  <NCC_Scrolls195>卷轴</NCC_Scrolls195>
+  <NCC_Supplies195>补给</NCC_Supplies195>
+  <NCC_Title195>氏族与商品</NCC_Title195>
+  <NCC_Unlocked195>已解锁</NCC_Unlocked195>
+  <NCC_Weapons195>忍具</NCC_Weapons195>
+</LanguageData>

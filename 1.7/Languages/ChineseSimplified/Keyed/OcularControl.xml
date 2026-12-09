@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SC_OcularRecoveryRemaining>剩余免控时间：{0}</SC_OcularRecoveryRemaining>
+  <SC_OcularInvalid>目标无法受到幻术控制。</SC_OcularInvalid>
+  <SC_OcularTierBlocked>目标瞳力等级更高，压制了这次写轮眼幻术。</SC_OcularTierBlocked>
+  <SC_OcularRinneganImmune>轮回眼免疫写轮眼系幻术控制。</SC_OcularRinneganImmune>
+  <SC_OcularRecoveryActive>目标处于一天的写轮眼幻术免控期，无法重复触发或续控。</SC_OcularRecoveryActive>
+</LanguageData>

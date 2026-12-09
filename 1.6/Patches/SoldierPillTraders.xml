@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationSequence"><operations>
+    <li Class="PatchOperationAdd"><xpath>Defs/TraderKindDef[defName="Caravan_Outlander_Exotic"]/stockGenerators</xpath><value><li Class="StockGenerator_SingleDef"><thingDef>NS_SoldierPill</thingDef><countRange>1~4</countRange></li></value></li>
+    <li Class="PatchOperationAdd"><xpath>Defs/TraderKindDef[defName="Caravan_Outlander_BulkGoods"]/stockGenerators</xpath><value><li Class="StockGenerator_SingleDef"><thingDef>NS_SoldierPill</thingDef><countRange>1~3</countRange></li></value></li>
+    <li Class="PatchOperationAdd"><xpath>Defs/TraderKindDef[defName="Orbital_Exotic"]/stockGenerators</xpath><value><li Class="StockGenerator_SingleDef"><thingDef>NS_SoldierPill</thingDef><countRange>2~6</countRange></li></value></li>
+    <li Class="PatchOperationAdd" MayRequire="Ludeon.RimWorld.Royalty"><xpath>Defs/TraderKindDef[defName="Orbital_Empire"]/stockGenerators</xpath><value><li Class="StockGenerator_SingleDef"><thingDef>NS_SoldierPill</thingDef><countRange>2~5</countRange></li></value></li>
+  </operations></Operation>
+</Patch>

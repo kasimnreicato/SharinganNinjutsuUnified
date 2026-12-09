@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NS_DestructionTargets>Jutsu destruction targets</NS_DestructionTargets>
+  <NS_AllowCorpseDestruction>Allow jutsu to destroy corpses</NS_AllowCorpseDestruction>
+  <NS_AllowCorpseDestructionHelp>When disabled, jutsu damage and absorption preserve existing corpses.</NS_AllowCorpseDestructionHelp>
+  <NS_AllowEquipmentDestruction>Allow jutsu to damage weapons and apparel</NS_AllowEquipmentDestruction>
+  <NS_AllowEquipmentDestructionHelp>Protects dropped weapons and apparel, and worn equipment durability, from jutsu when disabled.</NS_AllowEquipmentDestructionHelp>
+  <NS_AllowWallDestruction>Allow jutsu to destroy walls</NS_AllowWallDestruction>
+  <NS_AllowWallDestructionHelp>When disabled, jutsu preserve walls, doors, natural rock and jutsu barriers, including against absorption. The building-damage master switch still applies.</NS_AllowWallDestructionHelp>
+</LanguageData>

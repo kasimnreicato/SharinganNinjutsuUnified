@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <HediffDef ParentName="AddedBodyPartBase">
+    <defName>SC_BlindMangekyoHediff</defName>
+    <label>失明的万花筒写轮眼</label>
+    <description>这只万花筒写轮眼因瞳力透支而永久失明。它不再提供属性加成，也无法发动瞳术，只能作为废弃义眼取出。</description>
+    <defaultLabelColor>(0.35,0.05,0.05)</defaultLabelColor>
+    <spawnThingOnRemoved>SC_MangekyoEye</spawnThingOnRemoved>
+    <addedPartProps>
+      <solid>true</solid>
+      <partEfficiency>0.01</partEfficiency>
+    </addedPartProps>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>SC_MangekyoEyestrain</defName>
+    <label>万花筒视力损耗</label>
+    <description>过度使用万花筒瞳术造成的不可逆视力衰退。继续使用最终会使对应眼睛完全失明。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <stages>
+      <li>
+        <minSeverity>1</minSeverity>
+        <label>轻度</label>
+        <capMods><li><capacity>Sight</capacity><postFactor>0.85</postFactor></li></capMods>
+      </li>
+      <li>
+        <minSeverity>2</minSeverity>
+        <label>重度</label>
+        <capMods><li><capacity>Sight</capacity><postFactor>0.60</postFactor></li></capMods>
+      </li>
+      <li>
+        <minSeverity>3</minSeverity>
+        <label>濒临失明</label>
+        <capMods><li><capacity>Sight</capacity><postFactor>0.25</postFactor></li></capMods>
+      </li>
+    </stages>
+  </HediffDef>
+  <HediffDef ParentName="AddedBodyPartBase">
+    <defName>SC_BlindTripleTomoeHediff</defName>
+    <label>失明的三勾玉写轮眼</label>
+    <description>发动伊邪那岐后永久失明的三勾玉写轮眼。</description>
+    <defaultLabelColor>(0.35,0.05,0.05)</defaultLabelColor>
+    <addedPartProps>
+      <solid>true</solid>
+      <partEfficiency>0</partEfficiency>
+    </addedPartProps>
+  </HediffDef>
+  <HediffDef ParentName="AddedBodyPartBase">
+    <defName>SC_BlindRinneganHediff</defName>
+    <label>失明的轮回眼</label>
+    <description>这只轮回眼因发动伊邪那岐而永久失明，已经无法提供视力或发动瞳术。</description>
+    <defaultLabelColor>(0.35,0.05,0.05)</defaultLabelColor>
+    <addedPartProps>
+      <solid>true</solid>
+      <partEfficiency>0</partEfficiency>
+    </addedPartProps>
+  </HediffDef>
+</Defs>

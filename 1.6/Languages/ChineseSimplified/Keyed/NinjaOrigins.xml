@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NSO_Origin_Squad>三名初学忍者：保证拥有查克拉，修炼容量至少150，忍与贤至少3，已学变身术。</NSO_Origin_Squad>
+  <NSO_Origin_Uchiha>一名宇智波遗孤：固定宇智波一族异种人，修炼容量至少100，忍与贤至少3，已学变身术。</NSO_Origin_Uchiha>
+  <NSO_Origin_Jinchuriki>一名初代人柱力：修炼容量至少200，落地后随机封印一只未占用尾兽；认可从零开始。</NSO_Origin_Jinchuriki>
+  <NSO_Origin_FallenClan>两名漩涡家族幸存者：固定漩涡一族异种人，修炼容量至少100，物资紧缺。</NSO_Origin_FallenClan>
+  <NSO_SealTitle>新的封印，尚未建立的羁绊</NSO_SealTitle>
+  <NSO_SealText>{0}成为了{1}的人柱力。尾兽保留其唯一身份，但目前并未认可宿主。通过交流获得初步认可后才能调用尾兽查克拉。初步认可阶段调用会积累狂暴值。</NSO_SealText>
+  <NSO_SealFailed>人柱力开局未能封印可用尾兽。没有生成替代或重复尾兽，请检查尾兽定义与其他开局模组的冲突。</NSO_SealFailed>
+  <NSO_SuppliesTitle>远方的修行援助</NSO_SuppliesTitle>
+  <NSO_SuppliesText>一位远方的忍者寄来了基础忍术卷轴和4份工业时代药品，希望它们能帮助你们渡过修行的起步阶段。补给已经空投至据点。</NSO_SuppliesText>
+  <NSO_MentorTitle>修行指点</NSO_MentorTitle>
+  <NSO_MentorText>{0}收到一位导师寄来的训练笔记，并从中领悟了新的忍方法。永久修炼容量增加10，忍增加2点累计修炼；不消耗当天的主动训练额度。</NSO_MentorText>
+  <NSO_RaidTitle>忍者袭击</NSO_RaidTitle>
+  <NSO_RaidText>敌对势力派来了一支携带忍术的突击队，其中最多六人掌握基础查克拉与一种五行攻击忍术。保持分散并利用掩体！</NSO_RaidText>
+</LanguageData>

@@ -1,0 +1,395 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <StorytellerDef ParentName="BaseStoryteller">
+    <defName>NS_Qinglan</defName>
+    <label>青岚·修行导师</label>
+    <description>青岚来自漩涡一族，拥有鲜明的深红长发。青岚相信忍者需要时间成长。较长的平静期和较少的大型威胁，搭配更频繁的卷轴补给与修行指点，适合经营、训练和家族养成。危机仍会出现，实际强度受所选难度影响。</description>
+    <listOrder>51</listOrder>
+    <portraitLarge>UI/Storytellers/Qinglan</portraitLarge>
+    <portraitTiny>UI/Storytellers/Qinglan</portraitTiny>
+    <comps>
+      <li Class="StorytellerCompProperties_OnOffCycle">
+        <category>ThreatBig</category>
+        <onDays>5</onDays>
+        <offDays>13</offDays>
+        <numIncidentsRange>1</numIncidentsRange>
+        <minSpacingDays>2</minSpacingDays>
+        <minDaysPassed>12</minDaysPassed>
+        <allowedTargetTags>
+          <li>Map_PlayerHome</li>
+        </allowedTargetTags>
+      </li>
+      <li Class="StorytellerCompProperties_OnOffCycle">
+        <category>ThreatSmall</category>
+        <onDays>6</onDays>
+        <offDays>8</offDays>
+        <numIncidentsRange>1</numIncidentsRange>
+        <minSpacingDays>2</minSpacingDays>
+        <minDaysPassed>5</minDaysPassed>
+        <allowedTargetTags>
+          <li>Map_PlayerHome</li>
+        </allowedTargetTags>
+      </li>
+      <li Class="StorytellerCompProperties_OnOffCycle">
+        <category>Misc</category>
+        <onDays>6</onDays>
+        <offDays>2</offDays>
+        <numIncidentsRange>2~3</numIncidentsRange>
+        <minSpacingDays>1</minSpacingDays>
+        <minDaysPassed>1</minDaysPassed>
+        <allowedTargetTags>
+          <li>Map_PlayerHome</li>
+        </allowedTargetTags>
+      </li>
+      <li Class="StorytellerCompProperties_OnOffCycle">
+        <category>FactionArrival</category>
+        <onDays>10</onDays>
+        <offDays>0</offDays>
+        <numIncidentsRange>1~2</numIncidentsRange>
+        <minSpacingDays>2</minSpacingDays>
+        <minDaysPassed>1</minDaysPassed>
+        <allowedTargetTags>
+          <li>Map_PlayerHome</li>
+        </allowedTargetTags>
+      </li>
+      <li Class="StorytellerCompProperties_OnOffCycle">
+        <category>OrbitalVisitor</category>
+        <onDays>12</onDays>
+        <offDays>0</offDays>
+        <numIncidentsRange>1</numIncidentsRange>
+        <minSpacingDays>2</minSpacingDays>
+        <minDaysPassed>3</minDaysPassed>
+        <allowedTargetTags>
+          <li>Map_PlayerHome</li>
+        </allowedTargetTags>
+      </li>
+      <li Class="StorytellerCompProperties_OnOffCycle">
+        <category>ShipChunkDrop</category>
+        <onDays>20</onDays>
+        <offDays>0</offDays>
+        <numIncidentsRange>1</numIncidentsRange>
+        <minSpacingDays>2</minSpacingDays>
+        <minDaysPassed>3</minDaysPassed>
+        <allowedTargetTags>
+          <li>Map_PlayerHome</li>
+        </allowedTargetTags>
+      </li>
+      <li Class="StorytellerCompProperties_OnOffCycle">
+        <incident>NS_NinjaSupplies</incident>
+        <onDays>6</onDays>
+        <offDays>2</offDays>
+        <numIncidentsRange>1</numIncidentsRange>
+        <minSpacingDays>2</minSpacingDays>
+        <minDaysPassed>3</minDaysPassed>
+        <allowedTargetTags>
+          <li>Map_PlayerHome</li>
+        </allowedTargetTags>
+      </li>
+      <li Class="StorytellerCompProperties_OnOffCycle">
+        <incident>NS_NinjaMentor</incident>
+        <onDays>8</onDays>
+        <offDays>2</offDays>
+        <numIncidentsRange>1</numIncidentsRange>
+        <minSpacingDays>2</minSpacingDays>
+        <minDaysPassed>5</minDaysPassed>
+        <allowedTargetTags>
+          <li>Map_PlayerHome</li>
+        </allowedTargetTags>
+      </li>
+      <li Class="StorytellerCompProperties_OnOffCycle">
+        <incident>NS_NinjaRaid</incident>
+        <onDays>6</onDays>
+        <offDays>24</offDays>
+        <numIncidentsRange>1</numIncidentsRange>
+        <minSpacingDays>2</minSpacingDays>
+        <minDaysPassed>25</minDaysPassed>
+        <allowedTargetTags>
+          <li>Map_PlayerHome</li>
+        </allowedTargetTags>
+      </li>
+      <li Class="StorytellerCompProperties_Disease">
+        <category>DiseaseHuman</category>
+        <minDaysPassed>5</minDaysPassed>
+      </li>
+      <li Class="StorytellerCompProperties_Disease">
+        <category>DiseaseAnimal</category>
+        <minDaysPassed>5</minDaysPassed>
+      </li>
+      <li Class="StorytellerCompProperties_CategoryIndividualMTBByBiome">
+        <category>Misc</category>
+        <allowedTargetTags>
+          <li>Caravan</li>
+          <li>Map_TempIncident</li>
+        </allowedTargetTags>
+      </li>
+      <li Class="StorytellerCompProperties_CategoryIndividualMTBByBiome">
+        <category>ThreatSmall</category>
+        <allowedTargetTags>
+          <li>Caravan</li>
+          <li>Map_TempIncident</li>
+        </allowedTargetTags>
+      </li>
+      <li Class="StorytellerCompProperties_CategoryIndividualMTBByBiome">
+        <category>ThreatBig</category>
+        <allowedTargetTags>
+          <li>Caravan</li>
+          <li>Map_TempIncident</li>
+        </allowedTargetTags>
+      </li>
+      <li Class="StorytellerCompProperties_RandomQuest">
+        <category>GiveQuest</category>
+        <onDays>10</onDays>
+        <offDays>0</offDays>
+        <numIncidentsRange>1~2</numIncidentsRange>
+        <allowedTargetTags>
+          <li>World</li>
+        </allowedTargetTags>
+      </li>
+    </comps>
+  </StorytellerDef>
+  <StorytellerDef ParentName="BaseStoryteller">
+    <defName>NS_Chijin</defName>
+    <label>赤烬·忍界烽火</label>
+    <description>赤烬用战火磨炼忍者。大型威胁间隔较短，小型负面事件较多，还会定期出现掌握五行忍术的敌对突击队。援助较少，适合已经建立忍术战斗体系的玩家。</description>
+    <listOrder>52</listOrder>
+    <portraitLarge>UI/Storytellers/Chijin</portraitLarge>
+    <portraitTiny>UI/Storytellers/Chijin</portraitTiny>
+    <comps>
+      <li Class="StorytellerCompProperties_OnOffCycle">
+        <category>ThreatBig</category>
+        <onDays>5</onDays>
+        <offDays>3</offDays>
+        <numIncidentsRange>1~2</numIncidentsRange>
+        <minSpacingDays>2</minSpacingDays>
+        <minDaysPassed>5</minDaysPassed>
+        <allowedTargetTags>
+          <li>Map_PlayerHome</li>
+        </allowedTargetTags>
+      </li>
+      <li Class="StorytellerCompProperties_OnOffCycle">
+        <category>ThreatSmall</category>
+        <onDays>6</onDays>
+        <offDays>2</offDays>
+        <numIncidentsRange>1~2</numIncidentsRange>
+        <minSpacingDays>2</minSpacingDays>
+        <minDaysPassed>2</minDaysPassed>
+        <allowedTargetTags>
+          <li>Map_PlayerHome</li>
+        </allowedTargetTags>
+      </li>
+      <li Class="StorytellerCompProperties_OnOffCycle">
+        <category>Misc</category>
+        <onDays>6</onDays>
+        <offDays>2</offDays>
+        <numIncidentsRange>1~2</numIncidentsRange>
+        <minSpacingDays>1</minSpacingDays>
+        <minDaysPassed>1</minDaysPassed>
+        <allowedTargetTags>
+          <li>Map_PlayerHome</li>
+        </allowedTargetTags>
+      </li>
+      <li Class="StorytellerCompProperties_OnOffCycle">
+        <category>FactionArrival</category>
+        <onDays>10</onDays>
+        <offDays>0</offDays>
+        <numIncidentsRange>1~2</numIncidentsRange>
+        <minSpacingDays>2</minSpacingDays>
+        <minDaysPassed>1</minDaysPassed>
+        <allowedTargetTags>
+          <li>Map_PlayerHome</li>
+        </allowedTargetTags>
+      </li>
+      <li Class="StorytellerCompProperties_OnOffCycle">
+        <category>OrbitalVisitor</category>
+        <onDays>12</onDays>
+        <offDays>0</offDays>
+        <numIncidentsRange>1</numIncidentsRange>
+        <minSpacingDays>2</minSpacingDays>
+        <minDaysPassed>3</minDaysPassed>
+        <allowedTargetTags>
+          <li>Map_PlayerHome</li>
+        </allowedTargetTags>
+      </li>
+      <li Class="StorytellerCompProperties_OnOffCycle">
+        <category>ShipChunkDrop</category>
+        <onDays>20</onDays>
+        <offDays>0</offDays>
+        <numIncidentsRange>1</numIncidentsRange>
+        <minSpacingDays>2</minSpacingDays>
+        <minDaysPassed>3</minDaysPassed>
+        <allowedTargetTags>
+          <li>Map_PlayerHome</li>
+        </allowedTargetTags>
+      </li>
+      <li Class="StorytellerCompProperties_OnOffCycle">
+        <incident>NS_NinjaSupplies</incident>
+        <onDays>12</onDays>
+        <offDays>8</offDays>
+        <numIncidentsRange>1</numIncidentsRange>
+        <minSpacingDays>2</minSpacingDays>
+        <minDaysPassed>3</minDaysPassed>
+        <allowedTargetTags>
+          <li>Map_PlayerHome</li>
+        </allowedTargetTags>
+      </li>
+      <li Class="StorytellerCompProperties_OnOffCycle">
+        <incident>NS_NinjaMentor</incident>
+        <onDays>14</onDays>
+        <offDays>10</offDays>
+        <numIncidentsRange>1</numIncidentsRange>
+        <minSpacingDays>2</minSpacingDays>
+        <minDaysPassed>5</minDaysPassed>
+        <allowedTargetTags>
+          <li>Map_PlayerHome</li>
+        </allowedTargetTags>
+      </li>
+      <li Class="StorytellerCompProperties_OnOffCycle">
+        <incident>NS_NinjaRaid</incident>
+        <onDays>5</onDays>
+        <offDays>5</offDays>
+        <numIncidentsRange>1</numIncidentsRange>
+        <minSpacingDays>2</minSpacingDays>
+        <minDaysPassed>10</minDaysPassed>
+        <allowedTargetTags>
+          <li>Map_PlayerHome</li>
+        </allowedTargetTags>
+      </li>
+      <li Class="StorytellerCompProperties_Disease">
+        <category>DiseaseHuman</category>
+        <minDaysPassed>1</minDaysPassed>
+      </li>
+      <li Class="StorytellerCompProperties_Disease">
+        <category>DiseaseAnimal</category>
+        <minDaysPassed>1</minDaysPassed>
+      </li>
+      <li Class="StorytellerCompProperties_CategoryIndividualMTBByBiome">
+        <category>Misc</category>
+        <allowedTargetTags>
+          <li>Caravan</li>
+          <li>Map_TempIncident</li>
+        </allowedTargetTags>
+      </li>
+      <li Class="StorytellerCompProperties_CategoryIndividualMTBByBiome">
+        <category>ThreatSmall</category>
+        <allowedTargetTags>
+          <li>Caravan</li>
+          <li>Map_TempIncident</li>
+        </allowedTargetTags>
+      </li>
+      <li Class="StorytellerCompProperties_CategoryIndividualMTBByBiome">
+        <category>ThreatBig</category>
+        <allowedTargetTags>
+          <li>Caravan</li>
+          <li>Map_TempIncident</li>
+        </allowedTargetTags>
+      </li>
+      <li Class="StorytellerCompProperties_RandomQuest">
+        <category>GiveQuest</category>
+        <onDays>10</onDays>
+        <offDays>0</offDays>
+        <numIncidentsRange>1</numIncidentsRange>
+        <allowedTargetTags>
+          <li>World</li>
+        </allowedTargetTags>
+      </li>
+    </comps>
+  </StorytellerDef>
+  <StorytellerDef ParentName="BaseStoryteller">
+    <defName>NS_Fuyun</defName>
+    <label>浮云·命运无常</label>
+    <description>浮云来自千手一族，身着古代日式小袖、羽织与袴。浮云让命运随风而动。事件随机起伏，威胁点数会有较大变化，援助、机遇与忍者袭击交错出现。随机事件可能连续发生，并不保证危机之间总有平静期。</description>
+    <listOrder>53</listOrder>
+    <portraitLarge>UI/Storytellers/Fuyun</portraitLarge>
+    <portraitTiny>UI/Storytellers/Fuyun</portraitTiny>
+    <comps>
+      <li Class="StorytellerCompProperties_RandomMain">
+        <allowedTargetTags>
+          <li>Map_PlayerHome</li>
+        </allowedTargetTags>
+        <minDaysPassed>2</minDaysPassed>
+        <mtbDays>1.6</mtbDays>
+        <maxThreatBigIntervalDays>16</maxThreatBigIntervalDays>
+        <randomPointsFactorRange>0.4~1.7</randomPointsFactorRange>
+        <categoryWeights>
+          <Misc>3.5</Misc>
+          <ThreatBig>1.5</ThreatBig>
+          <ThreatSmall>0.8</ThreatSmall>
+          <FactionArrival>2.2</FactionArrival>
+          <OrbitalVisitor>1</OrbitalVisitor>
+          <ShipChunkDrop>0.2</ShipChunkDrop>
+        </categoryWeights>
+      </li>
+      <li Class="StorytellerCompProperties_OnOffCycle">
+        <incident>NS_NinjaSupplies</incident>
+        <onDays>10</onDays>
+        <offDays>2</offDays>
+        <numIncidentsRange>1</numIncidentsRange>
+        <minSpacingDays>2</minSpacingDays>
+        <minDaysPassed>4</minDaysPassed>
+        <allowedTargetTags>
+          <li>Map_PlayerHome</li>
+        </allowedTargetTags>
+      </li>
+      <li Class="StorytellerCompProperties_OnOffCycle">
+        <incident>NS_NinjaMentor</incident>
+        <onDays>12</onDays>
+        <offDays>6</offDays>
+        <numIncidentsRange>1</numIncidentsRange>
+        <minSpacingDays>2</minSpacingDays>
+        <minDaysPassed>6</minDaysPassed>
+        <allowedTargetTags>
+          <li>Map_PlayerHome</li>
+        </allowedTargetTags>
+      </li>
+      <li Class="StorytellerCompProperties_OnOffCycle">
+        <incident>NS_NinjaRaid</incident>
+        <onDays>10</onDays>
+        <offDays>6</offDays>
+        <numIncidentsRange>1</numIncidentsRange>
+        <minSpacingDays>2</minSpacingDays>
+        <minDaysPassed>15</minDaysPassed>
+        <allowedTargetTags>
+          <li>Map_PlayerHome</li>
+        </allowedTargetTags>
+      </li>
+      <li Class="StorytellerCompProperties_Disease">
+        <category>DiseaseHuman</category>
+        <minDaysPassed>1</minDaysPassed>
+      </li>
+      <li Class="StorytellerCompProperties_Disease">
+        <category>DiseaseAnimal</category>
+        <minDaysPassed>1</minDaysPassed>
+      </li>
+      <li Class="StorytellerCompProperties_CategoryIndividualMTBByBiome">
+        <category>Misc</category>
+        <allowedTargetTags>
+          <li>Caravan</li>
+          <li>Map_TempIncident</li>
+        </allowedTargetTags>
+      </li>
+      <li Class="StorytellerCompProperties_CategoryIndividualMTBByBiome">
+        <category>ThreatSmall</category>
+        <allowedTargetTags>
+          <li>Caravan</li>
+          <li>Map_TempIncident</li>
+        </allowedTargetTags>
+      </li>
+      <li Class="StorytellerCompProperties_CategoryIndividualMTBByBiome">
+        <category>ThreatBig</category>
+        <allowedTargetTags>
+          <li>Caravan</li>
+          <li>Map_TempIncident</li>
+        </allowedTargetTags>
+      </li>
+      <li Class="StorytellerCompProperties_RandomQuest">
+        <category>GiveQuest</category>
+        <onDays>10</onDays>
+        <offDays>0</offDays>
+        <numIncidentsRange>1</numIncidentsRange>
+        <allowedTargetTags>
+          <li>World</li>
+        </allowedTargetTags>
+      </li>
+    </comps>
+  </StorytellerDef>
+</Defs>

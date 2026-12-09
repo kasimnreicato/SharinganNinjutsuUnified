@@ -1,0 +1,134 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NS_ChakraTrainingSpot.description>按每日分配修炼查克拉类属性，可满足娱乐需求。有启灵的小人修炼时恢复灵能专注，心灵熵消散加快。</NS_ChakraTrainingSpot.description>
+  <NS_ChakraTrainingSpot.label>查克拉修炼点</NS_ChakraTrainingSpot.label>
+  <NS_ChidoriChargeEffect.label>千鸟凝聚</NS_ChidoriChargeEffect.label>
+  <NS_EarthBulletProjectile.label>土流弹</NS_EarthBulletProjectile.label>
+  <NS_FiveElementFieldFire.label>忍术火海</NS_FiveElementFieldFire.label>
+  <NS_GreatFireballProjectile.label>豪火球</NS_GreatFireballProjectile.label>
+  <NS_LightningPillarFence.description>四柱束缚产生的临时雷电栅栏。阻止通行，接触会触电、麻痹并流失查克拉，十二秒后消散。</NS_LightningPillarFence.description>
+  <NS_LightningPillarFence.label>四柱雷电栅栏</NS_LightningPillarFence.label>
+  <NS_Mote_RasenshurikenWarmup.label>螺旋手里剑凝聚</NS_Mote_RasenshurikenWarmup.label>
+  <NS_NinjutsuGroundFire.label>忍术残留火焰</NS_NinjutsuGroundFire.label>
+  <NS_PhoenixFireProjectile.label>凤仙火</NS_PhoenixFireProjectile.label>
+  <NS_RasenshurikenChargeVisual.label>螺旋手里剑凝聚体</NS_RasenshurikenChargeVisual.label>
+  <NS_RasenshurikenField.label>螺旋手里剑切割领域</NS_RasenshurikenField.label>
+  <NS_RasenshurikenProjectile.label>风遁·螺旋手里剑</NS_RasenshurikenProjectile.label>
+  <NS_ScrollBodyFlicker.description>记载忍术修炼方法的珍贵卷轴。殖民者可以像阅读书籍一样研习，进度属于读者本人，完成后永久掌握对应忍术。</NS_ScrollBodyFlicker.description>
+  <NS_ScrollBodyFlicker.label>卷轴：瞬身术</NS_ScrollBodyFlicker.label>
+  <NS_ScrollChidori.description>记载忍术修炼方法的珍贵卷轴。殖民者可以像阅读书籍一样研习，进度属于读者本人，完成后永久掌握对应忍术。</NS_ScrollChidori.description>
+  <NS_ScrollChidori.label>卷轴：雷遁·千鸟</NS_ScrollChidori.label>
+  <NS_ScrollEarthBoulder.description>掷出巨石，落地造成范围钝击，对建筑和炮台伤害更高。耗 80 查克拉。</NS_ScrollEarthBoulder.description>
+  <NS_ScrollEarthBoulder.label>卷轴：土遁·土陵团子</NS_ScrollEarthBoulder.label>
+  <NS_ScrollEarthBullet.description>连射岩弹，落地造成小范围钝击。每枚基础范围伤害 5，破甲 25%。耗 25 查克拉。</NS_ScrollEarthBullet.description>
+  <NS_ScrollEarthBullet.label>卷轴：土遁·土流弹</NS_ScrollEarthBullet.label>
+  <NS_ScrollEarthFist.description>强化双臂 30 秒，提高护甲与近战钝击伤害，并可重击墙体。耗 30 查克拉。</NS_ScrollEarthFist.description>
+  <NS_ScrollEarthFist.label>卷轴：土遁·土拳</NS_ScrollEarthFist.label>
+  <NS_ScrollEarthFlowSurge.description>前方贴身扇形地面凸起碎石，造成高额钝击并击晕2秒；山地或岩石地面消耗降低20%。</NS_ScrollEarthFlowSurge.description>
+  <NS_ScrollEarthFlowSurge.label>卷轴：土遁·土流冲之术</NS_ScrollEarthFlowSurge.label>
+  <NS_ScrollEarthPrisonArt.description>将单个目标禁锢12秒，无法移动或施术，每秒遭受钝击；高温火遁能打破牢笼。</NS_ScrollEarthPrisonArt.description>
+  <NS_ScrollEarthPrisonArt.label>卷轴：土遁·土牢之术</NS_ScrollEarthPrisonArt.label>
+  <NS_ScrollEarthWall.description>记载忍术修炼方法的珍贵卷轴。殖民者可以像阅读书籍一样研习，进度属于读者本人，完成后永久掌握对应忍术。</NS_ScrollEarthWall.description>
+  <NS_ScrollEarthWall.label>卷轴：土遁·土流壁</NS_ScrollEarthWall.label>
+  <NS_ScrollEightGates.description>记载忍术修炼方法的珍贵卷轴。殖民者可以像阅读书籍一样研习，进度属于读者本人，完成后永久掌握对应忍术。</NS_ScrollEightGates.description>
+  <NS_ScrollEightGates.label>卷轴：八门遁甲</NS_ScrollEightGates.label>
+  <NS_ScrollFalseDarkness.description>向前方扇形区域降下多道雷电，麻痹命中单位；钢板和金属地面扩大电击连锁。</NS_ScrollFalseDarkness.description>
+  <NS_ScrollFalseDarkness.label>卷轴：雷遁·伪暗</NS_ScrollFalseDarkness.label>
+  <NS_ScrollFireAnnihilationStrike.description>强化近战30秒，近战命中或战斗中靠近3格内敌人时自动射出小火团，叠加灼烧并每秒造成火焰伤害。</NS_ScrollFireAnnihilationStrike.description>
+  <NS_ScrollFireAnnihilationStrike.label>卷轴：火遁·豪火灭杀之术</NS_ScrollFireAnnihilationStrike.label>
+  <NS_ScrollFireDragonClaw.description>强化近战30秒，下一次近战命中触发半径3格火焰爪击，使范围内除自身外的全部生物受到伤害并灼烧。</NS_ScrollFireDragonClaw.description>
+  <NS_ScrollFireDragonClaw.label>卷轴：火遁·火龙爪之术</NS_ScrollFireDragonClaw.label>
+  <NS_ScrollFireDragonFlame.description>沿超长直线贯穿生物与障碍，沿途引燃可燃物并留下原版火焰，燃烧与蔓延遵循原版规则。</NS_ScrollFireDragonFlame.description>
+  <NS_ScrollFireDragonFlame.label>卷轴：火遁·火龙炎弹之术</NS_ScrollFireDragonFlame.label>
+  <NS_ScrollFlameBullet.description>高速发射高爆发火焰弹，贯穿第一个生物后继续飞行，落点大范围引燃。</NS_ScrollFlameBullet.description>
+  <NS_ScrollFlameBullet.label>卷轴：火遁·火焰弹之术</NS_ScrollFlameBullet.label>
+  <NS_ScrollFlyingRaijin.description>S级时空间忍术。需要忍16级、贤10级，并具有查克拉经络。完成研习后同时掌握飞雷神的术式标记与瞬移。无查克拉者无法研习。</NS_ScrollFlyingRaijin.description>
+  <NS_ScrollFlyingRaijin.label>卷轴：飞雷神之术</NS_ScrollFlyingRaijin.label>
+  <NS_ScrollFourPillarBind.description>在目标区域生成四道临时雷电栅栏，束缚3格内的敌人，持续触电、麻痹并消耗查克拉。</NS_ScrollFourPillarBind.description>
+  <NS_ScrollFourPillarBind.label>卷轴：雷遁·四柱束缚</NS_ScrollFourPillarBind.label>
+  <NS_ScrollGreatFireAnnihilation.description>记载忍术修炼方法的珍贵卷轴。殖民者可以像阅读书籍一样研习，进度属于读者本人，完成后永久掌握对应忍术。</NS_ScrollGreatFireAnnihilation.description>
+  <NS_ScrollGreatFireAnnihilation.label>卷轴：火遁·豪火灭却</NS_ScrollGreatFireAnnihilation.label>
+  <NS_ScrollGreatFireDestruction.description>在远处爆发大型火海并引燃可燃物，留下会自然蔓延的原版火焰；雨天爆发伤害和半径减弱，后续火焰可被水遁扑灭。 S级忍术，通过研读掌握；同时可以研习对应属性。基础火海半径5格，随修炼成长并受雨天削弱。</NS_ScrollGreatFireDestruction.description>
+  <NS_ScrollGreatFireDestruction.label>卷轴：火遁·豪火灭失之术</NS_ScrollGreatFireDestruction.label>
+  <NS_ScrollGreatFireball.description>记载忍术修炼方法的珍贵卷轴。殖民者可以像阅读书籍一样研习，进度属于读者本人，完成后永久掌握对应忍术。</NS_ScrollGreatFireball.description>
+  <NS_ScrollGreatFireball.label>卷轴：火遁·豪火球</NS_ScrollGreatFireball.label>
+  <NS_ScrollGreatVacuumBullet.description>较大的风压球沿途卷起生物与散落物品，带到目标位置并爆开造成范围风压。A级忍术，通过研读掌握；同时可以研习风属性。</NS_ScrollGreatVacuumBullet.description>
+  <NS_ScrollGreatVacuumBullet.label>卷轴：风遁·真空大玉</NS_ScrollGreatVacuumBullet.label>
+  <NS_ScrollGreatWaterfall.description>巨型水幕冲击大范围敌人并冲飞小型生物；河道、沼泽等水域地形消耗减半，范围扩大。</NS_ScrollGreatWaterfall.description>
+  <NS_ScrollGreatWaterfall.label>卷轴：水遁·大瀑布之术</NS_ScrollGreatWaterfall.label>
+  <NS_ScrollGroundLightning.description>记载忍术修炼方法的珍贵卷轴。殖民者可以像阅读书籍一样研习，进度属于读者本人，完成后永久掌握对应忍术。</NS_ScrollGroundLightning.description>
+  <NS_ScrollGroundLightning.label>卷轴：雷遁·地走</NS_ScrollGroundLightning.label>
+  <NS_ScrollKirin.description>远处降下大范围雷电爆发，雨天伤害提高40%，金属建筑和地面形成连锁，机械族短时间停机。</NS_ScrollKirin.description>
+  <NS_ScrollKirin.label>卷轴：雷遁·麒麟</NS_ScrollKirin.label>
+  <NS_ScrollLightningChakraMode.description>记载忍术修炼方法的珍贵卷轴。殖民者可以像阅读书籍一样研习，进度属于读者本人，完成后永久掌握对应忍术。</NS_ScrollLightningChakraMode.description>
+  <NS_ScrollLightningChakraMode.label>卷轴：雷遁查克拉模式</NS_ScrollLightningChakraMode.label>
+  <NS_ScrollLightningFangs.description>强化近战武器30秒，普攻附带雷电、麻痹和中距离导电劈斩。</NS_ScrollLightningFangs.description>
+  <NS_ScrollLightningFangs.label>卷轴：雷遁·雷牙</NS_ScrollLightningFangs.label>
+  <NS_ScrollLightningPulse.description>高速雷电光球命中造成电击，机械目标受到电路瘫痪，短时间无法移动或开火。</NS_ScrollLightningPulse.description>
+  <NS_ScrollLightningPulse.label>卷轴：雷遁·雷遁脉冲弹</NS_ScrollLightningPulse.label>
+  <NS_ScrollMultiShadowClone.description>记载忍术修炼方法的珍贵卷轴。殖民者可以像阅读书籍一样研习，进度属于读者本人，完成后永久掌握对应忍术。</NS_ScrollMultiShadowClone.description>
+  <NS_ScrollMultiShadowClone.label>卷轴：多重影分身之术</NS_ScrollMultiShadowClone.label>
+  <NS_ScrollMysticalPalm.description>记载忍术修炼方法的珍贵卷轴。殖民者可以像阅读书籍一样研习，进度属于读者本人，完成后永久掌握对应忍术。</NS_ScrollMysticalPalm.description>
+  <NS_ScrollMysticalPalm.label>卷轴：掌仙术</NS_ScrollMysticalPalm.label>
+  <NS_ScrollPhoenixFire.description>记载忍术修炼方法的珍贵卷轴。殖民者可以像阅读书籍一样研习，进度属于读者本人，完成后永久掌握对应忍术。</NS_ScrollPhoenixFire.description>
+  <NS_ScrollPhoenixFire.label>卷轴：火遁·凤仙火</NS_ScrollPhoenixFire.label>
+  <NS_ScrollRaikiri.description>高速突进至目标身边，造成高穿透伤害和麻痹，对机械族造成双倍伤害。</NS_ScrollRaikiri.description>
+  <NS_ScrollRaikiri.label>卷轴：雷遁·雷切</NS_ScrollRaikiri.label>
+  <NS_ScrollRasengan.description>记载忍术修炼方法的珍贵卷轴。殖民者可以像阅读书籍一样研习，进度属于读者本人，完成后永久掌握对应忍术。</NS_ScrollRasengan.description>
+  <NS_ScrollRasengan.label>卷轴：螺旋丸</NS_ScrollRasengan.label>
+  <NS_ScrollRasenshuriken.description>记载忍术修炼方法的珍贵卷轴。殖民者可以像阅读书籍一样研习，进度属于读者本人，完成后永久掌握对应忍术。</NS_ScrollRasenshuriken.description>
+  <NS_ScrollRasenshuriken.label>卷轴：风遁·螺旋手里剑</NS_ScrollRasenshuriken.label>
+  <NS_ScrollSageMode.description>记载忍术修炼方法的珍贵卷轴。殖民者可以像阅读书籍一样研习，进度属于读者本人，完成后永久掌握对应忍术。</NS_ScrollSageMode.description>
+  <NS_ScrollSageMode.label>卷轴：仙人模式</NS_ScrollSageMode.label>
+  <NS_ScrollShadowClone.description>记载忍术修炼方法的珍贵卷轴。殖民者可以像阅读书籍一样研习，进度属于读者本人，完成后永久掌握对应忍术。</NS_ScrollShadowClone.description>
+  <NS_ScrollShadowClone.label>卷轴：影分身之术</NS_ScrollShadowClone.label>
+  <NS_ScrollSlashingDance.description>已移除忍术的旧卷轴，不再提供斩斩舞学习效果。
+
+仅限玩家右键下令学习，须满足该忍术原有学习要求；成功学会后消耗一份，中断则保留卷轴和学习进度。不会自主作为休闲读物。</NS_ScrollSlashingDance.description>
+  <NS_ScrollSlashingDance.label>卷轴：风遁·斩斩舞之术</NS_ScrollSlashingDance.label>
+  <NS_ScrollSwamp.description>记载忍术修炼方法的珍贵卷轴。殖民者可以像阅读书籍一样研习，进度属于读者本人，完成后永久掌握对应忍术。</NS_ScrollSwamp.description>
+  <NS_ScrollSwamp.label>卷轴：土遁·黄泉沼</NS_ScrollSwamp.label>
+  <NS_ScrollTransformation.description>记载忍术修炼方法的珍贵卷轴。殖民者可以像阅读书籍一样研习，进度属于读者本人，完成后永久掌握对应忍术。</NS_ScrollTransformation.description>
+  <NS_ScrollTransformation.label>卷轴：变身术</NS_ScrollTransformation.label>
+  <NS_ScrollVacuumBullets.description>六发窄空气炮在目标周围小范围随机落地，沿途切割生物、树木和岩块，并损伤墙体。B级忍术，通过研读掌握；同时可以研习风属性。</NS_ScrollVacuumBullets.description>
+  <NS_ScrollVacuumBullets.label>卷轴：风遁·真空玉</NS_ScrollVacuumBullets.label>
+  <NS_ScrollWaterBullet.description>记载忍术修炼方法的珍贵卷轴。殖民者可以像阅读书籍一样研习，进度属于读者本人，完成后永久掌握对应忍术。</NS_ScrollWaterBullet.description>
+  <NS_ScrollWaterBullet.label>卷轴：水遁·水弹</NS_ScrollWaterBullet.label>
+  <NS_ScrollWaterCuttingWave.description>近距离高压细水流切割目标，造成穿透伤害和高额流血，并立即清除全部灼烧。</NS_ScrollWaterCuttingWave.description>
+  <NS_ScrollWaterCuttingWave.label>卷轴：水遁·水断波之术</NS_ScrollWaterCuttingWave.label>
+  <NS_ScrollWaterPrisonArt.description>水球禁锢单个目标10秒，无法移动、攻击或结印并持续窒息受伤；雷遁击穿后额外电击。</NS_ScrollWaterPrisonArt.description>
+  <NS_ScrollWaterPrisonArt.label>卷轴：水遁·水牢之术</NS_ScrollWaterPrisonArt.label>
+  <NS_ScrollWaterShockwave.description>记载忍术修炼方法的珍贵卷轴。殖民者可以像阅读书籍一样研习，进度属于读者本人，完成后永久掌握对应忍术。</NS_ScrollWaterShockwave.description>
+  <NS_ScrollWaterShockwave.label>卷轴：水遁·水冲波</NS_ScrollWaterShockwave.label>
+  <NS_ScrollWaterVortex.description>制造跟随自身的半径3格水域领域，敌人移速减半，清除火焰与灼烧，领域内火遁伤害减半。</NS_ScrollWaterVortex.description>
+  <NS_ScrollWaterVortex.label>卷轴：水遁·水流涡之术</NS_ScrollWaterVortex.label>
+  <NS_ScrollWaterWalking.description>记载忍术修炼方法的珍贵卷轴。殖民者可以像阅读书籍一样研习，进度属于读者本人，完成后永久掌握对应忍术。</NS_ScrollWaterWalking.description>
+  <NS_ScrollWaterWalking.label>卷轴：水上行走</NS_ScrollWaterWalking.label>
+  <NS_ScrollWaterWall.description>记载忍术修炼方法的珍贵卷轴。殖民者可以像阅读书籍一样研习，进度属于读者本人，完成后永久掌握对应忍术。</NS_ScrollWaterWall.description>
+  <NS_ScrollWaterWall.label>卷轴：水遁·水阵壁</NS_ScrollWaterWall.label>
+  <NS_ScrollWaterWildWave.description>大范围扇形喷水，浸湿目标、扑灭经过的火焰，拦截同强度或更弱的豪火球。</NS_ScrollWaterWildWave.description>
+  <NS_ScrollWaterWildWave.label>卷轴：水遁·水乱波之术</NS_ScrollWaterWildWave.label>
+  <NS_ScrollWindBlades.description>发射多道高速薄刃，优先打击选定区域中护甲较高的敌人。</NS_ScrollWindBlades.description>
+  <NS_ScrollWindBlades.label>卷轴：风遁·风刃</NS_ScrollWindBlades.label>
+  <NS_ScrollWindBreakthrough.description>记载忍术修炼方法的珍贵卷轴。殖民者可以像阅读书籍一样研习，进度属于读者本人，完成后永久掌握对应忍术。</NS_ScrollWindBreakthrough.description>
+  <NS_ScrollWindBreakthrough.label>卷轴：风遁·大突破</NS_ScrollWindBreakthrough.label>
+  <NS_ScrollWindHandBlade.description>强化近战30秒，附加50%护甲穿透的风刃切割与高额流血。</NS_ScrollWindHandBlade.description>
+  <NS_ScrollWindHandBlade.label>卷轴：风遁·风手刀之术</NS_ScrollWindHandBlade.label>
+  <NS_SoldierPill.description>手动服用，首颗恢复约 70% 查克拉和休息，饱食 1 天。三天内再服恢复递减，第三颗起有停药反应，第四颗起可能休克。每颗用 30 素菜和 30 肉制作。</NS_SoldierPill.description>
+  <NS_SoldierPill.label>兵粮丸</NS_SoldierPill.label>
+  <NS_SwampField.label>黄泉沼</NS_SwampField.label>
+  <NS_WaterBulletProjectile.label>水弹</NS_WaterBulletProjectile.label>
+  <NS_WaterWallSegment.label>水阵壁</NS_WaterWallSegment.label>
+  <SC_AsakujakuProjectile.label>朝孔雀火焰弹</SC_AsakujakuProjectile.label>
+  <SC_ChibakuCore.description>核心吸入 16、24 或 32 格内的敌人和地表物体，约 20 秒成球。解除时巨球坠地造成碾压，随后释放被吸入的目标与建筑。</SC_ChibakuCore.description>
+  <SC_ChibakuCore.label>地爆天星引力核心</SC_ChibakuCore.label>
+  <SC_FlyingRaijinMark.description>刻印在坐标上的飞雷神术式。标记者可以随时瞬移到这个位置。可选中后主动解除。 同阵营已掌握飞雷神的忍者共享地面坐标与生物标记。本体及其分身共享标记，分身新建的标记归本体所有。</SC_FlyingRaijinMark.description>
+  <SC_FlyingRaijinMark.label>飞雷神术式标记</SC_FlyingRaijinMark.label>
+  <SC_HashiramaCells.description>稳定化柱间细胞。经手术植入后，最大查克拉提高70%，查克拉恢复提高50%，自然伤口愈合提高200%，并保留组织与肢体再生能力。还需同时掌握水与土属性才能解锁木遁；细胞本身不会赠送属性。</SC_HashiramaCells.description>
+  <SC_HashiramaCells.label>柱间细胞</SC_HashiramaCells.label>
+  <SC_Mote_DustCube.label>尘遁晶体视觉</SC_Mote_DustCube.label>
+  <SC_RinneganEye.description>凌驾于永恒万花筒之上的紫色同心圆眼瞳，能够操纵斥力、引力、空间与生死。</SC_RinneganEye.description>
+  <SC_RinneganEye.label>轮回眼义体</SC_RinneganEye.label>
+  <SC_WoodReleaseZone.description>木遁查克拉形成的减速区域，敌人在其中移动速度下降。可选中后主动解除。</SC_WoodReleaseZone.description>
+  <SC_WoodReleaseZone.label>木遁减速区</SC_WoodReleaseZone.label>
+</LanguageData>

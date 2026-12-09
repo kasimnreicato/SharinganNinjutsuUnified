@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SC_SingleTomoeHediff.label>single-tomoe Sharingan</SC_SingleTomoeHediff.label>
+  <SC_SingleTomoeHediff.description>An ocular implant that enhances perception, learning and prediction.</SC_SingleTomoeHediff.description>
+  <SC_DoubleTomoeHediff.label>double-tomoe Sharingan</SC_DoubleTomoeHediff.label>
+  <SC_DoubleTomoeHediff.description>A dual-loop ocular processor that predicts motion and accelerates cognition.</SC_DoubleTomoeHediff.description>
+  <SC_TripleTomoeHediff.label>triple-tomoe Sharingan</SC_TripleTomoeHediff.label>
+  <SC_TripleTomoeHediff.description>A mature prediction engine granting overwhelming visual and tactical awareness.</SC_TripleTomoeHediff.description>
+  <SC_MangekyoHediff.label>Mangekyo Sharingan</SC_MangekyoHediff.label>
+  <SC_MangekyoHediff.description>A transcendent ocular processor that turns perception into near-instant tactical prediction.</SC_MangekyoHediff.description>
+  <SC_EternalMangekyoHediff.label>Eternal Mangekyo Sharingan</SC_EternalMangekyoHediff.label>
+  <SC_EternalMangekyoHediff.description>A self-correcting ocular supercomputer whose user sees, learns and reacts at an almost impossible level.</SC_EternalMangekyoHediff.description>
+</LanguageData>

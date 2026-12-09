@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <HediffDef MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_SageModeActive</defName><hediffClass>HediffWithComps</hediffClass><label>仙人模式</label>
+    <description>查克拉与自然能量达到平衡后形成的仙术状态。</description><isBad>false</isBad>
+    <comps><li Class="NinjutsuSystem.HediffCompProperties_SageMode"><drainPerSecond>1</drainPerSecond></li></comps>
+    <renderNodeProperties><li Class="PawnRenderNodeProperties"><workerClass>PawnRenderNodeWorker_Hediff</workerClass><texPath>Things/Mote/SageModeAura</texPath><parentTagDef>Body</parentTagDef><drawSize>1.9</drawSize><drawData><defaultData><layer>96</layer><offset>(0, 0, 0)</offset></defaultData></drawData></li></renderNodeProperties>
+    <stages><li><painFactor>0.5</painFactor><capMods><li><capacity>Consciousness</capacity><offset>0.35</offset></li><li><capacity>Sight</capacity><offset>0.60</offset></li><li><capacity>Hearing</capacity><offset>0.40</offset></li><li><capacity>Moving</capacity><offset>0.30</offset></li><li><capacity>Manipulation</capacity><offset>0.30</offset></li></capMods><statOffsets><MoveSpeed>2.0</MoveSpeed><MeleeHitChance>0.45</MeleeHitChance><MeleeDodgeChance>0.40</MeleeDodgeChance><ImmunityGainSpeed>0.75</ImmunityGainSpeed></statOffsets><statFactors><MeleeDamageFactor>2.0</MeleeDamageFactor><IncomingDamageFactor>0.65</IncomingDamageFactor><AimingDelayFactor>0.65</AimingDelayFactor></statFactors></li></stages>
+  </HediffDef>
+</Defs>

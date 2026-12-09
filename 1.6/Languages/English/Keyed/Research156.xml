@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NR_TrainingUsed156>Trained today: {0}/{1}</NR_TrainingUsed156>
+  <NR_HealingCost156>Not enough chakra to complete this treatment.</NR_HealingCost156>
+  <NR_HealingTier156>Medical research {0}: treat {1} ordinary injuries, restoring up to {2} each.</NR_HealingTier156>
+  <NR_HealingAll156>Medical perfection: fully heal ordinary injuries, with chakra cost based on actual healing.</NR_HealingAll156>
+  <NR_AllWounds156>all injuries</NR_AllWounds156>
+  <NR_RequiresResearch156>Research required: {0}</NR_RequiresResearch156>
+  <NR_EyeResearchMissing156>Research for harvesting this eye tier is unfinished.</NR_EyeResearchMissing156>
+  <NR_AwayObjective156>Assigned pawns leave the map and return automatically after {0} days.</NR_AwayObjective156>
+  <NR_AwayShort156>Away for {0} days</NR_AwayShort156>
+  <NR_IntelBeasts156>Intel: {0} beasts</NR_IntelBeasts156>
+  <NR_IntelBasic156>Intel: {0} enemies, {1} melee / {2} ranged</NR_IntelBasic156>
+  <NR_IntelAdvanced156>Arts: {0}; advanced-eye users: {1}</NR_IntelAdvanced156>
+  <NR_NoKnownArt156>no known arts</NR_NoKnownArt156>
+  <NR_HandIn156>Hand in rogue ninja</NR_HandIn156>
+  <NR_HandInHelp156>Independent captive bounty, paid once per identity. Active kill-task targets cannot be handed in.</NR_HandInHelp156>
+  <NR_HandInOption156>{0}: {1} ryo</NR_HandInOption156>
+  <NR_NoCaptives156>No eligible rogue ninja captives</NR_NoCaptives156>
+  <NR_CaptivePaid156>Handed in {0}, received {1} ryo.</NR_CaptivePaid156>
+</LanguageData>

@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NS_ShelterSavedName>Shelter for guests</NS_ShelterSavedName>
+  <NS_ShelterSavedNamed>Shelter for {0}</NS_ShelterSavedNamed>
+  <NS_ShelterSavedDescription>Host these visitors at your colony and keep them safe until the shuttle arrives.</NS_ShelterSavedDescription>
+  <NS_ShelterSavedGuests>Quest subjects: {0}</NS_ShelterSavedGuests>
+  <NS_ShelterSavedDuration>Hosting duration: {0}</NS_ShelterSavedDuration>
+  <NS_HospitalityAnimalName>Animal care</NS_HospitalityAnimalName>
+  <NS_HospitalityAnimalDescription>Care for the animals at your colony and keep them safe until the shuttle arrives.</NS_HospitalityAnimalDescription>
+  <NS_HospitalityPrisonerName>Guarding prisoners</NS_HospitalityPrisonerName>
+  <NS_HospitalityPrisonerDescription>Guard the prisoners at your colony and prevent their escape until the shuttle arrives.</NS_HospitalityPrisonerDescription>
+</LanguageData>

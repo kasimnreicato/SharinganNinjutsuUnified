@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/QuestScriptDef[defName="Hospitality_Joiners" or defName="Hospitality_Animals" or defName="Hospitality_Prisoners"]/root/nodes/li[def="Hospitality_Util_Setup"]</xpath>
+    <match Class="PatchOperationInsert">
+      <xpath>/Defs/QuestScriptDef[defName="Hospitality_Joiners" or defName="Hospitality_Animals" or defName="Hospitality_Prisoners"]/root/nodes/li[def="Hospitality_Util_Setup"]</xpath>
+      <value>
+        <li Class="NinjutsuSystem.QuestNode_ShelterTextContext" />
+      </value>
+    </match>
+  </Operation>
+</Patch>

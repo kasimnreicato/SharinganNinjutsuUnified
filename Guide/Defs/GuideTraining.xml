@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <NinjutsuSystem.NinjaGuideEntryDef>
+    <defName>NG_Attributes</defName>
+    <group>Training</group>
+    <order>10</order>
+    <label>八维各管什么</label>
+    <description>忍影响忍术威力与范围，体影响近战伤害、穿甲和体术，幻影响幻术强度与抵抗，贤影响学习资格。力提升近战力量，速影响移动和攻击，精提高查克拉容量，印加快结印。
+
+面板显示到 20 点。精、印、体、忍、幻、速满级后仍可继续累积修炼点并提高相应效果。鼠标悬停查看当前数值。</description>
+  </NinjutsuSystem.NinjaGuideEntryDef>
+  <NinjutsuSystem.NinjaGuideEntryDef>
+    <defName>NG_DailyPlan</defName>
+    <group>Training</group>
+    <order>20</order>
+    <label>安排每日修炼</label>
+    <description>打开指令栏的「修炼分配」，用加减键或「自动分配」设定每日计划。复制后选另一个小人，打开面板粘贴。计划每日沿用，修改或粘贴不会返还今天已经练掉的额度。目标的每日额度不够时，先调整计划。
+
+普通小人每天有 15 点基础额度，研究和天赋可再提高。旧方案会保留，可手动分配剩余点数，或使用自动分配。修炼速度比旧版提高 20%，到对应的查克拉修炼点或体术木桩实际练习才会获得进度。</description>
+    <related>
+      <li>NS_ChakraTrainingSpot</li>
+      <li>NS_TaijutsuTrainingSpot</li>
+    </related>
+  </NinjutsuSystem.NinjaGuideEntryDef>
+  <NinjutsuSystem.NinjaGuideEntryDef>
+    <defName>NG_TrainingJobs</defName>
+    <group>Training</group>
+    <order>30</order>
+    <label>让忍者自动修炼</label>
+    <description>启用「工作」里的「忍者修炼」，小人就会在工作或自由时段按优先级练习。娱乐和自由时段也可能把查克拉修炼点、体术木桩选为娱乐活动。使用两种设施都会恢复娱乐需求，并照常消耗分配中的修炼点。
+
+在查克拉修炼点实际修炼时，有启灵的小人按原版冥想的基础速率恢复灵能专注，心灵熵的消散速度为平时两倍。想手动练习时，选中小人并右键设施。若未开始，检查当日分配、路线、占用、征召状态，以及饥饿和休息是否都至少 25%。</description>
+    <related>
+      <li>NS_ChakraTrainingSpot</li>
+      <li>NS_TaijutsuTrainingSpot</li>
+    </related>
+  </NinjutsuSystem.NinjaGuideEntryDef>
+  <NinjutsuSystem.NinjaGuideEntryDef>
+    <defName>NG_Natures</defName>
+    <group>Training</group>
+    <order>40</order>
+    <label>修炼第二到第五种查克拉性质</label>
+    <description>选中有查克拉的小人，右键查克拉修炼点，选择某项「修炼……属性（性质变化）」。先达到忍的门槛，再实际练满该性质需要的修炼点。当前已掌握 0–1 种时需忍 6、修炼 12.5 点；已有两种时需忍 12、修炼 30 点；已有三种时需忍 17、修炼 90 点；已有四种时需忍 20、修炼 240 点。
+
+忍 20 只解锁最后一项的修炼资格。去「忍者信息」的性质页查看还差多少。</description>
+    <related>
+      <li>NS_ChakraTrainingSpot</li>
+    </related>
+  </NinjutsuSystem.NinjaGuideEntryDef>
+  <NinjutsuSystem.NinjaGuideEntryDef>
+    <defName>NG_Learning</defName>
+    <group>Training</group>
+    <order>50</order>
+    <label>阅读卷轴和进阶术式</label>
+    <description>打开卷轴说明或选中小人右键「查看学习条件」。普通忍术看忍和贤，幻术看幻和贤，体术按具体术式看体与力或速。五遁还要掌握对应属性。D、C、B、A、S 是术式级别，具体要求以该卷轴为准。
+
+确认条件后开始研读。找新卷轴可看氏族交易、悬赏奖励和封存卷轴档案。</description>
+    <related>
+      <li>NSR_SealedScrollArchives</li>
+    </related>
+  </NinjutsuSystem.NinjaGuideEntryDef>
+  <NinjutsuSystem.NinjaGuideEntryDef>
+    <defName>NG_Mentors</defName>
+    <group>Training</group>
+    <order>60</order>
+    <label>拜师和指导</label>
+    <description>用忍者的师徒入口查看拜师条件和当前关系。选定老师后安排指导修炼。老师最多带两名弟子，互相拜师或形成循环的安排不能成立。看进度时同时检查师徒是否在同一张地图、能接触并有合适的修炼时段。</description>
+  </NinjutsuSystem.NinjaGuideEntryDef>
+  <NinjutsuSystem.NinjaGuideEntryDef>
+    <defName>NG_Gates</defName>
+    <group>Training</group>
+    <order>70</order>
+    <label>八门遁甲和夜凯</label>
+    <description>先进行体术修炼，按顺序解锁八门。开门后留意体力消耗和健康状态。死门开启后不能手动关闭。夜凯需要死门，蓄力完成后冲刺，红色蒸汽会先聚成龙头；在决定开门前先选好目标与位置。</description>
+    <related>
+      <li>NS_EightGatesTraining</li>
+    </related>
+  </NinjutsuSystem.NinjaGuideEntryDef>
+  <NinjutsuSystem.NinjaGuideEntryDef>
+    <defName>NG_Sage</defName>
+    <group>Training</group>
+    <order>80</order>
+    <label>仙人模式与自然能量</label>
+    <description>学会仙人模式后在安全处站定，点击技能汲取自然能量。再次点击或能量攒满时开启模式，提升感知、体术、忍术和恢复。移动会中断集气；用同一能力可手动关闭模式。</description>
+    <related>
+      <li>NS_SageMode</li>
+      <li>NS_ScrollSageMode</li>
+    </related>
+  </NinjutsuSystem.NinjaGuideEntryDef>
+  <NinjutsuSystem.NinjaGuideEntryDef>
+    <defName>NG_Mastery</defName>
+    <group>Training</group>
+    <order>100</order>
+    <label>同一忍术如何变强</label>
+    <description>在忍者信息的术式页查看已学忍术的熟练度。反复使用术式可提升相应熟练度。部分术式还受查克拉上限、属性与增益影响，最终可能改变威力、范围或结印时间。悬停技能查看实际施放等级和效果。</description>
+  </NinjutsuSystem.NinjaGuideEntryDef>
+</Defs>

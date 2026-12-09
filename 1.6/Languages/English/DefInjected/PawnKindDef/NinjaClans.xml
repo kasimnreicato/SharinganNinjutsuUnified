@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SC_UchihaNinja.label>Uchiha ninja</SC_UchihaNinja.label>
+  <SC_UchihaElite.label>Uchiha elite ninja</SC_UchihaElite.label>
+  <SC_UchihaTrader.label>Uchiha merchant</SC_UchihaTrader.label>
+  <SC_UzumakiNinja.label>Uzumaki ninja</SC_UzumakiNinja.label>
+  <SC_UzumakiElite.label>Uzumaki elite ninja</SC_UzumakiElite.label>
+  <SC_UzumakiTrader.label>Uzumaki merchant</SC_UzumakiTrader.label>
+  <SC_SenjuNinja.label>Senju ninja</SC_SenjuNinja.label>
+  <SC_SenjuElite.label>Senju elite ninja</SC_SenjuElite.label>
+  <SC_SenjuTrader.label>Senju merchant</SC_SenjuTrader.label>
+  <SC_KamakuraNinja.label>Kamakura ninja</SC_KamakuraNinja.label>
+  <SC_KamakuraElite.label>Kamakura elite ninja</SC_KamakuraElite.label>
+  <SC_KamakuraTrader.label>Kamakura merchant</SC_KamakuraTrader.label>
+  <SC_ShiomiNinja.label>Shiomi ninja</SC_ShiomiNinja.label>
+  <SC_ShiomiElite.label>Shiomi elite ninja</SC_ShiomiElite.label>
+  <SC_ShiomiTrader.label>Shiomi merchant</SC_ShiomiTrader.label>
+  <SC_TsubakiNinja.label>Tsubaki ninja</SC_TsubakiNinja.label>
+  <SC_TsubakiElite.label>Tsubaki elite ninja</SC_TsubakiElite.label>
+  <SC_TsubakiTrader.label>Tsubaki merchant</SC_TsubakiTrader.label>
+  <SC_KazamakiNinja.label>Kazamaki ninja</SC_KazamakiNinja.label>
+  <SC_KazamakiElite.label>Kazamaki elite ninja</SC_KazamakiElite.label>
+  <SC_KazamakiTrader.label>Kazamaki merchant</SC_KazamakiTrader.label>
+  <SC_ToishiNinja.label>Toishi ninja</SC_ToishiNinja.label>
+  <SC_ToishiElite.label>Toishi elite ninja</SC_ToishiElite.label>
+  <SC_ToishiTrader.label>Toishi merchant</SC_ToishiTrader.label>
+</LanguageData>

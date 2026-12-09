@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NS_HyugaModeRequired>Open Byakugan Mode first.</NS_HyugaModeRequired>
+  <NS_HyugaGate>Requires Taijutsu {0}, Speed {1}, Strength {2}</NS_HyugaGate>
+  <NS_HyugaTarget>Requires a visible, standing target in range.</NS_HyugaTarget>
+  <NS_HyugaStamina>Requires {0} stamina.</NS_HyugaStamina>
+  <NS_ByakuganSignals>Byakugan detected {0} hostile positions.</NS_ByakuganSignals>
+  <NS_ByakuganNoEye>Requires at least one intact Byakugan eye.</NS_ByakuganNoEye>
+  <NS_HyugaChakra>Requires {0} chakra.</NS_HyugaChakra>
+  <NS_HyugaTraining>Byakugan technique requirements</NS_HyugaTraining>
+  <NS_HyugaBusy>Already performing a Gentle Fist combo or Rotation.</NS_HyugaBusy>
+  <NS_HyugaFullySealed>Chakra is sealed.</NS_HyugaFullySealed>
+</LanguageData>

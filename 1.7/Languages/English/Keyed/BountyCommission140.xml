@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NBC_CommissionOffer>Net pay: {1} ryo (80%)</NBC_CommissionOffer>
+  <NBC_CommissionSupplies>Supply rewards: {0}</NBC_CommissionSupplies>
+  <NBC_CommissionBreakdown>Bounty {0} ryo; wages {1}; colony net {3} (80%).</NBC_CommissionBreakdown>
+  <NBC_CommissionTerms>20% wages, 80% colony net. Deposits return in full.</NBC_CommissionTerms>
+  <NBC_RescueRetired>Rescue commissions have been retired</NBC_RescueRetired>
+  <NBC_RescueRetiredDetail>This rescue commission was retired and automatically cancelled without trust or goodwill penalties. Deposit still awaiting a full refund: {0} Ryo. It will be returned when a bounty board and safe delivery space are available. Pawns and people already on the mission map remain there and can leave normally.</NBC_RescueRetiredDetail>
+</LanguageData>

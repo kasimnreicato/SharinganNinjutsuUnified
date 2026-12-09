@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NSO_Origin_Squad>Three novice ninja: guaranteed chakra, at least 150 trained capacity, Ninjutsu and Knowledge at least 3, Transformation learned.</NSO_Origin_Squad>
+  <NSO_Origin_Uchiha>One Uchiha survivor: Uchiha Clan xenotype, at least 100 trained capacity, Ninjutsu and Knowledge at least 3, Transformation learned.</NSO_Origin_Uchiha>
+  <NSO_Origin_Jinchuriki>One new jinchuriki: at least 200 trained capacity. A random available unique beast is sealed after landing, with no recognition.</NSO_Origin_Jinchuriki>
+  <NSO_Origin_FallenClan>Two Uzumaki survivors: Uzumaki Clan xenotype, at least 100 trained capacity each, limited supplies.</NSO_Origin_FallenClan>
+  <NSO_SealTitle>A new seal, an untested bond</NSO_SealTitle>
+  <NSO_SealText>{0} became the jinchuriki of {1}. The beast retains its identity. Initial recognition through conversations is required to borrow its chakra.</NSO_SealText>
+  <NSO_SealFailed>No available starting beast could be sealed. No duplicate or replacement was created. Check beast definitions and conflicting scenario mods.</NSO_SealFailed>
+  <NSO_SuppliesTitle>Training supplies from afar</NSO_SuppliesTitle>
+  <NSO_SuppliesText>A distant ninja sent a basic technique scroll and four industrial medicines to help your colony begin its training. The supplies have been dropped near your settlement.</NSO_SuppliesText>
+  <NSO_MentorTitle>Lessons from a mentor</NSO_MentorTitle>
+  <NSO_MentorText>{0} studied a mentor's training notes and gained insight into Ninjutsu. Trained chakra capacity permanently increases by 10 and Ninjutsu gains 2 training points. This does not spend the daily active training allowance.</NSO_MentorText>
+  <NSO_RaidTitle>Ninja assault</NSO_RaidTitle>
+  <NSO_RaidText>A hostile faction has sent a strike team carrying ninjutsu. Up to six attackers have chakra training and one elemental attack. Spread out and use cover!</NSO_RaidText>
+</LanguageData>

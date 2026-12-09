@@ -1,0 +1,28 @@
+<LanguageData>
+  <SC_KamuiRequiresEye>Requires the Kamui ocular technique.</SC_KamuiRequiresEye>
+  <SC_KamuiNoReturn>No surviving outside map to return to.</SC_KamuiNoReturn>
+  <SC_KamuiCannotLeave>Target yourself with Kamui: Transport, or use an active Kamui portal.</SC_KamuiCannotLeave>
+  <SC_KamuiTransferFailed>Kamui failed: no safe arrival cell or the target cannot be moved.</SC_KamuiTransferFailed>
+<SC_KamuiCannotAbsorbHere>Target yourself with Kamui: Transport to return outside before absorbing or releasing targets.</SC_KamuiCannotAbsorbHere>
+<SC_KamuiFriendlyArrival>Kamui: Friendly arrival</SC_KamuiFriendlyArrival>
+<SC_KamuiTargetArrival>Kamui: Target arrival</SC_KamuiTargetArrival>
+<SC_KamuiSetFriendly>Kamui: Mark friendly arrival</SC_KamuiSetFriendly>
+<SC_KamuiSetTarget>Kamui: Mark target arrival</SC_KamuiSetTarget>
+<SC_KamuiSetArrivalDesc>Use Mangekyo > Kamui, then click a floor tile inside the dimension to place a seal. Mark again to replace it; select the ground mark to remove it. Friendly marks receive allies and portal travelers; target marks receive other absorbed targets. Unmarked arrivals use an invisible safe fallback.</SC_KamuiSetArrivalDesc>
+<SC_KamuiInvalidMarker>Choose a standable interior tile that does not overlap the other arrival marker.</SC_KamuiInvalidMarker>
+<SC_KamuiEnterPortal>Enter Kamui portal</SC_KamuiEnterPortal>
+<SC_KamuiPortalClosed>The portal is closed or ocular power is insufficient.</SC_KamuiPortalClosed>
+<SC_KamuiPortalNoPower>Opening requires at least 0.1 ocular power; upkeep is 100 per day.</SC_KamuiPortalNoPower>
+<SC_KamuiPortalInspect>Maintained by: {0}
+Ocular power: {1:0.0}
+Two-way link; 100 ocular power per pair per day</SC_KamuiPortalInspect>
+<SC_KamuiPortalEnterDesc>Choose a colonist to walk through, or select colonists and right-click the portal. Kamui is not required.</SC_KamuiPortalEnterDesc>
+<SC_KamuiViewOtherGate>View other portal</SC_KamuiViewOtherGate>
+<SC_KamuiClosePortal>Close Kamui portal</SC_KamuiClosePortal>
+<SC_KamuiClosePortalDesc>Close both endpoints and stop upkeep. Inhabitants and items remain in Kamui.</SC_KamuiClosePortalDesc>
+<SC_KamuiRemoveMark>Remove Kamui mark</SC_KamuiRemoveMark>
+<SC_KamuiRemoveMarkDesc>Remove this ground sigil. A new arrival mark can be placed later; inhabitants and items remain.</SC_KamuiRemoveMarkDesc>
+<SC_KamuiMarkInspect>Kamui arrival sigil: ({0}, {1})</SC_KamuiMarkInspect>
+<SC_KamuiSubmenu>Kamui</SC_KamuiSubmenu>
+<SC_KamuiPortalInvalidPlacement>Choose a clear standable tile within 24.9 cells, without a pawn, wall or existing portal.</SC_KamuiPortalInvalidPlacement>
+</LanguageData>

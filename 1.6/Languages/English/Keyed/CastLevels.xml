@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NAR_CastLevelOption>Cast level {0} — {1}</NAR_CastLevelOption>
+  <NAR_CastLevelLocked>Reach this mastery stage to select this cast level.</NAR_CastLevelLocked>
+  <NAR_CastLevelHint>Save this art's default cast level. Left-click targets directly with this level. Range and area still respect the caster's mastery.</NAR_CastLevelHint>
+</LanguageData>

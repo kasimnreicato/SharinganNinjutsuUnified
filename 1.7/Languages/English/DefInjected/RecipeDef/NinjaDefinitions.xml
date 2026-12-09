@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NS_MakeSoldierPill.description>Make one soldier pill using 30 vegetable ingredients and 30 meat.</NS_MakeSoldierPill.description>
+  <NS_MakeSoldierPill.jobString>Making a soldier pill.</NS_MakeSoldierPill.jobString>
+  <NS_MakeSoldierPill.label>Make soldier pill</NS_MakeSoldierPill.label>
+  <NS_MakeSoldierPillBulk.description>Make five soldier pills using 150 vegetable ingredients and 150 meat.</NS_MakeSoldierPillBulk.description>
+  <NS_MakeSoldierPillBulk.jobString>Making five soldier pills.</NS_MakeSoldierPillBulk.jobString>
+  <NS_MakeSoldierPillBulk.label>Make soldier pills x5</NS_MakeSoldierPillBulk.label>
+  <SC_EvolveRinnegan.description>Evolve each Eternal Mangekyo eye separately. If that eye inherited Amaterasu, its Rinnegan permanently unlocks Amenotejikara.</SC_EvolveRinnegan.description>
+  <SC_EvolveRinnegan.jobString>Performing Rinnegan evolution surgery.</SC_EvolveRinnegan.jobString>
+  <SC_EvolveRinnegan.label>Evolve Eternal Mangekyo into Rinnegan</SC_EvolveRinnegan.label>
+  <SC_FuseBloodMangekyoEye.description>Implant a blood relative's Mangekyo into the same-side empty socket. It fuses with the host's retained Mangekyo to awaken Eternal Mangekyo in both eyes.</SC_FuseBloodMangekyoEye.description>
+  <SC_FuseBloodMangekyoEye.jobString>Fusing a blood relative's Mangekyo Sharingan.</SC_FuseBloodMangekyoEye.jobString>
+  <SC_FuseBloodMangekyoEye.label>Fuse a blood relative's Mangekyo</SC_FuseBloodMangekyoEye.label>
+  <SC_InstallHashiramaCells.description>Implant stabilized Hashirama cells for powerful regeneration.</SC_InstallHashiramaCells.description>
+  <SC_InstallHashiramaCells.jobString>Implanting Hashirama cells.</SC_InstallHashiramaCells.jobString>
+  <SC_InstallHashiramaCells.label>Implant Hashirama cells</SC_InstallHashiramaCells.label>
+  <SC_InstallRinneganEye.description>Implant an extracted Rinnegan into an eye socket.</SC_InstallRinneganEye.description>
+  <SC_InstallRinneganEye.jobString>Implanting Rinnegan.</SC_InstallRinneganEye.jobString>
+  <SC_InstallRinneganEye.label>Implant Rinnegan</SC_InstallRinneganEye.label>
+  <SC_MakeHashiramaCells.description>Use extremely costly advanced materials to cultivate and stabilize Hashirama cells.</SC_MakeHashiramaCells.description>
+  <SC_MakeHashiramaCells.jobString>Cultivating Hashirama cells.</SC_MakeHashiramaCells.jobString>
+  <SC_MakeHashiramaCells.label>Cultivate Hashirama cells</SC_MakeHashiramaCells.label>
+</LanguageData>

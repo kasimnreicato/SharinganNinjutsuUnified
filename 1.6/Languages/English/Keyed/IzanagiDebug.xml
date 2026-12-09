@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NS_DebugIzanagiSelectPawn>Select a pawn with Three Tomoe Sharingan, Mangekyo, Eternal Mangekyo, or Rinnegan.</NS_DebugIzanagiSelectPawn>
+  <NS_IzanagiNewAwakening>{0} awakened Izanagi.</NS_IzanagiNewAwakening>
+  <NS_IzanagiAwakeningSetting>Izanagi awakening chance: {0}%</NS_IzanagiAwakeningSetting>
+  <NS_IzanagiAwakeningSettingTip>Each pawn rolls once upon evolving to Three Tomoe. Both eyes share the same result. Adjusting the chance applies to pawns who have yet to roll.</NS_IzanagiAwakeningSettingTip>
+  <NS_IzanagiActivationSetting>Izanagi activation chance on death: {0}%</NS_IzanagiActivationSetting>
+  <NS_IzanagiActivationSettingTip>Rolls on death if a usable eye has awakened Izanagi. An eye is only consumed on successful resurrection. Set to 0% to disable automatic activation.</NS_IzanagiActivationSettingTip>
+  <NS_IzanagiActivationTooltip>Izanagi awakened. {0}% chance to activate on death. A reserve eye is consumed first.</NS_IzanagiActivationTooltip>
+  <NS_IzanagiEyeNotAwakened>This eye has not awakened Izanagi.</NS_IzanagiEyeNotAwakened>
+  <NS_IzanagiActivationRollFailed>{0}'s Izanagi failed its activation roll ({1}%).</NS_IzanagiActivationRollFailed>
+  <NS_IzanagiResurrectionUnavailable>{0} activated Izanagi, but could not be resurrected in their current state.</NS_IzanagiResurrectionUnavailable>
+  <NS_AmaterasuExtinguished>Extinguished the black flames on {0}.</NS_AmaterasuExtinguished>
+  <NS_IzanagiPassiveTooltip>This implant carries Izanagi. Once installed, it can activate automatically on death.</NS_IzanagiPassiveTooltip>
+</LanguageData>

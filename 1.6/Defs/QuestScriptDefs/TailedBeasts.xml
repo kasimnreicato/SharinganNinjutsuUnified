@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <QuestScriptDef>
+    <defName>NS_TailedBeastManifestation</defName>
+    <rootSelectionWeight>0</rootSelectionWeight>
+    <isRootSpecial>true</isRootSpecial>
+    <autoAccept>false</autoAccept>
+    <expireDaysRange>10~10</expireDaysRange>
+    <questNameRules>
+      <rulesStrings>
+        <li>questName-&gt;尾兽现身：[beastName]</li>
+      </rulesStrings>
+    </questNameRules>
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>questDescription-&gt;据点附近发现了[beastName]的踪迹。接受任务后前往标记的独立地图，那里只会出现这一只尾兽。\n\n尾兽无法驯服，尝试驯服或攻击它会引发暴走；其近战会造成范围伤害，移速和生命力都很强。请使用万花筒或更高等级写轮眼的幻术控制它，再施放四象封印，选择尾兽6格内的己方人类宿主。成功封印后任务完成。\n\n尾兽本体死亡后，查克拉会在15天内重新凝聚，随后自动出现对应尾兽任务。尸体有死亡时间时，旧档按原死亡时间计算；死亡时间已丢失时，从首次载入此版本开始计时。每种尾兽始终只有一个有效实体。</li>
+      </rulesStrings>
+    </questDescriptionRules>
+    <root Class="NinjutsuSystem.QuestNode_Root_TailedBeast" />
+  </QuestScriptDef>
+</Defs>

@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NBB_Melee>尾兽近战攻击</NBB_Melee>
+  <NBB_BorrowInMode>模式内自动调用尾兽查克拉；请用“解除查克拉模式”关闭。</NBB_BorrowInMode>
+  <NBB_Status>相处 {0:0.0} 天 · 认可 {1:0.0}/100 · 交流 {2} 次 · {3}</NBB_Status>
+  <NBB_Untrusted>尚未获得认可</NBB_Untrusted>
+  <NBB_RecognitionName>初步认可</NBB_RecognitionName>
+  <NBB_BondName>羁绊达成</NBB_BondName>
+  <NBB_ProgressHelp>初步认可需 15 天、认可 35、交流 10 次。完全羁绊需 45 天、认可 90、交流 30 次。交流约 1 游戏小时，间隔 1 天。</NBB_ProgressHelp>
+  <NBB_CycleRule>初步认可的储备耗尽后再恢复。调用和维持形态时停止恢复，关闭后半速恢复至满。</NBB_CycleRule>
+  <NBB_Recharging>尾兽查克拉恢复中，充满后才能调用或开启初期形态。</NBB_Recharging>
+  <NBB_ModeStats>近战/体术 ×{0:0.00} · 忍术 ×{1:0.00} · 移速 ×{2:0.00} · 各耗 {3:0.0} 查克拉/秒</NBB_ModeStats>
+  <NBB_Talk>与尾兽交流</NBB_Talk>
+  <NBB_Progress>尾兽认可与羁绊</NBB_Progress>
+  <NBB_KuramaMode>九尾查克拉模式</NBB_KuramaMode>
+  <NBB_ChakraMode>尾兽查克拉模式</NBB_ChakraMode>
+  <NBB_BeastMode>尾兽模式·战衣</NBB_BeastMode>
+  <NBB_Cloak>切换尾兽战衣</NBB_Cloak>
+  <NBB_Transform>解放尾兽·完全尾兽化</NBB_Transform>
+  <NBB_Return>恢复人形</NBB_Return>
+  <NBB_Stop>解除查克拉模式</NBB_Stop>
+  <NBB_TalkUnavailable>需解除征召、清醒且无狂暴/精神失控，关闭查克拉模式；每次交流后需间隔1天。</NBB_TalkUnavailable>
+  <NBB_EarlyLocked>需获得初步认可、储备可用且角色能够行动；早期储备重新积累期间不能开启。</NBB_EarlyLocked>
+  <NBB_AdvancedLocked>需与尾兽达成羁绊、有尾兽查克拉且角色能够行动。</NBB_AdvancedLocked>
+  <NBB_RequireBeast>先开启进阶尾兽模式。</NBB_RequireBeast>
+  <NBB_RequireMode>需开启九尾查克拉模式或尾兽模式。</NBB_RequireMode>
+  <NBB_BombLocked>建立羁绊并开启尾兽模式后，才能主动施放尾兽玉。</NBB_BombLocked>
+  <NBB_Recognition>{0}通过长期相处，获得了{1}的初步认可。查克拉模式已解锁。</NBB_Recognition>
+  <NBB_Bonded>{0}与{1}建立了羁绊。尾兽模式（战衣）与完全尾兽化已解锁。</NBB_Bonded>
+  <NBB_TalkDone>与{0}的交流结束，认可提升至{1:0.0}/100。</NBB_TalkDone>
+  <NBB_Exhausted>自身或尾兽查克拉不足，模式已解除。</NBB_Exhausted>
+  <NBB_Transforming>正在凝聚查克拉变身，请等待或解除模式。</NBB_Transforming>
+  <NBB_SupportLocked>需先解锁九尾查克拉模式，且当前不在变身过程中。</NBB_SupportLocked>
+  <NBB_FormsHelp>查克拉模式与战衣切换需 6 秒，完全尾兽化或恢复人形需 5 秒。战衣和完全尾兽化消耗尾兽查克拉抵伤。</NBB_FormsHelp>
+
+  <NBB_NextRecognition>初步认可需 15 天、认可 35、交流 10 次。</NBB_NextRecognition>
+  <NBB_NextBond>完全羁绊需 45 天、认可 90、交流 30 次。</NBB_NextBond>
+</LanguageData>

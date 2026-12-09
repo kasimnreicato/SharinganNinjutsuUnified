@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NSTB_RebirthDispersed>{0}已经死亡，逸散的查克拉正在重新凝聚。预计{1}后再次出现对应的尾兽任务。</NSTB_RebirthDispersed>
+  <NSTB_RebirthOldBody>这具尾兽旧身躯的查克拉已经转入下一轮凝聚，无法再复活。请等待对应尾兽的新任务。</NSTB_RebirthOldBody>
+  <NSTB_RebirthRules>尾兽本体死亡后，查克拉会在15天内重新凝聚，随后自动出现对应尾兽任务。尸体有死亡时间时，旧档按原死亡时间计算；死亡时间已丢失时，从首次载入此版本开始计时。每种尾兽始终只有一个有效实体。</NSTB_RebirthRules>
+</LanguageData>

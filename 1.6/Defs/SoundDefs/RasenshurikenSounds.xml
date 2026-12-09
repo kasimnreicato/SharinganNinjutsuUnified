@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <SoundDef><defName>NS_RasenshurikenCast260</defName><context>MapOnly</context><maxSimultaneous>4</maxSimultaneous><subSounds><li><grains><li Class="AudioGrain_Clip"><clipPath>Abilities/RasenshurikenUserCast260</clipPath></li></grains><volumeRange>30~30</volumeRange></li></subSounds></SoundDef>
+  <SoundDef><defName>NS_RasenshurikenCast295</defName><context>MapOnly</context><maxSimultaneous>4</maxSimultaneous><subSounds><li><grains><li Class="AudioGrain_Clip"><clipPath>Abilities/RasenshurikenUserCast295</clipPath></li></grains><volumeRange>30~30</volumeRange></li></subSounds></SoundDef>
+  <SoundDef><defName>NS_RasenshurikenCast330</defName><context>MapOnly</context><maxSimultaneous>4</maxSimultaneous><subSounds><li><grains><li Class="AudioGrain_Clip"><clipPath>Abilities/RasenshurikenUserCast330</clipPath></li></grains><volumeRange>30~30</volumeRange></li></subSounds></SoundDef>
+  <SoundDef><defName>NS_RasenshurikenCast365</defName><context>MapOnly</context><maxSimultaneous>4</maxSimultaneous><subSounds><li><grains><li Class="AudioGrain_Clip"><clipPath>Abilities/RasenshurikenUserCast365</clipPath></li></grains><volumeRange>30~30</volumeRange></li></subSounds></SoundDef>
+  <SoundDef><defName>NS_RasenshurikenCast400</defName><context>MapOnly</context><maxSimultaneous>4</maxSimultaneous><subSounds><li><grains><li Class="AudioGrain_Clip"><clipPath>Abilities/RasenshurikenUserCast400</clipPath></li></grains><volumeRange>30~30</volumeRange></li></subSounds></SoundDef>
+  <SoundDef><defName>NS_RasenshurikenLaunch</defName><context>MapOnly</context><maxSimultaneous>4</maxSimultaneous><subSounds><li><grains><li Class="AudioGrain_Clip"><clipPath>Abilities/RasenshurikenLaunch</clipPath></li></grains><volumeRange>28~28</volumeRange></li></subSounds></SoundDef>
+  <SoundDef><defName>NS_RasenshurikenImpact5s</defName><context>MapOnly</context><maxSimultaneous>4</maxSimultaneous><subSounds><li><grains><li Class="AudioGrain_Clip"><clipPath>Abilities/RasenshurikenImpact5s</clipPath></li></grains><volumeRange>24~24</volumeRange></li></subSounds></SoundDef>
+</Defs>

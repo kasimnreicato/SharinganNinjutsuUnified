@@ -1,0 +1,124 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <MW_Tab>Wood Release</MW_Tab>
+  <EDR_CategoryWood>Wood Release</EDR_CategoryWood>
+  <MW_NoPawn>No valid caster.</MW_NoPawn>
+  <MW_Active>Awakened</MW_Active>
+  <MW_Inactive>Temporarily disabled</MW_Inactive>
+  <MW_RequireNatures>Wood Release requires both Water and Earth chakra natures.</MW_RequireNatures>
+  <MW_RequireCells>Hashirama cells must also be surgically implanted.</MW_RequireCells>
+  <MW_BloodlineHelp>A kekkei genkai combining Water, Earth and implanted Hashirama cells. Learned techniques and mastery remain stored while prerequisites are missing.</MW_BloodlineHelp>
+  <MW_UnknownArt>No matching Wood Release technique definition.</MW_UnknownArt>
+  <MW_RequireSage>This technique requires active Sage Mode.</MW_RequireSage>
+  <MW_LifeDisabled>Wood Release life techniques are disabled in settings.</MW_LifeDisabled>
+  <MW_CostUnavailable>Requires {0} chakra; currently {1}. Wood Release cannot overdraw.</MW_CostUnavailable>
+  <MW_InvalidPlacement>No valid placement. No chakra was consumed.</MW_InvalidPlacement>
+  <MW_CreationFailed>Creation failed and was rolled back. No chakra was consumed.</MW_CreationFailed>
+  <MW_SettingsHelp>Wood Release is a Water/Earth kekkei genkai, not a sixth basic nature. Costs use maximum chakra. Reset restores XML defaults.</MW_SettingsHelp>
+  <MW_Damage>Wood Release damage multiplier</MW_Damage>
+  <MW_Cost>Wood Release chakra cost multiplier</MW_Cost>
+  <MW_Health>Construct health multiplier</MW_Health>
+  <MW_Duration>Construct duration multiplier</MW_Duration>
+  <MW_CellsCapacity>Hashirama capacity multiplier (1.7 = +70%)</MW_CellsCapacity>
+  <MW_CellsRecovery>Hashirama recovery multiplier</MW_CellsRecovery>
+  <MW_CellsHealing>Hashirama natural injury healing multiplier</MW_CellsHealing>
+  <MW_CloneLimit>Maximum wood clones</MW_CloneLimit>
+  <MW_GiantLimit>Maximum giant summons</MW_GiantLimit>
+  <MW_ForestRadius>Maximum forest radius</MW_ForestRadius>
+  <MW_TreeLimit>Trees per forest limit</MW_TreeLimit>
+  <MW_PollenDuration>Pollen duration multiplier</MW_PollenDuration>
+  <MW_DragonDrain>Wood dragon maximum-chakra drain per second</MW_DragonDrain>
+  <MW_CreationCost>Maximum-chakra cost per wood unit</MW_CreationCost>
+  <MW_CreationLimit>Maximum creation batch quantity</MW_CreationLimit>
+  <MW_CloneWork>Allow wood clones to work</MW_CloneWork>
+  <MW_LifeArts>Enable life techniques</MW_LifeArts>
+  <MW_NpcAI>Enable Wood Release combat AI</MW_NpcAI>
+  <MW_VisualQuality>Wood Release visual quality (0 low / 1 medium / 2 high)</MW_VisualQuality>
+  <MW_AtCloneLimit>The wood clone limit has been reached.</MW_AtCloneLimit>
+  <NUI_Wood>Wood Release</NUI_Wood>
+  <MW_All>All branches</MW_All>
+  <MW_Reservoir>Chakra {0}/{1}. Costs use maximum capacity.</MW_Reservoir>
+  <MW_CatalogMetrics>Chakra {0} | range {1} | base cooldown {2}s | base duration {3}s</MW_CatalogMetrics>
+  <MW_RequiresLearning>Learn from the matching scroll or a mentor after meeting the prerequisites.</MW_RequiresLearning>
+  <MW_ArtReady>Learned. Cast from the Wood Release command menu.</MW_ArtReady>
+  <MW_BranchAttack>Attack</MW_BranchAttack>
+  <MW_BranchControl>Control</MW_BranchControl>
+  <MW_BranchDefense>Defense</MW_BranchDefense>
+  <MW_BranchSuppression>Chakra suppression</MW_BranchSuppression>
+  <MW_BranchTerrain>Battlefield</MW_BranchTerrain>
+  <MW_BranchClones>Clones</MW_BranchClones>
+  <MW_BranchConstruction>Construction</MW_BranchConstruction>
+  <MW_BranchLife>Life</MW_BranchLife>
+  <MW_BranchUltimate>Sage ultimate</MW_BranchUltimate>
+  <MW_ConstructStatus>Wood Release: {0} | Lv.{1}
+{2}s remaining | health {3}/{4}</MW_ConstructStatus>
+  <MW_Dismiss>Dismiss Wood Release construct</MW_Dismiss>
+  <MW_DismissHelp>Dismiss this temporary construct and release its linked restraints. Permanent buildings and items remain.</MW_DismissHelp>
+  <MW_ConstructHealth>Wood Release construct durability</MW_ConstructHealth>
+  <MW_ChakraBound>Wood Release roots suppress chakra casting.</MW_ChakraBound>
+  <MW_CasterUnavailable>Caster must be alive, standing and on a map.</MW_CasterUnavailable>
+  <MW_ArtTooltip>Level: {0}
+Chakra cost: {1}
+Range: {2}
+Duration: {3}s
+Cooldown: {4}s</MW_ArtTooltip>
+  <MW_AtGiantLimit>已达到大型木遁召唤物上限。</MW_AtGiantLimit>
+  <MW_BuddhaUnavailable>需要现存且仍有攻击次数的真数千手；正在轰击时不能重复发动。</MW_BuddhaUnavailable>
+  <MW_SummonAttack>指定攻击目标</MW_SummonAttack>
+  <MW_SummonAttackHelp>让召唤物独立寻路并攻击指定目标。</MW_SummonAttackHelp>
+  <MW_BuddhaAssault>顶上化佛</MW_BuddhaAssault>
+  <MW_BuddhaAssaultHelp>操控千手佛像进行连续区域打击。剩余次数：{0}。</MW_BuddhaAssaultHelp>
+  <MW_PlacementRange>放置位置超出施术距离。</MW_PlacementRange>
+  <MW_CreationLimitCost>本次创造超出查克拉比例上限，请减少数量或选择较小模板。物品上限为最大查克拉的90%。</MW_CreationLimitCost>
+  <MW_CreationQuantity>创造数量超出允许范围。</MW_CreationQuantity>
+  <MW_UsePlacement>建筑需要先进入位置预览，再确认放置。</MW_UsePlacement>
+  <MW_SelectTemplate>木遁·连柱家：选择建筑模板</MW_SelectTemplate>
+  <MW_TemplateCost>占地：{0}×{1}｜查克拉：{2}</MW_TemplateCost>
+  <MW_PlacePreview>预览放置</MW_PlacePreview>
+  <MW_CreationTitle>木遁·创造之术</MW_CreationTitle>
+  <MW_NoWoodProducts>没有符合条件的木制品。</MW_NoWoodProducts>
+  <MW_ItemDetails>查看完整物品信息</MW_ItemDetails>
+  <MW_Quantity>创造数量</MW_Quantity>
+  <MW_CreationQuote>木材用量参考：{0}
+生成品质：{1}
+查克拉消耗：{2}
+当前查克拉：{3}</MW_CreationQuote>
+  <MW_NoQuality>无品质属性</MW_NoQuality>
+  <MW_ConfirmCreation>确认创造</MW_ConfirmCreation>
+  <MW_PlaceHelp>移动鼠标预览；使用原版旋转快捷键调整方向，单击确认，右键或Esc取消。取消不消耗查克拉。</MW_PlaceHelp>
+  <MW_CreationSessionEnded>本次放置已结束，请重新使用技能。</MW_CreationSessionEnded>
+  <MW_CategoryFurniture>家具</MW_CategoryFurniture>
+  <MW_CategoryBuildings>建筑</MW_CategoryBuildings>
+  <MW_CategoryWeapons>武器</MW_CategoryWeapons>
+  <MW_CategoryEquipment>装备</MW_CategoryEquipment>
+  <MW_CategoryTools>工具</MW_CategoryTools>
+  <MW_CategoryMaterials>材料</MW_CategoryMaterials>
+  <MW_CategoryOther>其他</MW_CategoryOther>
+  <MW_PlacementQuote>查克拉消耗：{0}｜当前：{1}</MW_PlacementQuote>
+  <MW_CreationCooldown>技能正在冷却。</MW_CreationCooldown>
+  <MW_FurnitureOutside>家具超出房屋占地：{0}</MW_FurnitureOutside>
+  <MW_FurnitureOverlap>家具或墙体发生重叠：{0}</MW_FurnitureOverlap>
+  <MW_PawnInPlacement>放置位置有小人或动物。</MW_PawnInPlacement>
+  <MW_AllProducts>全部类别</MW_AllProducts>
+  <MW_OneBuilding>1（单座建筑）</MW_OneBuilding>
+  <MW_NotWoodProduct>此物品不属于允许创造的纯木质成品。</MW_NotWoodProduct>
+  <MW_StraightWall>直线木墙</MW_StraightWall>
+  <MW_RectangleWall>矩形木墙</MW_RectangleWall>
+  <MW_WoodenFence>直线木栅栏</MW_WoodenFence>
+  <MW_RectangleFence>矩形木栅栏</MW_RectangleFence>
+  <MW_RouteHelp>拖拽选择路线或矩形边界，释放鼠标确认；右键或Esc取消。整条路线合法后才生成并扣费。</MW_RouteHelp>
+  <MW_RouteQuote>长度：{0}格｜查克拉消耗：{1}</MW_RouteQuote>
+  <MW_InvalidBridge>整条路线必须适合架设木桥；不能跨越原版禁止架桥的深水或覆盖已有实体。</MW_InvalidBridge>
+  <MW_NoWoodToRepair>范围内没有可以修复的受损木质物品。</MW_NoWoodToRepair>
+  <MW_NoGrowingPlants>范围内没有需要催生的正常植物。</MW_NoGrowingPlants>
+  <MW_WoodTreeDurability>木遁生成树木的技能等级耐久加成</MW_WoodTreeDurability>
+  <MW_SenseEnemy>树根感知：发现敌对单位 {0}。</MW_SenseEnemy>
+  <MW_SensedPosition>根须感知位置</MW_SensedPosition>
+  <MW_WoodDetail>Level: {0} | Mastery: {1:0}%
+Chakra: {2:0.##} (maximum-capacity basis)
+Cast range: {3:0.#} | Radius: {4:0.#}
+Duration: {5:0.#} s | Cooldown: {6:0.#} s
+Preparation: {7:0.##} s</MW_WoodDetail>
+  <MW_BuddhaMarch>Buddha: March</MW_BuddhaMarch>
+  <MW_BuddhaMarchHelp>Choose a point on the map. The statue advances in a straight line and levels blocking walls and rock, respecting destruction settings.</MW_BuddhaMarchHelp>
+</LanguageData>

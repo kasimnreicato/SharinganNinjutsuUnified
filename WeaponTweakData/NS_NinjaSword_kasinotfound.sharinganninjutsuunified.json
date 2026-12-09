@@ -1,0 +1,15 @@
+{
+  "TextureModID": "kasinotfound.sharinganninjutsuunified",
+  "ItemDefName": "NS_NinjaSword",
+  "ItemType": "ThingDef",
+  "ItemTypeNamespace": "Verse",
+  "OffX": 0.27,
+  "OffY": 0.0,
+  "Rotation": 0.0,
+  "ScaleX": 0.9,
+  "ScaleY": 0.9,
+  "BladeStart": 0.08,
+  "BladeEnd": 0.66,
+  "MeleeWeaponType": 6,
+  "HandsMode": 0
+}

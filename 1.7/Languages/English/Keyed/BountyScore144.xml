@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NBC_RequiredScore144>Mission score requirement: {0}</NBC_RequiredScore144>
+  <NBC_ScoreShortRule144>Team scores add together. Below-requirement teams may still undertake the mission, with proportionally reduced cash and material rewards. Meeting the requirement pays the full base reward.</NBC_ScoreShortRule144>
+  <NBC_ScoreResult144>Requirement: {0}; accepted team total: {1}; settlement score: {2}; reward percentage: {3}%.</NBC_ScoreResult144>
+  <NBC_LegacyRatingHelp144>Team scores add. Low scores reduce rewards proportionally. Colony net is 80%; deposits return in full.</NBC_LegacyRatingHelp144>
+</LanguageData>

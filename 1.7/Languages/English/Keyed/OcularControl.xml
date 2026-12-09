@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SC_OcularRecoveryRemaining>Control immunity remaining: {0}</SC_OcularRecoveryRemaining>
+  <SC_OcularInvalid>Invalid genjutsu target.</SC_OcularInvalid>
+  <SC_OcularTierBlocked>The target has a higher ocular tier and suppresses this genjutsu.</SC_OcularTierBlocked>
+  <SC_OcularRinneganImmune>Rinnegan is immune to Sharingan genjutsu control.</SC_OcularRinneganImmune>
+  <SC_OcularRecoveryActive>This target is within its one-day Sharingan control immunity period. Control cannot be applied or refreshed.</SC_OcularRecoveryActive>
+</LanguageData>

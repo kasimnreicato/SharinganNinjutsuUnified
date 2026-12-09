@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NS_TailedBeastControlled.label>tailed beast genjutsu control</NS_TailedBeastControlled.label>
+  <NS_TailedBeastHost.label>jinchuriki - sealed tailed beast</NS_TailedBeastHost.label>
+  <NS_TailedBeastControlled.description>The tailed beast is temporarily controlled by ocular genjutsu and obeys the caster's faction. Control expires when the genjutsu ends and must be maintained before sealing.</NS_TailedBeastControlled.description>
+</LanguageData>

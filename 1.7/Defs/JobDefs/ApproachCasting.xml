@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs><JobDef><defName>NS_ApproachCast</defName><driverClass>NinjutsuSystem.JobDriver_ApproachCast</driverClass><reportString>moving into casting range.</reportString><allowOpportunisticPrefix>false</allowOpportunisticPrefix><alwaysShowWeapon>true</alwaysShowWeapon></JobDef></Defs>

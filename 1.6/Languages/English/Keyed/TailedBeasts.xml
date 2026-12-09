@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NSTB_Duplicate>{0} already exists in this save. A second one cannot be generated.</NSTB_Duplicate>
+  <NSTB_ArrivalTitle>A tailed beast appears</NSTB_ArrivalTitle>
+  <NSTB_ArrivalText>{0} has appeared at the edge of the map. This is the only one in this save. It is not attacking the colony, but will retaliate if provoked.</NSTB_ArrivalText>
+  <NSTB_NoHost>No tailed beast is sealed inside this target.</NSTB_NoHost>
+  <NSTB_NoReleaseCell>There is no clear cell beside the target for the tailed beast.</NSTB_NoReleaseCell>
+  <NSTB_Contained>{0} is sealed inside. Tailed Beast Unsealing releases this same unique beast.</NSTB_Contained>
+</LanguageData>

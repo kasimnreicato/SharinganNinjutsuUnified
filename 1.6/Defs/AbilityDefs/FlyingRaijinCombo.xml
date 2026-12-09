@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_FlyingRaijinSecondStep</defName>
+    <label>飞雷神二段</label>
+    <description>学会飞雷神和螺旋丸后解锁。给敌人刻印，边移动边凝聚螺旋丸，再瞬移近战。已标记敌人可远程突袭。消耗螺旋丸费用加基础 15 查克拉。</description>
+    <abilityClass>Ability</abilityClass>
+    <level>0</level>
+    <iconPath>UI/Abilities/FlyingRaijin</iconPath>
+    <statBases><Ability_EntropyGain>0</Ability_EntropyGain><Ability_PsyfocusCost>0</Ability_PsyfocusCost></statBases>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass><warmupTime>0</warmupTime><range>179.9</range><requireLineOfSight>false</requireLineOfSight>
+      <targetParams><canTargetPawns>true</canTargetPawns><canTargetHumans>true</canTargetHumans><canTargetAnimals>true</canTargetAnimals><canTargetMechs>true</canTargetMechs></targetParams>
+    </verbProperties>
+    <comps><li Class="NinjutsuSystem.CompProperties_FlyingRaijinCombo" /></comps>
+  </AbilityDef>
+</Defs>

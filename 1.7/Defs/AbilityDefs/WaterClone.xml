@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_WaterClone</defName>
+    <label>水遁·水分身（C级）</label>
+    <description>在水域召唤 1–5 个分身，只能在水中行动。留 50 查克拉，每 15 点余量可召 1 个，实际分配为影分身的一半。手动解除返还余量，受伤或失去水域则消散。</description>
+    <level>0</level>
+    <abilityClass>Ability</abilityClass>
+    <showPsycastEffects>false</showPsycastEffects>
+    <iconPath>UI/Abilities/Waterskip</iconPath>
+    <targetRequired>false</targetRequired>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <cooldownTicksRange>1800</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>0</range>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_WaterClone" />
+    </comps>
+  </AbilityDef>
+</Defs>

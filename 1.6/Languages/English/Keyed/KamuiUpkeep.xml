@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SC_KamuiEnd>End intangibility</SC_KamuiEnd>
+  <SC_KamuiEndDesc>End Kamui: Intangibility and its ocular energy drain immediately.</SC_KamuiEndDesc>
+  <SC_KamuiAlreadyActive>Already intangible. Use End intangibility to stop the effect early.</SC_KamuiAlreadyActive>
+  <SC_KamuiPowerEnded>{0} ran out of ocular energy. Kamui: Intangibility has ended.</SC_KamuiPowerEnded>
+</LanguageData>

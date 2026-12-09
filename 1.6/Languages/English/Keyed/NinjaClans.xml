@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SC_ClanCallUnavailable>This clan caravan cannot arrive here. A living friendly clan, a suitable surface map and a safe approach are required.</SC_ClanCallUnavailable>
+  <SC_ClanCallCooldown>This clan can be called again in {0} days.</SC_ClanCallCooldown>
+  <SC_ClanNotEnoughRyo>Not enough accessible Ryo. {0} Ryo required.</SC_ClanNotEnoughRyo>
+  <SC_ClanCallSuccess>The {0} caravan has arrived. The call cost 50 Ryo.</SC_ClanCallSuccess>
+  <SC_ClanNoTraders>No clan trader is available on this map. Call a caravan and wait for it to arrive.</SC_ClanNoTraders>
+  <SC_ClanTradeTitle>Clan trader · {0}</SC_ClanTradeTitle>
+  <SC_ClanRyoBalance>Accessible on this map: {0} Ryo</SC_ClanRyoBalance>
+  <SC_ClanTradeHelp>Buy techniques, ninja tools, vanilla supplies or summoning books. Enter a quantity for stacks. Pay with physical Ryo on this map; sealed books show their actual contents.</SC_ClanTradeHelp>
+  <SC_ClanTraderUnavailable>The trader is unavailable, hostile, incapacitated or has left.</SC_ClanTraderUnavailable>
+  <SC_ClanSoldOut>This caravan has sold all its scrolls.</SC_ClanSoldOut>
+  <SC_ClanPrice>{0} Ryo</SC_ClanPrice>
+  <SC_ClanBuy>Buy one</SC_ClanBuy>
+  <SC_ClanNoDeliveryCell>No safe reachable delivery spot is available. No Ryo was charged.</SC_ClanNoDeliveryCell>
+  <SC_ClanWorldTrade>Clan scrolls are traded for Ryo. Call this clan's caravan at your bounty board and trade after it arrives.</SC_ClanWorldTrade>
+</LanguageData>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>NS_ChakraTrainingSpot</defName>
+    <thingClass>NinjutsuSystem.Building_ChakraTrainingSpot</thingClass>
+    <label>查克拉修炼点</label>
+    <description>按每日分配修炼查克拉类属性，可满足娱乐需求。有启灵的小人修炼时恢复灵能专注，心灵熵消散加快。</description>
+    <graphicData>
+      <texPath>Things/Building/Misc/PartySpot</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(70,180,255)</color>
+    </graphicData>
+    <altitudeLayer>FloorEmplacement</altitudeLayer>
+    <statBases>
+      <WorkToBuild>0</WorkToBuild>
+    </statBases>
+    <rotatable>false</rotatable>
+    <scatterableOnMapGen>false</scatterableOnMapGen>
+    <useHitPoints>false</useHitPoints>
+    <designationCategory>Misc</designationCategory>
+    <uiOrder>2001</uiOrder>
+    <passability>Standable</passability>
+    <building>
+      <joyKind>Meditative</joyKind>
+      <ai_chillDestination>false</ai_chillDestination>
+      <wakeDormantPawnsOnConstruction>false</wakeDormantPawnsOnConstruction>
+      <artificialForMeditationPurposes>false</artificialForMeditationPurposes>
+    </building>
+    <researchPrerequisites>
+      <li>NSR_Basics</li>
+    </researchPrerequisites>
+  </ThingDef>
+</Defs>

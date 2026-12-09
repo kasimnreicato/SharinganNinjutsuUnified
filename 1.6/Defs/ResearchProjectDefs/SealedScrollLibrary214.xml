@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ResearchProjectDef>
+    <defName>NSR_SealedScrollArchives</defName>
+    <label>Sealed scroll archives</label>
+    <description>Unlock the Sealed Scroll Library, where eligible pawns can automatically study elemental scrolls through Ninja Training.</description>
+    <baseCost>4000</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>10</researchViewX>
+    <researchViewY>3</researchViewY>
+    <prerequisites>
+      <li>NSR_ChakraTheory2</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  </ResearchProjectDef>
+</Defs>

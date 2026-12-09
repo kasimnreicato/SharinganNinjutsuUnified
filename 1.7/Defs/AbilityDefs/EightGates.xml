@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_EightGates</defName>
+    <label>八门遁甲</label>
+    <description>读卷轴解锁八门。一至八门需要当前体力 40、80、140、220、320、440、1000、1300。开门耗门槛的 25%，维持每秒耗 1/40。死门开启后无法关闭。</description>
+    <level>0</level><abilityClass>Ability</abilityClass>
+    <iconPath>UI/Abilities/EightGates</iconPath>
+    <targetRequired>false</targetRequired>
+    <hostile>false</hostile>
+    <statBases><Ability_EntropyGain>0</Ability_EntropyGain><Ability_PsyfocusCost>0</Ability_PsyfocusCost></statBases>
+    <verbProperties><warmupTime>0.4</warmupTime><range>0</range><targetParams><canTargetSelf>true</canTargetSelf></targetParams></verbProperties>
+    <comps><li Class="NinjutsuSystem.CompProperties_EightGates"><activeHediff>NS_EightGatesActive</activeHediff></li></comps>
+  </AbilityDef>
+</Defs>

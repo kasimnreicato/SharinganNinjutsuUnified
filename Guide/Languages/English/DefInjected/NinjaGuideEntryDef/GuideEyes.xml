@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NG_BasicEyes.label>From one to three tomoe</NG_BasicEyes.label>
+  <NG_BasicEyes.description>With kill evolution disabled, a companion with at least 80 opinion sustaining severe injuries within 20 cells can trigger the first evolution. A qualifying companion going down can trigger the second. Events are checked against the eye stage at the time they happen. Check both eyes in Health.</NG_BasicEyes.description>
+  <NG_Mangekyo.label>Mangekyo awakening</NG_Mangekyo.label>
+  <NG_Mangekyo.description>A triple-tomoe bearer can advance through events such as being downed or suffering a mental break. If kill evolution is enabled, see that setting for its rules. After evolution, check the ability of each eye in Health. Tsukuyomi, Kotoamatsukami, Kamui, and Amaterasu have different targets and controls.</NG_Mangekyo.description>
+  <NG_Izanagi.label>Izanagi and reserve eyes</NG_Izanagi.label>
+  <NG_Izanagi.description>The first triple-tomoe evolution rolls once per pawn with a 25% chance. Both eyes share the result when they evolve together. Mangekyo carries an awakened Izanagi forward. Check Health and ocular ability tooltips.
+
+Research cell transplantation to implant reserve triple-tomoe eyes through surgery. These supply Izanagi uses. A reserve eye is spent first and becomes blind.</NG_Izanagi.description>
+  <NG_Transplant.label>Harvesting and implanting eyes</NG_Transplant.label>
+  <NG_Transplant.description>Inspect an ocular implant for stage, donor, and decay. Finish the relevant research, then add the appropriate operation in the patient's Health tab. Check that the correct ingredients are reachable and meet the bill's quality or donor rules. Reserve implantation requires a triple-tomoe eye.</NG_Transplant.description>
+  <NG_HigherEyes.label>Eternal Mangekyo and Rinnegan</NG_HigherEyes.label>
+  <NG_HigherEyes.description>Check the implant, operation, and research entries before advancing. Eternal Mangekyo fusion requires matching Mangekyo material from a relative. Check donor information. For the Rinnegan path, consult the Hashirama-cell and research requirements, then verify the operation in Health.</NG_HigherEyes.description>
+  <NG_Amaterasu.label>Amaterasu and Kotoamatsukami</NG_Amaterasu.label>
+  <NG_Amaterasu.description>Cast Amaterasu to apply black fire and cast it again on a burning target to extinguish it. Kotoamatsukami has a 10-day cooldown per eye. When both eyes awaken it, the two uses cool down independently.</NG_Amaterasu.description>
+  <NG_Kamui.label>Kamui dimension and phasing</NG_Kamui.label>
+  <NG_Kamui.description>An eye must have the appropriate Kamui power. Phasing lasts up to five in-game minutes, can be stopped early, and costs 10 ocular power per in-game hour. Use Kamui to enter and leave its dimension. Use a normal map for clan contact and events.</NG_Kamui.description>
+  <NG_Susanoo.label>Susanoo and ocular power</NG_Susanoo.label>
+  <NG_Susanoo.description>Once unlocked, find Susanoo among the ocular commands. Check its current stage, ocular reserve, and upkeep before activating it. Consult the ability index and pawn tooltips for advanced forms and eye-specific moves.</NG_Susanoo.description>
+  <NG_RinneganTools.label>Rinnegan on the battlefield</NG_RinneganTools.label>
+  <NG_RinneganTools.description>After obtaining the Rinnegan, use the ocular commands and ability index to check the Six Paths, gravity powers, position swaps, and meteor techniques. Survey the impact area and allied positions before using an area ability.</NG_RinneganTools.description>
+</LanguageData>

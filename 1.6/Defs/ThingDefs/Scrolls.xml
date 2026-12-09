@@ -1,0 +1,161 @@
+<Defs>
+  <ThingDef ParentName="NS_ScrollBase">
+    <defName>NS_ScrollWaterWalking</defName>
+    <label>卷轴：水上行走</label>
+    <statBases>
+      <MarketValue>450</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_WaterWalking</abilityDef>
+            <learningRequired>1200</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase">
+    <defName>NS_ScrollTransformation</defName>
+    <label>卷轴：变身术</label>
+    <statBases>
+      <MarketValue>550</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_Transformation</abilityDef>
+            <learningRequired>1500</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef Name="NS_ScrollBase" ParentName="BookBase" Abstract="True">
+    <thingClass>NinjutsuSystem.NinjutsuScroll</thingClass>
+    <label>忍术卷轴</label>
+    <description>Single-use ninjutsu scroll. Study only through a right-click order. The ninjutsu’s Knowledge, Ninjutsu and other prerequisites must be met. Successfully learning consumes one scroll; interruption keeps both the scroll and earned progress.</description>
+    <graphicData>
+      <texPath>Things/Item/Book/Schematic/Schematic</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <uiIconPath>Things/Item/Book/Schematic/Schematic</uiIconPath>
+    <statBases>
+      <MarketValue>650</MarketValue>
+    </statBases>
+    <tradeability>All</tradeability>
+    <generateCommonality>0.04</generateCommonality>
+    <thingSetMakerTags>
+      <li>RewardStandardMidFreq</li>
+    </thingSetMakerTags>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase">
+    <defName>NS_ScrollGreatFireball</defName>
+    <label>卷轴：火遁·豪火球</label>
+    <comps>
+      <li Class="CompProperties_Book">
+        <nameMaker>Namer_Schematic</nameMaker>
+        <descriptionMaker>Description_Schematic</descriptionMaker>
+        <openGraphic>
+          <texPath>Things/Item/Book/Schematic/Schematic_Open</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>0.7</drawSize>
+        </openGraphic>
+        <verticalGraphic>
+          <texPath>Things/Item/Book/Schematic/Schematic_Vertical</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+        </verticalGraphic>
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_GreatFireball</abilityDef>
+            <learningRequired>2500</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase">
+    <defName>NS_ScrollWaterBullet</defName>
+    <label>卷轴：水遁·水弹</label>
+    <comps>
+      <li Class="CompProperties_Book">
+        <nameMaker>Namer_Schematic</nameMaker>
+        <descriptionMaker>Description_Schematic</descriptionMaker>
+        <openGraphic>
+          <texPath>Things/Item/Book/Schematic/Schematic_Open</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>0.7</drawSize>
+        </openGraphic>
+        <verticalGraphic>
+          <texPath>Things/Item/Book/Schematic/Schematic_Vertical</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+        </verticalGraphic>
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_WaterBullet</abilityDef>
+            <learningRequired>2500</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase">
+    <defName>NS_ScrollBodyFlicker</defName>
+    <label>卷轴：瞬身术</label>
+    <statBases>
+      <MarketValue>850</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Book">
+        <nameMaker>Namer_Schematic</nameMaker>
+        <descriptionMaker>Description_Schematic</descriptionMaker>
+        <openGraphic>
+          <texPath>Things/Item/Book/Schematic/Schematic_Open</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>0.7</drawSize>
+        </openGraphic>
+        <verticalGraphic>
+          <texPath>Things/Item/Book/Schematic/Schematic_Vertical</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+        </verticalGraphic>
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_BodyFlicker</abilityDef>
+            <learningRequired>2500</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase">
+    <defName>NS_ScrollMysticalPalm</defName>
+    <label>卷轴：掌仙术</label>
+    <statBases>
+      <MarketValue>900</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Book">
+        <nameMaker>Namer_Schematic</nameMaker>
+        <descriptionMaker>Description_Schematic</descriptionMaker>
+        <openGraphic>
+          <texPath>Things/Item/Book/Schematic/Schematic_Open</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>0.7</drawSize>
+        </openGraphic>
+        <verticalGraphic>
+          <texPath>Things/Item/Book/Schematic/Schematic_Vertical</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+        </verticalGraphic>
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_MysticalPalm</abilityDef>
+            <learningRequired>2500</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+  </ThingDef>
+</Defs>

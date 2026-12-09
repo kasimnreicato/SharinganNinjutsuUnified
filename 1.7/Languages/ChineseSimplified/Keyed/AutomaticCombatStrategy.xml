@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NAC_SelfStrategy>本体自动战斗</NAC_SelfStrategy>
+  <NAC_CloneStrategy>影分身、木分身与水分身自动战斗</NAC_CloneStrategy>
+  <NAC_SelfColumn>本体</NAC_SelfColumn>
+  <NAC_CloneColumn>分身</NAC_CloneColumn>
+  <NAC_StyleBalanced>均衡作战</NAC_StyleBalanced>
+  <NAC_StyleMelee>近战压制</NAC_StyleMelee>
+  <NAC_StyleRanged>远程压制</NAC_StyleRanged>
+  <NAC_StyleSkirmish>游击换位</NAC_StyleSkirmish>
+  <NAC_StyleKite>风筝拉扯</NAC_StyleKite>
+  <NAC_HelpBalanced>近处使用近战强化、体术与普攻，远处选择忍术或武器。忍术间隙穿插普攻，避免连续消耗。</NAC_HelpBalanced>
+  <NAC_HelpMelee>接近敌人，使用近战强化、近距离突刺、体术与普攻。不会自动施放远程忍术或参与远程齐射。</NAC_HelpMelee>
+  <NAC_HelpRanged>保持射程内的安全距离，使用远程忍术与武器。敌人贴近时先退开；无路可退时近战自卫。</NAC_HelpRanged>
+  <NAC_HelpSkirmish>使用远程忍术与武器，每两次攻击在空档侧向换位，避开贴近的敌人。施法和武器前摇期间不移动。</NAC_HelpSkirmish>
+  <NAC_HelpKite>优先保持距离，敌人接近时先后撤，拉开后再施放远程忍术或射击；没有安全退路时近战自卫。</NAC_HelpKite>
+  <NAC_ForcedMelee>近战牵制队形使用近战压制。可直接选择其他攻法，队形将自动切换为分散进攻。</NAC_ForcedMelee>
+  <NAC_PreferredRange>希望保持距离：{0} 格</NAC_PreferredRange>
+  <NAC_RangeHelp>所有攻法均可调整此距离，供远程、游击和风筝策略使用；近战压制仍会贴身攻击。实际距离自动限制在可用忍术或武器射程内；手动命令优先。</NAC_RangeHelp>
+  <NAC_PriorityHelp>实时显示本体及分身已掌握的全部模组招式，包括体术、螺旋丸、八门招式、瞳术和其他忍术。新学会或解锁后自动加入，已有优先度保留；自动选术仍遵守战术、距离和技能条件。</NAC_PriorityHelp>
+  <NAC_CategoryBody>体术与八门</NAC_CategoryBody>
+  <NAC_CategoryEnhancement>近战强化与螺旋丸</NAC_CategoryEnhancement>
+  <NAC_CategoryNinjutsu>忍术与支援</NAC_CategoryNinjutsu>
+  <NAC_CategoryOcular>瞳术与血继</NAC_CategoryOcular>
+  <NAC_ConditionalAbility>此招式按自身条件或手动命令使用。调整优先度不会自动选择标记、复活目标或开启八门，也不会绕过原有施放要求。</NAC_ConditionalAbility>
+  <NAC_NotLearned>尚未掌握</NAC_NotLearned>
+  <NAC_MovementPriorityHelp>移动优先度越高，越常用追击和走位。尝试间隔约 10、4、2 秒，至少跨 6 格。飞雷神优先选共享标记。</NAC_MovementPriorityHelp>
+</LanguageData>

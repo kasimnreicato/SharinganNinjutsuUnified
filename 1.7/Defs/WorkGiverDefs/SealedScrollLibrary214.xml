@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <WorkGiverDef>
+    <defName>NS_SealedScrollStudyWork</defName>
+    <label>study sealed scrolls</label>
+    <giverClass>NinjutsuSystem.WorkGiver_SealedScrollStudy214</giverClass>
+    <workType>NS_NinjaTraining</workType>
+    <priorityInType>110</priorityInType>
+    <verb>study a ninjutsu</verb>
+    <gerund>studying a ninjutsu</gerund>
+    <requiredCapacities>
+      <li>Moving</li>
+      <li>Sight</li>
+    </requiredCapacities>
+    <canBeDoneByMechs>false</canBeDoneByMechs>
+    <directOrderable>false</directOrderable>
+  </WorkGiverDef>
+</Defs>

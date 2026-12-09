@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NAC_SelfStrategy>Original pawn: automatic combat</NAC_SelfStrategy>
+  <NAC_CloneStrategy>Shadow, wood and water clone combat</NAC_CloneStrategy>
+  <NAC_SelfColumn>Original pawn</NAC_SelfColumn>
+  <NAC_CloneColumn>Clones</NAC_CloneColumn>
+  <NAC_StyleBalanced>Balanced</NAC_StyleBalanced>
+  <NAC_StyleMelee>Melee pressure</NAC_StyleMelee>
+  <NAC_StyleRanged>Ranged pressure</NAC_StyleRanged>
+  <NAC_StyleSkirmish>Skirmish</NAC_StyleSkirmish>
+  <NAC_StyleKite>Kite</NAC_StyleKite>
+  <NAC_HelpBalanced>Use enhancements, taijutsu and melee attacks nearby; use jutsu or weapons at range. Ordinary attacks fill gaps between automatic casts.</NAC_HelpBalanced>
+  <NAC_HelpMelee>Approach and use melee enhancements, close thrusts, taijutsu and ordinary melee. No automatic ranged jutsu or ranged squad volleys.</NAC_HelpMelee>
+  <NAC_HelpRanged>Keep a safe distance within available range. Retreat from nearby enemies, using contact melee only when no escape is available.</NAC_HelpRanged>
+  <NAC_HelpSkirmish>Use ranged jutsu and weapons, reposition sideways after two attacks, and retreat from nearby enemies. Casting and weapon warmups finish before movement.</NAC_HelpSkirmish>
+  <NAC_HelpKite>Retreat first when enemies approach, then cast or shoot from a safe distance. Use contact melee when no safe escape is available.</NAC_HelpKite>
+  <NAC_ForcedMelee>Melee-pressure formation uses melee combat. Selecting another combat style automatically switches the formation to spread attack.</NAC_ForcedMelee>
+  <NAC_PreferredRange>Preferred distance: {0} cells</NAC_PreferredRange>
+  <NAC_RangeHelp>Adjustable in every style; used by ranged, skirmish and kite strategies. Melee still closes to contact. Actual distance is limited to usable jutsu or weapon range. Manual orders take priority.</NAC_RangeHelp>
+  <NAC_PriorityHelp>Live inventory of all mod abilities learned by the original and clones, including taijutsu, Rasengan, gate techniques, ocular powers and other jutsu. New abilities appear immediately and saved priorities are retained. Automatic selection still obeys tactics, distance and ability requirements.</NAC_PriorityHelp>
+  <NAC_CategoryBody>Taijutsu and gates</NAC_CategoryBody>
+  <NAC_CategoryEnhancement>Melee enhancements and Rasengan</NAC_CategoryEnhancement>
+  <NAC_CategoryNinjutsu>Ninjutsu and support</NAC_CategoryNinjutsu>
+  <NAC_CategoryOcular>Ocular powers and bloodlines</NAC_CategoryOcular>
+  <NAC_ConditionalAbility>This ability uses its own conditions or manual orders. Priority does not automatically select marks or revival targets, open gates, or bypass casting requirements.</NAC_ConditionalAbility>
+  <NAC_NotLearned>Not learned</NAC_NotLearned>
+  <NAC_MovementPriorityHelp>Higher priorities use movement jutsu every 10, 4 or 2 s, for moves of at least 6 cells. Flying Raijin prefers shared marks.</NAC_MovementPriorityHelp>
+</LanguageData>

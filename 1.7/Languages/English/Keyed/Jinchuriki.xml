@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NBH_Summary>Sealed beast: {0}
+Chakra {1:0}/{2:0} · Regen {3:0.#}/s · Rage {4:0.#}/100</NBH_Summary>
+  <NBH_Stats>Movement x{0:0.##}; melee damage x{1:0.##}
+Sharp armor +{2:0} percentage points; blunt armor +{3:0} percentage points</NBH_Stats>
+  <NBH_BombStats>Each Tailed Beast Ball costs {0:0} chakra from each pool, with {1:0} base damage, a {2:0.#}-cell blast radius, and up to {3} shots per volley.</NBH_BombStats>
+  <NBH_RageHelp>Borrowing beast chakra, taking damage, and staying below 25% mood for 10 seconds build rage. Rampage begins at 40 rage with one tail. Each additional 7.5 rage can add a tail. Tailed Beast Balls are available from four tails onward.</NBH_RageHelp>
+  <NBH_EnergyBar>Beast chakra {0:0}/{1:0}</NBH_EnergyBar>
+  <NBH_RageBar>Beast rage {0:0.#}/100</NBH_RageBar>
+  <NBH_RageActiveBar>{0}-tail rampage  {1:0.#}/100</NBH_RageActiveBar>
+  <NBH_Tails>Available chakra tails: {0}/8; regenerates one tail every 20 seconds.</NBH_Tails>
+  <NBH_Borrow>Draw beast chakra</NBH_Borrow>
+  <NBH_BorrowHelp>Requires recognition. The beast covers up to half of jutsu costs. Borrowing builds rage and drains 2 chakra/s from each. While available, jutsu gain 3 levels, capped at 8.</NBH_BorrowHelp>
+  <NBH_Bomb>Tailed Beast Ball</NBH_Bomb>
+  <NBH_BombHelp>Charge and fire one Tailed Beast Bomb. Can hit allies. Range 120 cells with a minimum safe distance. Cooldown 3 s.</NBH_BombHelp>
+  <NBH_BombVolley>Tailed Beast Ball volley</NBH_BombVolley>
+  <NBH_BombVolleyHelp>Fire up to 3 bombs, each at one-third of single-shot damage and radius. Full manifestation charges faster. Cooldown 3 s.</NBH_BombVolleyHelp>
+  <NBH_BombFailed>Cannot fire now: check chakra, charging and cooldown. Target needs line of sight, must be within 120 cells and at least {0:0.#} cells away.</NBH_BombFailed>
+  <NBH_NotReady>Insufficient personal or beast chakra, cooldown or charging in progress, or host cannot act.</NBH_NotReady>
+  <NBH_ShedTail>Tail-shedding regeneration</NBH_ShedTail>
+  <NBH_ShedTailHelp>Spend 160 beast chakra and one chakra tail to heal up to 80 injury points. Cooldown 10 s. Regrow one tail per 20 s.</NBH_ShedTailHelp>
+  <NBH_Rush>Boil Release charge</NBH_Rush>
+  <NBH_RushHelp>Spend 60 beast chakra to charge a reachable target within 30 cells. First hit deals 50 blunt damage and stuns nearby foes for 1.5 s. Cooldown 10 s.</NBH_RushHelp>
+  <NBH_WindShot>Wind Release: scale air shot</NBH_WindShot>
+  <NBH_WindShotHelp>Fire a wind shot within 32 cells for 35 beast chakra. Cooldown 3 s. Sealing Chomei boosts Wind Release power by 30%.</NBH_WindShotHelp>
+  <NBH_Support>Kurama chakra support</NBH_Support>
+  <NBH_SupportHelp>Requires initial recognition. Transfer up to 150 chakra to a same-faction ally within 12 cells and heal 2 injury severity. Both pools pay the same amount, limited by the target deficit and the available reserves.</NBH_SupportHelp>
+  <NBH_Sense>Sense hostile intent</NBH_Sense>
+  <NBH_SenseHelp>Kurama: list hostile or rampaging creatures within 32 cells and jump to a selected target. Threat is based on faction hostility and rampage state; sensing never changes their faction.</NBH_SenseHelp>
+  <NBH_NoEvil>No hostile or rampaging creatures sensed within 32 cells.</NBH_NoEvil>
+  <NBH_Rampage>{0} entered a one-tail rampage!</NBH_Rampage>
+  <NBH_Recovered>{0}'s beast rampage has been subdued.</NBH_Recovered>
+  <NBH_Profile1>Sand guard boosts armor.</NBH_Profile1>
+  <NBH_Profile2>Melee adds 8 burn damage up to once per second.</NBH_Profile2>
+  <NBH_Profile3>High armor, reduced movement speed.</NBH_Profile3>
+  <NBH_Profile4>Melee adds a 35-damage burst up to once per 2 seconds.</NBH_Profile4>
+  <NBH_Profile5>Can charge and stagger nearby enemies.</NBH_Profile5>
+  <NBH_Profile6>Toxic resistance +50 percentage points.</NBH_Profile6>
+  <NBH_Profile7>Grants wind affinity and Scale Wind Shot.</NBH_Profile7>
+  <NBH_Profile8>Shed a tail to heal, or fire a Tailed Beast Bomb volley.</NBH_Profile8>
+  <NBH_Profile9>Heals 2 injury points per second. Recognition unlocks ally support.</NBH_Profile9>
+  <NBH_RecognizedSummary>Sealed beast: {0}
+Beast chakra {1:0}/{2:0}; automatic recovery {3:0.#}/second</NBH_RecognizedSummary>
+  <NBH_RecognizedRageHelp>A full bond prevents newly accumulated rage from causing a rampage.</NBH_RecognizedRageHelp>
+  <NBH_RampageStage>Rampage tails {0}/{1}. Down the host or subdue them with a Sharingan genjutsu cast using three tomoe or higher.</NBH_RampageStage>
+  <NBH_RampageEscalation>{0}'s rampage reached {1} tails!</NBH_RampageEscalation>
+  <NBH_RampageNeedsThreeTomoe>Subduing a rampage requires a Sharingan genjutsu cast using three tomoe or higher.</NBH_RampageNeedsThreeTomoe>
+</LanguageData>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update218</defName>
+    <version>2.0.218</version>
+    <sections>
+      <li>
+        <title>后台组件性能优化</title>
+        <body>轮回眼自动防御在周围5格检查来弹，沿用原有的检查间隔与冷却。减少通灵契约、忍术音效和蒸汽组件中的重复查找与空集合分配。</body>
+        <titleEnglish>Background component performance</titleEnglish>
+        <bodyEnglish>Rinnegan automatic defense searches for projectiles within five tiles at the existing check interval and cooldown. Reduce repeated lookups and empty collection allocations in animal contracts, jutsu audio, and steam components.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+</Defs>

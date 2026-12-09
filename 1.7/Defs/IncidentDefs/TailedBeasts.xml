@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <IncidentDef ParentName="GiveQuestBase">
+    <defName>NS_TailedBeastArrival</defName>
+    <label>尾兽现身</label>
+    <questScriptDef>NS_TailedBeastManifestation</questScriptDef>
+    <baseChance>0.12</baseChance>
+    <earliestDay>20</earliestDay>
+    <minRefireDays>20</minRefireDays>
+  </IncidentDef>
+</Defs>

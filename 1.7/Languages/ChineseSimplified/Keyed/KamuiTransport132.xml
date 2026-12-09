@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SC_KamuiSentOutside>已将{0}送回外界。</SC_KamuiSentOutside>
+  <SC_KamuiSendOutsideFailed>向外传送失败，请确认外部地图和落点可用。</SC_KamuiSendOutsideFailed>
+</LanguageData>

@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NAR_Stamina>Stamina</NAR_Stamina>
+  <NAR_StaminaGateNeed>Requires {0:0} current stamina (available: {1:0}).</NAR_StaminaGateNeed>
+  <NAR_BodyDirection0>Strength</NAR_BodyDirection0>
+  <NAR_BodyDirection1>Agility</NAR_BodyDirection1>
+  <NAR_BodyDirection2>Endurance</NAR_BodyDirection2>
+  <NAR_BodyTrain>Train taijutsu: {0}</NAR_BodyTrain>
+  <NAR_BodyTraining>Taijutsu and stamina</NAR_BodyTraining>
+  <NAR_BodyKnown>Unlocked</NAR_BodyKnown>
+  <NAR_BodyUnknown>Locked</NAR_BodyUnknown>
+  <NAR_BodyUnlock>{0}: Melee {1}, {2}</NAR_BodyUnlock>
+  <NAR_BodyCannotMove>Physical condition prevents taijutsu.</NAR_BodyCannotMove>
+  <NAR_BodyCost>Requires {0:0.#} stamina.</NAR_BodyCost>
+  <NAR_StaminaGateClosed>{0} ran out of stamina. The Eight Gates have closed.</NAR_StaminaGateClosed>
+  <NAR_StaminaSummary>Tai, Riki and Soku share the daily training allowance. Allocate it from the stamina bar or training spot.</NAR_StaminaSummary>
+  <NAR_StaminaGatePolicy>Study its scroll to unlock the gates. Thresholds: 40, 80, 140, 220, 320, 440, 1000, 1300 stamina. Opening costs 25% of the threshold and upkeep 1/40 per second. The Death Gate cannot be closed.</NAR_StaminaGatePolicy>
+  <NAR_BodySkillDetail>Stamina cost: {0:0.#}; finishing damage: {1:0.#}; attack distance: {2:0.#} cells; cooldown: {3:0.#} s
+Mastery: {4}. Strength increases damage, agility improves dashes, and endurance reduces cost. Leaf Whirlwind gains sweep radius and Lion’s Barrage gains hits. Unaffected by chakra.</NAR_BodySkillDetail>
+  <NAR_StaminaBonuses>Stamina growth bonuses: damage ×{0:0.##}, melee attack speed ×{1:0.##}, walking speed ×{2:0.##}, dodge +{3:0.#} percentage points. Based on maximum stamina.</NAR_StaminaBonuses>
+  <NAR_GatesNeedLearning>Study the Eight Gates scroll to completion first.</NAR_GatesNeedLearning>
+  <NAR_GatesUnlearned>Eight Gates not learned</NAR_GatesUnlearned>
+</LanguageData>

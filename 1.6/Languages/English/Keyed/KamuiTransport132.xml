@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SC_KamuiSentOutside>Sent {0} back to the outside world.</SC_KamuiSentOutside>
+  <SC_KamuiSendOutsideFailed>Could not send the target outside. Check that an outside map and landing spot are available.</SC_KamuiSendOutsideFailed>
+</LanguageData>

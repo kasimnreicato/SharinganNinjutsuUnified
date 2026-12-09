@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NCD_CloneCannotCreate>Clones cannot create further clones.</NCD_CloneCannotCreate>
+  <NCD_WallLayers>Creates a solid earth wall {0} layers thick, extending away from the caster.</NCD_WallLayers>
+  <NCD_SelectPawn>Select at least one living humanlike pawn before using ninja debug commands.</NCD_SelectPawn>
+  <NCD_Done>Ninja debug command: applied to {0}/{1} selected pawns; ineligible pawns were skipped.</NCD_Done>
+  <NCD_Title>Ninja parameter panel</NCD_Title>
+  <NCD_Applied>Parameters applied.</NCD_Applied>
+  <NCD_Unavailable>Not available: check chakra eligibility, ocular organs or an actual sealed beast.</NCD_Unavailable>
+  <NCD_Resources>Chakra {0:0}/{1:0}    Stamina {2:0}/{3:0}</NCD_Resources>
+  <NCD_Capacity>Additional trained chakra capacity (permanent)</NCD_Capacity>
+  <NCD_Chakra>Current chakra</NCD_Chakra>
+  <NCD_Natural>Current natural energy</NCD_Natural>
+  <NCD_Strength>Body: strength</NCD_Strength>
+  <NCD_Agility>Body: agility</NCD_Agility>
+  <NCD_Endurance>Body: endurance</NCD_Endurance>
+  <NCD_Control>Ninjutsu (0–20)</NCD_Control>
+  <NCD_Intellect>Knowledge (0–20)</NCD_Intellect>
+  <NCD_Apply>Apply entered parameters</NCD_Apply>
+  <NCD_Full>Refill all resources</NCD_Full>
+  <NCD_Eyes>Refill ocular power</NCD_Eyes>
+  <NCD_AddChakra>Chakra capacity +1000 and refill</NCD_AddChakra>
+  <NCD_AddBody>Strength, agility, endurance +100 each</NCD_AddBody>
+  <NCD_Learn>Learn all ninjutsu</NCD_Learn>
+  <NCD_Master>Master known jutsu (up to level 5)</NCD_Master>
+  <NCD_Bond>Max beast trust and bond</NCD_Bond>
+  <NCD_Beast>Refill beast chakra</NCD_Beast>
+  <NCD_Cooldowns>Reset jutsu and ocular cooldowns</NCD_Cooldowns>
+  <NCD_Natures>Unlock all five chakra natures</NCD_Natures>
+  <NCD_Hint>Developer mode only. Manual changes persist. Beast commands require an actual sealed beast. Learning jutsu creates no ocular organs; clone bans and Edo level limits remain in force.</NCD_Hint>
+</LanguageData>

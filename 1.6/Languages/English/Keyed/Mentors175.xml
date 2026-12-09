@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NDK_Mentors>Mentors</NDK_Mentors>
+  <NMT_Title>Mentorship</NMT_Title>
+  <NMT_Genius>Genius: training and learning +50%</NMT_Genius>
+  <NMT_Worker>Diligent: daily training allowance x3</NMT_Worker>
+  <NMT_Normal>Normal training aptitude</NMT_Normal>
+  <NMT_Quota>Daily allowance {0}</NMT_Quota>
+  <NMT_Teacher>Teacher: {0}</NMT_Teacher>
+  <NMT_None>None</NMT_None>
+  <NMT_Choose>Choose teacher</NMT_Choose>
+  <NMT_Unbind>End mentorship</NMT_Unbind>
+  <NMT_Auto>Allow daily outdoor training</NMT_Auto>
+  <NMT_Arts>{0} teachable arts</NMT_Arts>
+  <NMT_NoTeacher>No teacher has suitable new arts</NMT_NoTeacher>
+  <NMT_BindFail>Each teacher can have two students. Circular mentorships are not allowed.</NMT_BindFail>
+  <NMT_Teaching>Teaching: {0} - {1}</NMT_Teaching>
+  <NMT_Basics>Basic training</NMT_Basics>
+  <NMT_ChooseArt>Choose technique</NMT_ChooseArt>
+  <NMT_Start>Invite to train</NMT_Start>
+  <NMT_Stop>End session</NMT_Stop>
+  <NMT_Active>Demonstrating and sparring outdoors</NMT_Active>
+  <NMT_Done>Session already arranged today</NMT_Done>
+  <NMT_Waiting>Waiting until both are free</NMT_Waiting>
+  <NMT_Students>My students</NMT_Students>
+  <NMT_Help>Choose any ninja technique the teacher knows, including S-rank arts. First train the attributes that the selected art requires; technique learning starts only after meeting its requirements. One session per day, about two hours; daily allowances still apply. Student training +25%. Food consumption x1.5 during static practice, x2 while sparring. Danger interrupts training.</NMT_Help>
+  <NMT_Unavailable>Both must be on the same map, undrafted, fit and fed; no session today, with student training allowance remaining.</NMT_Unavailable>
+  <NMT_NoPlace>No reachable safe outdoor training space nearby.</NMT_NoPlace>
+  <NMT_PrepareAttributes>Training required attributes: {0}. Technique learning starts after these gates are met.</NMT_PrepareAttributes>
+  <NMT_LearnTechnique>Requirements met: learning the selected technique.</NMT_LearnTechnique>
+</LanguageData>

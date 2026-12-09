@@ -1,0 +1,523 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NAR_00067161C7D3>a near-fatal injury</NAR_00067161C7D3>
+  <NAR_001B953E1C4F>{0}'s Gate of Death consumed their remaining life.</NAR_001B953E1C4F>
+  <NAR_007861C71AB1>Learn the Eight Gates from its scroll first.</NAR_007861C71AB1>
+  <NAR_00ACECD1794A>Gravity radius: {0:0}
+Absorbed material: {1}
+Permanently sealed: {2} enemies</NAR_00ACECD1794A>
+  <NAR_00E458731FA7>The target is outside the current casting range. Cast canceled.</NAR_00E458731FA7>
+  <NAR_00E67E8B9204>Sixth Gate: intense combat power with continuous recoil.</NAR_00E67E8B9204>
+  <NAR_010014D6FA35>Think about pain.</NAR_010014D6FA35>
+  <NAR_0165840C5F54>Death training: Hirudora in Gate Seven {0}/20{1}</NAR_0165840C5F54>
+  <NAR_03B8E0D4026F>Mastery increases damage, reach and effect area; independent of chakra.</NAR_03B8E0D4026F>
+  <NAR_04D79238A369>Unlock all acquired natures (keep primary affinity)</NAR_04D79238A369>
+  <NAR_050F7A9802E8>No human corpses in range can be resurrected.</NAR_050F7A9802E8>
+  <NAR_057265C630DB>{0} has been stored in the Kamui dimension.</NAR_057265C630DB>
+  <NAR_06A534D0DFCA>No chakra</NAR_06A534D0DFCA>
+  <NAR_0854378CF4CF>Born without chakra. Only taijutsu is available.</NAR_0854378CF4CF>
+  <NAR_0862C42C3E04>{0} dismissed Susanoo.</NAR_0862C42C3E04>
+  <NAR_0962EAA964E7>'s Rinnegan retained the technique "</NAR_0962EAA964E7>
+  <NAR_09D475DF852F> gathered </NAR_09D475DF852F>
+  <NAR_0A0819BA55F4>Not enough natural energy (requires at least </NAR_0A0819BA55F4>
+  <NAR_0B5A614A36B9>Scales with mastery and maximum chakra ({0:0}); 1000 is the high-capacity reference.</NAR_0B5A614A36B9>
+  <NAR_0BF4FB755C7E>Set to no chakra</NAR_0BF4FB755C7E>
+  <NAR_0C0929A76A32>Second Gate: improves manipulation, recovery and movement.</NAR_0C0929A76A32>
+  <NAR_0CF9EB37D6E7>{0} pills in the last three days</NAR_0CF9EB37D6E7>
+  <NAR_0E1A6F3F9A2E>Rinnegan</NAR_0E1A6F3F9A2E>
+  <NAR_0EC2302A7D16>Natural energy for Sage Mode. Gather it while standing still before activation; it drains while active.</NAR_0EC2302A7D16>
+  <NAR_0EDF620F911B>Rest for two days after closing a high gate. {0:0.0} hours left; Gates Six and above are unavailable.</NAR_0EDF620F911B>
+  <NAR_0F97A20CE42F>Donor: {0}
+Origin: {1}
+Technique: {2}</NAR_0F97A20CE42F>
+  <NAR_0FBCA1125B4A>Combo target: </NAR_0FBCA1125B4A>
+  <NAR_10144CCE401F>Gate of Wonder</NAR_10144CCE401F>
+  <NAR_102240EE325F>Gate {0} has not been unlocked through training; its ultimate is unavailable.</NAR_102240EE325F>
+  <NAR_111AA9F5F8C4>Not enough chakra. Requires {0:0}.</NAR_111AA9F5F8C4>
+  <NAR_113D59DCE629>{0}'s Hashirama cells regenerated {1}.</NAR_113D59DCE629>
+  <NAR_11524707BDBD>Remove this forest's slowing field (trees remain).</NAR_11524707BDBD>
+  <NAR_116665B9018D>{0}'s Ninja Information</NAR_116665B9018D>
+  <NAR_1189BF252DBF>{0}{1}; Transformation ended.</NAR_1189BF252DBF>
+  <NAR_118E417EF5D7>Capacity, control and </NAR_118E417EF5D7>
+  <NAR_126F50265EF4>Expand or collapse shadow and water clone portraits. Right-click to select a clone. Collapsing only affects the colonist bar.</NAR_126F50265EF4>
+  <NAR_1294C45E4D6F>Too tired; rest first</NAR_1294C45E4D6F>
+  <NAR_137B7B7EB246>Ninjutsu direct damage multiplier</NAR_137B7B7EB246>
+  <NAR_13A1FEDC1A11>Technique: {0}
+Origin: {1}</NAR_13A1FEDC1A11>
+  <NAR_13CF78827A9F>: dismiss</NAR_13CF78827A9F>
+  <NAR_155D8A687D07>Donor information: unrecorded</NAR_155D8A687D07>
+  <NAR_15C62173F6F2>Innate: cost ×0.7, power ×1.25, cooldown/warmup ×0.8.
+First two learned: cost ×1.2, cooldown ×1.15. Later: cost ×1.4, power ×0.85 and easier interruption.
+Fire beats Wind, then Lightning, Earth, Water and Fire. Advantage ×1.5, disadvantage ×0.5.</NAR_15C62173F6F2>
+  <NAR_16008D555095>The caster must be conscious and have a Rinnegan.</NAR_16008D555095>
+  <NAR_162A0071F316>Sage-enhanced form. Choose a ground location and gather energy, then throw a Rasenshuriken at that point. It does not track moving targets and creates a lingering cutting field on arrival.</NAR_162A0071F316>
+  <NAR_16334C9DB5EB>{0} learned {1} from a scroll.</NAR_16334C9DB5EB>
+  <NAR_16D533D5BB20>Rinnegan awakening failed: implant Hashirama cells first.</NAR_16D533D5BB20>
+  <NAR_16F375C6B3F2>Resurrect {0} (ocular energy {1:0.##}, chakra {2:0.##})</NAR_16F375C6B3F2>
+  <NAR_1718A3CA91DA>Gate of Wonder locked: unlock Gate Six and successfully cast Asakujaku 20 times in Gate Six ({0}/20).</NAR_1718A3CA91DA>
+  <NAR_17C7DB1C47A0>, hand seals {0:0.0}s</NAR_17C7DB1C47A0>
+  <NAR_187A94D4430C>Taijutsu only</NAR_187A94D4430C>
+  <NAR_18E7DE69F45D> (current gate: </NAR_18E7DE69F45D>
+  <NAR_19AC2DB0EB56>Tsukuyomi overwhelmed {0}; movement is greatly slowed.</NAR_19AC2DB0EB56>
+  <NAR_1AED717947A9>Reborn in RimWorld: Rise of the Strongest Shinobi</NAR_1AED717947A9>
+  <NAR_1B18E60DCC30>Shadow clones last until dismissed or dispersed by damage.</NAR_1B18E60DCC30>
+  <NAR_1C102DE77C87> is gathering red vapor: Night Guy!</NAR_1C102DE77C87>
+  <NAR_1C245D1D06C5>
+Special ability: Amenotejikara</NAR_1C245D1D06C5>
+  <NAR_1C57ECC9C717>{0} has been used three times this opening. Close the high gates and rest two days to recover uses.</NAR_1C57ECC9C717>
+  <NAR_1CFAD0AF4742>Eight Gates learned</NAR_1CFAD0AF4742>
+  <NAR_1E5C0F9F3056>Tengai Shinsei requires chakra and ocular energy.</NAR_1E5C0F9F3056>
+  <NAR_1EC292CB32C1>Uses left this opening: Asakujaku {0}/3; Hirudora {1}/3.</NAR_1EC292CB32C1>
+  <NAR_1F25C0C44665>Not enough chakra. Transformation requires 10.</NAR_1F25C0C44665>
+  <NAR_1F8E19B12AB8>Train {0} nature</NAR_1F8E19B12AB8>
+  <NAR_20D936CE487D>{0} fused their Mangekyo power with a blood relative's, awakening Eternal Mangekyo Sharingan in both eyes.</NAR_20D936CE487D>
+  <NAR_218C2BFD7FF9>Gates One to Six require Melee 2 / 5 / 9 / 14 / 18 / 20.
+</NAR_218C2BFD7FF9>
+  <NAR_21D424CAAD2E>Not enough chakra. Lightning Chakra Mode requires {0:0}.</NAR_21D424CAAD2E>
+  <NAR_21DBE8E6D987>Large Chibaku Tensei (radius 24)</NAR_21DBE8E6D987>
+  <NAR_22A0F31381D8>Amaterasu</NAR_22A0F31381D8>
+  <NAR_24F7FD5165C2>No chakra nature information</NAR_24F7FD5165C2>
+  <NAR_250527680A3B>Kotoamatsukami permanently changed {0}'s will; they joined the colony.</NAR_250527680A3B>
+  <NAR_257F91364288>Wonder training: Asakujaku in Gate Six {0}/20{1}</NAR_257F91364288>
+  <NAR_25D5BB083E4B> (requirements not met)</NAR_25D5BB083E4B>
+  <NAR_25E59DCA3E38>Ocular energy: {0:0.0}/{1:0}
+Recovery: {2:0.0}/day
+Used before psyfocus to pay ocular technique costs</NAR_25E59DCA3E38>
+  <NAR_2717EE8BA9F5>[SharinganCybernetics] SC_SekizoChannel is not defined</NAR_2717EE8BA9F5>
+  <NAR_275708EF0CBE>Chakra +{0:0.#}</NAR_275708EF0CBE>
+  <NAR_28C96912F9AE>Third Gate: greatly enhances taijutsu, with mild physical strain.</NAR_28C96912F9AE>
+  <NAR_2AF006628B5E>Training spot is in use</NAR_2AF006628B5E>
+  <NAR_2B1F9C0091FA>Erase the Flying Raijin mark at this location.</NAR_2B1F9C0091FA>
+  <NAR_2B7B157E2BEA>Remove Flying Raijin mark</NAR_2B7B157E2BEA>
+  <NAR_2B83A03F478F>Sharingan raider chance: {0:0.00}%</NAR_2B83A03F478F>
+  <NAR_2BC92456920C>Shadow Clone cannot be cast now.</NAR_2BC92456920C>
+  <NAR_2C2F727664EB>Night Guy</NAR_2C2F727664EB>
+  <NAR_2C7F77025E77>Cancel gravity: drop the sphere for area crushing damage, impact dust and rubble, then release its sealed targets.</NAR_2C7F77025E77>
+  <NAR_2CBAD37C3AB9>Accept pain.</NAR_2CBAD37C3AB9>
+  <NAR_2CD0F3BE8738>Cancel</NAR_2CD0F3BE8738>
+  <NAR_2D188C492966>Small Chibaku Tensei (radius 16)</NAR_2D188C492966>
+  <NAR_2DA00DEAD438>Movement interrupted </NAR_2DA00DEAD438>
+  <NAR_304EFB396AEF>Capacity gained through training: {0:0.0} (uncapped)
+Today's training: {1:0.0} / 5.0; {2:0.0} / 2 game hours
+</NAR_304EFB396AEF>
+  <NAR_3064E207ED84>Susanoo melee bonus multiplier: {0:0.00}x</NAR_3064E207ED84>
+  <NAR_318126548AAB>Allows chakra overdraft, at the cost of chakra exhaustion.</NAR_318126548AAB>
+  <NAR_31D96C8BED79>Allow Sharingan evolution through kills</NAR_31D96C8BED79>
+  <NAR_327B54D04F71>Water</NAR_327B54D04F71>
+  <NAR_339A49B23E4C>Cannot open the Eight Gates.</NAR_339A49B23E4C>
+  <NAR_3485DDDE6A28>Large forest (radius 24)</NAR_3485DDDE6A28>
+  <NAR_35830E199D25>Flying Raijin mark (owner: </NAR_35830E199D25>
+  <NAR_35A8914027EE>{0}'s {1} charge was interrupted.</NAR_35A8914027EE>
+  <NAR_35F6046FC780>Control bonus: power +{0:0.#}%; range +{1:0.#}%.
+Individual technique mastery also increases power and range.</NAR_35F6046FC780>
+  <NAR_37542CB71299>Coordinate mark (</NAR_37542CB71299>
+  <NAR_37F199BA07A6>Each high-gate opening allows three Asakujaku and three Hirudora casts; changing high gates does not reset uses.
+</NAR_37F199BA07A6>
+  <NAR_386AC3ADBFDD>Nature interactions</NAR_386AC3ADBFDD>
+  <NAR_399EE9148812>Rinnegan is missing its Kamui container component.</NAR_399EE9148812>
+  <NAR_3AB42F37958F>{0:0.0}s</NAR_3AB42F37958F>
+  <NAR_3AD167608E07>Susanoo shield multiplier: {0:0.00}x</NAR_3AD167608E07>
+  <NAR_3AF5B4B9A12B>{0} ran out of natural energy; Sage Mode ended.</NAR_3AF5B4B9A12B>
+  <NAR_3B1473939A5B>Restore defaults</NAR_3B1473939A5B>
+  <NAR_3CEE50B36EF3>Sekizo</NAR_3CEE50B36EF3>
+  <NAR_3CFE0CFA8C7E>Night Guy charging: {0:0.0}s</NAR_3CFE0CFA8C7E>
+  <NAR_3CFFA9757B69>Inactive</NAR_3CFFA9757B69>
+  <NAR_3E477F49E8AB>Recovery while resting: {0:0.0}/day. Meals and soldier pills also replenish chakra.
+Training improves capacity and control, but does not restore chakra.</NAR_3E477F49E8AB>
+  <NAR_4082AC7204DA>Learning and control</NAR_4082AC7204DA>
+  <NAR_40D16203520F>From this moment, the world shall know pain!</NAR_40D16203520F>
+  <NAR_414B048DEBB2>Remains a contact attack. Mastery and maximum chakra increase damage and impact visual size.</NAR_414B048DEBB2>
+  <NAR_427541E18F36>Bansho Ten'in slammed {0} into {1}, dealing {2:0} impact damage.</NAR_427541E18F36>
+  <NAR_42AC5A449050> attacked</NAR_42AC5A449050>
+  <NAR_431C2AFE15C4>Shadow/water clones ({0}) {1}</NAR_431C2AFE15C4>
+  <NAR_43474EC61AB0>Born without chakra; only taijutsu can be learned. Training, food, soldier pills and implants cannot create chakra.</NAR_43474EC61AB0>
+  <NAR_43735B3473D7>Main affinity {0} · Innate {1} · Learned {2} · Nin {3}
+Main affinity determines defensive matchups. Innate jutsu cost less chakra.</NAR_43735B3473D7>
+  <NAR_439A207087B3>) with a Flying Raijin seal.</NAR_439A207087B3>
+  <NAR_44199B4FC326>Show learned </NAR_44199B4FC326>
+  <NAR_44E651777B56>Born without chakra. Can train Taijutsu, Strength, and Speed to learn taijutsu techniques.</NAR_44E651777B56>
+  <NAR_4510A7869AD0>{0} created a Wood Clone.</NAR_4510A7869AD0>
+  <NAR_457371FC1BCE>Uses its existing rules; excluded from mastery growth.</NAR_457371FC1BCE>
+  <NAR_459DA418BC99>{0} was ignited by the black flames of Amaterasu.</NAR_459DA418BC99>
+  <NAR_4600E440E6A0>{0} opened Gate {1}: {2}.</NAR_4600E440E6A0>
+  <NAR_46267BC8DAA9>Susanoo: Complete Form</NAR_46267BC8DAA9>
+  <NAR_4711902CC52C>Tsukuyomi dragged {0} into a mental world, causing {1}.</NAR_4711902CC52C>
+  <NAR_4766C12224BA>No chakra; Flying Raijin is unavailable.</NAR_4766C12224BA>
+  <NAR_477201306758>Night Guy dashing...</NAR_477201306758>
+  <NAR_47E93FCDBF87>Sage Art: Wind Release - Rasenshuriken</NAR_47E93FCDBF87>
+  <NAR_4813857E2434>Requires Ninjutsu {0}</NAR_4813857E2434>
+  <NAR_484B5D7E4CBA>Gate of View</NAR_484B5D7E4CBA>
+  <NAR_484D55613910>None</NAR_484D55613910>
+  <NAR_48E3D3C59BD6>Highest stage reached: Mastered</NAR_48E3D3C59BD6>
+  <NAR_4936E81E93C4>Gate of Pain</NAR_4936E81E93C4>
+  <NAR_49620107C602>Natural energy: {0:0.0} / {1:0.0}
+Gather while standing still before Sage Mode; it drains while active.</NAR_49620107C602>
+  <NAR_49AB7431E75D>Remove forest field</NAR_49AB7431E75D>
+  <NAR_4A3CD8CE2A76>Scroll learning speed</NAR_4A3CD8CE2A76>
+  <NAR_4A7D3D552701>Unknown target</NAR_4A7D3D552701>
+  <NAR_4AA44DA4F14B>defeating a powerful enemy</NAR_4AA44DA4F14B>
+  <NAR_4B48383A2BBF>Eight Gates scroll not yet learned</NAR_4B48383A2BBF>
+  <NAR_4BA13D3E7842>Asakujaku</NAR_4BA13D3E7842>
+  <NAR_4BED0B676CB4> (unlocked)</NAR_4BED0B676CB4>
+  <NAR_4BFD03DE765A>the death of loved one {0}</NAR_4BFD03DE765A>
+  <NAR_4C0327177F96>Not enough chakra; Flying Raijin failed.</NAR_4C0327177F96>
+  <NAR_4C6366BB4B09>No Flying Raijin marks available. Place a mark first.</NAR_4C6366BB4B09>
+  <NAR_4C6AE1E7B75A>Chakra capacity multiplier</NAR_4C6AE1E7B75A>
+  <NAR_4CE3D94FEAC5>Chakra recovery speed</NAR_4CE3D94FEAC5>
+  <NAR_4CE439B2D26A> began gathering natural energy. Stand still to gather more; click the ability again to finish.</NAR_4CE439B2D26A>
+  <NAR_4D8C1C5B4283>Unknown</NAR_4D8C1C5B4283>
+  <NAR_4DAD11BBB34D>{0} learned {1} nature; innate affinity is unchanged.</NAR_4DAD11BBB34D>
+  <NAR_515AB9211521>Nature training</NAR_515AB9211521>
+  <NAR_5173BBE2C06E>Tsukuyomi disrupted {0}'s consciousness, causing {1}.</NAR_5173BBE2C06E>
+  <NAR_521DE0286F5D>Create {0} shadow clones</NAR_521DE0286F5D>
+  <NAR_5228292ADE9F>Ninjutsu: {0}; Knowledge: {1}; {2}
+</NAR_5228292ADE9F>
+  <NAR_534F500572C3>Human Path requires another pawn as its target.</NAR_534F500572C3>
+  <NAR_55213D0DE8DB>Rinnegan awakening</NAR_55213D0DE8DB>
+  <NAR_567E8D092F52>Eight Gates training</NAR_567E8D092F52>
+  <NAR_5684E495E73A>Learning a new nature requires Ninjutsu {0}.</NAR_5684E495E73A>
+  <NAR_573D47F2F1AA>Learning eligibility depends on Ninjutsu and Knowledge.</NAR_573D47F2F1AA>
+  <NAR_57431A7B710B>Nature cost x{0:0.##}; nature power x{1:0.##}</NAR_57431A7B710B>
+  <NAR_581ED156A94B>Implant failed: this Rinnegan came from "{0}" and must be implanted on the same side.</NAR_581ED156A94B>
+  <NAR_589886111B4E>Highest learnable rank: {0}</NAR_589886111B4E>
+  <NAR_589B6F8C2E5C>DEV: Edit innate natures</NAR_589B6F8C2E5C>
+  <NAR_59496F32D333>Susanoo: {0} (grown {1} days; next stage in {2} days)</NAR_59496F32D333>
+  <NAR_59A70C353F8F>Nin {0} · Ken {1} · Rank {2}
+Power +{3:0.#}% · Radius +{4:0.#}%
+Chakra {5:0.0}/{6:0} · Rest regen {7:0.0}/day · Affinities {8}
+Training capacity +{9:0.0} · Trained today {10:0.0}
+Growth: Ken {11:0}% · Experience {12:0}% · Scrolls {13:0}% · Casts {14:0}% ({15}/100)
+Learned: {16}</NAR_59A70C353F8F>
+  <NAR_59CA70143243>Rank {0} eligibility: Knowledge {1}/{2}</NAR_59CA70143243>
+  <NAR_5B63EFC9EFB9>Human Path extracted {1}'s memories of {2}, granting {0} {3:0} experience.</NAR_5B63EFC9EFB9>
+  <NAR_5BD11F5E846D>Available: {0} shadow clones (cap {1})
+After reserving 50 chakra for the original, each {2} remaining chakra supports one clone. Choose a count; chakra is checked again after charging.
+No fixed cost: reserve 50 for the original and divide the rest among clones. Spawn interval: 0.1-0.2 seconds.</NAR_5BD11F5E846D>
+  <NAR_5C6EEC6944F9>/s
+Stand still to keep gathering; click Sage Mode again to finish</NAR_5C6EEC6944F9>
+  <NAR_5D64DE7881EE>Chibaku Tensei released {0} sealed targets.</NAR_5D64DE7881EE>
+  <NAR_5DE1B913E76A>Lightning</NAR_5DE1B913E76A>
+  <NAR_607666A9CE7E>Not learned; requires Ninjutsu {0}
+Nature study: {1:0} / {2:0}</NAR_607666A9CE7E>
+  <NAR_612442641E8A>Asakujaku volley: round </NAR_612442641E8A>
+  <NAR_61F195AB215E>Kamui</NAR_61F195AB215E>
+  <NAR_6337A5437DE3>Tengai Shinsei is on cooldown.</NAR_6337A5437DE3>
+  <NAR_6345909A3012>Mangekyo</NAR_6345909A3012>
+  <NAR_637D9CA13EA7>Dismiss this Wood Clone, turning it into wood.</NAR_637D9CA13EA7>
+  <NAR_663538250D77>No techniques learned.</NAR_663538250D77>
+  <NAR_66411D22FABC> is downed; natural energy gathering interrupted.</NAR_66411D22FABC>
+  <NAR_6693A977BB01>Kamui tore through {0}'s space.</NAR_6693A977BB01>
+  <NAR_66AE43DE52CD>{0}'s Mangekyo awakened {1}.</NAR_66AE43DE52CD>
+  <NAR_6760DD276BBA> (nature study requires Ninjutsu {0})</NAR_6760DD276BBA>
+  <NAR_67971E60E489>Training spot is on another map</NAR_67971E60E489>
+  <NAR_679C0F2824DF>Forming hand seals: {0}</NAR_679C0F2824DF>
+  <NAR_689D7B0F72A9>No allocated chakra training points remain today</NAR_689D7B0F72A9>
+  <NAR_68DEDC2CF049>No chakra; only taijutsu scrolls can be studied.</NAR_68DEDC2CF049>
+  <NAR_691D4115559D>Huge Chibaku Tensei (radius 32)</NAR_691D4115559D>
+  <NAR_695FEBC7976A>{0}'s soldier pill wore off, causing {1} withdrawal.</NAR_695FEBC7976A>
+  <NAR_698FEFEF3BB3>Ninja Information</NAR_698FEFEF3BB3>
+  <NAR_69AEE285D6F6>Rank {0} requires Ninjutsu {1} and Knowledge {2}</NAR_69AEE285D6F6>
+  <NAR_6BD60C2C6285>{0}'s Izanagi automatically rewrote death as an illusion.</NAR_6BD60C2C6285>
+  <NAR_6C867996C981>Night Guy distorted space; the earth was scorched.</NAR_6C867996C981>
+  <NAR_6CE0F9B234CB>One of your Flying Raijin marks is already nearby.</NAR_6CE0F9B234CB>
+  <NAR_6CEE977C6495>Tsukuyomi</NAR_6CEE977C6495>
+  <NAR_6D38F5119846>Hand seals: {0}</NAR_6D38F5119846>
+  <NAR_6D5B614A11C6>Placed a mark at (</NAR_6D5B614A11C6>
+  <NAR_6D75ED857951>Chakra: {0:0.0} / {1:0.0}
+</NAR_6D75ED857951>
+  <NAR_6E2604AD09AA> hits)</NAR_6E2604AD09AA>
+  <NAR_6E3AC3851FA0>Mastered</NAR_6E3AC3851FA0>
+  <NAR_6E437B197013>No learnable technique specified.</NAR_6E437B197013>
+  <NAR_6E9DAAF778CE>Natural energy: {0:0}/{1:0}
+Drain: {2:0.0}/s
+Ninjutsu power x1.5, range x1.25</NAR_6E9DAAF778CE>
+  <NAR_6FBC49EC2DD2>[Current] </NAR_6FBC49EC2DD2>
+  <NAR_6FCC57444923>Release Chibaku Tensei seal</NAR_6FCC57444923>
+  <NAR_6FDC6EC53084>{0} struck {1} with Human Path soul force.</NAR_6FDC6EC53084>
+  <NAR_70091491A308>{0} ran out of chakra; Lightning Chakra Mode ended.</NAR_70091491A308>
+  <NAR_7040FDFA8E5F>Not awakened</NAR_7040FDFA8E5F>
+  <NAR_708777CBC98B>
+Gathering rate: </NAR_708777CBC98B>
+  <NAR_70E65B9DF30C>
+{0}: learned; practice {1:P0}</NAR_70E65B9DF30C>
+  <NAR_71233351935B>Primary nature practice</NAR_71233351935B>
+  <NAR_71F35C87F7B8>Gate Eight: unlock Gate Seven, then cast Hirudora successfully 20 times in Gate Seven.
+</NAR_71F35C87F7B8>
+  <NAR_7215548AEB4E>{0} is drafted. Undraft this pawn first.</NAR_7215548AEB4E>
+  <NAR_73EB0E14E307>severe</NAR_73EB0E14E307>
+  <NAR_74582EE403D8>Both Mangekyo eyes are recovering from Kotoamatsukami.</NAR_74582EE403D8>
+  <NAR_753D6C8302B4>Not enough chakra; requires {0:0}.</NAR_753D6C8302B4>
+  <NAR_7593EF54D5A7>{0} cast Shinra Tensei.</NAR_7593EF54D5A7>
+  <NAR_775100A91FAC>Rest remaining: {0:0.0} hours. Gates One to Five remain usable; Six and above are locked.</NAR_775100A91FAC>
+  <NAR_78075EAFF68B>Chakra cost multiplier</NAR_78075EAFF68B>
+  <NAR_780B07804D8D>Already forming hand seals.</NAR_780B07804D8D>
+  <NAR_78720B369D3F> with a Flying Raijin mark.</NAR_78720B369D3F>
+  <NAR_78AC6769E126>Understand pain.</NAR_78AC6769E126>
+  <NAR_79A69352B638>Select a pawn and right-click a chakra spot to practice. Chakra and taijutsu share a base daily quota that you can change in Mod settings. Training is also available as recreation.</NAR_79A69352B638>
+  <NAR_7A782BDE4052> learned the Eight Gates ultimate "</NAR_7A782BDE4052>
+  <NAR_7A7DE99027AA>Only improves hand seal speed; count, duration and strength stay unchanged.</NAR_7A7DE99027AA>
+  <NAR_7AFA12E4DE05>First Gate: removes mental limits, improving movement and melee.</NAR_7AFA12E4DE05>
+  <NAR_7B43718F7D73>Technique mastery gain speed</NAR_7B43718F7D73>
+  <NAR_7BB58EB63D5B>Gate of Limit</NAR_7BB58EB63D5B>
+  <NAR_7BFE380B832A>Tsukuyomi trapped {0} in an endless mental world; they collapsed as their consciousness shattered.</NAR_7BFE380B832A>
+  <NAR_7C18DBA3144B>Earth</NAR_7C18DBA3144B>
+  <NAR_7C329FAB4B65>Innate state: no chakra</NAR_7C329FAB4B65>
+  <NAR_7E5A2AFE9C17>Wood Release failed: no usable tree definition found.</NAR_7E5A2AFE9C17>
+  <NAR_7F57BFFC743A>Gate of Opening</NAR_7F57BFFC743A>
+  <NAR_7F7A824AEFCA>No inherited Mangekyo techniques</NAR_7F7A824AEFCA>
+  <NAR_7FD98367423D>Small forest (radius 12)</NAR_7FD98367423D>
+  <NAR_800260A197C5>Kills can evolve Sharingan from one tomoe through two, three, Mangekyo and Eternal Mangekyo. This optional route does not require a loved one's death or a relative's eye implant.</NAR_800260A197C5>
+  <NAR_8036AD4C13F7>Innate affinity</NAR_8036AD4C13F7>
+  <NAR_80D4FB4ADA34>S-rank learning requirements met. Continue training Ninjutsu and technique mastery.</NAR_80D4FB4ADA34>
+  <NAR_81B19F5BA9B1>Ocular energy</NAR_81B19F5BA9B1>
+  <NAR_8289E0AE3FC8>Select another person or animal as the transformation target.</NAR_8289E0AE3FC8>
+  <NAR_829B2C9D3F63>{0} gathered natural energy and entered Sage Mode.</NAR_829B2C9D3F63>
+  <NAR_839014B9048E>
+{0}: locked; requires Ninjutsu {1}; progress {2:0}/{3:0}</NAR_839014B9048E>
+  <NAR_83DED6288064>Seventh Gate: overwhelming taijutsu power with substantial recoil.</NAR_83DED6288064>
+  <NAR_853D447D9323>Gate of Healing</NAR_853D447D9323>
+  <NAR_85899F108574>Invalid training nature</NAR_85899F108574>
+  <NAR_86CFC9ABA42D>Ninjutsu</NAR_86CFC9ABA42D>
+  <NAR_86E9A7CBBCD6>Gate {0}: {1}</NAR_86E9A7CBBCD6>
+  <NAR_87FA2D0204E7>One of {0}'s Mangekyo eyes became completely blind from overuse.</NAR_87FA2D0204E7>
+  <NAR_8821707B7121> has gathered maximum natural energy (</NAR_8821707B7121>
+  <NAR_88F3EEC15150>the trauma of a close companion's serious injury</NAR_88F3EEC15150>
+  <NAR_894D8A46E901>Cannot cast Eight Gates ultimates while downed or dead.</NAR_894D8A46E901>
+  <NAR_895CBA13914E>Select a specific target for this technique.</NAR_895CBA13914E>
+  <NAR_8A1EEF6C1131>Eligible</NAR_8A1EEF6C1131>
+  <NAR_8AA687D81D4B>Pawn is downed</NAR_8AA687D81D4B>
+  <NAR_8C1E3F64AB01>Third Step</NAR_8C1E3F64AB01>
+  <NAR_8C41BFB8ECB9> (gate </NAR_8C41BFB8ECB9>
+  <NAR_8D2F5B984ACD>First Step</NAR_8D2F5B984ACD>
+  <NAR_8E4AB42DC5A0>Only your controlled colonists can be ordered to train</NAR_8E4AB42DC5A0>
+  <NAR_8EFFA68E2112>Chakra reserves and training</NAR_8EFFA68E2112>
+  <NAR_8FB395D61C0E>Gate of Death</NAR_8FB395D61C0E>
+  <NAR_90094E7D65AA>Chakra · trained today {0:0.#}</NAR_90094E7D65AA>
+  <NAR_919DC6B32404>Nature transformation</NAR_919DC6B32404>
+  <NAR_92A02784EA4F>{0} threw a Sage Art: Wind Release Rasenshuriken.</NAR_92A02784EA4F>
+  <NAR_93F001238451>Fourth Gate: great speed and taijutsu power with continuous minor injury.</NAR_93F001238451>
+  <NAR_9614E44A9A97>The caster cannot use this technique now.</NAR_9614E44A9A97>
+  <NAR_9683E110FF63>Great Fireball's current mastery range is {0:0.0} cells.</NAR_9683E110FF63>
+  <NAR_97F50710FF8A>Ninja ranks removed</NAR_97F50710FF8A>
+  <NAR_980B1B2C0BDB>Training spot is forbidden</NAR_980B1B2C0BDB>
+  <NAR_98F666012292>Click to show {0} techniques.
+</NAR_98F666012292>
+  <NAR_99D9436A998D>Gate of Death locked: unlock Gate Seven and successfully cast Hirudora 20 times in Gate Seven ({0}/20).</NAR_99D9436A998D>
+  <NAR_9A3D28AC013A>Natural energy</NAR_9A3D28AC013A>
+  <NAR_9A938F011D8D>Feel pain.</NAR_9A938F011D8D>
+  <NAR_9AB187352E29>Not enough chakra: {0:0}/{1:0}</NAR_9AB187352E29>
+  <NAR_9B48F1CB9D5A>Close the Eight Gates</NAR_9B48F1CB9D5A>
+  <NAR_9C170E63449F>No record</NAR_9C170E63449F>
+  <NAR_9C350DC833F8>Requires Gate {0} (current: Gate {1}).</NAR_9C350DC833F8>
+  <NAR_9C936B948B8D>[SharinganCybernetics] SC_NightGuyDash is not defined</NAR_9C936B948B8D>
+  <NAR_9CCBD2E6B4FB>); entering Sage Mode automatically!</NAR_9CCBD2E6B4FB>
+  <NAR_9CEBA8F6C7E9>Chakra or casting state changed; no clones generated.</NAR_9CEBA8F6C7E9>
+  <NAR_9F4D8636B824>Novice</NAR_9F4D8636B824>
+  <NAR_9FB89412DAAB>Unavailable now.</NAR_9FB89412DAAB>
+  <NAR_A017D3A87652>
+The next pill restores approximately {0:0.##}% of maximum chakra.
+Each dose counts for three days; three doses trigger withdrawal when the effect ends.</NAR_A017D3A87652>
+  <NAR_A0580C89C8CB>After {1}, {0}'s Sharingan evolved into {2}.</NAR_A0580C89C8CB>
+  <NAR_A0BCD106AD31>{0} ended Lightning Chakra Mode.</NAR_A0BCD106AD31>
+  <NAR_A15F7A6F8C88>Set primary affinity to </NAR_A15F7A6F8C88>
+  <NAR_A20273EE7951>
+Visual strain: {0}/10</NAR_A20273EE7951>
+  <NAR_A2DBD5BA7AFB>Ninjutsu {0}: power +{1:0.#}%, range +{2:0.#}%</NAR_A2DBD5BA7AFB>
+  <NAR_A3435B014B1B>Fifth Gate: greatly improves speed, dodge and melee with ongoing light injury.</NAR_A3435B014B1B>
+  <NAR_A3C107E9100B>Not enough chakra: reserve 50 for the original, then at least {0} more. Current: {1:0.#}.</NAR_A3C107E9100B>
+  <NAR_A47F63B8BD7B>Rank {0} eligibility: Ninjutsu {1}/{2}</NAR_A47F63B8BD7B>
+  <NAR_A48901506444>Marked </NAR_A48901506444>
+  <NAR_A6396B4A8217>Rest two days after ending Gate Six or above. Gates One to Five remain usable; permanent unlocks and training progress are retained.</NAR_A6396B4A8217>
+  <NAR_A68891419CDC>Damage taken: 20% (80% reduction)
+Healing per second: {0:0.0}
+Missing parts: regeneration attempted once per day</NAR_A68891419CDC>
+  <NAR_A6F422F2C7DC>Select a second target to swap with the first. Select the caster to swap yourself.</NAR_A6F422F2C7DC>
+  <NAR_A74F2F11001B>Hashirama cells automatically awaken Eternal Mangekyo into Rinnegan</NAR_A74F2F11001B>
+  <NAR_A7A6F0C87A3F>Pawn is in a mental state</NAR_A7A6F0C87A3F>
+  <NAR_A81C1E56C9F8>; each caster is limited by available chakra</NAR_A81C1E56C9F8>
+  <NAR_A820F33191B4>Sharingan</NAR_A820F33191B4>
+  <NAR_A839D36C7CA2>Cannot find an owner for Kamui contents: </NAR_A839D36C7CA2>
+  <NAR_A85BEBFB880A>[NinjutsuSystem] Transformation rendering failed: {0}</NAR_A85BEBFB880A>
+  <NAR_AA81ECF0ECA4>Innate affinities and acquired natures</NAR_AA81ECF0ECA4>
+  <NAR_AB23D8964A22>Sekizo requires a pawn target.</NAR_AB23D8964A22>
+  <NAR_AB590E816FA6>Medium forest (radius 18)</NAR_AB590E816FA6>
+  <NAR_AB61C9AFDC23>Current: Gate Eight - Death
+Time until death: {0:0.0}s
+The Gate of Death cannot be closed</NAR_AB61C9AFDC23>
+  <NAR_ABCE944D1497>Restrained; cannot form hand seals.</NAR_ABCE944D1497>
+  <NAR_AC3E57F8B61B>Shadow Clone</NAR_AC3E57F8B61B>
+  <NAR_AC696ABD2B60>Natural energy gathering speed x{0:0.##}; mode bonuses unchanged.</NAR_AC696ABD2B60>
+  <NAR_AD34C9AF4E7E>Hirudora</NAR_AD34C9AF4E7E>
+  <NAR_ADAAA43FB707>Wood Release restraint field: radius {0:0}
+Enemies are entangled and nearly unable to move.</NAR_ADAAA43FB707>
+  <NAR_AE0C2ADC3983>Not enough chakra (requires </NAR_AE0C2ADC3983>
+  <NAR_AF50A0FE2A50>Gate </NAR_AF50A0FE2A50>
+  <NAR_AFA891BD08DD>Learning requirements (Control / Knowledge): D 0/0; C 4/2; B 8/4; A 12/7; S 16/10</NAR_AFA891BD08DD>
+  <NAR_B0E2B9080960>Fusion failed: donor eye came from "{0}" and must be implanted on the same side.</NAR_B0E2B9080960>
+  <NAR_B1AE9192BB61>Second Step</NAR_B1AE9192BB61>
+  <NAR_B1FE90565532>Ninjutsu scaling does not apply</NAR_B1FE90565532>
+  <NAR_B204ADE6521D>Multi Shadow Clone</NAR_B204ADE6521D>
+  <NAR_B2084735B4F1>Acquired nature</NAR_B2084735B4F1>
+  <NAR_B2315F2987A8>Chakra shield: {0:0}/{1:0}
+Efficiency: 1 chakra absorbs {2:0.00} damage after armor
+Drain: {3:0.00}/s</NAR_B2315F2987A8>
+  <NAR_B29757915E93>Hashirama cells successfully implanted in {0}.</NAR_B29757915E93>
+  <NAR_B37F5A1279D8>Maximum overdraft ratio</NAR_B37F5A1279D8>
+  <NAR_B542B39FAE3E>Innate affinities: {0}
+Acquired natures: {1}
+Innate affinities are fixed; learning new natures does not change the primary affinity.</NAR_B542B39FAE3E>
+  <NAR_B5A264D0F1A6>intense combat experience</NAR_B5A264D0F1A6>
+  <NAR_B5F1F4D1F92B>Ninjutsu: {0}; Knowledge: {1}; {2}</NAR_B5F1F4D1F92B>
+  <NAR_B607EA1C4FAD>No suitable nearby cell for a Wood Clone.</NAR_B607EA1C4FAD>
+  <NAR_B61EBF098CA3>Rinne Rebirth resurrected {0} people.</NAR_B61EBF098CA3>
+  <NAR_B661D7633CEF>Eight Gates not learned. Study its scroll, then unlock gates through Melee training; chakra is not required.
+</NAR_B661D7633CEF>
+  <NAR_B693CFCC07DD>Taijutsu requires Taijutsu and the corresponding Strength or Speed.</NAR_B693CFCC07DD>
+  <NAR_B8CA8E21B0A1>Click a highlighted Flying Raijin mark.</NAR_B8CA8E21B0A1>
+  <NAR_B8E93AAF900D>The caster cannot act now.</NAR_B8E93AAF900D>
+  <NAR_B9300D143F4F>Fourth Step</NAR_B9300D143F4F>
+  <NAR_BA35520CBEC4>Not enough chakra after charging; no clones generated.</NAR_BA35520CBEC4>
+  <NAR_BB730D6E5754>Lightning shield -{0:0.#}</NAR_BB730D6E5754>
+  <NAR_BBE1504184EE>Not enough ocular energy.</NAR_BBE1504184EE>
+  <NAR_BC1845F44CCE>Chakra, Natures and Gates</NAR_BC1845F44CCE>
+  <NAR_BC7A75F48BD6>Close the currently open gates.</NAR_BC7A75F48BD6>
+  <NAR_BCA383B8D67B>Invalid Kamui release position; keeping contents in the pawn/world container: </NAR_BCA383B8D67B>
+  <NAR_BD5297F881D0> techniques.
+</NAR_BD5297F881D0>
+  <NAR_BD63234E86EE>Pawn is not on the map</NAR_BD63234E86EE>
+  <NAR_BE20C88BBC03>This nature is already learned</NAR_BE20C88BBC03>
+  <NAR_BE6195A4BA90>Those who do not know pain cannot understand true peace!</NAR_BE6195A4BA90>
+  <NAR_BE65BD5518AE>Wind</NAR_BE65BD5518AE>
+  <NAR_BF7FF1E0A61F>Technique Mastery</NAR_BF7FF1E0A61F>
+  <NAR_C01BF699A5D3>); cannot enter Sage Mode.</NAR_C01BF699A5D3>
+  <NAR_C09AA755A74C>Eternal Mangekyo upgrade failed: fusion requires a Mangekyo eye extracted from this pawn's blood relative.</NAR_C09AA755A74C>
+  <NAR_C0CAB310D171>Each high-gate opening: three Asakujaku and three Hirudora casts. Raising gates or lowering Seven to Six does not restore uses.</NAR_C0CAB310D171>
+  <NAR_C0CABADC70CF>Gates One to Six require Melee 2 / 5 / 9 / 14 / 18 / 20; unlocks are permanent.</NAR_C0CABADC70CF>
+  <NAR_C0F31A102088> gate</NAR_C0F31A102088>
+  <NAR_C116F5875334>{0} cast {1}: generating {2} clones in sequence. The original keeps at least 50 chakra; the rest is reserved for clones.</NAR_C116F5875334>
+  <NAR_C12DC6CEB86A>Izanagi</NAR_C12DC6CEB86A>
+  <NAR_C147054EECFC>Gate of Life</NAR_C147054EECFC>
+  <NAR_C151D62D3DD9>{0:0.#} hours remaining</NAR_C151D62D3DD9>
+  <NAR_C17531E4E20D>Super Shinra Tensei's chant was interrupted.</NAR_C17531E4E20D>
+  <NAR_C1A9D5FE66BC>Half Body</NAR_C1A9D5FE66BC>
+  <NAR_C25B5BD2E181>▼ Collapse</NAR_C25B5BD2E181>
+  <NAR_C2966DC5CDB2>Implant failed: this Mangekyo came from "{0}" and must be implanted on the same side.</NAR_C2966DC5CDB2>
+  <NAR_C2DE12A1AD5E>Choose gravity destination B: yourself, another target, an item or a wall.</NAR_C2DE12A1AD5E>
+  <NAR_C3084ACB54F4>Too hungry; eat first</NAR_C3084ACB54F4>
+  <NAR_C336705707E2>Cannot read Eight Gates training progress.</NAR_C336705707E2>
+  <NAR_C3AF8AAFB1CC> round</NAR_C3AF8AAFB1CC>
+  <NAR_C4E4324383E8>Transformation: {0}</NAR_C4E4324383E8>
+  <NAR_C4F60670D17F>No chakra network available for training</NAR_C4F60670D17F>
+  <NAR_C530A7C62FF7>Evolution progress: {0}/{1}</NAR_C530A7C62FF7>
+  <NAR_C75A3D76C11E>The Gate of Death is open and cannot be closed or lowered.</NAR_C75A3D76C11E>
+  <NAR_C7B8DF0899C8>{0} nature is not learned. Train nature transformation first.</NAR_C7B8DF0899C8>
+  <NAR_C8C50FEBD1F7>Machines have no soul to extract.</NAR_C8C50FEBD1F7>
+  <NAR_C96753CC5463>Eighth Gate: maximum combat power. Periodic self-damage is reduced, but the gate cannot be closed and death follows after about 60 seconds.</NAR_C96753CC5463>
+  <NAR_C97CE64E5013>{0} suffered a cardiac crisis from soldier pill overdose. Immediate treatment is needed!</NAR_C97CE64E5013>
+  <NAR_C9C306058D95>Already charging or generating shadow clones.</NAR_C9C306058D95>
+  <NAR_CA0A02E1B1A8>{0} has no skill memories worth taking.</NAR_CA0A02E1B1A8>
+  <NAR_CA7EFAB81996>Learning requirements (Control / Knowledge): D 0/0; C 4/2; B 8/4; A 12/7; S 16/10
+</NAR_CA7EFAB81996>
+  <NAR_CAB19E119156>Default chance per hostile human: about 0.15%; Mangekyo is rarer.</NAR_CAB19E119156>
+  <NAR_CABF02D750CB>Chakra training</NAR_CABF02D750CB>
+  <NAR_CAC340F37566>Extract memories (ocular energy {0:0.##}, chakra {1:0.##})</NAR_CAC340F37566>
+  <NAR_CB6E5E1407CF>Only humanlike pawns can train the Eight Gates.</NAR_CB6E5E1407CF>
+  <NAR_CBB16CBFAEA1>Mental stun / control duration x{0:0.##}; reach unchanged.</NAR_CBB16CBFAEA1>
+  <NAR_CBE8CCEC2FD1>Fireball diameter about {0:0.#} cells; ground fire diameter about {1:0.#} cells.</NAR_CBE8CCEC2FD1>
+  <NAR_CC9EAB2D873F>Cannot open gates while downed or dead.</NAR_CC9EAB2D873F>
+  <NAR_CDED13AEABAA>Gate {0} locked: requires Melee {1}.</NAR_CDED13AEABAA>
+  <NAR_CE2D7D6C2BF9>{0}'s Susanoo shield broke.</NAR_CE2D7D6C2BF9>
+  <NAR_D004389DA976>Asakujaku is already firing; cannot restart it</NAR_D004389DA976>
+  <NAR_D054EFE6548E>Skeletal Form</NAR_D054EFE6548E>
+  <NAR_D19E25133FAB>Proficient</NAR_D19E25133FAB>
+  <NAR_D1C8B842977E>Shinra Tensei!</NAR_D1C8B842977E>
+  <NAR_D24783ADBD4F> ({0}/{1} available)</NAR_D24783ADBD4F>
+  <NAR_D27FC3A37901>{0}'s hand seals for {1} were interrupted.</NAR_D27FC3A37901>
+  <NAR_D28DBF410357>▶ Expand</NAR_D28DBF410357>
+  <NAR_D2A2D9F84696>{0} ended Sage Mode.</NAR_D2A2D9F84696>
+  <NAR_D307F53F4CAE>View chakra, stamina, nature training, Gate status, and technique mastery. Select the pawn and right-click a training spot to choose a training focus.</NAR_D307F53F4CAE>
+  <NAR_D3EB8CFFC3FC> natural energy and entered Sage Mode.</NAR_D3EB8CFFC3FC>
+  <NAR_D4CFE8C82C9C>Fire</NAR_D4CFE8C82C9C>
+  <NAR_D531DD366B41>Kotoamatsukami</NAR_D531DD366B41>
+  <NAR_D555DC58F3F6> (cooldown: {0}s)</NAR_D555DC58F3F6>
+  <NAR_D5AE1BEF2C46> techniques. With multiple pawns selected, orders all eligible casters to use the same technique.
+</NAR_D5AE1BEF2C46>
+  <NAR_D5DAF0F95BF7>Original owner: {0}
+Eye side: {1}
+Inherited techniques: {2}</NAR_D5DAF0F95BF7>
+  <NAR_D81C41FBBBEA> (cooldown {0}s)</NAR_D81C41FBBBEA>
+  <NAR_D84E76C07F15>Eight Gates training: {0}</NAR_D84E76C07F15>
+  <NAR_D8A7F63F83D7>No nearby position for a contact attack.</NAR_D8A7F63F83D7>
+  <NAR_D8B383E0180B>Dismiss Wood Clone</NAR_D8B383E0180B>
+  <NAR_D960D0B575D2>Unknown eye side</NAR_D960D0B575D2>
+  <NAR_D9E3246B445E>Primary affinity: </NAR_D9E3246B445E>
+  <NAR_DAC24574E63C>Study: {0} (rank {1})
+Personal progress: {2:0}%
+{3}
+Eligibility: {4}</NAR_DAC24574E63C>
+  <NAR_DAF6E729773E>Not enough chakra; requires {0:0.#}.</NAR_DAF6E729773E>
+  <NAR_DB21438CD802>Complete Form</NAR_DB21438CD802>
+  <NAR_DC8385D2C9D9>Natural energy: </NAR_DC8385D2C9D9>
+  <NAR_DF17D765DE01> (current {0}/{1})</NAR_DF17D765DE01>
+  <NAR_E02D960074D7>The target is dead.</NAR_E02D960074D7>
+  <NAR_E0881A0C2656>Target outside Tengai Shinsei's range.</NAR_E0881A0C2656>
+  <NAR_E08C4EAFC1B2>Cooldown: {0}s.</NAR_E08C4EAFC1B2>
+  <NAR_E2E83E8E2E95>Current: Gate {0}
+Continuous bodily injury begins at Gate Four</NAR_E2E83E8E2E95>
+  <NAR_E3BAD3052762>{0} shield {1:0}/{2:0}</NAR_E3BAD3052762>
+  <NAR_E5129C942844>No taijutsu learned; this pawn was born without chakra.</NAR_E5129C942844>
+  <NAR_E5720B5BDC5D>Cannot safely reach the training spot</NAR_E5720B5BDC5D>
+  <NAR_E6586066CB19>Ninjutsu cooldown recovery speed</NAR_E6586066CB19>
+  <NAR_E718352DB69E>Chidori requires a person, animal, building or item as its target.</NAR_E718352DB69E>
+  <NAR_E78A28FD6F20>, {0:0} stacks</NAR_E78A28FD6F20>
+  <NAR_E7938D8F2A70>Fifth Step</NAR_E7938D8F2A70>
+  <NAR_E7A7FCB32D33>Learn the Eight Gates first.</NAR_E7A7FCB32D33>
+  <NAR_E7AC9F92CCAA>)</NAR_E7AC9F92CCAA>
+  <NAR_E87A97F3D87F>[Rank {0}] {1} - {2} - {3:P0}</NAR_E87A97F3D87F>
+  <NAR_E93198003993>Reborn in RimWorld: Rise of the Strongest Shinobi</NAR_E93198003993>
+  <NAR_E9DFA900F935>Requires Gate </NAR_E9DFA900F935>
+  <NAR_E9FB6850765A>Born without chakra; only taijutsu can be trained</NAR_E9FB6850765A>
+  <NAR_EA5613245976>No chakra network has formed.</NAR_EA5613245976>
+  <NAR_EA71E4F5E9C2>Only humanlike pawns can study taijutsu scrolls.</NAR_EA71E4F5E9C2>
+  <NAR_EAF9ABA5456C>Sharingan Evolution</NAR_EAF9ABA5456C>
+  <NAR_EAFDCA1D9A3C>{0} is controlled by Hypnosis Eye.</NAR_EAFDCA1D9A3C>
+  <NAR_EBF8408B37BC>Fusion failed: requires a blood relative's Mangekyo with a donor record.</NAR_EBF8408B37BC>
+  <NAR_EC165564EEAE>Gate Seven: unlock Gate Six, then cast Asakujaku successfully 20 times in Gate Six.
+</NAR_EC165564EEAE>
+  <NAR_ECB637BD1EA4>A summoned meteor has not landed yet.</NAR_ECB637BD1EA4>
+  <NAR_ED390F60C93C>{0}'s sage technique depleted their natural energy; Sage Mode ended.</NAR_ED390F60C93C>
+  <NAR_EE46C90256D4>  {0}: {1} {2:0}%
+    Cost {3:0.#}, total power x{4:0.###}, reach {5:0.#} cells{6}, cooldown {7:0.0}s
+    {8}; {9}
+    {10}</NAR_EE46C90256D4>
+  <NAR_EE7FDB004CB6>Allow very rare hostile raiders with Sharingan</NAR_EE7FDB004CB6>
+  <NAR_EF04AB7B58C9>Wood Clone limit reached (3).</NAR_EF04AB7B58C9>
+  <NAR_F10E2263D642>{0} cast Deep Forest Emergence. {1} trees rose from the ground, restraining intruders.</NAR_F10E2263D642>
+  <NAR_F11A06505A8B>{0}'s Hashirama cells resonated with their Eternal Mangekyo, awakening the Rinnegan.</NAR_F11A06505A8B>
+  <NAR_F1FE66F7F7BB>Hashirama cell healing per second: {0:0.0}</NAR_F1FE66F7F7BB>
+  <NAR_F2307AE34EA4>Permanently unlocked: Gate {0}; current Melee: {1}</NAR_F2307AE34EA4>
+  <NAR_F23DAF499F68>Next stage: {0} ({1}%)</NAR_F23DAF499F68>
+  <NAR_F2EC58D2225D>'s mark</NAR_F2EC58D2225D>
+  <NAR_F4014DF4731C>Eternal Mangekyo Sharingan</NAR_F4014DF4731C>
+  <NAR_F48BBB25D9EE>{0}; nature practice: {1:P0}
+</NAR_F48BBB25D9EE>
+  <NAR_F525B18AD3E8>Practiced</NAR_F525B18AD3E8>
+  <NAR_F59559B6CB58> manually ended Sage Mode.</NAR_F59559B6CB58>
+  <NAR_F6D43C7F33B8>Beginner</NAR_F6D43C7F33B8>
+  <NAR_F6F9E91F7FAD>Not enough chakra; requires {0:0}.</NAR_F6F9E91F7FAD>
+  <NAR_F717C1FB7EF1>This stage treats up to {0} wounds per cast.</NAR_F717C1FB7EF1>
+  <NAR_F96BF459D073>  Not learned</NAR_F96BF459D073>
+  <NAR_F9E19B5CE4EA> (current limit)</NAR_F9E19B5CE4EA>
+  <NAR_FA47BA021944>'s natural energy gathering.</NAR_FA47BA021944>
+  <NAR_FB1779071D39>Requires Ninjutsu {0} (current {1})</NAR_FB1779071D39>
+  <NAR_FB7F1CBAAFCB>Extract soul (ocular energy {0:0.##}, chakra {1:0.##})</NAR_FB7F1CBAAFCB>
+  <NAR_FDD22E194B2E>Allow chakra overdraft</NAR_FDD22E194B2E>
+  <NAR_FDEED260C1AA>Recovered. Rest two days after closing high gates, lowering to Gate Five or below, or being downed. Training progress is retained.</NAR_FDEED260C1AA>
+  <NAR_FE08BCD7CA68>Mastery: Novice 0% | Beginner 25% | Practiced 50% | Proficient 75% | Mastered 100%</NAR_FE08BCD7CA68>
+  <NAR_FE0C13348B55> released a compressed air blast: Hirudora!</NAR_FE0C13348B55>
+  <NAR_FED4DB19D5AA>Primary affinity: {0} (defensive elemental matchup)
+</NAR_FED4DB19D5AA>
+  <NAR_FEEA088AFC1B>Flying Raijin scroll not studied. Requires Ninjutsu 16 and Knowledge 10.</NAR_FEEA088AFC1B>
+  <NAR_FF4EB4DE624F> Release</NAR_FF4EB4DE624F>
+  <NAR_FFD5565A5B9C>Restrained; cannot cast.</NAR_FFD5565A5B9C>
+</LanguageData>

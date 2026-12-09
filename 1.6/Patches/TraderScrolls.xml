@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationAdd"><xpath>Defs/TraderKindDef[defName="Orbital_Exotic"]/stockGenerators</xpath><value>
+        <li Class="StockGenerator_SingleDef"><thingDef>NS_ScrollGreatFireball</thingDef><countRange>0~1</countRange></li>
+        <li Class="StockGenerator_SingleDef"><thingDef>NS_ScrollWaterBullet</thingDef><countRange>0~1</countRange></li>
+        <li Class="StockGenerator_SingleDef"><thingDef>NS_ScrollBodyFlicker</thingDef><countRange>0~1</countRange></li>
+        <li Class="StockGenerator_SingleDef"><thingDef>NS_ScrollMysticalPalm</thingDef><countRange>0~1</countRange></li>
+      </value></li>
+      <li Class="PatchOperationAdd"><xpath>Defs/TraderKindDef[defName="Caravan_Outlander_Exotic"]/stockGenerators</xpath><value>
+        <li Class="StockGenerator_SingleDef"><thingDef>NS_ScrollGreatFireball</thingDef><countRange>0~1</countRange></li>
+        <li Class="StockGenerator_SingleDef"><thingDef>NS_ScrollWaterBullet</thingDef><countRange>0~1</countRange></li>
+        <li Class="StockGenerator_SingleDef"><thingDef>NS_ScrollBodyFlicker</thingDef><countRange>0~1</countRange></li>
+        <li Class="StockGenerator_SingleDef"><thingDef>NS_ScrollMysticalPalm</thingDef><countRange>0~1</countRange></li>
+      </value></li>
+      <li Class="PatchOperationAdd" MayRequire="Ludeon.RimWorld.Royalty"><xpath>Defs/TraderKindDef[defName="Orbital_Empire"]/stockGenerators</xpath><value>
+        <li Class="StockGenerator_SingleDef"><thingDef>NS_ScrollGreatFireball</thingDef><countRange>0~1</countRange></li>
+        <li Class="StockGenerator_SingleDef"><thingDef>NS_ScrollWaterBullet</thingDef><countRange>0~1</countRange></li>
+        <li Class="StockGenerator_SingleDef"><thingDef>NS_ScrollBodyFlicker</thingDef><countRange>0~1</countRange></li>
+        <li Class="StockGenerator_SingleDef"><thingDef>NS_ScrollMysticalPalm</thingDef><countRange>0~1</countRange></li>
+      </value></li>
+    </operations>
+  </Operation>
+</Patch>

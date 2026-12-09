@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <BodyPartDef>
+    <defName>NS_BeastTentacle</defName>
+    <label>尾触手</label>
+    <hitPoints>30</hitPoints>
+    <skinCovered>true</skinCovered>
+    <tags>
+      <li>MovingLimbCore</li>
+      <li>ManipulationLimbCore</li>
+    </tags>
+  </BodyPartDef>
+  <BodyPartDef>
+    <defName>NS_BeastWing</defName>
+    <label>尾翼</label>
+    <hitPoints>20</hitPoints>
+    <skinCovered>false</skinCovered>
+  </BodyPartDef>
+</Defs>

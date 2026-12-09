@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_EdoTensei</defName>
+    <label>秽土转生（S级）</label>
+    <description>选择一具人形遗体和一份人形祭品（活人或遗体），耗 150 查克拉。可直接复活，或保存后用棺材召唤。自身查克拉上限须高于死者才能控制。秽土体普通忍术最高 3 级、伤害 ×0.6，可收回再召唤。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/EdoTensei</iconPath>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <cooldownTicksRange>1800</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>16</range>
+      <targetParams>
+        <canTargetItems>true</canTargetItems>
+        <canTargetPawns>false</canTargetPawns>
+        <canTargetCorpses>true</canTargetCorpses>
+        <onlyTargetCorpses>true</onlyTargetCorpses>
+        <canTargetHumans>true</canTargetHumans>
+        <canTargetAnimals>false</canTargetAnimals>
+        <canTargetMechs>false</canTargetMechs>
+        <canTargetBuildings>false</canTargetBuildings>
+        <canTargetLocations>false</canTargetLocations>
+        <mapObjectTargetsMustBeAutoAttackable>false</mapObjectTargetsMustBeAutoAttackable>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_Ninjutsu">
+        <chakraCost>150</chakraCost>
+        <kind>edo</kind>
+      </li>
+    </comps>
+    <gizmoClass>NinjutsuSystem.Command_EdoTensei</gizmoClass>
+  </AbilityDef>
+</Defs>

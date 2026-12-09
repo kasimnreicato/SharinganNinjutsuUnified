@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NG_Byakugan.label>Hyuga, Byakugan, and Gentle Fist</NG_Byakugan.label>
+  <NG_Byakugan.description>Find the Hyuga in the bounty board clan directory. Contact a caravan, accept commissions, and earn clan honor. Select Hyuga Clan in the starting xenotype picker. Hyuga, Uchiha, Uzumaki and Senju bloodlines are mutually exclusive. An inherited Byakugan awakens in up to two intact natural eyes at age six.
+
+Research Byakugan Transplantation to harvest naturally awakened Hyuga eyes. For a living donor, add Harvest Byakugan in Health (Medicine 8 and one medicine). Right-click a corpse to harvest its eyes. Byakugan eyes cannot be traded. Installation requires one implant, two medicines, and Medicine 8.
+
+Train Taijutsu / Speed / Strength to unlock each technique.
+Byakugan Mode 2 / 2 / 1
+Eight Trigrams Palm 5 / 4 / 3
+Sky Breaker 8 / 6 / 6
+Twin Lion Fists 11 / 9 / 10
+Rotation 13 / 12 / 10
+One Hundred Twenty-Eight Palms 17 / 16 / 15
+
+One eye: melee damage +30%, movement +20%, attack interval -20%, marking radius 24 cells. Two eyes: +50%, +30%, -30%, 36 cells. Deal 50% more damage to enemies marked by your own active Byakugan. Facing a marked enemy grants another 20% movement and attack speed. Extra dodge against bullet-type projectiles fired by marked enemies equals the average Taijutsu/Speed/Strength level divided by 20, multiplied by 70%, capped at 70%. Activation costs 20 chakra; upkeep is 2 per second.
+Eight Trigrams Sixty-Four Palms: Deliver 2, 2, 4, 8, 16 and 32 individual palms across six stages (64 contacts total). Palm speed increases every stage, reaching 30 contacts per second in the final stage. Each palm alternates hands, thrusts chakra forward and plays its own point-impact sound. Finish each stage before pushing up to 2 cells, pursuing at equal speed and pausing 0.7 seconds. Total base damage is about 12; fractional point damage accumulates before causing bodily injury, preventing per-hit minimum damage from making the combo lethal. Each hit refreshes 1.2 seconds of movement pinning and seals chakra use and recovery for 30 seconds. Close palm pressure blocks attacks. Select a reachable distant enemy to approach before casting. Chakra / stamina cost: 25 / 22.
+One Hundred Twenty-Eight Palms: Deliver 2, 2, 4, 8, 16, 32 and 64 individual palms across seven stages (128 contacts total). Palm speed increases every stage, reaching 30 contacts per second in the final stage. Each palm alternates hands, thrusts chakra forward and plays its own point-impact sound. Finish each stage before pushing up to 2 cells, pursuing at equal speed and pausing 0.5 seconds. Total base damage is about 16; fractional point damage accumulates before causing bodily injury, preventing per-hit minimum damage from making the combo lethal. Each hit refreshes 1.2 seconds of movement pinning and seals chakra use and recovery for 60 seconds. Close palm pressure blocks attacks. Select a reachable distant enemy to approach before casting. Chakra / stamina cost: 50 / 44.
+Sky Breaker: Fire an air palm within 10 cells for 28 base damage, pushing up to 3 cells. Select a farther reachable enemy to approach into casting range. Costs 20 chakra and 18 stamina.
+Twin Lion Fists (28 / 26, 15-second cooldown): Melee damage +35% for 12 seconds. Ordinary melee hits seal chakra for 15 seconds.
+Rotation (35 / 28, 12-second cooldown): Spin for 3 seconds, push enemies within 2.8 cells up to 2 cells per push, and reflect projectiles and direct ranged attacks.
+
+Gentle Fist alternates hands: blue chakra thrusts forward from the attacking hand, bursts at contact, then disappears immediately with a short pressure-point impact sound. During each stage-ending push, the caster slides forward at the same speed as the target; obstacles fall back to ordinary pursuit. Twin Lion Fists forms a swirling blue chakra fluid mass around each hand, extending and retracting with alternating punches. Rotation builds into a churning blue fluid chakra canopy over about 0.7 seconds; its defensive effect starts immediately.
+
+Each stage shows its stage number and palm quota. Pinning lasts 1.2 seconds and refreshes with every stage. Chakra sealing lasts 30 / 60 seconds. Attack suppression ends when the chain ends, is interrupted or loses close contact.</NG_Byakugan.description>
+</LanguageData>

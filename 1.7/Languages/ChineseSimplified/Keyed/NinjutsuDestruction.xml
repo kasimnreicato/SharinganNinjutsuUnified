@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NS_DestructionTargets>忍术破坏目标</NS_DestructionTargets>
+  <NS_AllowCorpseDestruction>允许忍术破坏尸体</NS_AllowCorpseDestruction>
+  <NS_AllowCorpseDestructionHelp>关闭后，忍术伤害与吸收效果不会破坏已有尸体。</NS_AllowCorpseDestructionHelp>
+  <NS_AllowEquipmentDestruction>允许忍术破坏武器和装备</NS_AllowEquipmentDestruction>
+  <NS_AllowEquipmentDestructionHelp>关闭后，保护地上的武器及服装护甲，也保护穿戴装备免受忍术造成的耐久损耗。</NS_AllowEquipmentDestructionHelp>
+  <NS_AllowWallDestruction>允许忍术破坏墙体</NS_AllowWallDestruction>
+  <NS_AllowWallDestructionHelp>关闭后，忍术不会损坏或吸走墙体、门、天然岩壁和忍术墙。仍受上方建筑伤害总开关约束。</NS_AllowWallDestructionHelp>
+</LanguageData>

@@ -1,0 +1,10 @@
+<LanguageData>
+  <NR205_Enable>Enable Flying Raijin combat mode</NR205_Enable>
+  <NR205_Disable>Disable Flying Raijin combat mode</NR205_Disable>
+  <NR205_Help>When drafted, use marked kunai to blink into or out of combat, favoring Rasengan. Requires Flying Raijin and carried kunai. Automation retains at least 50% chakra.</NR205_Help>
+  <NR205_Volley>Flying Raijin kunai · multi-target throw</NR205_Volley>
+  <NR205_VolleyHelp>Left-click map cells to select them; click again to remove.\nSelected {0} / carrying {1}. Launch all selected throws together.</NR205_VolleyHelp>
+  <NR205_Launch>Throw at selected cells</NR205_Launch>
+</LanguageData>
+
+

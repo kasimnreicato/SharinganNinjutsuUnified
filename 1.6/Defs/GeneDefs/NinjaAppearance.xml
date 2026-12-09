@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <GeneDef ParentName="GeneHairColorBase" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>NS_UzumakiRedHair</defName>
+    <label>漩涡红发</label>
+    <description>漩涡一族标志性的深红色头发。独立的可遗传发色基因，与其他基因发色互斥，不额外提供战斗或查克拉加成。</description>
+    <hairColorOverride>(190, 24, 30)</hairColorOverride>
+    <randomBrightnessFactor>0</randomBrightnessFactor>
+    <passOnDirectly>true</passOnDirectly>
+    <selectionWeight>0</selectionWeight>
+    <biostatCpx>0</biostatCpx>
+    <biostatMet>0</biostatMet>
+    <biostatArc>0</biostatArc>
+    <displayOrderInCategory>135</displayOrderInCategory>
+    <exclusionTags Inherit="False">
+      <li>HairColor</li>
+    </exclusionTags>
+  </GeneDef>
+</Defs>

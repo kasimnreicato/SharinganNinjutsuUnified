@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingCategoryDef>
+    <defName>NS_NinjaSupplies</defName>
+    <label>忍具与通灵书</label>
+    <parent>Items</parent>
+  </ThingCategoryDef>
+</Defs>

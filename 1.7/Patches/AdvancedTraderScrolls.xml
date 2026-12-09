@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationSequence"><operations>
+    <li Class="PatchOperationAdd"><xpath>Defs/TraderKindDef[defName="Orbital_Exotic"]/stockGenerators</xpath><value>
+      <li Class="StockGenerator_SingleDef"><thingDef>NS_ScrollWaterClone</thingDef><countRange>0~1</countRange></li><li Class="StockGenerator_SingleDef"><thingDef>NS_ScrollShadowClone</thingDef><countRange>0~1</countRange></li><li Class="StockGenerator_SingleDef"><thingDef>NS_ScrollRasengan</thingDef><countRange>0~1</countRange></li><li Class="StockGenerator_SingleDef"><thingDef>NS_ScrollPhoenixFire</thingDef><countRange>0~1</countRange></li><li Class="StockGenerator_SingleDef"><thingDef>NS_ScrollGreatFireAnnihilation</thingDef><countRange>0~1</countRange></li><li Class="StockGenerator_SingleDef"><thingDef>NS_ScrollEarthWall</thingDef><countRange>0~1</countRange></li><li Class="StockGenerator_SingleDef"><thingDef>NS_ScrollEarthBullet</thingDef><countRange>0~1</countRange></li><li Class="StockGenerator_SingleDef"><thingDef>NS_ScrollRasenshuriken</thingDef><countRange>0~1</countRange></li>
+    </value></li>
+    <li Class="PatchOperationAdd"><xpath>Defs/TraderKindDef[defName="Caravan_Outlander_Exotic"]/stockGenerators</xpath><value>
+      <li Class="StockGenerator_SingleDef"><thingDef>NS_ScrollWaterClone</thingDef><countRange>0~1</countRange></li><li Class="StockGenerator_SingleDef"><thingDef>NS_ScrollShadowClone</thingDef><countRange>0~1</countRange></li><li Class="StockGenerator_SingleDef"><thingDef>NS_ScrollRasengan</thingDef><countRange>0~1</countRange></li><li Class="StockGenerator_SingleDef"><thingDef>NS_ScrollPhoenixFire</thingDef><countRange>0~1</countRange></li><li Class="StockGenerator_SingleDef"><thingDef>NS_ScrollGreatFireAnnihilation</thingDef><countRange>0~1</countRange></li><li Class="StockGenerator_SingleDef"><thingDef>NS_ScrollEarthWall</thingDef><countRange>0~1</countRange></li><li Class="StockGenerator_SingleDef"><thingDef>NS_ScrollEarthBullet</thingDef><countRange>0~1</countRange></li><li Class="StockGenerator_SingleDef"><thingDef>NS_ScrollRasenshuriken</thingDef><countRange>0~1</countRange></li>
+    </value></li>
+  </operations></Operation>
+</Patch>

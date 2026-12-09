@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <JobDef>
+    <defName>NS_ChakraTraining</defName>
+    <driverClass>NinjutsuSystem.JobDriver_ChakraTraining</driverClass>
+    <reportString>正在凝练查克拉经络。</reportString>
+    <joyKind>Meditative</joyKind>
+    <isCrawlingIfDowned>false</isCrawlingIfDowned>
+  </JobDef>
+</Defs>

@@ -1,0 +1,134 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NS_ChakraTrainingSpot.description>Train chakra attributes and satisfy recreation. Psylink users recover psyfocus and dissipate neural heat faster while practicing.</NS_ChakraTrainingSpot.description>
+  <NS_ChakraTrainingSpot.label>Chakra training spot</NS_ChakraTrainingSpot.label>
+  <NS_ChidoriChargeEffect.label>Chidori charge</NS_ChidoriChargeEffect.label>
+  <NS_EarthBulletProjectile.label>Earth Flow Bullet</NS_EarthBulletProjectile.label>
+  <NS_FiveElementFieldFire.label>Ninjutsu fire field</NS_FiveElementFieldFire.label>
+  <NS_GreatFireballProjectile.label>Great Fireball</NS_GreatFireballProjectile.label>
+  <NS_LightningPillarFence.description>A temporary fence created by Four-Pillar Bind. Blocks passage and causes shocks, paralysis and chakra loss on contact. Disappears after 20 seconds.</NS_LightningPillarFence.description>
+  <NS_LightningPillarFence.label>Lightning pillar fence</NS_LightningPillarFence.label>
+  <NS_Mote_RasenshurikenWarmup.label>Rasenshuriken Charge</NS_Mote_RasenshurikenWarmup.label>
+  <NS_NinjutsuGroundFire.label>Ninjutsu ground fire</NS_NinjutsuGroundFire.label>
+  <NS_PhoenixFireProjectile.label>Phoenix Flower</NS_PhoenixFireProjectile.label>
+  <NS_RasenshurikenChargeVisual.label>Rasenshuriken charge effect</NS_RasenshurikenChargeVisual.label>
+  <NS_RasenshurikenField.label>Rasenshuriken cutting field</NS_RasenshurikenField.label>
+  <NS_RasenshurikenProjectile.label>Wind Release: Rasenshuriken</NS_RasenshurikenProjectile.label>
+  <NS_ScrollBodyFlicker.description>A valuable scroll recording a ninjutsu training method. Read it like a book. Progress belongs to each reader; completing study permanently teaches the technique.</NS_ScrollBodyFlicker.description>
+  <NS_ScrollBodyFlicker.label>Scroll: Body Flicker</NS_ScrollBodyFlicker.label>
+  <NS_ScrollChidori.description>A valuable scroll recording a ninjutsu training method. Read it like a book. Progress belongs to each reader; completing study permanently teaches the technique.</NS_ScrollChidori.description>
+  <NS_ScrollChidori.label>Scroll: Lightning Release - Chidori</NS_ScrollChidori.label>
+  <NS_ScrollEarthBoulder.description>Drop a boulder for area blunt damage, with higher damage against structures and turrets. Costs 80 chakra.</NS_ScrollEarthBoulder.description>
+  <NS_ScrollEarthBoulder.label>Scroll: Earth Release - Earth Boulder</NS_ScrollEarthBoulder.label>
+  <NS_ScrollEarthBullet.description>Fire a volley of rocks that deal splash blunt damage. Each rock has 5 base splash damage and 25% armor penetration. Costs 25 chakra.</NS_ScrollEarthBullet.description>
+  <NS_ScrollEarthBullet.label>Scroll: Earth Release - Earth Flow Bullets</NS_ScrollEarthBullet.label>
+  <NS_ScrollEarthFist.description>Reinforce the arms for 30 s, improving armor and melee blunt damage. Can strike walls for extra damage. Costs 30 chakra.</NS_ScrollEarthFist.description>
+  <NS_ScrollEarthFist.label>Scroll: Earth Release - Earth Fist</NS_ScrollEarthFist.label>
+  <NS_ScrollEarthFlowSurge.description>A short cone of rocks deals blunt damage and stuns for two seconds. Rocky terrain reduces cost by 20%.</NS_ScrollEarthFlowSurge.description>
+  <NS_ScrollEarthFlowSurge.label>Scroll: Earth Release - Earth Flow Surge</NS_ScrollEarthFlowSurge.label>
+  <NS_ScrollEarthPrisonArt.description>Restrain a target for 12 seconds, blocking movement and casting while dealing blunt damage. Intense fire can break the cage.</NS_ScrollEarthPrisonArt.description>
+  <NS_ScrollEarthPrisonArt.label>Scroll: Earth Release - Earth Prison</NS_ScrollEarthPrisonArt.label>
+  <NS_ScrollEarthWall.description>A valuable scroll recording a ninjutsu training method. Read it like a book. Progress belongs to each reader; completing study permanently teaches the technique.</NS_ScrollEarthWall.description>
+  <NS_ScrollEarthWall.label>Scroll: Earth Release - Earth Flow Wall</NS_ScrollEarthWall.label>
+  <NS_ScrollEightGates.description>A valuable scroll recording a ninjutsu training method. Read it like a book. Progress belongs to each reader; completing study permanently teaches the technique.</NS_ScrollEightGates.description>
+  <NS_ScrollEightGates.label>Scroll: Eight Gates</NS_ScrollEightGates.label>
+  <NS_ScrollFalseDarkness.description>Strike a cone with lightning, paralyzing targets. Metal flooring extends chains.</NS_ScrollFalseDarkness.description>
+  <NS_ScrollFalseDarkness.label>Scroll: Lightning Release - False Darkness</NS_ScrollFalseDarkness.label>
+  <NS_ScrollFireAnnihilationStrike.description>Enhance melee for 30 seconds with small flames against hits and enemies within three cells, stacking burn damage.</NS_ScrollFireAnnihilationStrike.description>
+  <NS_ScrollFireAnnihilationStrike.label>Scroll: Fire Release - Great Fire Annihilation Strike</NS_ScrollFireAnnihilationStrike.label>
+  <NS_ScrollFireDragonClaw.description>The next melee hit within 30 seconds triggers a three-cell fire burst, burning nearby creatures other than the caster.</NS_ScrollFireDragonClaw.description>
+  <NS_ScrollFireDragonClaw.label>Scroll: Fire Release - Fire Dragon Claw</NS_ScrollFireDragonClaw.label>
+  <NS_ScrollFireDragonFlame.description>A long, straight flame attack ignites flammable material and leaves spreading vanilla fire.</NS_ScrollFireDragonFlame.description>
+  <NS_ScrollFireDragonFlame.label>Scroll: Fire Release - Fire Dragon Flame Bullet</NS_ScrollFireDragonFlame.label>
+  <NS_ScrollFlameBullet.description>Fire a fast, powerful flame shot that pierces the first creature and ignites its impact area.</NS_ScrollFlameBullet.description>
+  <NS_ScrollFlameBullet.label>Scroll: Fire Release - Flame Bullet</NS_ScrollFlameBullet.label>
+  <NS_ScrollFlyingRaijin.description>S-rank space-time technique. Requires Ninjutsu 16, Knowledge 10 and a chakra network. Completing study unlocks both marking and teleportation. Pawns without chakra cannot learn it.</NS_ScrollFlyingRaijin.description>
+  <NS_ScrollFlyingRaijin.label>Scroll: Flying Raijin</NS_ScrollFlyingRaijin.label>
+  <NS_ScrollFourPillarBind.description>Four lightning fences bind nearby enemies with shocks, paralysis and chakra drain.</NS_ScrollFourPillarBind.description>
+  <NS_ScrollFourPillarBind.label>Scroll: Lightning Release - Four-Pillar Bind</NS_ScrollFourPillarBind.label>
+  <NS_ScrollGreatFireAnnihilation.description>A valuable scroll recording a ninjutsu training method. Read it like a book. Progress belongs to each reader; completing study permanently teaches the technique.</NS_ScrollGreatFireAnnihilation.description>
+  <NS_ScrollGreatFireAnnihilation.label>Scroll: Fire Release - Great Fire Annihilation</NS_ScrollGreatFireAnnihilation.label>
+  <NS_ScrollGreatFireDestruction.description>Create a distant spreading fire field. Rain weakens the initial damage and radius; water can extinguish remaining flames. S-rank scroll; reading teaches the technique and can train its nature. Base fire-field radius is 5 cells before growth and rain modifiers.</NS_ScrollGreatFireDestruction.description>
+  <NS_ScrollGreatFireDestruction.label>Scroll: Fire Release - Great Fire Destruction</NS_ScrollGreatFireDestruction.label>
+  <NS_ScrollGreatFireball.description>A valuable scroll recording a ninjutsu training method. Read it like a book. Progress belongs to each reader; completing study permanently teaches the technique.</NS_ScrollGreatFireball.description>
+  <NS_ScrollGreatFireball.label>Scroll: Fire Release - Great Fireball</NS_ScrollGreatFireball.label>
+  <NS_ScrollGreatVacuumBullet.description>A large pressure ball sweeps creatures and loose items toward its destination, bursting into area pressure damage. A-rank scroll; reading teaches the technique and can train Wind nature.</NS_ScrollGreatVacuumBullet.description>
+  <NS_ScrollGreatVacuumBullet.label>Scroll: Wind Release - Great Vacuum Bullet</NS_ScrollGreatVacuumBullet.label>
+  <NS_ScrollGreatWaterfall.description>A massive water wave injures and pushes creatures. Water terrain halves cost and expands the area.</NS_ScrollGreatWaterfall.description>
+  <NS_ScrollGreatWaterfall.label>Scroll: Water Release - Great Waterfall</NS_ScrollGreatWaterfall.label>
+  <NS_ScrollGroundLightning.description>A valuable scroll recording a ninjutsu training method. Read it like a book. Progress belongs to each reader; completing study permanently teaches the technique.</NS_ScrollGroundLightning.description>
+  <NS_ScrollGroundLightning.label>Scroll: Lightning Release - Ground Lightning</NS_ScrollGroundLightning.label>
+  <NS_ScrollKirin.description>A massive lightning burst gains 40% damage in rain, conducts through metal and briefly shuts down mechanoids.</NS_ScrollKirin.description>
+  <NS_ScrollKirin.label>Scroll: Lightning Release - Kirin</NS_ScrollKirin.label>
+  <NS_ScrollLightningChakraMode.description>A valuable scroll recording a ninjutsu training method. Read it like a book. Progress belongs to each reader; completing study permanently teaches the technique.</NS_ScrollLightningChakraMode.description>
+  <NS_ScrollLightningChakraMode.label>Scroll: Lightning Chakra Mode</NS_ScrollLightningChakraMode.label>
+  <NS_ScrollLightningFangs.description>Enhance melee for 30 seconds with lightning, paralysis and conductive slashes.</NS_ScrollLightningFangs.description>
+  <NS_ScrollLightningFangs.label>Scroll: Lightning Release - Lightning Fangs</NS_ScrollLightningFangs.label>
+  <NS_ScrollLightningPulse.description>A lightning orb shocks targets and briefly disables mechanoid movement and attacks.</NS_ScrollLightningPulse.description>
+  <NS_ScrollLightningPulse.label>Scroll: Lightning Release - Pulse Bullet</NS_ScrollLightningPulse.label>
+  <NS_ScrollMultiShadowClone.description>A valuable scroll recording a ninjutsu training method. Read it like a book. Progress belongs to each reader; completing study permanently teaches the technique.</NS_ScrollMultiShadowClone.description>
+  <NS_ScrollMultiShadowClone.label>Scroll: Multi Shadow Clone</NS_ScrollMultiShadowClone.label>
+  <NS_ScrollMysticalPalm.description>A valuable scroll recording a ninjutsu training method. Read it like a book. Progress belongs to each reader; completing study permanently teaches the technique.</NS_ScrollMysticalPalm.description>
+  <NS_ScrollMysticalPalm.label>Scroll: Mystical Palm</NS_ScrollMysticalPalm.label>
+  <NS_ScrollPhoenixFire.description>A valuable scroll recording a ninjutsu training method. Read it like a book. Progress belongs to each reader; completing study permanently teaches the technique.</NS_ScrollPhoenixFire.description>
+  <NS_ScrollPhoenixFire.label>Scroll: Fire Release - Phoenix Flower</NS_ScrollPhoenixFire.label>
+  <NS_ScrollRaikiri.description>Dash beside the target for piercing damage and paralysis; double damage against mechanoids.</NS_ScrollRaikiri.description>
+  <NS_ScrollRaikiri.label>Scroll: Lightning Release - Lightning Cutter</NS_ScrollRaikiri.label>
+  <NS_ScrollRasengan.description>A valuable scroll recording a ninjutsu training method. Read it like a book. Progress belongs to each reader; completing study permanently teaches the technique.</NS_ScrollRasengan.description>
+  <NS_ScrollRasengan.label>Scroll: Rasengan</NS_ScrollRasengan.label>
+  <NS_ScrollRasenshuriken.description>A valuable scroll recording a ninjutsu training method. Read it like a book. Progress belongs to each reader; completing study permanently teaches the technique.</NS_ScrollRasenshuriken.description>
+  <NS_ScrollRasenshuriken.label>Scroll: Wind Release - Rasenshuriken</NS_ScrollRasenshuriken.label>
+  <NS_ScrollSageMode.description>A valuable scroll recording a ninjutsu training method. Read it like a book. Progress belongs to each reader; completing study permanently teaches the technique.</NS_ScrollSageMode.description>
+  <NS_ScrollSageMode.label>Scroll: Sage Mode</NS_ScrollSageMode.label>
+  <NS_ScrollShadowClone.description>A valuable scroll recording a ninjutsu training method. Read it like a book. Progress belongs to each reader; completing study permanently teaches the technique.</NS_ScrollShadowClone.description>
+  <NS_ScrollShadowClone.label>Scroll: Shadow Clone</NS_ScrollShadowClone.label>
+  <NS_ScrollSlashingDance.description>Legacy scroll for a removed technique. It no longer teaches Slashing Dance.
+
+Manual right-click study only. Existing learning prerequisites apply. Learning successfully consumes one scroll; interruption preserves the scroll and progress.</NS_ScrollSlashingDance.description>
+  <NS_ScrollSlashingDance.label>Scroll: Wind Release - Slashing Dance</NS_ScrollSlashingDance.label>
+  <NS_ScrollSwamp.description>A valuable scroll recording a ninjutsu training method. Read it like a book. Progress belongs to each reader; completing study permanently teaches the technique.</NS_ScrollSwamp.description>
+  <NS_ScrollSwamp.label>Scroll: Earth Release - Swamp of the Underworld</NS_ScrollSwamp.label>
+  <NS_ScrollTransformation.description>A valuable scroll recording a ninjutsu training method. Read it like a book. Progress belongs to each reader; completing study permanently teaches the technique.</NS_ScrollTransformation.description>
+  <NS_ScrollTransformation.label>Scroll: Transformation</NS_ScrollTransformation.label>
+  <NS_ScrollVacuumBullets.description>Six narrow air shots land randomly near the target, cutting creatures, trees, rocks and walls along the path. B-rank scroll; reading teaches the technique and can train Wind nature.</NS_ScrollVacuumBullets.description>
+  <NS_ScrollVacuumBullets.label>Scroll: Wind Release - Vacuum Bullets</NS_ScrollVacuumBullets.label>
+  <NS_ScrollWaterBullet.description>A valuable scroll recording a ninjutsu training method. Read it like a book. Progress belongs to each reader; completing study permanently teaches the technique.</NS_ScrollWaterBullet.description>
+  <NS_ScrollWaterBullet.label>Scroll: Water Release - Water Bullet</NS_ScrollWaterBullet.label>
+  <NS_ScrollWaterCuttingWave.description>A high-pressure jet deals piercing damage and bleeding, removing all elemental burns.</NS_ScrollWaterCuttingWave.description>
+  <NS_ScrollWaterCuttingWave.label>Scroll: Water Release - Water Severing Wave</NS_ScrollWaterCuttingWave.label>
+  <NS_ScrollWaterPrisonArt.description>Trap a target for ten seconds with suffocation damage. Lightning breaks through with an extra shock.</NS_ScrollWaterPrisonArt.description>
+  <NS_ScrollWaterPrisonArt.label>Scroll: Water Release - Water Prison</NS_ScrollWaterPrisonArt.label>
+  <NS_ScrollWaterShockwave.description>A valuable scroll recording a ninjutsu training method. Read it like a book. Progress belongs to each reader; completing study permanently teaches the technique.</NS_ScrollWaterShockwave.description>
+  <NS_ScrollWaterShockwave.label>Scroll: Water Release - Water Shockwave</NS_ScrollWaterShockwave.label>
+  <NS_ScrollWaterVortex.description>A following water field slows enemies, removes fire and burns, and halves Fire Release damage inside.</NS_ScrollWaterVortex.description>
+  <NS_ScrollWaterVortex.label>Scroll: Water Release - Water Vortex</NS_ScrollWaterVortex.label>
+  <NS_ScrollWaterWalking.description>A valuable scroll recording a ninjutsu training method. Read it like a book. Progress belongs to each reader; completing study permanently teaches the technique.</NS_ScrollWaterWalking.description>
+  <NS_ScrollWaterWalking.label>Scroll: Water Walking</NS_ScrollWaterWalking.label>
+  <NS_ScrollWaterWall.description>A valuable scroll recording a ninjutsu training method. Read it like a book. Progress belongs to each reader; completing study permanently teaches the technique.</NS_ScrollWaterWall.description>
+  <NS_ScrollWaterWall.label>Scroll: Water Release - Water Formation Wall</NS_ScrollWaterWall.label>
+  <NS_ScrollWaterWildWave.description>A broad water cone soaks targets, extinguishes fires and intercepts equally strong or weaker Great Fireballs.</NS_ScrollWaterWildWave.description>
+  <NS_ScrollWaterWildWave.label>Scroll: Water Release - Wild Water Wave</NS_ScrollWaterWildWave.label>
+  <NS_ScrollWindBlades.description>Fast blades favor highly armored enemies in the selected area.</NS_ScrollWindBlades.description>
+  <NS_ScrollWindBlades.label>Scroll: Wind Release - Wind Blades</NS_ScrollWindBlades.label>
+  <NS_ScrollWindBreakthrough.description>A valuable scroll recording a ninjutsu training method. Read it like a book. Progress belongs to each reader; completing study permanently teaches the technique.</NS_ScrollWindBreakthrough.description>
+  <NS_ScrollWindBreakthrough.label>Scroll: Wind Release - Great Breakthrough</NS_ScrollWindBreakthrough.label>
+  <NS_ScrollWindHandBlade.description>Enhance melee for 30 seconds with wind cuts, 50% armor penetration and heavy bleeding.</NS_ScrollWindHandBlade.description>
+  <NS_ScrollWindHandBlade.label>Scroll: Wind Release - Wind Hand Blade</NS_ScrollWindHandBlade.label>
+  <NS_SoldierPill.description>Use manually. The first pill restores about 70% chakra and rest and prevents hunger for one day. Repeat doses within three days restore less. Three doses cause withdrawal and four or more risk collapse. Each pill uses 30 plant ingredients and 30 meat.</NS_SoldierPill.description>
+  <NS_SoldierPill.label>Soldier pill</NS_SoldierPill.label>
+  <NS_SwampField.label>Swamp of the Underworld</NS_SwampField.label>
+  <NS_WaterBulletProjectile.label>Water Bullet</NS_WaterBulletProjectile.label>
+  <NS_WaterWallSegment.label>Water Formation Wall</NS_WaterWallSegment.label>
+  <SC_AsakujakuProjectile.label>Asakujaku flame shot</SC_AsakujakuProjectile.label>
+  <SC_ChibakuCore.description>The core absorbs enemies and surface objects in a 16-, 24- or 32-cell radius and forms a sphere in about 20 s. Release drops the sphere, crushing the area before restoring absorbed targets and buildings.</SC_ChibakuCore.description>
+  <SC_ChibakuCore.label>Chibaku Tensei gravity core</SC_ChibakuCore.label>
+  <SC_FlyingRaijinMark.description>Inscribe a permanent formula on the ground or a creature within one adjacent tile. Throw a prepared Raijin kunai to establish a distant anchor. Trained Flying Raijin users in the same faction share coordinate and living-target marks.</SC_FlyingRaijinMark.description>
+  <SC_FlyingRaijinMark.label>Flying Raijin: touch inscription</SC_FlyingRaijinMark.label>
+  <SC_HashiramaCells.description>A surgical cell implant granting +70% maximum chakra, +50% chakra recovery and +200% natural injury healing. Preserves tissue and limb regeneration. Wood Release also requires Water and Earth chakra; cells do not grant these natures.</SC_HashiramaCells.description>
+  <SC_HashiramaCells.label>Hashirama cells</SC_HashiramaCells.label>
+  <SC_Mote_DustCube.label>Dust Release cube visual</SC_Mote_DustCube.label>
+  <SC_RinneganEye.description>A purple concentric-ring eye beyond Eternal Mangekyo, capable of gravity and spatial techniques.</SC_RinneganEye.description>
+  <SC_RinneganEye.label>Rinnegan implant</SC_RinneganEye.label>
+  <SC_WoodReleaseZone.description>A chakra forest field that severely slows enemies. Select it to remove the field.</SC_WoodReleaseZone.description>
+  <SC_WoodReleaseZone.label>Wood Release restraint field</SC_WoodReleaseZone.label>
+</LanguageData>

@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NS_ScrollEdoTensei.label>Scroll: Impure World Reincarnation</NS_ScrollEdoTensei.label>
+  <NS_ScrollEdoTensei.description>Use a humanlike corpse and sacrifice to revive the dead now or prepare a coffin summon. Costs 150 chakra.</NS_ScrollEdoTensei.description>
+  <NS_EdoCoffin.label>Reanimation coffin</NS_EdoCoffin.label>
+  <NS_EdoCoffin.description>A ritual coffin containing the reanimated body. Once it finishes rising, select it and click Open coffin. Closed coffins preserve their contents across saves.</NS_EdoCoffin.description>
+  <NS_EdoRitualAnchor.label>Reanimation preparation</NS_EdoRitualAnchor.label>
+  <NS_EdoRitualAnchor.description>A ritual currently preparing a body.</NS_EdoRitualAnchor.description>
+</LanguageData>

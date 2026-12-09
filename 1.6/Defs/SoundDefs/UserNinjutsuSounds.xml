@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <SoundDef>
+    <defName>NS_ChidoriSound</defName><context>MapOnly</context><maxSimultaneous>3</maxSimultaneous>
+    <subSounds><li><grains><li Class="AudioGrain_Clip"><clipPath>Abilities/ChidoriUser</clipPath></li></grains><volumeRange>28~28</volumeRange></li></subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>NS_RasenganSound</defName><context>MapOnly</context><maxSimultaneous>3</maxSimultaneous>
+    <subSounds><li><grains><li Class="AudioGrain_Clip"><clipPath>Abilities/RasenganUser</clipPath></li></grains><volumeRange>28~28</volumeRange></li></subSounds>
+  </SoundDef>
+</Defs>

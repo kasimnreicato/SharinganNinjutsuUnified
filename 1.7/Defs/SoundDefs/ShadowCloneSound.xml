@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <SoundDef>
+    <defName>NS_ShadowClonePuff</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>64</maxSimultaneous>
+    <subSounds><li>
+      <grains><li Class="AudioGrain_Clip"><clipPath>Abilities/ShadowCloneUser</clipPath></li></grains>
+      <volumeRange>25~25</volumeRange>
+      <pitchRange>1~1</pitchRange>
+    </li></subSounds>
+  </SoundDef>
+</Defs>

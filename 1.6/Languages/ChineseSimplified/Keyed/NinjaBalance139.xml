@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NT_FixedPrice>忍币定价：{0} 两。以原版交易窗口结算。</NT_FixedPrice>
+  <NT_ConvertedPrice>铜钱报价：{0} 两，按原版白银报价 ×1.8 换算。</NT_ConvertedPrice>
+  <NT_SamehadaCharge>鲛肌蓄力：{0}/5 层；已吸收伤害 {1}。满层下一击 +30 伤害、60%穿透。</NT_SamehadaCharge>
+  <NT_UseInventoryTool>使用{0}（背包）</NT_UseInventoryTool>
+  <NT_PickupTool>拾取{0}到背包</NT_PickupTool>
+  <NT_ToolOutOfRange>请在16格内选择视线可达的位置。</NT_ToolOutOfRange>
+</LanguageData>

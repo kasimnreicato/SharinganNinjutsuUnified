@@ -1,0 +1,136 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NUI_Settings>Reborn in RimWorld: Rise of the Strongest Shinobi</NUI_Settings>
+  <NUI_Chakra>Chakra</NUI_Chakra>
+  <NUI_Growth>Ninjutsu</NUI_Growth>
+  <NUI_Body>Taijutsu &amp; Gates</NUI_Body>
+  <NUI_Clones>Shadow Clones</NUI_Clones>
+  <NUI_Eyes>Ocular Arts</NUI_Eyes>
+  <NUI_GlobalTrainingSpeed>Training speed</NUI_GlobalTrainingSpeed>
+  <NUI_GlobalTrainingSpeedHelp>Increases attribute gains from chakra practice, taijutsu practice, and mentor training. Daily training limits stay the same.</NUI_GlobalTrainingSpeedHelp>
+  <NUI_DailyTrainingPoints>Base daily training point limit</NUI_DailyTrainingPoints>
+  <NUI_DailyTrainingPointsHelp>Enter {0} to {1} points. Research and traits grant extra points. Auto-allocate updates every colonist's plan, prioritizing lower attributes and counting points already spent today.</NUI_DailyTrainingPointsHelp>
+  <NUI_AutoAllocateColonists>Auto-allocate training points for all colonists</NUI_AutoAllocateColonists>
+  <NUI_AutoAllocateResult>Updated training plans for {0} colonists.</NUI_AutoAllocateResult>
+  <NUI_AutoAllocateNoColonists>There are no colonists with training plans to allocate.</NUI_AutoAllocateNoColonists>
+  <NUI_TrainingPlanOverQuota>This plan exceeds the current quota. Reduce the allocations or use Auto-allocate. Points already spent today still count.</NUI_TrainingPlanOverQuota>
+  <NUI_TechniqueLearningSpeed>Ninjutsu learning speed</NUI_TechniqueLearningSpeed>
+  <NUI_GrowthHelp>Learning speed applies to scroll study and techniques taught by mentors. Mastery gain speed applies to technique use. Training speed applies to attribute gains. Lowering the cast level reduces range while preserving damage.</NUI_GrowthHelp>
+  <NUI_StaminaCapacity>Stamina capacity</NUI_StaminaCapacity>
+  <NUI_StaminaRecovery>Stamina recovery</NUI_StaminaRecovery>
+  <NUI_TrainingSpeed>Taijutsu training multiplier</NUI_TrainingSpeed>
+  <NUI_BodyTrainingSpeedHelp>Affects strength, agility, and endurance. Multiplies global training speed, with a combined settings cap of 50x.</NUI_BodyTrainingSpeedHelp>
+  <NUI_EffectiveBodyTrainingSpeed>Effective taijutsu settings multiplier: {0:0.00}×</NUI_EffectiveBodyTrainingSpeed>
+  <NUI_GateDrain>Gate upkeep</NUI_GateDrain>
+  <NUI_GateHelp>Learn Eight Gates first. Opening spends 25% of the stamina threshold; upkeep drains stamina. Gates 1–7 close when exhausted. Gate Eight cannot be closed.</NUI_GateHelp>
+  <NUI_CloneReserve>Reserve at least {0:0} chakra for the caster</NUI_CloneReserve>
+  <NUI_CloneHelp>Shadow Clone: 30 chakra each, max 5. Multi Shadow Clone: 20 each, max 15. Clones protect allies. Cast again to dismiss.</NUI_CloneHelp>
+  <NUI_ResetTab>Reset this category</NUI_ResetTab>
+  <NUI_Overview>Overview</NUI_Overview>
+  <NUI_Natures>Chakra Natures</NUI_Natures>
+  <NUI_Techniques>Techniques</NUI_Techniques>
+  <NUI_ChakraValue>Chakra  {0:0.#} / {1:0.#}</NUI_ChakraValue>
+  <NUI_ChakraTraining>Chakra trained today: {0:0.#} · Daily recovery: {1:0.#}</NUI_ChakraTraining>
+  <NUI_NaturalValue>Natural energy  {0:0.#} / {1:0.#}</NUI_NaturalValue>
+  <NUI_StaminaValue>Stamina  {0:0.#} / {1:0.#}</NUI_StaminaValue>
+  <NUI_NoChakra>No chakra · Taijutsu and Eight Gates available</NUI_NoChakra>
+  <NUI_NoNature>No chakra nature</NUI_NoNature>
+  <NUI_Skills>Ninjutsu {0}  ·  Knowledge {1}</NUI_Skills>
+  <NUI_LearnGrade>Highest learnable rank: {0}</NUI_LearnGrade>
+  <NUI_NextGrade>Next grade {0}: Ninjutsu {1} / Knowledge {2}</NUI_NextGrade>
+  <NUI_Learning>Learning Requirements</NUI_Learning>
+  <NUI_LearningHelp>Ninjutsu and genjutsu pair their own attribute with Knowledge. Rank thresholds: D 0/0, C 4/2, B 8/4, A 12/7, S 16/10. Elemental arts require the matching chakra nature. Taijutsu pairs Taijutsu with Strength or Speed.</NUI_LearningHelp>
+  <NUI_MainNature>Primary affinity: {0}</NUI_MainNature>
+  <NUI_KnownNatures>Known natures: {0}</NUI_KnownNatures>
+  <NUI_NatureHelp>Innate affinity is permanent. Select the pawn and right-click a chakra training spot to study another nature or increase chakra capacity.</NUI_NatureHelp>
+  <NUI_Gates>Eight Gates</NUI_Gates>
+  <NUI_GateInactive>Inactive · See Taijutsu &amp; Gates for availability</NUI_GateInactive>
+  <NUI_GateActive>Active: Gate {0} · {1:0.#} stamina per second</NUI_GateActive>
+  <NUI_HoverHelp>Hover for rules and effects. Search known abilities on the Techniques tab.</NUI_HoverHelp>
+  <NUI_NatureTraining>Training focus: {0}</NUI_NatureTraining>
+  <NUI_CapacityOnly>Chakra capacity</NUI_CapacityOnly>
+  <NUI_Primary>Primary</NUI_Primary>
+  <NUI_Innate>Innate</NUI_Innate>
+  <NUI_Acquired>Acquired</NUI_Acquired>
+  <NUI_NatureNeed>Requires Ninjutsu {0}</NUI_NatureNeed>
+  <NUI_Practice>Nature practice {0:0}%</NUI_Practice>
+  <NUI_Study>Study progress {0:0}%</NUI_Study>
+  <NUI_NatureStats>Chakra cost ×{0:0.##}; power ×{1:0.##}</NUI_NatureStats>
+  <NUI_CounterChain>Counters: Fire → Wind → Lightning → Earth → Water → Fire</NUI_CounterChain>
+  <NUI_BodyTraining>Taijutsu trained today {0:0.#} · Focus: {1}</NUI_BodyTraining>
+  <NUI_Strength>Strength</NUI_Strength>
+  <NUI_Agility>Agility</NUI_Agility>
+  <NUI_Endurance>Endurance</NUI_Endurance>
+  <NUI_BodyBonus>Taijutsu Bonuses</NUI_BodyBonus>
+  <NUI_BodyStats>Melee damage ×{0:0.##}  ·  Attack speed ×{1:0.##}
+Move speed ×{2:0.##}  ·  Dodge +{3:0.#} percentage points</NUI_BodyStats>
+  <NUI_BodyHelp>Train Tai, Riki and Soku at a Taijutsu spot. Click the stamina bar to allocate training. Ordinary melee uses no stamina.</NUI_BodyHelp>
+  <NUI_Unlocked>Unlocked</NUI_Unlocked>
+  <NUI_GateTable>Gates · Learn first, then open using current stamina</NUI_GateTable>
+  <NUI_GateNumber>Gate {0}</NUI_GateNumber>
+  <NUI_GateThreshold>Requires {0:0} stamina</NUI_GateThreshold>
+  <NUI_Active>Active</NUI_Active>
+  <NUI_Available>Available</NUI_Available>
+  <NUI_NotEnough>Insufficient stamina</NUI_NotEnough>
+  <NUI_GateCosts>Opening costs {0:0.#} stamina; upkeep costs {1:0.#} per second.</NUI_GateCosts>
+  <NUI_DeathGate>The Eighth Gate cannot be closed. Morning Peacock, Daytime Tiger, Evening Elephant, and Night Guy require their respective gates.</NUI_DeathGate>
+  <NUI_Search>Search techniques…</NUI_Search>
+  <NUI_NoTechniques>No matching techniques.</NUI_NoTechniques>
+  <NUI_GrowthEffect>Mastery effect:</NUI_GrowthEffect>
+  <NUI_ChargeGrowth>Shorter hand-seal time.</NUI_ChargeGrowth>
+  <NUI_DurationGrowth>Control duration ×{0:0.##}</NUI_DurationGrowth>
+  <NUI_HealGrowth>Treats {0} wounds</NUI_HealGrowth>
+  <NUI_SageGrowth>Natural energy intake ×{0:0.##}</NUI_SageGrowth>
+  <NUI_DistanceGrowth>Longer teleport distance.</NUI_DistanceGrowth>
+  <NUI_AttackGrowth>Increases power, range, and area. Contact techniques remain melee attacks.</NUI_AttackGrowth>
+  <NUI_StaminaCost>Stamina {0:0.#}</NUI_StaminaCost>
+  <NUI_ChakraCost>Chakra {0:0.#}</NUI_ChakraCost>
+  <NUI_Range>Range {0:0.#} cells</NUI_Range>
+  <NUI_Power>Power ×{0:0.##}</NUI_Power>
+  <NUI_Charge>Seals {0:0.#}s</NUI_Charge>
+  <NUI_Cooldown>Cooldown {0:0.#}s</NUI_Cooldown>
+  <NUI_SpecialAbility>Special ability · Hover for effects</NUI_SpecialAbility>
+  <NUI_BodyCharge>Windup {0:0.#}s</NUI_BodyCharge>
+  <NUI_EyeOverlay>Show ocular technique eyes</NUI_EyeOverlay>
+  <NUI_EyeOverlayHelp>Facial Animation: draw the technique inside the race's existing iris, preserving its shape, placement and blinking. Other humanoids use their own eye anchors.</NUI_EyeOverlayHelp>
+  <NUI_Tactics>Combat tactics</NUI_Tactics>
+  <NUI_AttributeNin>Ninjutsu  {0}</NUI_AttributeNin>
+  <NUI_AttributeTai>Taijutsu  {0}</NUI_AttributeTai>
+  <NUI_AttributeGen>Genjutsu  {0}</NUI_AttributeGen>
+  <NUI_AttributeKen>Knowledge  {0}</NUI_AttributeKen>
+  <NUI_AttributeRiki>Strength  {0}</NUI_AttributeRiki>
+  <NUI_AttributeSoku>Speed  {0}</NUI_AttributeSoku>
+  <NUI_AttributeSei>Chakra  {0}</NUI_AttributeSei>
+  <NUI_AttributeIn>Seals  {0}</NUI_AttributeIn>
+  <NUI_AttributeGenHelp>Strengthens and extends basic genjutsu, reduces incoming genjutsu effects, and speeds up Genjutsu Release. Train at a chakra practice spot or with a mentor.</NUI_AttributeGenHelp>
+  <NUI_AttributeKenHelp>Represents ninja knowledge and comprehension. Allocate Knowledge in the daily plan, then practice at a chakra training spot or with a mentor.</NUI_AttributeKenHelp>
+  <NUI_GenjutsuRequirement>Requires Knowledge {0} and Genjutsu {1}. Current: Knowledge {2}, Genjutsu {3}.</NUI_GenjutsuRequirement>
+  <NUI_NinjutsuRequirement>Requires Knowledge {0} and Ninjutsu {1}. Current: Knowledge {2}, Ninjutsu {3}.</NUI_NinjutsuRequirement>
+  <NUI_NatureRequirement>Requires an unlocked {0} chakra nature.</NUI_NatureRequirement>
+  <NUI_BodyStrengthRequirement>Taijutsu {0}, Strength {1} (current {2:0.##}/{3:0.##})</NUI_BodyStrengthRequirement>
+  <NUI_BodySpeedRequirement>Taijutsu {0}, Speed {1} (current {2:0.##}/{3:0.##})</NUI_BodySpeedRequirement>
+  <NUI_AttributeTrainingTotal>Training total {0:0.##} ({1} points per level, display capped at {2})</NUI_AttributeTrainingTotal>
+  <NUI_AttributeBeyondCap>Training past cap +{0:0.##} points. Some bonuses continue to improve.</NUI_AttributeBeyondCap>
+  <NUI_AttributeKnowledgeCapped>Knowledge has reached its training cap.</NUI_AttributeKnowledgeCapped>
+  <NUI_AttributeUnavailable>This pawn cannot train this attribute.</NUI_AttributeUnavailable>
+  <NUI_AttributeCurrentEffects>Current bonuses</NUI_AttributeCurrentEffects>
+  <NUI_AttributeNinjutsuGeneral>Applicable ninjutsu · Power +{0:0.##}% · Range +{1:0.##}% (bonus caps at Ninjutsu 20)</NUI_AttributeNinjutsuGeneral>
+  <NUI_AttributeNinjutsuNeutral>Extra multiplier for non-elemental attacks · Power +{0:0.##}% · Range +{1:0.##}%</NUI_AttributeNinjutsuNeutral>
+  <NUI_AttributeNinjutsuNature>{0} mastery · Power +{1:0.##}% · Range +{2:0.##}% · Armor penetration +{3:0.##} pp</NUI_AttributeNinjutsuNature>
+  <NUI_AttributeTaijutsuEffects>Stamina capacity +{0:0.##} · Melee and taijutsu damage +{1:0.##}%
+Applicable armor penetration +{2:0.##} pp
+Stamina cost −{3:0.##}% · Stamina recovery +{4:0.##}%</NUI_AttributeTaijutsuEffects>
+  <NUI_AttributeGenjutsuEffects>Basic genjutsu strength and duration +{0:0.##}% against Genjutsu 0
+Incoming basic genjutsu strength and duration −{1:0.##}%
+Genjutsu Release charge time −{2:0.##}%</NUI_AttributeGenjutsuEffects>
+  <NUI_AttributeKnowledgeEffects>Ninjutsu and genjutsu learning uses Knowledge {0}
+Gentle Tailed Beast Transfer success +{1:0.##} pp</NUI_AttributeKnowledgeEffects>
+  <NUI_AttributeStrengthEffects>Stamina capacity +{0:0.##} · Melee and taijutsu damage +{1:0.##}%</NUI_AttributeStrengthEffects>
+  <NUI_AttributeSpeedEffects>Stamina capacity +{0:0.##}
+Move speed +{1:0.##}% · Melee attack speed +{2:0.##}%</NUI_AttributeSpeedEffects>
+  <NUI_AttributeCapacityEffects>Base chakra capacity +{0:0.##}
+Applicable chakra cost −{1:0.##}%
+Chakra exhaustion recovery +{2:0.##}% · Overdraw recoil −{3:0.##}%</NUI_AttributeCapacityEffects>
+  <NUI_AttributeSealEffects>Applicable hand-sign time −{0:0.##}% · Cooldown −{1:0.##}%
+Damage interruption chance −{2:0.##}% (relative)</NUI_AttributeSealEffects>
+</LanguageData>

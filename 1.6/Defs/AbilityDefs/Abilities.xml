@@ -1,0 +1,976 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>SC_InsightMode</defName>
+    <label>洞察模式</label>
+    <description>集中瞳力驱动三勾玉写轮眼，在短时间内大幅提高瞄准、命中、闪避和移动能力。装备两只成熟写轮眼时会自动强化。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/SharinganInsight</iconPath>
+    <targetRequired>false</targetRequired>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+      <Ability_Duration>45</Ability_Duration>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.25</warmupTime>
+      <range>0</range>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="CompProperties_AbilityGiveHediff">
+        <compClass>SharinganCybernetics.CompAbilityEffect_SharinganSelfHediff</compClass>
+        <hediffDef>SC_InsightModeBuff</hediffDef>
+        <psychic>true</psychic>
+      </li>
+      <li Class="CompProperties_AbilityFleckOnTarget">
+        <fleckDef>PsycastPsychicEffect</fleckDef>
+      </li>
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>SC_InsightModeDual</defName>
+    <label>双眼·洞察模式</label>
+    <description>两只成熟写轮眼同步运转，获得更强、更持久的战斗预判能力。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/SharinganInsight</iconPath>
+    <targetRequired>false</targetRequired>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+      <Ability_Duration>60</Ability_Duration>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.25</warmupTime>
+      <range>0</range>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="CompProperties_AbilityGiveHediff">
+        <compClass>SharinganCybernetics.CompAbilityEffect_SharinganSelfHediff</compClass>
+        <hediffDef>SC_InsightModeDualBuff</hediffDef>
+        <psychic>true</psychic>
+      </li>
+      <li Class="CompProperties_AbilityFleckOnTarget">
+        <fleckDef>PsycastPsychicEffect</fleckDef>
+      </li>
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>SC_SharinganGenjutsu</defName>
+    <label>写轮眼幻术</label>
+    <description>通过目光向目标施加精神干扰，使其短暂失去行动能力。装备两只成熟写轮眼时效果更强。 对尾兽需要万花筒或更高等级写轮眼，成功后可暂时控制100秒。 对友好或中立派系的成员及其动物使用属于敌对施法，控制生效前对原派系结算，基础好感损失 15 点，实际数值遵循原版外交修正。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/SharinganInsight</iconPath>
+    <writeCombatLog>true</writeCombatLog>
+    <hostile>true</hostile>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+      <Ability_Duration>5</Ability_Duration>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.5</warmupTime>
+      <range>20.9</range>
+      <targetParams>
+        <canTargetAnimals>true</canTargetAnimals>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="CompProperties_AbilityEffectWithDuration">
+        <compClass>SharinganCybernetics.CompAbilityEffect_GrowingGenjutsu</compClass>
+        <durationMultiplier>PsychicSensitivity</durationMultiplier>
+        <psychic>true</psychic>
+        <goodwillImpact>-15</goodwillImpact>
+        <clamorType>Ability</clamorType>
+        <clamorRadius>10</clamorRadius>
+      </li>
+      <li Class="CompProperties_AbilityFleckOnTarget">
+        <fleckDef>PsycastPsychicEffect</fleckDef>
+      </li>
+      <li Class="NinjutsuSystem.CompProperties_TailedBeastGenjutsuGate" />
+      <li Class="SharinganCybernetics.CompProperties_OcularControlGate" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>SC_SharinganGenjutsuDual</defName>
+    <label>双眼·写轮眼幻术</label>
+    <description>双眼写轮眼共同压制目标意识，使其陷入更持久的精神停滞。 对尾兽需要万花筒或更高等级写轮眼，成功后可暂时控制100秒。 对友好或中立派系的成员及其动物使用属于敌对施法，控制生效前对原派系结算，基础好感损失 15 点，实际数值遵循原版外交修正。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/SharinganInsight</iconPath>
+    <writeCombatLog>true</writeCombatLog>
+    <hostile>true</hostile>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+      <Ability_Duration>8</Ability_Duration>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.4</warmupTime>
+      <range>24.9</range>
+      <targetParams>
+        <canTargetAnimals>true</canTargetAnimals>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="CompProperties_AbilityEffectWithDuration">
+        <compClass>SharinganCybernetics.CompAbilityEffect_GrowingGenjutsu</compClass>
+        <durationMultiplier>PsychicSensitivity</durationMultiplier>
+        <psychic>true</psychic>
+        <goodwillImpact>-15</goodwillImpact>
+        <clamorType>Ability</clamorType>
+        <clamorRadius>10</clamorRadius>
+      </li>
+      <li Class="CompProperties_AbilityFleckOnTarget">
+        <fleckDef>PsycastPsychicEffect</fleckDef>
+      </li>
+      <li Class="NinjutsuSystem.CompProperties_TailedBeastGenjutsuGate" />
+      <li Class="SharinganCybernetics.CompProperties_OcularControlGate" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>SC_HypnosisEye</defName>
+    <label>催眠眼</label>
+    <description>以三勾玉写轮眼篡改敌人的判断，使其暂时加入己方并接受玩家控制。效果结束后恢复原阵营。 对尾兽需要万花筒或更高等级写轮眼，成功后可暂时控制100秒。 对友好或中立派系的成员及其动物使用属于敌对施法，控制生效前对原派系结算，基础好感损失 75 点，实际数值遵循原版外交修正。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/SharinganInsight</iconPath>
+    <writeCombatLog>true</writeCombatLog>
+    <hostile>true</hostile>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+      <Ability_Duration>25</Ability_Duration>
+    </statBases>
+    <verbProperties>
+      <warmupTime>1</warmupTime>
+      <range>15.9</range>
+      <targetParams>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetMechs>false</canTargetMechs>
+        <neverTargetIncapacitated>true</neverTargetIncapacitated>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="SharinganCybernetics.CompProperties_SharinganHypnosis">
+        <hediffDef>SC_HypnosisControlled</hediffDef>
+        <durationTicks>1500</durationTicks>
+        <goodwillImpact>-75</goodwillImpact>
+        <clamorType>Ability</clamorType>
+        <clamorRadius>10</clamorRadius>
+      </li>
+      <li Class="CompProperties_AbilityFleckOnTarget">
+        <fleckDef>PsycastPsychicEffect</fleckDef>
+      </li>
+      <li Class="NinjutsuSystem.CompProperties_TailedBeastGenjutsuGate" />
+      <li Class="SharinganCybernetics.CompProperties_OcularControlGate" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>SC_HypnosisEyeDual</defName>
+    <label>双眼·催眠眼</label>
+    <description>双眼写轮眼施加强力催眠，使敌人更长时间加入己方并接受玩家控制。效果结束后恢复原阵营。 对尾兽需要万花筒或更高等级写轮眼，成功后可暂时控制100秒。 对友好或中立派系的成员及其动物使用属于敌对施法，控制生效前对原派系结算，基础好感损失 75 点，实际数值遵循原版外交修正。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/SharinganInsight</iconPath>
+    <writeCombatLog>true</writeCombatLog>
+    <hostile>true</hostile>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+      <Ability_Duration>40</Ability_Duration>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.8</warmupTime>
+      <range>19.9</range>
+      <targetParams>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetMechs>false</canTargetMechs>
+        <neverTargetIncapacitated>true</neverTargetIncapacitated>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="SharinganCybernetics.CompProperties_SharinganHypnosis">
+        <hediffDef>SC_HypnosisControlled</hediffDef>
+        <durationTicks>2400</durationTicks>
+        <goodwillImpact>-75</goodwillImpact>
+        <clamorType>Ability</clamorType>
+        <clamorRadius>10</clamorRadius>
+      </li>
+      <li Class="CompProperties_AbilityFleckOnTarget">
+        <fleckDef>PsycastPsychicEffect</fleckDef>
+      </li>
+      <li Class="NinjutsuSystem.CompProperties_TailedBeastGenjutsuGate" />
+      <li Class="SharinganCybernetics.CompProperties_OcularControlGate" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>SC_Kotoamatsukami</defName>
+    <label>别天神</label>
+    <description>永久使敌人加入殖民地。每只拥有别天神的眼睛独立冷却 10 天，双眼可用两次。对尾兽控制 100 秒。 对友好或中立派系的成员及其动物使用属于敌对施法，控制生效前对原派系结算，基础好感损失 75 点，实际数值遵循原版外交修正。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/Mangekyo</iconPath>
+    <writeCombatLog>true</writeCombatLog>
+    <hostile>true</hostile>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>2</warmupTime>
+      <range>15.9</range>
+      <targetParams>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetMechs>false</canTargetMechs>
+        <neverTargetIncapacitated>true</neverTargetIncapacitated>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="SharinganCybernetics.CompProperties_Kotoamatsukami">
+        <goodwillImpact>-75</goodwillImpact>
+        <clamorType>Ability</clamorType>
+        <clamorRadius>10</clamorRadius>
+      </li>
+      <li Class="CompProperties_AbilityFleckOnTarget">
+        <fleckDef>PsycastPsychicEffect</fleckDef>
+      </li>
+      <li Class="NinjutsuSystem.CompProperties_TailedBeastGenjutsuGate" />
+      <li Class="SharinganCybernetics.CompProperties_OcularControlGate" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>SC_Tsukuyomi</defName>
+    <label>月读</label>
+    <description>按心灵敏感度使目标精神崩溃、倒地或迟滞。万花筒及以上可控制尾兽 100 秒。 对友好或中立派系的成员及其动物使用属于敌对施法，控制生效前对原派系结算，基础好感损失 75 点，实际数值遵循原版外交修正。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/Mangekyo</iconPath>
+    <writeCombatLog>true</writeCombatLog>
+    <hostile>true</hostile>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>19.9</range>
+      <targetParams>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetMechs>false</canTargetMechs>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="SharinganCybernetics.CompProperties_Tsukuyomi">
+        <goodwillImpact>-75</goodwillImpact>
+        <clamorType>Ability</clamorType>
+        <clamorRadius>10</clamorRadius>
+      </li>
+      <li Class="CompProperties_AbilityFleckOnTarget">
+        <fleckDef>PsycastPsychicEffect</fleckDef>
+      </li>
+      <li Class="NinjutsuSystem.CompProperties_TailedBeastGenjutsuGate" />
+      <li Class="SharinganCybernetics.CompProperties_OcularControlGate" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>SC_KamuiIntangibility</defName>
+    <label>神威·虚化</label>
+    <description>将自身肉体转入异空间，虚化最多持续 5 分钟（正常速度），可提前解除。每游戏小时耗 10 瞳力，耗尽时立即解除。虚化期间免疫直接伤害。每次发动会消耗万花筒视力。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/Mangekyo</iconPath>
+    <targetRequired>false</targetRequired>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>0</range>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="SharinganCybernetics.CompProperties_KamuiIntangibility">
+        <hediffDef>SC_KamuiIntangible</hediffDef>
+        <durationTicks>18000</durationTicks>
+      </li>
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>SC_KamuiWarp</defName>
+    <label>神威·空间扭曲</label>
+    <description>远程扭曲生物所在空间，造成无视大部分护甲的严重撕裂伤害。 对友好或中立派系的成员和动物使用视为敌对攻击，按伤害结算好感损失。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/Mangekyo</iconPath>
+    <writeCombatLog>true</writeCombatLog>
+    <hostile>true</hostile>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>1.2</warmupTime>
+      <range>29.9</range>
+      <targetParams>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetMechs>true</canTargetMechs>
+        <canTargetItems>false</canTargetItems>
+        <canTargetBuildings>false</canTargetBuildings>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="SharinganCybernetics.CompProperties_KamuiWarp" />
+      <li Class="CompProperties_AbilityFleckOnTarget">
+        <fleckDef>PsycastPsychicEffect</fleckDef>
+      </li>
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>SC_KamuiTransport</defName>
+    <label>神威·传送</label>
+    <description>对自己使用可往返神威空间。对生物、遗体、物品使用可单独传入或传出，出口在进入神威前的位置附近。 成功将友好或中立派系的成员或商队动物传入异空间，视为攻击原派系，基础好感损失75点。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/Mangekyo</iconPath>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.7</warmupTime>
+      <range>19.9</range>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetMechs>true</canTargetMechs>
+        <canTargetItems>true</canTargetItems>
+        <canTargetCorpses>true</canTargetCorpses>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="SharinganCybernetics.CompProperties_KamuiTransport" />
+      <li Class="CompProperties_AbilityFleckOnTarget">
+        <fleckDef>PsycastPsychicEffect</fleckDef>
+      </li>
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>SC_KamuiRelease</defName>
+    <label>神威·释放物体</label>
+    <description>将保存在神威异空间中的全部人物、动物和物品放回指定位置。清空异空间后此按钮自动消失。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/Mangekyo</iconPath>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.2</warmupTime>
+      <range>19.9</range>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="SharinganCybernetics.CompProperties_KamuiRelease" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>SC_Amaterasu</defName>
+    <label>天照</label>
+    <description>在目标本体上生成持续追踪的黑炎。黑炎不会点燃周围环境；每秒扣除目标最大耐久的4%，并持续灼烧目标及其尸体，直到耐久完全耗尽或离开地图。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/Mangekyo</iconPath>
+    <writeCombatLog>true</writeCombatLog>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>1</warmupTime>
+      <range>24.9</range>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetMechs>true</canTargetMechs>
+        <canTargetItems>true</canTargetItems>
+        <canTargetBuildings>true</canTargetBuildings>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="SharinganCybernetics.CompProperties_Amaterasu" />
+      <li Class="CompProperties_AbilityFleckOnTarget">
+        <fleckDef>PsycastPsychicEffect</fleckDef>
+      </li>
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>SC_Izanagi</defName>
+    <label>伊邪那岐</label>
+    <description>持有已觉醒伊邪那岐且可用的眼睛时，死亡可按设定概率自动发动。复活成功后优先消耗一只备用眼，否则使提供伊邪那岐的眼睛永久失明。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/Mangekyo</iconPath>
+    <targetRequired>false</targetRequired>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>0</range>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="SharinganCybernetics.CompProperties_Izanagi">
+        <hediffDef>SC_IzanagiActive</hediffDef>
+        <durationTicks>2500</durationTicks>
+      </li>
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>SC_Susanoo</defName>
+    <label>须佐能乎</label>
+    <description>紫色火焰先包裹施术者，再膨胀并变形成所选须佐能乎的轮廓，最后凝实。每个形态独立播放约2.5至4.5秒，不重播较低阶段。觉醒后第0/2/10/16/23/30天解锁六阶段；切换不会修复受损护盾。</description>
+    <level>0</level>
+    <iconPath>Things/Pawn/Susanoo/SusanooPerfect</iconPath>
+    <targetRequired>false</targetRequired>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>1</warmupTime>
+      <range>0</range>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="SharinganCybernetics.CompProperties_Susanoo">
+        <hediffDef>SC_SusanooActive</hediffDef>
+      </li>
+    </comps>
+  </AbilityDef>
+  <AbilityGroupDef MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>SC_ShriRaSharedCooldown</defName>
+    <cooldownTicks>300</cooldownTicks>
+  </AbilityGroupDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>SC_ShriRaTensei</defName>
+    <label>神罗天征</label>
+    <description>以施术者释放时的位置为起点，朝目标方向发射扩散斥力波。攻击推进距离由24格扩大至48格，波宽同步翻倍，沿途弹开敌人、物体与弹射物。冲击波超过攻击边缘后仍继续向外推进约24格，并在1.5秒内减速、逐渐消散。不消耗精神力和心灵熵。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/Rinnegan</iconPath>
+    <groupDef>SC_ShriRaSharedCooldown</groupDef>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>49.8</range>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="SharinganCybernetics.CompProperties_ShriRaTensei" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>SC_SuperShinraTensei</defName>
+    <label>超神罗天征</label>
+    <description>原地吟唱10秒，随后以自身为中心释放向外扩散的巨大斥力波。50格内保持完整威力，之后逐渐衰减至60格；冲击波摧毁大部分人造建筑，击退并伤害经过的生物，同时卷起大量扬尘。吟唱期间不能移动，移动、倒地或失去轮回眼会打断施术。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/Rinnegan</iconPath>
+    <targetRequired>false</targetRequired>
+    <cooldownTicksRange>6000</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0</warmupTime>
+      <range>0</range>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="SharinganCybernetics.CompProperties_SuperShinraTensei" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>SC_ShriRaGuard</defName>
+    <label>神罗天征·自动防御</label>
+    <description>开关受击反应。敌对弹射物即将命中或敌人真正发动近战攻击时，以自身为中心自动释放半径4.5格的小型神罗天征。触发后维持1.5秒防御窗口以拦截连发攻击，并进入共用5秒冷却。敌人仅仅靠近不会触发。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/Rinnegan</iconPath>
+    <targetRequired>false</targetRequired>
+    <groupDef>SC_ShriRaSharedCooldown</groupDef>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>0</range>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="SharinganCybernetics.CompProperties_ShriRaGuard">
+        <hediffDef>SC_ShriRaGuardActive</hediffDef>
+      </li>
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>SC_BanshoTenin</defName>
+    <label>万象天引</label>
+    <description>先选择目标A，再选择终点B，将A强行拉向B。B可以是施术者、其他目标、物体或墙壁；撞击墙壁会造成伤害。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/Rinnegan</iconPath>
+    <cooldownTicksRange>300</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.2</warmupTime>
+      <range>29.9</range>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetHumans>true</canTargetHumans>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetMechs>true</canTargetMechs>
+        <canTargetItems>true</canTargetItems>
+        <canTargetBuildings>true</canTargetBuildings>
+        <mapObjectTargetsMustBeAutoAttackable>false</mapObjectTargetsMustBeAutoAttackable>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="SharinganCybernetics.CompProperties_BanshoTenin" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>SC_ChibakuTensei</defName>
+    <label>地爆天星</label>
+    <description>发射引力核心，吸入 16、24 或 32 格内的敌人和地表物体。约 20 秒成球。解除后坠地造成范围碾压，随后释放被吸入的目标。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/Rinnegan</iconPath>
+    <cooldownTicksRange>90000</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>3</warmupTime>
+      <range>34.9</range>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="SharinganCybernetics.CompProperties_ChibakuTensei" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>SC_Amenotejikara</defName>
+    <label>天手力</label>
+    <description>瞬间交换自身与视线内一个人或物体的位置。只有由继承天照的永恒万花筒进化出的轮回眼可以使用。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/Rinnegan</iconPath>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.05</warmupTime>
+      <range>29.9</range>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetItems>true</canTargetItems>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="SharinganCybernetics.CompProperties_Amenotejikara" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>SC_RinneTensei</defName>
+    <label>轮回天生之术</label>
+    <description>选择地点后复活范围内数名死者，人数越多消耗越高；一次复活20人会令施术者死亡。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/Rinnegan</iconPath>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>1</warmupTime>
+      <range>29.9</range>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="SharinganCybernetics.CompProperties_RinneTensei" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>SC_NingendoSoulExtract</defName>
+    <label>人间道·灵魂抽取</label>
+    <description>近身夺取目标最擅长技能的经验，或击倒目标。关闭留活口后，抽取灵魂会致死。机械体免疫。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/Rinnegan</iconPath>
+    <cooldownTicksRange>300</cooldownTicksRange>
+    <writeCombatLog>true</writeCombatLog>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>1.2</warmupTime>
+      <range>2.9</range>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetHumans>true</canTargetHumans>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetMechs>false</canTargetMechs>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="SharinganCybernetics.CompProperties_NingendoSoulExtract" />
+      <li Class="CompProperties_AbilityFleckOnTarget">
+        <fleckDef>PsycastPsychicEffect</fleckDef>
+      </li>
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>SC_WoodReleaseForest</defName>
+    <label>木遁·树界降诞</label>
+    <description>水与土结合的木遁血继限界。消耗最大查克拉的50%，随本术等级降低费用并增加范围。在合法土壤上逐渐形成真实树木和控制区域；不能覆盖建筑或重要物品。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/Mokuton/SC_WoodReleaseForest</iconPath>
+    <cooldownTicksRange>300</cooldownTicksRange>
+    <writeCombatLog>false</writeCombatLog>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>1.5</warmupTime>
+      <range>24.9</range>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="SharinganCybernetics.CompProperties_WoodReleaseForest" />
+      <li Class="CompProperties_AbilityFleckOnTarget">
+        <fleckDef>PsycastPsychicEffect</fleckDef>
+      </li>
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>SC_WoodClone</defName>
+    <label>木遁·木分身之术</label>
+    <description>每个木分身消耗最大查克拉的20%，随本术等级降低。复制外貌、基础工作技能和允许继承的术式。己方木分身可正常社交，并依模组设置参与日常工作。木分身无法恋爱、结婚或生育。分身有独立耐久和持续时间。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/Mokuton/SC_WoodClone</iconPath>
+    <cooldownTicksRange>300</cooldownTicksRange>
+    <targetRequired>false</targetRequired>
+    <writeCombatLog>false</writeCombatLog>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>1.5</warmupTime>
+      <range>0</range>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="SharinganCybernetics.CompProperties_WoodClone" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>SC_Asakujaku</defName>
+    <label>朝孔雀</label>
+    <abilityClass>Ability</abilityClass>
+    <description>第六门·景门奥义。连续释放十轮火焰弹，每轮十发；每发落地造成一格火焰爆炸并点燃地面。无累计解锁、施放次数和静养限制，仅需开启对应门数，按体力维持八门状态。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/PhoenixFire</iconPath>
+    <cooldownTicksRange>900</cooldownTicksRange>
+    <writeCombatLog>true</writeCombatLog>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <warmupTime>0.5</warmupTime>
+      <range>25.8</range>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetHumans>true</canTargetHumans>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetMechs>true</canTargetMechs>
+        <canTargetBuildings>true</canTargetBuildings>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetItems>true</canTargetItems>
+        <canTargetSubhumans>true</canTargetSubhumans>
+        <canTargetEntities>true</canTargetEntities>
+        <canTargetPlants>true</canTargetPlants>
+        <canTargetCorpses>true</canTargetCorpses>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="SharinganCybernetics.CompProperties_Asakujaku">
+        <channelHediff>SC_AsakujakuChannel</channelHediff>
+      </li>
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>SC_Hirudora</defName>
+    <label>昼虎</label>
+    <abilityClass>Ability</abilityClass>
+    <description>第七门·惊门奥义。压缩空气波带着厚重扬尘向前推进，并推动沿途生物；抵达目标引发半径15格爆炸，再向目标后方扩散二十四格，造成衍射冲击伤害。无累计解锁、施放次数和静养限制，仅需开启对应门数，按体力维持八门状态。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/WindPressure</iconPath>
+    <cooldownTicksRange>1500</cooldownTicksRange>
+    <writeCombatLog>true</writeCombatLog>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <warmupTime>1</warmupTime>
+      <range>37.8</range>
+      <requireLineOfSight>false</requireLineOfSight>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetHumans>true</canTargetHumans>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetMechs>true</canTargetMechs>
+        <canTargetBuildings>true</canTargetBuildings>
+        <canTargetItems>true</canTargetItems>
+        <canTargetSubhumans>true</canTargetSubhumans>
+        <canTargetEntities>true</canTargetEntities>
+        <canTargetPlants>true</canTargetPlants>
+        <canTargetCorpses>true</canTargetCorpses>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="CompProperties_AbilityEffect">
+        <compClass>SharinganCybernetics.CompAbilityEffect_Hirudora</compClass>
+      </li>
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>SC_Sekizo</defName>
+    <label>夕象</label>
+    <abilityClass>Ability</abilityClass>
+    <description>死门奥义。换位连续打出五道空气炮，伤害逐击递增。每击间隔 1 秒。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/WindPressure</iconPath>
+    <cooldownTicksRange>2400</cooldownTicksRange>
+    <writeCombatLog>true</writeCombatLog>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <warmupTime>0.8</warmupTime>
+      <range>24.9</range>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetHumans>true</canTargetHumans>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetMechs>true</canTargetMechs>
+        <canTargetBuildings>true</canTargetBuildings>
+        <canTargetItems>true</canTargetItems>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetSubhumans>true</canTargetSubhumans>
+        <canTargetEntities>true</canTargetEntities>
+        <canTargetPlants>true</canTargetPlants>
+        <canTargetCorpses>true</canTargetCorpses>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="CompProperties_AbilityEffect">
+        <compClass>SharinganCybernetics.CompAbilityEffect_Sekizo</compClass>
+      </li>
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>SC_NightGuy</defName>
+    <label>夜凯</label>
+    <abilityClass>Ability</abilityClass>
+    <description>死门奥义。蓄力约 3 秒后裹着红色蒸汽冲锋，终点爆发冲击波。中心伤害最高，可波及 20 格。施放后双腿重创。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/EightGates</iconPath>
+    <cooldownTicksRange>5400</cooldownTicksRange>
+    <writeCombatLog>true</writeCombatLog>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <warmupTime>0.5</warmupTime>
+      <range>179.9</range>
+      <requireLineOfSight>false</requireLineOfSight>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetHumans>true</canTargetHumans>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetMechs>true</canTargetMechs>
+        <canTargetBuildings>true</canTargetBuildings>
+        <canTargetItems>true</canTargetItems>
+        <canTargetSubhumans>true</canTargetSubhumans>
+        <canTargetEntities>true</canTargetEntities>
+        <canTargetPlants>true</canTargetPlants>
+        <canTargetCorpses>true</canTargetCorpses>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="CompProperties_AbilityEffect">
+        <compClass>SharinganCybernetics.CompAbilityEffect_NightGuy</compClass>
+      </li>
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>SC_FlyingRaijinMark</defName>
+    <label>飞雷神·近身刻式</label>
+    <description>可直接选择远处地面或生物。角色会自动走到目标身旁，近身刻写永久飞雷神术式。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/FlyingRaijin</iconPath>
+    <writeCombatLog>false</writeCombatLog>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.8</warmupTime>
+      <range>1.42</range>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetHumans>true</canTargetHumans>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetMechs>true</canTargetMechs>
+      </targetParams>
+      <verbClass>Verb_CastAbility</verbClass>
+    </verbProperties>
+    <comps>
+      <li Class="CompProperties_AbilityEffect">
+        <compClass>SharinganCybernetics.CompAbilityEffect_FlyingRaijinMark</compClass>
+      </li>
+    </comps>
+    <abilityClass>Ability</abilityClass>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>SC_FlyingRaijinBlink</defName>
+    <label>飞雷神·瞬移</label>
+    <description>瞬移到同阵营共享的飞雷神标记。瞬发、无冷却，可在其他忍术结印中使用。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/FlyingRaijin</iconPath>
+    <writeCombatLog>true</writeCombatLog>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0</warmupTime>
+      <range>179.9</range>
+      <requireLineOfSight>false</requireLineOfSight>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+      </targetParams>
+      <verbClass>Verb_CastAbility</verbClass>
+    </verbProperties>
+    <comps>
+      <li Class="CompProperties_AbilityEffect">
+        <compClass>SharinganCybernetics.CompAbilityEffect_FlyingRaijinBlink</compClass>
+      </li>
+    </comps>
+    <abilityClass>SharinganCybernetics.Ability_RaijinInstant206</abilityClass>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+    <cooldownTicksRange>0</cooldownTicksRange>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>SC_KamuiTravel</defName>
+    <label>神威·空间传送</label>
+    <description>将自身传送至60×60的神威空间，再次使用返回进入前的位置。若原地图已不存在，返回其他仍存在的普通地图。只有具有神威瞳术的人才能自行进出；空间内的生物正常活动、进食和战斗，不能从边缘或远行队离开。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/Mangekyo</iconPath>
+    <targetRequired>false</targetRequired>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.7</warmupTime>
+      <range>0</range>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="SharinganCybernetics.CompProperties_KamuiTravel" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>SC_KamuiPortal</defName>
+    <label>神威·传送门</label>
+    <description>点选24.9格内的空地放置双向神威传送门。在外界放门连接神威友方落点；在空间内放门连接施术者先前的返回位置。已开启时可在神威菜单中直接关闭。普通殖民者可以右键传送门并自行走入。每对门持续消耗约100点瞳力/天，不按两端重复计费；瞳力不足、施术者死亡或失去神威时自动关闭。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/Mangekyo</iconPath>
+    <targetRequired>true</targetRequired>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.5</warmupTime>
+      <range>24.9</range>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetSelf>false</canTargetSelf>
+        <canTargetPawns>false</canTargetPawns>
+        <canTargetItems>false</canTargetItems>
+        <canTargetBuildings>false</canTargetBuildings>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="SharinganCybernetics.CompProperties_KamuiPortal" />
+    </comps>
+  </AbilityDef>
+</Defs>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <SoundDef>
+    <defName>SC_SharinganActivate</defName><context>MapOnly</context><maxSimultaneous>2</maxSimultaneous>
+    <subSounds><li><grains><li Class="AudioGrain_Clip"><clipPath>Abilities/SharinganUser</clipPath></li></grains><volumeRange>22~22</volumeRange></li></subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>SC_MangekyoActivate</defName><context>MapOnly</context><maxSimultaneous>2</maxSimultaneous>
+    <subSounds><li><grains><li Class="AudioGrain_Clip"><clipPath>Abilities/MangekyoUser</clipPath></li></grains><volumeRange>22~22</volumeRange></li></subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>SC_ShinraTenseiSound</defName><context>MapOnly</context><maxSimultaneous>3</maxSimultaneous>
+    <subSounds><li><grains><li Class="AudioGrain_Clip"><clipPath>Abilities/ShinraTenseiUser</clipPath></li></grains><volumeRange>28~28</volumeRange></li></subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>SC_BanshoTeninSound</defName><context>MapOnly</context><maxSimultaneous>2</maxSimultaneous>
+    <subSounds><li><grains><li Class="AudioGrain_Clip"><clipPath>Abilities/BanshoTeninFast</clipPath></li></grains><volumeRange>28~28</volumeRange></li></subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>SC_SusanooActivateSound</defName><context>MapOnly</context><maxSimultaneous>2</maxSimultaneous>
+    <subSounds><li><grains><li Class="AudioGrain_Clip"><clipPath>Abilities/SusanooActivateFast</clipPath></li></grains><volumeRange>24~24</volumeRange></li></subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>SC_FlyingRaijinMarkSound</defName><context>MapOnly</context><maxSimultaneous>3</maxSimultaneous>
+    <subSounds><li><grains><li Class="AudioGrain_Clip"><clipPath>Abilities/FlyingRaijinMark</clipPath></li></grains><volumeRange>28~28</volumeRange></li></subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>SC_FlyingRaijinTeleportSound</defName><context>MapOnly</context><maxSimultaneous>3</maxSimultaneous>
+    <subSounds><li><grains><li Class="AudioGrain_Clip"><clipPath>Abilities/FlyingRaijinTeleport</clipPath></li></grains><volumeRange>28~28</volumeRange></li></subSounds>
+  </SoundDef>
+</Defs>

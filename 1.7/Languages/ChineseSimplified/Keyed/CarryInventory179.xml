@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NCI_Title>随身携带清单</NCI_Title>
+  <NCI_Add>添加物品</NCI_Add>
+  <NCI_AvailableOnly>只显示当前地图或背包里有的物品</NCI_AvailableOnly>
+  <NCI_Added>已添加</NCI_Added>
+  <NCI_Empty>点击“添加物品”，设置随身携带的物品和数量。</NCI_Empty>
+  <NCI_NoResults>没有匹配的物品，可更换搜索词或取消库存筛选。</NCI_NoResults>
+  <NCI_Help>添加后默认携带5个，可在装备页修改；每名小人分别保存。</NCI_Help>
+</LanguageData>

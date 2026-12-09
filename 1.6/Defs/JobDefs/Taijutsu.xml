@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs><JobDef><defName>NS_TaijutsuTraining</defName><driverClass>NinjutsuSystem.JobDriver_TaijutsuTraining</driverClass><reportString>正在进行体术训练。</reportString><joyKind>Gaming_Dexterity</joyKind><casualInterruptible>true</casualInterruptible></JobDef><JobDef><defName>NS_TaijutsuStrike</defName><driverClass>NinjutsuSystem.JobDriver_TaijutsuStrike</driverClass><reportString>正在对TargetA施展体术。</reportString><casualInterruptible>false</casualInterruptible></JobDef></Defs>

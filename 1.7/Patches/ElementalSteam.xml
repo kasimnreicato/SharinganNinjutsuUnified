@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch><Operation Class="PatchOperationAdd"><xpath>Defs/StatDef[defName="ShootingAccuracyPawn"]/postProcessStatFactors</xpath><value><li>NS_SteamAccuracyFactor</li></value></Operation></Patch>

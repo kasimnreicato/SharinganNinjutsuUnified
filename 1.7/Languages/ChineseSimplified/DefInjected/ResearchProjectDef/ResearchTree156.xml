@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NSR_Basics.label>忍者基础训练</NSR_Basics.label>
+  <NSR_Basics.description>解锁查克拉修炼点和木桩体术修炼点。</NSR_Basics.description>
+  <NSR_Commissions.label>忍者委托制度</NSR_Commissions.label>
+  <NSR_Commissions.description>解锁悬赏榜与忍者商队联系。</NSR_Commissions.description>
+  <NSR_ChakraTheory1.label>查克拉理论课程 Ⅰ</NSR_ChakraTheory1.label>
+  <NSR_ChakraTheory1.description>+15%查克拉设施修炼速度。</NSR_ChakraTheory1.description>
+  <NSR_ChakraTheory2.label>查克拉理论课程 Ⅱ</NSR_ChakraTheory2.label>
+  <NSR_ChakraTheory2.description>+30%查克拉设施修炼速度（累计）。</NSR_ChakraTheory2.description>
+  <NSR_ChakraTheory3.label>查克拉理论课程 Ⅲ</NSR_ChakraTheory3.label>
+  <NSR_ChakraTheory3.description>+50%查克拉设施修炼速度（累计）。</NSR_ChakraTheory3.description>
+  <NSR_DeepTraining1.label>查克拉深度修炼 Ⅰ</NSR_DeepTraining1.label>
+  <NSR_DeepTraining1.description>+2点每日查克拉训练额度，需在设施中实际修炼。</NSR_DeepTraining1.description>
+  <NSR_DeepTraining2.label>查克拉深度修炼 Ⅱ</NSR_DeepTraining2.label>
+  <NSR_DeepTraining2.description>+4点每日查克拉训练额度（累计）。</NSR_DeepTraining2.description>
+  <NSR_DeepTraining3.label>查克拉深度修炼 Ⅲ</NSR_DeepTraining3.label>
+  <NSR_DeepTraining3.description>+6点每日查克拉训练额度（累计）。</NSR_DeepTraining3.description>
+  <NSR_Taijutsu1.label>体术课程 Ⅰ</NSR_Taijutsu1.label>
+  <NSR_Taijutsu1.description>木桩训练速度+15%，每日额外体术额度+1。</NSR_Taijutsu1.description>
+  <NSR_Taijutsu2.label>体术课程 Ⅱ</NSR_Taijutsu2.label>
+  <NSR_Taijutsu2.description>木桩训练速度+30%，每日额外体术额度+2（累计）。</NSR_Taijutsu2.description>
+  <NSR_Taijutsu3.label>体术课程 Ⅲ</NSR_Taijutsu3.label>
+  <NSR_Taijutsu3.description>木桩训练速度+50%，每日额外体术额度+3（累计）。</NSR_Taijutsu3.description>
+  <NSR_Medical1.label>查克拉医疗理解</NSR_Medical1.label>
+  <NSR_Medical1.description>医疗理解：掌仙术单个普通伤口治疗量恢复至18；未研究时为9。</NSR_Medical1.description>
+  <NSR_Medical2.label>查克拉医疗精通</NSR_Medical2.label>
+  <NSR_Medical2.description>医疗精通：一次最多治疗三个普通伤口，每处最多18点。</NSR_Medical2.description>
+  <NSR_Medical3.label>查克拉医疗大成</NSR_Medical3.label>
+  <NSR_Medical3.description>医疗大成：一次治愈全部普通伤口，额外消耗与治疗量相关。不再生断肢、不治疗疤痕或疾病。</NSR_Medical3.description>
+  <SC_SharinganCybernetics.label>写轮眼机理解析</SC_SharinganCybernetics.label>
+  <SC_SharinganCybernetics.description>解锁对应等级眼睛的摘取、安装和相关手术；需要实物眼睛与原有个体条件，不能制造眼睛。</SC_SharinganCybernetics.description>
+  <NSR_DoubleTomoe.label>二勾玉写轮眼技术</NSR_DoubleTomoe.label>
+  <NSR_DoubleTomoe.description>解锁对应等级眼睛的摘取、安装和相关手术；需要实物眼睛与原有个体条件，不能制造眼睛。</NSR_DoubleTomoe.description>
+  <NSR_TripleTomoe.label>三勾玉写轮眼技术</NSR_TripleTomoe.label>
+  <NSR_TripleTomoe.description>解锁对应等级眼睛的摘取、安装和相关手术；需要实物眼睛与原有个体条件，不能制造眼睛。</NSR_TripleTomoe.description>
+  <SC_MangekyoCybernetics.label>万花筒眼部架构</SC_MangekyoCybernetics.label>
+  <SC_MangekyoCybernetics.description>解锁对应等级眼睛的摘取、安装和相关手术；需要实物眼睛与原有个体条件，不能制造眼睛。</SC_MangekyoCybernetics.description>
+  <NSR_EternalMangekyo.label>永恒万花筒融合理论</NSR_EternalMangekyo.label>
+  <NSR_EternalMangekyo.description>解锁对应等级眼睛的摘取、安装和相关手术；需要实物眼睛与原有个体条件，不能制造眼睛。</NSR_EternalMangekyo.description>
+  <NSR_Rinnegan.label>轮回眼机理解析</NSR_Rinnegan.label>
+  <NSR_Rinnegan.description>解锁对应等级眼睛的摘取、安装和相关手术；需要实物眼睛与原有个体条件，不能制造眼睛。</NSR_Rinnegan.description>
+  <NSR_OcularCapacity1.label>瞳力储备研究 Ⅰ</NSR_OcularCapacity1.label>
+  <NSR_OcularCapacity1.description>瞳力容量+10%。</NSR_OcularCapacity1.description>
+  <NSR_OcularCapacity2.label>瞳力储备研究 Ⅱ</NSR_OcularCapacity2.label>
+  <NSR_OcularCapacity2.description>瞳力容量+20%（累计）。</NSR_OcularCapacity2.description>
+  <NSR_OcularCapacity3.label>瞳力储备研究 Ⅲ</NSR_OcularCapacity3.label>
+  <NSR_OcularCapacity3.description>瞳力容量+30%（累计）。</NSR_OcularCapacity3.description>
+  <NSR_Bookkeeping1.label>忍者簿记学 Ⅰ</NSR_Bookkeeping1.label>
+  <NSR_Bookkeeping1.description>任务铜钱总赏金+2%（累计），再扣20%工资。押金与俘虏上交不参与。</NSR_Bookkeeping1.description>
+  <NSR_Bookkeeping2.label>忍者簿记学 Ⅱ</NSR_Bookkeeping2.label>
+  <NSR_Bookkeeping2.description>任务铜钱总赏金+4%（累计），再扣20%工资。押金与俘虏上交不参与。</NSR_Bookkeeping2.description>
+  <NSR_Bookkeeping3.label>忍者簿记学 Ⅲ</NSR_Bookkeeping3.label>
+  <NSR_Bookkeeping3.description>任务铜钱总赏金+6%（累计），再扣20%工资。押金与俘虏上交不参与。</NSR_Bookkeeping3.description>
+  <NSR_Bookkeeping4.label>忍者簿记学 Ⅳ</NSR_Bookkeeping4.label>
+  <NSR_Bookkeeping4.description>任务铜钱总赏金+8%（累计），再扣20%工资。押金与俘虏上交不参与。</NSR_Bookkeeping4.description>
+  <NSR_Bookkeeping5.label>忍者簿记学 Ⅴ</NSR_Bookkeeping5.label>
+  <NSR_Bookkeeping5.description>任务铜钱总赏金+10%（累计），再扣20%工资。押金与俘虏上交不参与。</NSR_Bookkeeping5.description>
+  <NSR_Negotiation1.label>交涉术研究 Ⅰ</NSR_Negotiation1.label>
+  <NSR_Negotiation1.description>任务派系好感收益+20%，铜钱购买商品优惠3%。银两汇率不变。</NSR_Negotiation1.description>
+  <NSR_Negotiation2.label>交涉术研究 Ⅱ</NSR_Negotiation2.label>
+  <NSR_Negotiation2.description>任务派系好感收益+40%，铜钱购买商品优惠5%（累计）。银两汇率不变。</NSR_Negotiation2.description>
+  <NSR_Intelligence1.label>情报搜集方法论 Ⅰ</NSR_Intelligence1.label>
+  <NSR_Intelligence1.description>已解锁高等级委托追加刷新权重+10%；显示人数和武器构成情报。</NSR_Intelligence1.description>
+  <NSR_Intelligence2.label>情报搜集方法论 Ⅱ</NSR_Intelligence2.label>
+  <NSR_Intelligence2.description>高等级委托追加刷新权重+20%（累计）；进一步显示忍术与高阶瞳术情报。</NSR_Intelligence2.description>
+  <NSR_BountySystem1.label>悬赏体系理解 Ⅰ</NSR_BountySystem1.label>
+  <NSR_BountySystem1.description>独立叛忍俘虏上交奖金+10%。同一俘虏只能结算一次。</NSR_BountySystem1.description>
+  <NSR_BountySystem2.label>悬赏体系理解 Ⅱ</NSR_BountySystem2.label>
+  <NSR_BountySystem2.description>独立叛忍俘虏上交奖金+20%（累计）。击杀委托仍要求击杀。</NSR_BountySystem2.description>
+  <NSR_AwayLogistics1.label>小队行动学 Ⅰ</NSR_AwayLogistics1.label>
+  <NSR_AwayLogistics1.description>采集、送货、护送、帮工离图执行耗时-5%。队伍评分仍逐人相加。</NSR_AwayLogistics1.description>
+  <NSR_AwayLogistics2.label>小队行动学 Ⅱ</NSR_AwayLogistics2.label>
+  <NSR_AwayLogistics2.description>离图执行耗时-10%（累计）。队伍评分仍逐人相加。</NSR_AwayLogistics2.description>
+  <NSR_ToolImprovement1.label>战术忍具改良 Ⅰ</NSR_ToolImprovement1.label>
+  <NSR_ToolImprovement1.description>烟雾持续时间+25%，闪光致盲时间+20%。眩晕时长不变。</NSR_ToolImprovement1.description>
+  <NSR_ToolImprovement2.label>战术忍具改良 Ⅱ</NSR_ToolImprovement2.label>
+  <NSR_ToolImprovement2.description>烟雾持续时间+40%，闪光致盲时间+40%（累计）。眩晕时长不变。</NSR_ToolImprovement2.description>
+  <NSR_Recovery1.label>查克拉调息法 Ⅰ</NSR_Recovery1.label>
+  <NSR_Recovery1.description>非战斗查克拉恢复速度+10%。</NSR_Recovery1.description>
+  <NSR_Recovery2.label>查克拉调息法 Ⅱ</NSR_Recovery2.label>
+  <NSR_Recovery2.description>非战斗查克拉恢复速度+20%（累计）。</NSR_Recovery2.description>
+  <NSR_OcularTolerance1.label>瞳术耐受研究 Ⅰ</NSR_OcularTolerance1.label>
+  <NSR_OcularTolerance1.description>万花筒失明积累速度-10%。仍会累积失明。</NSR_OcularTolerance1.description>
+  <NSR_OcularTolerance2.label>瞳术耐受研究 Ⅱ</NSR_OcularTolerance2.label>
+  <NSR_OcularTolerance2.description>万花筒失明积累速度-20%（累计）。仍会累积失明。</NSR_OcularTolerance2.description>
+</LanguageData>

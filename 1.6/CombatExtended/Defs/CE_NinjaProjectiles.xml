@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BaseBullet">
+    <defName>NS_ProjKunai_CE</defName>
+    <label>苦无</label>
+    <thingClass>CombatExtended.BulletCE</thingClass>
+    <graphicData>
+      <texPath>Things/Item/NinjaTools/Kunai</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.9,0.9)</drawSize>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Cut</damageDef>
+      <damageAmountBase>12</damageAmountBase>
+      <speed>48</speed>
+      <armorPenetrationSharp>3.6</armorPenetrationSharp>
+      <armorPenetrationBlunt>2.2</armorPenetrationBlunt>
+      <stoppingPower>0.8</stoppingPower>
+      <pelletCount>1</pelletCount>
+      <spinRate>0</spinRate>
+      <arcHeightFactor>0</arcHeightFactor>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>NS_ProjShuriken_CE</defName>
+    <label>手里剑</label>
+    <thingClass>CombatExtended.BulletCE</thingClass>
+    <graphicData>
+      <texPath>Things/Item/NinjaTools/Shuriken</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.9,0.9)</drawSize>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Cut</damageDef>
+      <damageAmountBase>15</damageAmountBase>
+      <speed>52</speed>
+      <armorPenetrationSharp>4.4</armorPenetrationSharp>
+      <armorPenetrationBlunt>2.6</armorPenetrationBlunt>
+      <stoppingPower>0.9</stoppingPower>
+      <pelletCount>1</pelletCount>
+      <spinRate>6</spinRate>
+      <arcHeightFactor>0</arcHeightFactor>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>NS_ProjFumaShuriken_CE</defName>
+    <label>风魔手里剑</label>
+    <thingClass>CombatExtended.BulletCE</thingClass>
+    <graphicData>
+      <texPath>Things/Item/NinjaTools/FumaShuriken</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.9,0.9)</drawSize>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Cut</damageDef>
+      <damageAmountBase>26</damageAmountBase>
+      <speed>44</speed>
+      <armorPenetrationSharp>8.5</armorPenetrationSharp>
+      <armorPenetrationBlunt>7.5</armorPenetrationBlunt>
+      <stoppingPower>1.8</stoppingPower>
+      <pelletCount>1</pelletCount>
+      <spinRate>6</spinRate>
+      <arcHeightFactor>0</arcHeightFactor>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>NS_ProjSmokeBomb_CE</defName>
+    <label>烟雾弹</label>
+    <thingClass>CombatExtended.ProjectileCE_Explosive</thingClass>
+    <graphicData>
+      <texPath>Things/Item/NinjaTools/SmokeBomb</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.38,0.38)</drawSize>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Smoke</damageDef>
+      <damageAmountBase>0</damageAmountBase>
+      <speed>18</speed>
+      <explosionRadius>3.5</explosionRadius>
+      <soundExplode>Explosion_Smoke</soundExplode>
+      <suppressionFactor>0</suppressionFactor>
+      <dangerFactor>0</dangerFactor>
+      <airborneSuppressionFactor>0</airborneSuppressionFactor>
+      <arcHeightFactor>1.5</arcHeightFactor>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>NS_ProjFlashBomb_CE</defName>
+    <label>闪光弹（光玉）</label>
+    <thingClass>CombatExtended.ProjectileCE_Explosive</thingClass>
+    <graphicData>
+      <texPath>Things/Item/NinjaTools/FlashBomb</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.38,0.38)</drawSize>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Stun</damageDef>
+      <damageAmountBase>0</damageAmountBase>
+      <speed>18</speed>
+      <explosionRadius>3.5</explosionRadius>
+      <soundExplode>Explosion_Stun</soundExplode>
+      <suppressionFactor>2.0</suppressionFactor>
+      <dangerFactor>1.5</dangerFactor>
+      <arcHeightFactor>1.5</arcHeightFactor>
+    </projectile>
+  </ThingDef>
+</Defs>

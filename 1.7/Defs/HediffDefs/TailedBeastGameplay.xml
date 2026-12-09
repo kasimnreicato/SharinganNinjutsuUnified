@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <HediffDef>
+    <defName>NS_TailedBeastControlled</defName>
+    <label>尾兽幻术控制</label>
+    <description>尾兽暂时受到瞳术幻术控制，服从施术者一方。控制结束后会解除幻术；封印前需要维持控制。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <comps>
+      <li Class="NinjutsuSystem.HediffCompProperties_TailedBeastControl" />
+    </comps>
+  </HediffDef>
+  <HediffDef>
+    <defName>NS_TailedBeastHost</defName>
+    <label>人柱力·尾兽封印</label>
+    <hediffClass>NinjutsuSystem.Hediff_TailedBeastHost</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <comps>
+      <li Class="NinjutsuSystem.HediffCompProperties_TailedBeastHost" />
+    </comps>
+    <description>尾兽封印使宿主获得独立尾兽查克拉储备与对应尾兽增益。调用尾兽查克拉会积累狂暴值，达到上限时暂时失控。</description>
+  </HediffDef>
+</Defs>

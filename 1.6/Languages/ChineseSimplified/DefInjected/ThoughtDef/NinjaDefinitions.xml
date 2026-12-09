@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NS_SoldierPillAftereffectsMood.stages.0.description>脑子停不下来，睡不着，所有事情都令人烦躁。</NS_SoldierPillAftereffectsMood.stages.0.description>
+  <NS_SoldierPillAftereffectsMood.stages.0.label>兵粮丸反噬：烦躁不安</NS_SoldierPillAftereffectsMood.stages.0.label>
+  <NS_SoldierPillAftereffectsMood.stages.1.description>极度烦躁，反应迟钝，周围的声音和景象都变得模糊。</NS_SoldierPillAftereffectsMood.stages.1.description>
+  <NS_SoldierPillAftereffectsMood.stages.1.label>兵粮丸反噬：神经紊乱</NS_SoldierPillAftereffectsMood.stages.1.label>
+  <NS_SoldierPillAftereffectsMood.stages.2.description>感官正在衰退，身体已经承受不住兵粮丸的反噬。</NS_SoldierPillAftereffectsMood.stages.2.description>
+  <NS_SoldierPillAftereffectsMood.stages.2.label>兵粮丸反噬：濒临崩溃</NS_SoldierPillAftereffectsMood.stages.2.label>
+</LanguageData>

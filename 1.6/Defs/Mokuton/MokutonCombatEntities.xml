@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <DamageDef>
+    <defName>NS_WoodPierce</defName>
+    <label>木遁穿刺</label>
+    <workerClass>DamageWorker_AddInjury</workerClass>
+    <externalViolence>true</externalViolence>
+    <hediff>Stab</hediff>
+    <hediffSolid>Crack</hediffSolid>
+    <armorCategory>Sharp</armorCategory>
+    <impactSoundType>Slice</impactSoundType>
+    <deathMessage>{0}被木遁击杀。</deathMessage>
+  </DamageDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>NS_WoodSplinterProjectile</defName>
+    <label>木遁木刺</label>
+    <thingClass>NinjutsuSystem.Projectile_WoodSplinter</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Arrow_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>.8</drawSize>
+      <color>(.6,.38,.18,1)</color>
+    </graphicData>
+    <projectile>
+      <damageDef>NS_WoodPierce</damageDef>
+      <damageAmountBase>28</damageAmountBase>
+      <armorPenetrationBase>.5</armorPenetrationBase>
+      <speed>45</speed>
+    </projectile>
+  </ThingDef>
+  <HediffDef>
+    <defName>NS_MokutonSplinter</defName>
+    <label>木遁木刺寄生</label>
+    <description>木刺在体内有限生长，持续造成伤害并吸收有限查克拉。到期或治疗移除后停止。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <tendable>true</tendable>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_WoodSplinter" />
+    </comps>
+    <stages>
+      <li>
+        <statFactors>
+          <MoveSpeed>.8</MoveSpeed>
+          <MeleeCooldownFactor>1.15</MeleeCooldownFactor>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+  <ThingDef>
+    <defName>NS_WoodAttackPulse</defName>
+    <label>木遁枝干</label>
+    <thingClass>NinjutsuSystem.Thing_MokutonPulse</thingClass>
+    <category>Ethereal</category>
+    <tickerType>Normal</tickerType>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <drawerType>RealtimeOnly</drawerType>
+    <selectable>false</selectable>
+    <useHitPoints>false</useHitPoints>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_WoodConstruct" />
+    </comps>
+  </ThingDef>
+</Defs>

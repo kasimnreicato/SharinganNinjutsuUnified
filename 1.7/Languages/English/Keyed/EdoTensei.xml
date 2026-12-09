@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <EDO_NeedHumanCorpse>Step one of Impure World Reincarnation: select a humanlike corpse as the revival target.</EDO_NeedHumanCorpse>
+  <EDO_NeedVessel>Choose another humanlike corpse or living humanlike vessel in a different cell, within 12 cells of the identity corpse. Adjacency is not required. Esc cancels.</EDO_NeedVessel>
+  <EDO_AtLimit>The limit of simultaneously controlled reanimations is reached ({0}). Mastery raises the cap.</EDO_AtLimit>
+  <EDO_CoffinRises>A coffin containing {0} is rising. Select it to open.</EDO_CoffinRises>
+  <EDO_Summoned>{0}'s coffin opens and {1} emerges.</EDO_Summoned>
+  <EDO_OutOfControl>{0} has broken free of the chakra suppression and turned berserk.</EDO_OutOfControl>
+  <EDO_Suppressed>Caster: {0}　Own chakra capacity: {1}　Caster capacity: {2}</EDO_Suppressed>
+  <EDO_Adjacent>Use different cells, no farther than 12 cells apart.</EDO_Adjacent>
+  <EDO_TooFar>The vessel must be within 16 cells of the caster.</EDO_TooFar>
+  <EDO_RitualFailed>Preparation failed. Check body positions, control slots and chakra. The original targets were not consumed.</EDO_RitualFailed>
+  <EDO_Open>Open coffin</EDO_Open>
+  <EDO_OpenHelp>Release the body held in this coffin. It immediately breaks free if the caster capacity is not strictly higher than the original revived target capacity.</EDO_OpenHelp>
+  <EDO_Rising>The coffin is still rising.</EDO_Rising>
+  <EDO_ModeDirect>Direct reanimation: emerge immediately</EDO_ModeDirect>
+  <EDO_ModeWaiting>Prepare for later: store the person</EDO_ModeWaiting>
+  <EDO_NotReady>Cooling down or insufficient chakra</EDO_NotReady>
+  <EDO_DeployName>Summon coffin: {0}</EDO_DeployName>
+  <EDO_DeployFailed>Cannot deploy here. Check the 30-cell range, placement, active control slots and prepared record.</EDO_DeployFailed>
+  <EDO_DirectForming>{0} is being reconstructed from paper.</EDO_DirectForming>
+  <EDO_WaitForming>Preparing {0} for a later summon.</EDO_WaitForming>
+  <EDO_Stored>{0} is prepared. Choose their name in the Edo Tensei menu to summon.</EDO_Stored>
+  <EDO_DirectReady>{0} completes the direct ritual and {1} emerges.</EDO_DirectReady>
+</LanguageData>

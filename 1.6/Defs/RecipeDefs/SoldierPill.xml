@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RecipeDef Name="NS_SoldierPillRecipeBase" Abstract="True">
+    <workSpeedStat>CookSpeed</workSpeedStat>
+    <requiredGiverWorkType>Cooking</requiredGiverWorkType>
+    <workSkill>Cooking</workSkill>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <allowMixingIngredients>true</allowMixingIngredients>
+    <!-- Raw plant food and meat have value 1 per item, not a nutritional value. -->
+    <ingredientValueGetterClass>IngredientValueGetter_Volume</ingredientValueGetterClass>
+    <fixedIngredientFilter><categories><li>PlantFoodRaw</li><li>MeatRaw</li></categories></fixedIngredientFilter>
+    <defaultIngredientFilter>
+      <categories><li>PlantFoodRaw</li><li>MeatRaw</li></categories>
+      <disallowedThingDefs><li>Meat_Human</li><li>Meat_Megaspider</li><li MayRequire="Ludeon.RimWorld.Anomaly">Meat_Twisted</li></disallowedThingDefs>
+    </defaultIngredientFilter>
+    <recipeUsers><li>ElectricStove</li><li>FueledStove</li></recipeUsers>
+  </RecipeDef>
+  <RecipeDef ParentName="NS_SoldierPillRecipeBase">
+    <defName>NS_MakeSoldierPill</defName>
+    <label>制作兵粮丸</label>
+    <description>用30个素食原料和30个肉类制作1颗兵粮丸。</description>
+    <jobString>正在制作兵粮丸。</jobString>
+    <workAmount>1200</workAmount>
+    <ingredients>
+      <li><filter><categories><li>PlantFoodRaw</li></categories></filter><count>30</count></li>
+      <li><filter><categories><li>MeatRaw</li></categories></filter><count>30</count></li>
+    </ingredients>
+    <products><NS_SoldierPill>1</NS_SoldierPill></products>
+  </RecipeDef>
+  <RecipeDef ParentName="NS_SoldierPillRecipeBase">
+    <defName>NS_MakeSoldierPillBulk</defName>
+    <label>制作兵粮丸 ×5</label>
+    <description>用150个素食原料和150个肉类制作5颗兵粮丸。</description>
+    <jobString>正在制作五颗兵粮丸。</jobString>
+    <workAmount>6000</workAmount>
+    <ingredients>
+      <li><filter><categories><li>PlantFoodRaw</li></categories></filter><count>150</count></li>
+      <li><filter><categories><li>MeatRaw</li></categories></filter><count>150</count></li>
+    </ingredients>
+    <products><NS_SoldierPill>5</NS_SoldierPill></products>
+  </RecipeDef>
+</Defs>

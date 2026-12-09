@@ -1,0 +1,617 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update243_10</defName>
+    <version>2.1</version>
+    <sections>
+      <li>
+        <title>变身外观与分身回收修复</title>
+        <body>修复变身后衣服、帽子和异族尾巴不显示。变身使用独立的节点挂载和种族绘制缓存，保留移动同步与原型外观。影分身解除后注销世界人物记录，并从角色编辑列表移除；载入时清理已解除的旧分身残留。后来取得的真实资源、武器和衣物在解除地点附近掉落，召唤复制的装备随分身消失。主动取消、死亡和外部删除均接入清理。</body>
+        <titleEnglish>Transformation appearance and clone disposal</titleEnglish>
+        <bodyEnglish>Fixed missing clothes, headgear and alien tails after transformation by binding nodes to the independent appearance tree and isolating racial render caches. Dismissed clones are discarded from world-pawn records and character-editor lists, with legacy dismissed records cleaned after loading. Acquired real items drop near the dismissal location while generated equipment vanishes. Cancellation, death and external destruction use the same cleanup.</bodyEnglish>
+      </li>
+
+      <li>
+        <title>须佐能乎 CE 近战兼容修复</title>
+        <body>修复开启须佐能乎并安装 Combat Extended 时，角色停在须佐攻击距离却无法普通攻击的问题。CE 近战接入各阶段攻击距离、挥击到达时结算的强化伤害和扇形特效；保留 CE 命中、闪避、格挡和原有攻击冷却。延后命中时保留 CE 的武器穿甲上下文；开启须佐时拒绝已消失、跨地图或超出攻击范围的目标。修复 CE 1.7 须佐暴击建筑时的空引用。</body>
+        <titleEnglish>Susanoo Combat Extended melee compatibility</titleEnglish>
+        <bodyEnglish>Fixed Susanoo users stopping at their extended melee distance without attacking under Combat Extended. CE melee now uses each form's reach, delayed enhanced damage and cleave effects while retaining native hit, dodge, parry and cooldown handling. Delayed hits preserve CE weapon armor context. Susanoo attacks reject missing, despawned, cross-map and out-of-range targets. Fixed the null defender access in CE 1.7 critical hits against buildings during Susanoo swings.</bodyEnglish>
+      </li>
+
+      <li>
+        <title>麒麟雷击伤害强化</title>
+        <body>麒麟对小人、动物和机械族的主雷击基础总伤害由76提高到152，分为三次雷击结算，减少单个部位吸收整次爆发造成的伤害浪费。后续落雷基础伤害由12提高到24。目标死亡、离图后停止继续命中；建筑仍承受一次原有主雷击。保留雨天增伤、机械族停机和原有元素克制、防御判定。</body>
+        <titleEnglish>Kirin lightning damage improvements</titleEnglish>
+        <bodyEnglish>Kirin's main strike against characters, animals and mechanoids now deals 152 total base damage instead of 76, split into up to three hits to distribute the burst across body parts. Follow-up bolts now deal 24 instead of 12 base damage. Further hits stop when a target dies or leaves the map. Buildings retain their original single main strike. Rain bonuses, mechanoid shutdown and existing elemental and defensive checks still apply.</bodyEnglish>
+      </li>
+
+      <li>
+        <title>忍术技能按钮自动适配</title>
+        <body>忍术指令栏会根据当前技能数量和窗口可用宽高自动缩小图标；拥挤时切换为几字的技能名文字按钮，放大后自动恢复图标。主指令栏固定技能接入自动收缩，收缩后也显示短名称。完整名称和说明仍可悬停查看，保留冷却遮罩、禁用状态、右键管理和整理拖放。技能过多时保留滚动，避免按钮无限缩小。修复1.7忍术窗口缩放手柄不响应拖动的问题。</body>
+        <titleEnglish>Adaptive ninja skill buttons</titleEnglish>
+        <bodyEnglish>The ninja command deck sizes icons according to skill count and available window width and height. Crowded layouts switch to short-name text buttons and restore icons when enlarged. Pinned skills in the main command bar now support automatic shrinking with short names. Full names and descriptions remain available on hover, with cooldown shading, disabled states, right-click management and organizing preserved. Very large lists remain scrollable instead of shrinking indefinitely. Fixed the ninja deck resize handle on RimWorld 1.7.</bodyEnglish>
+      </li>
+
+      <li>
+        <title>忍术研究横向排版修正</title>
+        <body>四级傀儡研究移到上方横向空位，移植细胞移到柱间细胞培育旁，白眼移植与查克拉理论错开。全部53项忍术研究保留，避免项目在底部被裁切；不增加纵向滚动。研究前置、花费和解锁内容不变。</body>
+        <titleEnglish>Horizontal ninja research layout correction</titleEnglish>
+        <bodyEnglish>Moved the four puppetry projects into vacant upper horizontal slots, placed cell transplantation beside Hashirama cell cultivation, and separated Byakugan transplantation from Chakra Theory. All 53 ninja projects remain available without bottom clipping or added vertical scrolling. Prerequisites, costs and unlocks are unchanged.</bodyEnglish>
+      </li>
+
+      <li>
+        <title>白眼标记与战斗强化</title>
+        <body>白眼眼睛部位效率提高到140%。单眼开眼加成为近战伤害+30%、移速+20%、攻击间隔-20%，双眼为+50%、+30%、-30%；标记半径提高到24／36格。对自己标记的敌人额外造成50%伤害，朝向标记敌人时移速和攻速额外提高20%。标记敌人发射的子弹类飞行物可额外闪避，概率按体、速、力平均等级÷20×70%计算，最高70%；三项10级为35%，三项20级为70%。同一飞行物对同一人只判定一次。标记随目标移动，关闭白眼后失效。开眼消耗20查克拉、每秒维持2查克拉。</body>
+        <titleEnglish>Byakugan marks and combat improvements</titleEnglish>
+        <bodyEnglish>Byakugan eye part efficiency is now 140%. One-eye mode grants +30% melee damage, +20% movement and -20% attack interval; two eyes grant +50%, +30% and -30%. Marking radii are 24/36 cells. Deal 50% extra damage to enemies marked by your own active Byakugan. Facing a mark grants another 20% movement and attack speed. Extra dodge against marked enemies' bullet-type projectiles scales with the average Taijutsu/Speed/Strength level divided by 20, times 70%, capped at 70%. All three at level 10 give 35%; at level 20 they give 70%. Each projectile rolls only once per defender. Marks track movement and disappear when Byakugan closes. Activation/upkeep remain 20 chakra and 2 per second.</bodyEnglish>
+      </li>
+
+      <li>
+        <title>变身术移动显示修复</title>
+        <body>修复变身移动时本体附加图层残留、变身外观位置不同步的问题。变身使用独立渲染缓存，按当前位置和朝向绘制，保留目标的种族外观数据。切换变身会清除旧显示缓存，解除后恢复正常显示。</body>
+        <titleEnglish>Transformation movement visuals</titleEnglish>
+        <bodyEnglish>Fixed original racial overlays remaining visible and disguise visuals falling out of sync during movement. Transformations use separate render caches with current position and facing while retaining the target's racial appearance data. Changing disguise clears the old display cache; ending transformation restores normal rendering.</bodyEnglish>
+      </li>
+
+      <li>
+        <title>飞弹防护兼容修复</title>
+        <body>修复回天与轮回眼飞弹防护因其他模组的旧版飞弹而加载失败的问题。接口不兼容的飞弹会单独跳过，其余兼容飞弹继续正常加载防护。</body>
+        <titleEnglish>Projectile defense compatibility fix</titleEnglish>
+        <bodyEnglish>Fixed Rotation and Rinnegan projectile defense failing to load when another mod contains a projectile using an obsolete game API. Only incompatible projectiles are skipped; compatible projectiles retain their defense hooks.</bodyEnglish>
+      </li>
+      <li>
+        <title>白眼、傀儡与须佐修正</title>
+        <body>六十四掌与一百二十八掌按各自掌数逐击攻击，可在远处选敌并自动接近。敌对日向按解锁条件使用白眼、八卦掌、崩天击、双狮拳和回天。修复制作傀儡时可能触发的影分身栏冲突。普通万花筒恢复须佐成长，旧档按眼睛已有时间补算，升级永恒后保留进度。卷轴属性要求显示为等级，每25训练点为一级。</body>
+        <titleEnglish>Byakugan, puppets and Susanoo fixes</titleEnglish>
+        <bodyEnglish>64 and 128 Palms now land their respective individual hit counts and support distant target selection with automatic approach. Hostile Hyuga use unlocked Byakugan techniques, including Twin Lion Fists and Rotation. Fixed the shadow clone bar conflict that could occur during puppet production. Ordinary Mangekyo now accumulates Susanoo growth, old eyes recover progress from their age, and Eternal upgrades preserve it. Scroll attribute requirements now explicitly show levels, at 25 training points per level.</bodyEnglish>
+      </li>
+
+      <li>
+        <title>日向一族与白眼体术</title>
+        <body>白眼须研究后从日向族人摘取。柔拳按 64／128 掌逐击追打并封印查克拉；双狮拳强化近战，回天持续推敌并反弹远程攻击，崩天击以空掌远攻。</body>
+        <titleEnglish>The Hyuga clan and Byakugan taijutsu</titleEnglish>
+        <bodyEnglish>Added the Hyuga clan, its bloodline, and Byakugan implants. Research transplantation or buy eyes from a Hyuga caravan. Train Taijutsu, Speed, and Strength to unlock Byakugan Mode and five techniques.</bodyEnglish>
+      </li>
+      <li>
+        <title>娱乐修炼</title>
+        <body>查克拉修炼点和体术木桩可作为娱乐项目。查克拉修炼期间可恢复灵能专注并加速消散心灵熵。修炼速度提高 20%，每日基础额度从 10 点提高到 15 点。</body>
+        <titleEnglish>Recreational training</titleEnglish>
+        <bodyEnglish>Chakra spots and taijutsu posts can now be used for recreation. Chakra training restores psyfocus and dissipates neural heat faster. Training speed rises by 20%, and the daily base quota rises from 10 to 15 points.</bodyEnglish>
+      </li>
+      <li>
+        <title>忍者教程</title>
+        <body>在忍者信息或模组设置打开分条教程。可搜索玩法，并查看术式、卷轴、物品、研究、头衔等索引。</body>
+        <titleEnglish>Ninja guide</titleEnglish>
+        <bodyEnglish>Open the searchable guide from Ninja Information or mod settings for walkthroughs and an index of techniques, scrolls, items, research, and titles.</bodyEnglish>
+      </li>
+      <li>
+        <title>修炼方案与瞳术</title>
+        <body>每日修炼分配支持复制和粘贴方案。首次升为三勾玉时，每名角色有一次 25% 的机会觉醒伊邪那岐。升为万花筒时继承已觉醒的伊邪那岐。对燃烧中的目标再次施放天照，可熄灭黑炎。</body>
+        <titleEnglish>Training plans and ocular techniques</titleEnglish>
+        <bodyEnglish>Daily training plans can be copied and pasted. The first triple-tomoe evolution gives each pawn one 25% chance to awaken Izanagi, which is carried over to Mangekyo. Cast Amaterasu again on a burning target to extinguish its black flames.</bodyEnglish>
+      </li>
+      <li>
+        <title>木分身与贴图预览</title>
+        <body>木分身受致命伤会消散。贴图位置设置新增四向预览，示例小人使用本模组的服装和武器。开发者菜单新增伊邪那岐测试命令。</body>
+        <titleEnglish>Wood clones and sprite previews</titleEnglish>
+        <bodyEnglish>Wood clones dissipate on lethal damage. Sprite settings now preview all four facings using the mod's clothing and weapons. The developer menu can grant Izanagi for testing.</bodyEnglish>
+      </li>
+      <li>
+        <title>基础幻术图标</title>
+        <body>惊惧、迷目和幻术·解使用各自的图标。</body>
+        <titleEnglish>Basic genjutsu icons</titleEnglish>
+        <bodyEnglish>Fear, Blur and Release each have their own icon.</bodyEnglish>
+      </li>
+      <li>
+        <title>备用写轮眼手术修正</title>
+        <body>躯干备用眼手术每次消耗一只三勾玉写轮眼义体和三份药品。</body>
+        <titleEnglish>Reserve Sharingan surgery fix</titleEnglish>
+        <bodyEnglish>Each reserve eye procedure uses one triple-tomoe Sharingan implant and three units of medicine.</bodyEnglish>
+      </li>
+      <li>
+        <title>任务说明修正</title>
+        <body>修复纪念碑、遗迹与地点、血族会面、借调殖民者任务的 ERR 文案。旧档里受影响的任务会恢复可读说明，原有进度与奖励照常保留。</body>
+        <titleEnglish>Quest text fixes</titleEnglish>
+        <bodyEnglish>Fixed broken text in monument, site discovery, sanguophage meeting and colonist loan quests. Affected saved quests keep their progress and rewards.</bodyEnglish>
+      </li>
+      <li>
+        <title>装备制作与四向贴图</title>
+        <body>忍者服装可使用布料或任意皮革，常规可制作武器可使用任意金属。新增贴图位置设置，可按种族或装备分别调整四向偏移。</body>
+        <titleEnglish>Gear materials and sprite positions</titleEnglish>
+        <bodyEnglish>Ninja apparel accepts fabrics and any leather. Craftable ninja weapons accept any metal. Adjust sprite positions by race or item for each facing.</bodyEnglish>
+      </li>
+      <li>
+        <title>接待任务文本修正</title>
+        <body>修复庇护、动物照护和看守囚犯任务的标题或说明显示 ERR。旧存档里的异常任务会恢复为可读说明，并保留原任务进度与奖励。</body>
+        <titleEnglish>Hospitality quest text fixes</titleEnglish>
+        <bodyEnglish>Fixed broken titles and descriptions in shelter, animal care and prisoner quests. Affected saved quests regain readable text and keep their progress and rewards.</bodyEnglish>
+      </li>
+      <li>
+        <title>氏族头衔加载修正</title>
+        <body>补齐氏族九级头衔所需的配置，修复新版环世界启动时的红字。</body>
+        <titleEnglish>Clan title loading fix</titleEnglish>
+        <bodyEnglish>Fixed missing configuration for all nine clan ranks on startup.</bodyEnglish>
+      </li>
+      <li>
+        <title>游戏说明与土遁平衡</title>
+        <body>精简各界面的中英文说明，卷轴仍显示修习门槛。土流弹单枚基础范围伤害 25→5，破甲 600%→25%。降低土陵团子伤害，并下调土拳对墙伤害。</body>
+        <titleEnglish>Shorter descriptions and Earth Release balance</titleEnglish>
+        <bodyEnglish>Shorter descriptions across the mod. Scrolls still show learning requirements. Earth Bullet splash per rock: 25→5 damage and 600%→25% penetration. Reduced Earth Boulder damage and Earth Fist damage to walls.</bodyEnglish>
+      </li>
+      <li>
+        <title>读档、仙人模式与伊邪那岐</title>
+        <body>修复读档后受击记录误判中断。仙人模式集气时，浅蓝流光从地面汇入施术者脚下。首次升为三勾玉写轮眼时，每名角色有一次 25% 的机会觉醒被动伊邪那岐。成功后，两只自行觉醒的眼共享该能力。移植细胞是万花筒后的可选研究，可重复在躯干植入备用眼。伊邪那岐成功复活时会优先使一只备用眼失明。</body>
+        <titleEnglish>Reloading, Sage Mode and Izanagi</titleEnglish>
+        <bodyEnglish>Fixed old hits interrupting fresh casts after reload. Sage Mode draws blue streaks from the ground. Each pawn has one 25% chance to awaken passive Izanagi when they first evolve to a triple-tomoe Sharingan. Both naturally awakened eyes share the result. Optional cell transplantation unlocks repeatable torso eye implants. A successful Izanagi resurrection blinds one reserve eye first.</bodyEnglish>
+      </li>
+      <li>
+        <title>风遁·大突破伤害</title>
+        <body>修复流体风遁的大突破只击退、不结算伤害的问题。风流实际命中时，每次施术可对同一小人造成一次基础 4 点的钝击伤害，受忍术加成和防御影响。</body>
+        <titleEnglish>Wind Release: Great Breakthrough damage</titleEnglish>
+        <bodyEnglish>Great Breakthrough now deals its base 4 blunt damage on contact when fluid wind is enabled, once per pawn per cast, with normal damage modifiers and defenses.</bodyEnglish>
+      </li>
+      <li>
+        <title>火遁与水遁配色</title>
+        <body>火遁改用亮黄色焰心和橙色外焰。水遁使用透亮的青蓝水流和浅色水花。</body>
+        <titleEnglish>Fire and Water Release colors</titleEnglish>
+        <bodyEnglish>Fire Release uses a bright yellow core with an orange edge. Water Release uses translucent cyan-blue streams and pale foam.</bodyEnglish>
+      </li>
+      <li>
+        <title>夜凯·赤色蒸汽龙</title>
+        <body>死门蓄力时，红色蒸汽聚成龙头和龙身，成形后随施术者冲刺。近距离与远距离的龙保持相同大小，命中后蒸汽逐渐散开。</body>
+        <titleEnglish>Night Guy's red steam dragon</titleEnglish>
+        <bodyEnglish>Red steam forms a dragon around the caster during the charge. Its head and body keep the same size for short and long dashes, then disperse after impact.</bodyEnglish>
+      </li>
+      <li>
+        <title>体术目标</title>
+        <body>主动体术可选动物、各阵营小人、机械体、建筑、植物和物品。木叶旋风会击中选定目标，范围内的其他命中目标仍限敌人；击退与僵直只作用于活体。八门奥义可直接点选目标，也可指定落点。</body>
+        <titleEnglish>Taijutsu targets</titleEnglish>
+        <bodyEnglish>Active taijutsu can target animals, people of any faction, mechs, buildings, plants, and items. Leaf Whirlwind hits the chosen target and nearby hostiles. The Eight Gates attacks also accept ground targets.</bodyEnglish>
+      </li>
+      <li>
+        <title>水遁、风遁与火遁流体效果</title>
+        <body>水弹按可见弹体擦过缺口，实际接触后才散成水花。水断波喷口更细、流速更快，水乱波与大瀑布停喷后沿地形继续流动，再逐处退水。风遁与火遁越过目标点后继续顺势散开，火龙炎弹的龙头由火焰形成。风遁使用近白雾色，水遁使用蓝绿色。</body>
+        <titleEnglish>Water, Wind and Fire Release fluid effects</titleEnglish>
+        <bodyEnglish>Water Bullet checks its visible outline against terrain before splashing. Severing Wave is narrower and faster, while sustained water flows drain naturally after the cast. Wind and fire travel beyond the aim point and thin out, and Fire Dragon Flame forms its head from the moving flame. Wind uses an off-white tint and water uses teal.</bodyEnglish>
+      </li>
+      <li>
+        <title>风遁击退后恢复移动</title>
+        <body>强制位移后会从落点重新寻路，修复我方机械体被风遁吹动后停在原地、需要切换征召才能继续工作的情况。</body>
+        <titleEnglish>Resume movement after Wind Release knockback</titleEnglish>
+        <bodyEnglish>Forced movement rebuilds the path from the landing cell, fixing colony mechs that stalled until redrafted after being moved by Wind Release.</bodyEnglish>
+      </li>
+      <li>
+        <title>忍术卷轴等级</title>
+        <body>学习卷轴名称会显示对应术式的 D、C、B、A 或 S 级。库存、书柜和旧存档里的卷轴也使用带等级的名称；物品品质仍单独显示。</body>
+        <titleEnglish>Ninjutsu scroll ranks</titleEnglish>
+        <bodyEnglish>Learning scroll names now display the technique's D, C, B, A, or S rank, including in inventories, bookcases, and existing saves. Item quality is shown separately.</bodyEnglish>
+      </li>
+      <li>
+        <title>悬赏榜接单</title>
+        <body>移除 A 级与 S 级悬赏的全局接单冷却，满足接取条件即可连续接单。旧存档中的冷却也会失效。</body>
+        <titleEnglish>Bounty board contracts</titleEnglish>
+        <bodyEnglish>Removed global acceptance cooldowns for A- and S-rank bounties. Eligible parties can accept successive offers immediately, including in existing saves.</bodyEnglish>
+      </li>
+      <li>
+        <title>水遁·雾隐之术</title>
+        <body>新增水遁雾隐和对应卷轴。施术等级1到5的雾区半径为7到11格，雾气从施术位置铺开，边缘渐淡。雾只隐藏施术方及其盟友，其他人无法看见或锁定他们。风遁扫过的区域会露出。汐见精英可以使出此术，汐见商队可出售卷轴。</body>
+        <titleEnglish>Water Release: Hidden Mist</titleEnglish>
+        <bodyEnglish>Added Hidden Mist and its scroll. Cast levels 1–5 span radii of 7–11 cells, with drifting fog and soft edges. It conceals the caster and allies from hostile sight and targeting. Wind Release clears its path through the mist. Shiomi elites may cast it and Shiomi traders can sell the scroll.</bodyEnglish>
+      </li>
+      <li>
+        <title>三大氏族授衔</title>
+        <body>启用皇权时，完成宇智波、漩涡和千手委托的忍者获得对应氏族荣誉。荣誉按人、按氏族独立累计。授衔人到场后可直接举行晋升仪式，无需接见厅。修复兼容模组下单名角色触发的授衔任务错误，并在读档时处理旧的坏任务。</body>
+        <titleEnglish>Great clan ranks</titleEnglish>
+        <bodyEnglish>With Royalty active, clan bounties award separate honor with Uchiha, Uzumaki and Senju. Ceremonies can begin when the envoy arrives and require no throne room. Fixed broken offers caused by single-name pawns and recover affected quests on load.</bodyEnglish>
+      </li>
+      <li>
+        <title>天碍震星命中修正</title>
+        <body>提高陨石核心与冲击波的钝击穿甲。冲击波扩散时，进入已经扫过区域的目标也会被计入，单次冲击波对每个目标只判定一次。</body>
+        <titleEnglish>Tengai Shinsei hit detection</titleEnglish>
+        <bodyEnglish>Increased blunt armor penetration for the core impact and shockwave. The expanding wave also detects moving targets that enter the swept area and hits each target once.</bodyEnglish>
+      </li>
+      <li>
+        <title>变身术地图外观</title>
+        <body>人形伪装使用目标自己的身体、服装和种族外观。武器、搬运物和手部动画按施术者当前的位置绘制。</body>
+        <titleEnglish>Transformation appearance on the map</titleEnglish>
+        <bodyEnglish>Humanlike disguises use the target's actual body, apparel and race graphics. Weapons, carried items and animated hands follow the caster's position.</bodyEnglish>
+      </li>
+      <li>
+        <title>初阶授衔、忍者袭击与战利品</title>
+        <body>下忍、中忍和特别上忍接取后立即授衔。上忍及以上由授衔人到场主持仪式。高点数忍者袭击更容易出现精英，宇智波精英更可能携带万花筒、永恒万花筒及须佐能乎。五遁伤害和其引燃的火焰保护尸体及地面掉落物。</body>
+        <titleEnglish>Early promotions, elite raids and loot</titleEnglish>
+        <bodyEnglish>Genin, Chunin and Special Jonin ranks are awarded on acceptance. Jonin and higher require an envoy ceremony. Larger ninja raids are more likely to include elites, and Uchiha elites can bring Mangekyo, Eternal Mangekyo and Susanoo. Elemental damage and its fires spare corpses and dropped items.</bodyEnglish>
+      </li>
+      <li>
+        <title>每日修炼自动分配</title>
+        <body>修炼分配界面增加自动分配按钮，按当前修炼点为较低属性安排剩余额度。</body>
+        <titleEnglish>Automatic daily training allocation</titleEnglish>
+        <bodyEnglish>The training plan can allocate the remaining daily quota to attributes with fewer training points.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update243_9</defName>
+    <version>2.0.243.9</version>
+    <sections>
+      <li>
+        <title>木分身与贴图预览</title>
+        <body>木分身受致命伤会消散。贴图位置设置新增四向预览，示例小人使用本模组的服装和武器。开发者菜单新增伊邪那岐测试命令。</body>
+        <titleEnglish>Wood clones and sprite previews</titleEnglish>
+        <bodyEnglish>Wood clones dissipate on lethal damage. Sprite settings now preview all four facings using the mod's clothing and weapons. The developer menu can grant Izanagi for testing.</bodyEnglish>
+      </li>
+      <li>
+        <title>基础幻术图标</title>
+        <body>惊惧、迷目和幻术·解使用各自的图标。</body>
+        <titleEnglish>Basic genjutsu icons</titleEnglish>
+        <bodyEnglish>Fear, Blur and Release each have their own icon.</bodyEnglish>
+      </li>
+      <li>
+        <title>备用写轮眼手术修正</title>
+        <body>躯干备用眼手术每次消耗一只三勾玉写轮眼义体和三份药品。</body>
+        <titleEnglish>Reserve Sharingan surgery fix</titleEnglish>
+        <bodyEnglish>Each reserve eye procedure uses one triple-tomoe Sharingan implant and three units of medicine.</bodyEnglish>
+      </li>
+      <li>
+        <title>任务说明修正</title>
+        <body>修复纪念碑、遗迹与地点、血族会面、借调殖民者任务的 ERR 文案。旧档里受影响的任务会恢复可读说明，原有进度与奖励照常保留。</body>
+        <titleEnglish>Quest text fixes</titleEnglish>
+        <bodyEnglish>Fixed broken text in monument, site discovery, sanguophage meeting and colonist loan quests. Affected saved quests keep their progress and rewards.</bodyEnglish>
+      </li>
+      <li>
+        <title>神威·虚化可提前解除</title>
+        <body>虚化期间可点击「解除虚化」，最长持续 5 分钟（正常速度）。每游戏小时消耗 10 点瞳力，耗尽后自动解除。</body>
+        <titleEnglish>End Kamui intangibility early</titleEnglish>
+        <bodyEnglish>End Kamui intangibility at any time. It lasts up to five minutes at normal game speed and drains 10 ocular energy per in-game hour.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update243_8</defName>
+    <version>2.0.243.8</version>
+    <sections>
+      <li>
+        <title>木分身与贴图预览</title>
+        <body>木分身受致命伤会消散。贴图位置设置新增四向预览，示例小人使用本模组的服装和武器。开发者菜单新增伊邪那岐测试命令。</body>
+        <titleEnglish>Wood clones and sprite previews</titleEnglish>
+        <bodyEnglish>Wood clones dissipate on lethal damage. Sprite settings now preview all four facings using the mod's clothing and weapons. The developer menu can grant Izanagi for testing.</bodyEnglish>
+      </li>
+      <li>
+        <title>基础幻术图标</title>
+        <body>惊惧、迷目和幻术·解使用各自的图标。</body>
+        <titleEnglish>Basic genjutsu icons</titleEnglish>
+        <bodyEnglish>Fear, Blur and Release each have their own icon.</bodyEnglish>
+      </li>
+      <li>
+        <title>备用写轮眼手术修正</title>
+        <body>躯干备用眼手术每次消耗一只三勾玉写轮眼义体和三份药品。</body>
+        <titleEnglish>Reserve Sharingan surgery fix</titleEnglish>
+        <bodyEnglish>Each reserve eye procedure uses one triple-tomoe Sharingan implant and three units of medicine.</bodyEnglish>
+      </li>
+      <li>
+        <title>任务说明修正</title>
+        <body>修复纪念碑、遗迹与地点、血族会面、借调殖民者任务的 ERR 文案。旧档里受影响的任务会恢复可读说明，原有进度与奖励照常保留。</body>
+        <titleEnglish>Quest text fixes</titleEnglish>
+        <bodyEnglish>Fixed broken text in monument, site discovery, sanguophage meeting and colonist loan quests. Affected saved quests keep their progress and rewards.</bodyEnglish>
+      </li>
+      <li>
+        <title>神威·虚化延长</title>
+        <body>神威·虚化每次持续 5 分钟（正常游戏速度）。</body>
+        <titleEnglish>Kamui intangibility lasts longer</titleEnglish>
+        <bodyEnglish>Each use of Kamui: Intangibility lasts five minutes at normal game speed.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update243_7</defName>
+    <version>2.0.243.7</version>
+    <sections>
+      <li>
+        <title>木分身与贴图预览</title>
+        <body>木分身受致命伤会消散。贴图位置设置新增四向预览，示例小人使用本模组的服装和武器。开发者菜单新增伊邪那岐测试命令。</body>
+        <titleEnglish>Wood clones and sprite previews</titleEnglish>
+        <bodyEnglish>Wood clones dissipate on lethal damage. Sprite settings now preview all four facings using the mod's clothing and weapons. The developer menu can grant Izanagi for testing.</bodyEnglish>
+      </li>
+      <li>
+        <title>基础幻术图标</title>
+        <body>惊惧、迷目和幻术·解使用各自的图标。</body>
+        <titleEnglish>Basic genjutsu icons</titleEnglish>
+        <bodyEnglish>Fear, Blur and Release each have their own icon.</bodyEnglish>
+      </li>
+      <li>
+        <title>备用写轮眼手术修正</title>
+        <body>躯干备用眼手术每次消耗一只三勾玉写轮眼义体和三份药品。</body>
+        <titleEnglish>Reserve Sharingan surgery fix</titleEnglish>
+        <bodyEnglish>Each reserve eye procedure uses one triple-tomoe Sharingan implant and three units of medicine.</bodyEnglish>
+      </li>
+      <li>
+        <title>任务说明修正</title>
+        <body>修复纪念碑、遗迹与地点、血族会面、借调殖民者任务的 ERR 文案。旧档里受影响的任务会恢复可读说明，原有进度与奖励照常保留。</body>
+        <titleEnglish>Quest text fixes</titleEnglish>
+        <bodyEnglish>Fixed broken text in monument, site discovery, sanguophage meeting and colonist loan quests. Affected saved quests keep their progress and rewards.</bodyEnglish>
+      </li>
+      <li>
+        <title>瞳术与自动瞬身</title>
+        <body>未征召时也可查看并使用瞳术。别天神每只具备该瞳术的眼睛独立冷却10天，两只眼都拥有时可以连续施放两次。右键瞬身术可开启自动赶路，只会沿路线跳到视线内的安全落点，施术后至少保留一半查克拉。</body>
+        <titleEnglish>Ocular arts and automatic Body Flicker</titleEnglish>
+        <bodyEnglish>Ocular arts appear while undrafted. Kotoamatsukami recovers independently for 10 days per eye that carries it. Right-click Body Flicker to enable travel along visible route cells while retaining half chakra.</bodyEnglish>
+      </li>
+      <li>
+        <title>悬赏榜付费刷新</title>
+        <body>在悬赏榜的可接委托列表中支付100两，即可刷新委托。已经接受的任务按原委托进行。</body>
+        <titleEnglish>Paid bounty board refresh</titleEnglish>
+        <bodyEnglish>Pay 100 ryō in the bounty offers window to refresh available offers. Accepted contracts continue with their original terms.</bodyEnglish>
+      </li>
+      <li>
+        <title>傀儡绑定与神威空间</title>
+        <body>绑定的傀儡卷轴随契约封存，在傀儡控制面板释放或收回，解除绑定时返还实体卷轴。神威空间不接收商队、敌袭等地图事件，氏族联络请在现实地图进行。</body>
+        <titleEnglish>Bound puppets and the Kamui dimension</titleEnglish>
+        <bodyEnglish>Bound puppet scrolls are stored with the contract and accessed from the control panel. Unbinding returns the physical scroll. Kamui is excluded from map incidents and faction communications.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update243_6</defName>
+    <version>2.0.243.6</version>
+    <sections>
+      <li>
+        <title>木分身与贴图预览</title>
+        <body>木分身受致命伤会消散。贴图位置设置新增四向预览，示例小人使用本模组的服装和武器。开发者菜单新增伊邪那岐测试命令。</body>
+        <titleEnglish>Wood clones and sprite previews</titleEnglish>
+        <bodyEnglish>Wood clones dissipate on lethal damage. Sprite settings now preview all four facings using the mod's clothing and weapons. The developer menu can grant Izanagi for testing.</bodyEnglish>
+      </li>
+      <li>
+        <title>基础幻术图标</title>
+        <body>惊惧、迷目和幻术·解使用各自的图标。</body>
+        <titleEnglish>Basic genjutsu icons</titleEnglish>
+        <bodyEnglish>Fear, Blur and Release each have their own icon.</bodyEnglish>
+      </li>
+      <li>
+        <title>备用写轮眼手术修正</title>
+        <body>躯干备用眼手术每次消耗一只三勾玉写轮眼义体和三份药品。</body>
+        <titleEnglish>Reserve Sharingan surgery fix</titleEnglish>
+        <bodyEnglish>Each reserve eye procedure uses one triple-tomoe Sharingan implant and three units of medicine.</bodyEnglish>
+      </li>
+      <li>
+        <title>任务说明修正</title>
+        <body>修复纪念碑、遗迹与地点、血族会面、借调殖民者任务的 ERR 文案。旧档里受影响的任务会恢复可读说明，原有进度与奖励照常保留。</body>
+        <titleEnglish>Quest text fixes</titleEnglish>
+        <bodyEnglish>Fixed broken text in monument, site discovery, sanguophage meeting and colonist loan quests. Affected saved quests keep their progress and rewards.</bodyEnglish>
+      </li>
+      <li>
+        <title>忍者控制台显示完整八维</title>
+        <body>点击控制台的「详情」，即可查看与忍者概览一致的两排卡片：忍、体、幻、贤和力、速、精、印。将鼠标移到卡片上可以查看累计修炼点、当前加成和超过面板上限后的修炼进度。</body>
+        <titleEnglish>All eight attributes in the command deck</titleEnglish>
+        <bodyEnglish>Open Details in the ninja command deck to see the same two rows as in Ninja Information. Hover any card to see its training total, current bonuses and training beyond the displayed cap.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update243_5</defName>
+    <version>2.0.243.5</version>
+    <sections>
+      <li>
+        <title>木分身与贴图预览</title>
+        <body>木分身受致命伤会消散。贴图位置设置新增四向预览，示例小人使用本模组的服装和武器。开发者菜单新增伊邪那岐测试命令。</body>
+        <titleEnglish>Wood clones and sprite previews</titleEnglish>
+        <bodyEnglish>Wood clones dissipate on lethal damage. Sprite settings now preview all four facings using the mod's clothing and weapons. The developer menu can grant Izanagi for testing.</bodyEnglish>
+      </li>
+      <li>
+        <title>基础幻术图标</title>
+        <body>惊惧、迷目和幻术·解使用各自的图标。</body>
+        <titleEnglish>Basic genjutsu icons</titleEnglish>
+        <bodyEnglish>Fear, Blur and Release each have their own icon.</bodyEnglish>
+      </li>
+      <li>
+        <title>备用写轮眼手术修正</title>
+        <body>躯干备用眼手术每次消耗一只三勾玉写轮眼义体和三份药品。</body>
+        <titleEnglish>Reserve Sharingan surgery fix</titleEnglish>
+        <bodyEnglish>Each reserve eye procedure uses one triple-tomoe Sharingan implant and three units of medicine.</bodyEnglish>
+      </li>
+      <li>
+        <title>任务说明修正</title>
+        <body>修复纪念碑、遗迹与地点、血族会面、借调殖民者任务的 ERR 文案。旧档里受影响的任务会恢复可读说明，原有进度与奖励照常保留。</body>
+        <titleEnglish>Quest text fixes</titleEnglish>
+        <bodyEnglish>Fixed broken text in monument, site discovery, sanguophage meeting and colonist loan quests. Affected saved quests keep their progress and rewards.</bodyEnglish>
+      </li>
+      <li>
+        <title>卷轴说明与学习缺项</title>
+        <body>卷轴说明列出所需的八维属性和点数，以及需要掌握的查克拉性质。选中小人后右键卷轴，点「查看学习条件」即可看到当前数值、每项还差多少，以及缺少的查克拉性质。</body>
+        <titleEnglish>Scroll requirements and reader shortfalls</titleEnglish>
+        <bodyEnglish>Scroll descriptions list required attributes, thresholds and chakra natures. Select a pawn, right-click the scroll and choose View learning requirements to see current values and every missing requirement.</bodyEnglish>
+      </li>
+      <li>
+        <title>瞳术取消启灵与心灵熵要求</title>
+        <body>写轮眼和轮回眼的瞳术无需启灵，也不消耗原版精神力或增加心灵熵。施术资格继续由对应眼睛判定，适用招式使用瞳力与查克拉。</body>
+        <titleEnglish>Ocular techniques and psychic resources</titleEnglish>
+        <bodyEnglish>Sharingan and Rinnegan techniques can be cast without psylink, psyfocus or neural heat. Each technique still uses its eye requirements and applicable ocular energy and chakra costs.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update243_4</defName>
+    <version>2.0.243.4</version>
+    <sections>
+      <li>
+        <title>木分身与贴图预览</title>
+        <body>木分身受致命伤会消散。贴图位置设置新增四向预览，示例小人使用本模组的服装和武器。开发者菜单新增伊邪那岐测试命令。</body>
+        <titleEnglish>Wood clones and sprite previews</titleEnglish>
+        <bodyEnglish>Wood clones dissipate on lethal damage. Sprite settings now preview all four facings using the mod's clothing and weapons. The developer menu can grant Izanagi for testing.</bodyEnglish>
+      </li>
+      <li>
+        <title>基础幻术图标</title>
+        <body>惊惧、迷目和幻术·解使用各自的图标。</body>
+        <titleEnglish>Basic genjutsu icons</titleEnglish>
+        <bodyEnglish>Fear, Blur and Release each have their own icon.</bodyEnglish>
+      </li>
+      <li>
+        <title>备用写轮眼手术修正</title>
+        <body>躯干备用眼手术每次消耗一只三勾玉写轮眼义体和三份药品。</body>
+        <titleEnglish>Reserve Sharingan surgery fix</titleEnglish>
+        <bodyEnglish>Each reserve eye procedure uses one triple-tomoe Sharingan implant and three units of medicine.</bodyEnglish>
+      </li>
+      <li>
+        <title>任务说明修正</title>
+        <body>修复纪念碑、遗迹与地点、血族会面、借调殖民者任务的 ERR 文案。旧档里受影响的任务会恢复可读说明，原有进度与奖励照常保留。</body>
+        <titleEnglish>Quest text fixes</titleEnglish>
+        <bodyEnglish>Fixed broken text in monument, site discovery, sanguophage meeting and colonist loan quests. Affected saved quests keep their progress and rewards.</bodyEnglish>
+      </li>
+      <li>
+        <title>八维悬浮提示显示实际加成</title>
+        <body>在「忍者信息 → 概览」将鼠标移到属性卡片上，可查看累计修炼点和当前加成。练到 20 级后，七项可继续修炼的属性会显示额外修炼点与仍在增长的效果。贤在 20 级达到修炼上限。</body>
+        <titleEnglish>Live attribute bonuses on hover</titleEnglish>
+        <bodyEnglish>Hover attribute cards in Ninja Information to see training totals and current bonuses. Seven attributes show training and improving effects beyond displayed level 20. Knowledge reaches its training cap at 20.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update243_3</defName>
+    <version>2.0.243.3</version>
+    <sections>
+      <li>
+        <title>木分身与贴图预览</title>
+        <body>木分身受致命伤会消散。贴图位置设置新增四向预览，示例小人使用本模组的服装和武器。开发者菜单新增伊邪那岐测试命令。</body>
+        <titleEnglish>Wood clones and sprite previews</titleEnglish>
+        <bodyEnglish>Wood clones dissipate on lethal damage. Sprite settings now preview all four facings using the mod's clothing and weapons. The developer menu can grant Izanagi for testing.</bodyEnglish>
+      </li>
+      <li>
+        <title>基础幻术图标</title>
+        <body>惊惧、迷目和幻术·解使用各自的图标。</body>
+        <titleEnglish>Basic genjutsu icons</titleEnglish>
+        <bodyEnglish>Fear, Blur and Release each have their own icon.</bodyEnglish>
+      </li>
+      <li>
+        <title>备用写轮眼手术修正</title>
+        <body>躯干备用眼手术每次消耗一只三勾玉写轮眼义体和三份药品。</body>
+        <titleEnglish>Reserve Sharingan surgery fix</titleEnglish>
+        <bodyEnglish>Each reserve eye procedure uses one triple-tomoe Sharingan implant and three units of medicine.</bodyEnglish>
+      </li>
+      <li>
+        <title>任务说明修正</title>
+        <body>修复纪念碑、遗迹与地点、血族会面、借调殖民者任务的 ERR 文案。旧档里受影响的任务会恢复可读说明，原有进度与奖励照常保留。</body>
+        <titleEnglish>Quest text fixes</titleEnglish>
+        <bodyEnglish>Fixed broken text in monument, site discovery, sanguophage meeting and colonist loan quests. Affected saved quests keep their progress and rewards.</bodyEnglish>
+      </li>
+      <li>
+        <title>学习门槛统一使用八维</title>
+        <body>普通忍术看忍与贤，幻术看幻与贤，体术按招式要求体和力或速。五遁还需要对应的查克拉性质。无查克拉角色满足体术门槛后也能研习八门遁甲。</body>
+        <titleEnglish>Attribute-based learning requirements</titleEnglish>
+        <bodyEnglish>Ninjutsu uses Ninjutsu and Knowledge, genjutsu uses Genjutsu and Knowledge, and taijutsu combines Taijutsu with Strength or Speed per technique. Elemental arts also require the matching chakra nature. Pawns without chakra can study Eight Gates if they meet its physical requirements.</bodyEnglish>
+      </li>
+      <li>
+        <title>移除查克拉控制技能</title>
+        <body>旧档会按原技能等级补足忍，并保留已有的查克拉容量加成。原先已学会的招式继续可用。</body>
+        <titleEnglish>Chakra Control skill retired</titleEnglish>
+        <bodyEnglish>Existing saves use the old skill level to seed Ninjutsu and retain earned chakra capacity bonuses. Already learned techniques remain available.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update243_2</defName>
+    <version>2.0.243.2</version>
+    <sections>
+      <li>
+        <title>木分身与贴图预览</title>
+        <body>木分身受致命伤会消散。贴图位置设置新增四向预览，示例小人使用本模组的服装和武器。开发者菜单新增伊邪那岐测试命令。</body>
+        <titleEnglish>Wood clones and sprite previews</titleEnglish>
+        <bodyEnglish>Wood clones dissipate on lethal damage. Sprite settings now preview all four facings using the mod's clothing and weapons. The developer menu can grant Izanagi for testing.</bodyEnglish>
+      </li>
+      <li>
+        <title>基础幻术图标</title>
+        <body>惊惧、迷目和幻术·解使用各自的图标。</body>
+        <titleEnglish>Basic genjutsu icons</titleEnglish>
+        <bodyEnglish>Fear, Blur and Release each have their own icon.</bodyEnglish>
+      </li>
+      <li>
+        <title>备用写轮眼手术修正</title>
+        <body>躯干备用眼手术每次消耗一只三勾玉写轮眼义体和三份药品。</body>
+        <titleEnglish>Reserve Sharingan surgery fix</titleEnglish>
+        <bodyEnglish>Each reserve eye procedure uses one triple-tomoe Sharingan implant and three units of medicine.</bodyEnglish>
+      </li>
+      <li>
+        <title>任务说明修正</title>
+        <body>修复纪念碑、遗迹与地点、血族会面、借调殖民者任务的 ERR 文案。旧档里受影响的任务会恢复可读说明，原有进度与奖励照常保留。</body>
+        <titleEnglish>Quest text fixes</titleEnglish>
+        <bodyEnglish>Fixed broken text in monument, site discovery, sanguophage meeting and colonist loan quests. Affected saved quests keep their progress and rewards.</bodyEnglish>
+      </li>
+      <li>
+        <title>贤成为独立修炼属性</title>
+        <body>可在每日修炼中分配贤，并通过查克拉修炼点或师徒修炼提升。卷轴和师徒教学使用贤判断知识门槛。</body>
+        <titleEnglish>Knowledge becomes a trainable attribute</titleEnglish>
+        <bodyEnglish>Allocate Knowledge in the daily plan and train it at a chakra practice spot or with a mentor. Scrolls and mentor teaching use Knowledge for their learning threshold.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update243_1</defName>
+    <version>2.0.243.1</version>
+    <sections>
+      <li>
+        <title>木分身与贴图预览</title>
+        <body>木分身受致命伤会消散。贴图位置设置新增四向预览，示例小人使用本模组的服装和武器。开发者菜单新增伊邪那岐测试命令。</body>
+        <titleEnglish>Wood clones and sprite previews</titleEnglish>
+        <bodyEnglish>Wood clones dissipate on lethal damage. Sprite settings now preview all four facings using the mod's clothing and weapons. The developer menu can grant Izanagi for testing.</bodyEnglish>
+      </li>
+      <li>
+        <title>基础幻术图标</title>
+        <body>惊惧、迷目和幻术·解使用各自的图标。</body>
+        <titleEnglish>Basic genjutsu icons</titleEnglish>
+        <bodyEnglish>Fear, Blur and Release each have their own icon.</bodyEnglish>
+      </li>
+      <li>
+        <title>备用写轮眼手术修正</title>
+        <body>躯干备用眼手术每次消耗一只三勾玉写轮眼义体和三份药品。</body>
+        <titleEnglish>Reserve Sharingan surgery fix</titleEnglish>
+        <bodyEnglish>Each reserve eye procedure uses one triple-tomoe Sharingan implant and three units of medicine.</bodyEnglish>
+      </li>
+      <li>
+        <title>任务说明修正</title>
+        <body>修复纪念碑、遗迹与地点、血族会面、借调殖民者任务的 ERR 文案。旧档里受影响的任务会恢复可读说明，原有进度与奖励照常保留。</body>
+        <titleEnglish>Quest text fixes</titleEnglish>
+        <bodyEnglish>Fixed broken text in monument, site discovery, sanguophage meeting and colonist loan quests. Affected saved quests keep their progress and rewards.</bodyEnglish>
+      </li>
+      <li>
+        <title>忍者八维面板与成长</title>
+        <body>忍者信息显示忍、体、幻、贤、力、速、精、印。每 25 点累计修炼折算为 1 级，面板最高显示 20 级，达到面板上限后的修炼仍可提高适用的战斗和资源效果。</body>
+        <titleEnglish>Eight attributes and training growth</titleEnglish>
+        <bodyEnglish>Ninja Information shows Ninjutsu, Taijutsu, Genjutsu, Knowledge, Strength, Speed, Chakra and Seals. Every 25 training points count as one level. The display caps at 20, while further training improves applicable combat and resource effects.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+  <NinjutsuSystem.NinjaUpdateDef194>
+    <defName>NS_Update243</defName>
+    <version>2.0.243</version>
+    <sections>
+      <li>
+        <title>木分身与贴图预览</title>
+        <body>木分身受致命伤会消散。贴图位置设置新增四向预览，示例小人使用本模组的服装和武器。开发者菜单新增伊邪那岐测试命令。</body>
+        <titleEnglish>Wood clones and sprite previews</titleEnglish>
+        <bodyEnglish>Wood clones dissipate on lethal damage. Sprite settings now preview all four facings using the mod's clothing and weapons. The developer menu can grant Izanagi for testing.</bodyEnglish>
+      </li>
+      <li>
+        <title>基础幻术图标</title>
+        <body>惊惧、迷目和幻术·解使用各自的图标。</body>
+        <titleEnglish>Basic genjutsu icons</titleEnglish>
+        <bodyEnglish>Fear, Blur and Release each have their own icon.</bodyEnglish>
+      </li>
+      <li>
+        <title>备用写轮眼手术修正</title>
+        <body>躯干备用眼手术每次消耗一只三勾玉写轮眼义体和三份药品。</body>
+        <titleEnglish>Reserve Sharingan surgery fix</titleEnglish>
+        <bodyEnglish>Each reserve eye procedure uses one triple-tomoe Sharingan implant and three units of medicine.</bodyEnglish>
+      </li>
+      <li>
+        <title>任务说明修正</title>
+        <body>修复纪念碑、遗迹与地点、血族会面、借调殖民者任务的 ERR 文案。旧档里受影响的任务会恢复可读说明，原有进度与奖励照常保留。</body>
+        <titleEnglish>Quest text fixes</titleEnglish>
+        <bodyEnglish>Fixed broken text in monument, site discovery, sanguophage meeting and colonist loan quests. Affected saved quests keep their progress and rewards.</bodyEnglish>
+      </li>
+      <li>
+        <title>新增三种基础幻术</title>
+        <body>新增幻术·惊惧、幻术·迷目与幻术·解。普通忍者可以通过悬赏榜 C 级委托奖励获得对应卷轴并研习。</body>
+        <titleEnglish>Three basic genjutsu techniques</titleEnglish>
+        <bodyEnglish>Add Genjutsu Fear, Genjutsu Blur and Genjutsu Release. Ordinary ninja can obtain their study scrolls through C-rank bounty rewards.</bodyEnglish>
+      </li>
+    </sections>
+  </NinjutsuSystem.NinjaUpdateDef194>
+</Defs>

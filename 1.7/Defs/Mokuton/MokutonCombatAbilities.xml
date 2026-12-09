@@ -1,0 +1,686 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_WoodDomeWall</defName>
+    <label>木遁·木锭壁</label>
+    <description>地面木柱弯曲形成前方拱形防壁；可指定方向。具有真实耐久、碰撞与射击遮挡，摧毁或到期后解除。</description>
+    <abilityClass>Ability</abilityClass>
+    <level>0</level>
+    <iconPath>UI/Abilities/Mokuton/NS_WoodDomeWall</iconPath>
+    <targetRequired>true</targetRequired>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <cooldownTicksRange>900</cooldownTicksRange>
+    <writeCombatLog>true</writeCombatLog>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>.6</warmupTime>
+      <range>12</range>
+      <requireLineOfSight>true</requireLineOfSight>
+      <targetParams Inherit="False">
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetBuildings>false</canTargetBuildings>
+        <canTargetSelf>false</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps Inherit="False">
+      <li Class="NinjutsuSystem.CompProperties_MokutonArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_WoodGreatForest</defName>
+    <label>木遁·大树林之术</label>
+    <description>向前方扇形伸出木质枝干，造成实际穿刺伤害、击退并短暂束缚；存在地形视线判定。</description>
+    <abilityClass>Ability</abilityClass>
+    <level>0</level>
+    <iconPath>UI/Abilities/Mokuton/NS_WoodGreatForest</iconPath>
+    <targetRequired>true</targetRequired>
+    <hostile>true</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <cooldownTicksRange>900</cooldownTicksRange>
+    <writeCombatLog>true</writeCombatLog>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>.6</warmupTime>
+      <range>16</range>
+      <requireLineOfSight>true</requireLineOfSight>
+      <targetParams Inherit="False">
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetBuildings>false</canTargetBuildings>
+        <canTargetSelf>false</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps Inherit="False">
+      <li Class="NinjutsuSystem.CompProperties_MokutonArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_WoodSilentBind</defName>
+    <label>木遁·默杀缚之术</label>
+    <description>根须抓住目标，限制移动但允许攻击及施术。根须可以被摧毁。</description>
+    <abilityClass>Ability</abilityClass>
+    <level>0</level>
+    <iconPath>UI/Abilities/Mokuton/NS_WoodSilentBind</iconPath>
+    <targetRequired>true</targetRequired>
+    <hostile>true</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <cooldownTicksRange>900</cooldownTicksRange>
+    <writeCombatLog>true</writeCombatLog>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>.6</warmupTime>
+      <range>20</range>
+      <requireLineOfSight>true</requireLineOfSight>
+      <targetParams Inherit="False">
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetLocations>false</canTargetLocations>
+        <canTargetBuildings>false</canTargetBuildings>
+        <canTargetSelf>false</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps Inherit="False">
+      <li Class="NinjutsuSystem.CompProperties_MokutonArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_WoodCutting</defName>
+    <label>木遁·扦插之术</label>
+    <description>射出木刺，命中后在体内有限生长：初始穿刺、持续伤害、有限查克拉吸收与行动削弱。</description>
+    <abilityClass>Ability</abilityClass>
+    <level>0</level>
+    <iconPath>UI/Abilities/Mokuton/NS_WoodCutting</iconPath>
+    <targetRequired>true</targetRequired>
+    <hostile>true</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <cooldownTicksRange>900</cooldownTicksRange>
+    <writeCombatLog>true</writeCombatLog>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>.6</warmupTime>
+      <range>20</range>
+      <requireLineOfSight>true</requireLineOfSight>
+      <targetParams Inherit="False">
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetLocations>false</canTargetLocations>
+        <canTargetBuildings>false</canTargetBuildings>
+        <canTargetSelf>false</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps Inherit="False">
+      <li Class="NinjutsuSystem.CompProperties_MokutonArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_WoodCage</defName>
+    <label>木遁·四柱牢之术</label>
+    <description>在目标周围生成可破坏的真实木质牢笼；不改变阵营、不自动俘虏。任一牢壁破坏后解除。</description>
+    <abilityClass>Ability</abilityClass>
+    <level>0</level>
+    <iconPath>UI/Abilities/Mokuton/NS_WoodCage</iconPath>
+    <targetRequired>true</targetRequired>
+    <hostile>true</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <cooldownTicksRange>900</cooldownTicksRange>
+    <writeCombatLog>true</writeCombatLog>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>.6</warmupTime>
+      <range>25</range>
+      <requireLineOfSight>true</requireLineOfSight>
+      <targetParams Inherit="False">
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetLocations>false</canTargetLocations>
+        <canTargetBuildings>false</canTargetBuildings>
+        <canTargetSelf>false</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps Inherit="False">
+      <li Class="NinjutsuSystem.CompProperties_MokutonArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_WoodBurial</defName>
+    <label>木遁·树缚永葬</label>
+    <description>树木缠绕并压制目标，限制移动、攻击和查克拉施术，持续挤压造成伤害。摧毁束缚树即可解救。</description>
+    <abilityClass>Ability</abilityClass>
+    <level>0</level>
+    <iconPath>UI/Abilities/Mokuton/NS_WoodBurial</iconPath>
+    <targetRequired>true</targetRequired>
+    <hostile>true</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <cooldownTicksRange>900</cooldownTicksRange>
+    <writeCombatLog>true</writeCombatLog>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>1.2</warmupTime>
+      <range>22</range>
+      <requireLineOfSight>true</requireLineOfSight>
+      <targetParams Inherit="False">
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetLocations>false</canTargetLocations>
+        <canTargetBuildings>false</canTargetBuildings>
+        <canTargetSelf>false</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps Inherit="False">
+      <li Class="NinjutsuSystem.CompProperties_MokutonArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_WoodHands</defName>
+    <label>木遁·皆布袋之术</label>
+    <description>木质巨手抓取目标身体并压制行动、攻击及查克拉；无尾巴目标同样可以被抓住。</description>
+    <abilityClass>Ability</abilityClass>
+    <level>0</level>
+    <iconPath>UI/Abilities/Mokuton/NS_WoodHands</iconPath>
+    <targetRequired>true</targetRequired>
+    <hostile>true</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <cooldownTicksRange>900</cooldownTicksRange>
+    <writeCombatLog>true</writeCombatLog>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>1.2</warmupTime>
+      <range>25</range>
+      <requireLineOfSight>true</requireLineOfSight>
+      <targetParams Inherit="False">
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetLocations>false</canTargetLocations>
+        <canTargetBuildings>false</canTargetBuildings>
+        <canTargetSelf>false</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps Inherit="False">
+      <li Class="NinjutsuSystem.CompProperties_MokutonArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_WoodMaskShield</defName>
+    <label>木遁·榜排之术</label>
+    <description>厚重木质防御结构保护施术者。真实防壁挡住射击，内部额外保护消耗同一结构的耐久，破坏后立即解除。</description>
+    <abilityClass>Ability</abilityClass>
+    <level>0</level>
+    <iconPath>UI/Abilities/Mokuton/NS_WoodMaskShield</iconPath>
+    <targetRequired>true</targetRequired>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <cooldownTicksRange>900</cooldownTicksRange>
+    <writeCombatLog>true</writeCombatLog>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>1.2</warmupTime>
+      <range>6</range>
+      <requireLineOfSight>true</requireLineOfSight>
+      <targetParams Inherit="False">
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetBuildings>false</canTargetBuildings>
+        <canTargetSelf>true</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps Inherit="False">
+      <li Class="NinjutsuSystem.CompProperties_MokutonArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_WoodFlowerForest</defName>
+    <label>木遁·花树界降诞</label>
+    <description>繁茂树木和巨型花朵形成花粉领域。只有施术者免疫，友军、中立单位及动物也会昏迷；机械族免疫花粉但仍受根须控制。</description>
+    <abilityClass>Ability</abilityClass>
+    <level>0</level>
+    <iconPath>UI/Abilities/Mokuton/NS_WoodFlowerForest</iconPath>
+    <targetRequired>true</targetRequired>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <cooldownTicksRange>1800</cooldownTicksRange>
+    <writeCombatLog>true</writeCombatLog>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>1.4</warmupTime>
+      <range>28</range>
+      <requireLineOfSight>true</requireLineOfSight>
+      <targetParams Inherit="False">
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetBuildings>false</canTargetBuildings>
+        <canTargetSelf>false</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps Inherit="False">
+      <li Class="NinjutsuSystem.CompProperties_MokutonArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_WoodDragon</defName>
+    <label>木遁·木龙之术</label>
+    <description>召唤可独立追踪目标的木龙，接近后缠绕、封锁查克拉并持续吸收目标最大查克拉。吸收仅维持木龙，不返还施术者。</description>
+    <abilityClass>Ability</abilityClass>
+    <level>0</level>
+    <iconPath>UI/Abilities/Mokuton/NS_WoodDragon</iconPath>
+    <targetRequired>true</targetRequired>
+    <hostile>true</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <cooldownTicksRange>900</cooldownTicksRange>
+    <writeCombatLog>true</writeCombatLog>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>1.4</warmupTime>
+      <range>30</range>
+      <requireLineOfSight>true</requireLineOfSight>
+      <targetParams Inherit="False">
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetLocations>false</canTargetLocations>
+        <canTargetBuildings>false</canTargetBuildings>
+        <canTargetSelf>false</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps Inherit="False">
+      <li Class="NinjutsuSystem.CompProperties_MokutonArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_WoodGolem</defName>
+    <label>木遁·木人之术</label>
+    <description>召唤具有独立耐久、移动寻路及攻击 Job 的巨型木人。可以指定目标，范围重击对尾兽及须佐额外有效。</description>
+    <abilityClass>Ability</abilityClass>
+    <level>0</level>
+    <iconPath>UI/Abilities/Mokuton/NS_WoodGolem</iconPath>
+    <targetRequired>true</targetRequired>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <cooldownTicksRange>1800</cooldownTicksRange>
+    <writeCombatLog>true</writeCombatLog>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>1.4</warmupTime>
+      <range>24</range>
+      <requireLineOfSight>true</requireLineOfSight>
+      <targetParams Inherit="False">
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetBuildings>false</canTargetBuildings>
+        <canTargetSelf>false</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps Inherit="False">
+      <li Class="NinjutsuSystem.CompProperties_MokutonArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_WoodBuddha</defName>
+    <label>仙法·木遁·真数千手</label>
+    <description>必须处于仙人模式。召唤拥有独立生命与战斗 AI 的巨大千手佛像，提供有限次数的顶上化佛指令。</description>
+    <abilityClass>Ability</abilityClass>
+    <level>0</level>
+    <iconPath>UI/Abilities/Mokuton/NS_WoodBuddha</iconPath>
+    <targetRequired>true</targetRequired>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <cooldownTicksRange>3600</cooldownTicksRange>
+    <writeCombatLog>true</writeCombatLog>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>3</warmupTime>
+      <range>22</range>
+      <requireLineOfSight>true</requireLineOfSight>
+      <targetParams Inherit="False">
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetBuildings>false</canTargetBuildings>
+        <canTargetSelf>false</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps Inherit="False">
+      <li Class="NinjutsuSystem.CompProperties_MokutonArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_WoodBeastSuppression</defName>
+    <label>火影式耳顺术·廓庵入鄽垂手</label>
+    <description>对尾兽、人柱力及尾兽战衣暂时压制查克拉，强制关闭尾兽模式，期间禁止重新开启；不会永久删除尾兽能力。</description>
+    <abilityClass>Ability</abilityClass>
+    <level>0</level>
+    <iconPath>UI/Abilities/Mokuton/NS_WoodBeastSuppression</iconPath>
+    <targetRequired>true</targetRequired>
+    <hostile>true</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <cooldownTicksRange>900</cooldownTicksRange>
+    <writeCombatLog>true</writeCombatLog>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>1.4</warmupTime>
+      <range>18</range>
+      <requireLineOfSight>true</requireLineOfSight>
+      <targetParams Inherit="False">
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetLocations>false</canTargetLocations>
+        <canTargetBuildings>false</canTargetBuildings>
+        <canTargetSelf>false</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps Inherit="False">
+      <li Class="NinjutsuSystem.CompProperties_MokutonArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_WoodBuddhaAssault</defName>
+    <label>顶上化佛</label>
+    <description>操控现存的千手佛像连续轰击指定区域，造成真实大范围多段伤害和建筑破坏。独立冷却、消耗佛像攻击次数，不重复收取召唤费用。</description>
+    <abilityClass>Ability</abilityClass>
+    <level>0</level>
+    <iconPath>UI/Abilities/Mokuton/NS_WoodBuddhaAssault</iconPath>
+    <targetRequired>true</targetRequired>
+    <hostile>true</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <cooldownTicksRange>1200</cooldownTicksRange>
+    <writeCombatLog>true</writeCombatLog>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>1.4</warmupTime>
+      <range>250</range>
+      <requireLineOfSight>false</requireLineOfSight>
+      <targetParams Inherit="False">
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetBuildings>true</canTargetBuildings>
+        <canTargetSelf>false</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps Inherit="False">
+      <li Class="NinjutsuSystem.CompProperties_MokutonArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_WoodHouse</defName>
+    <label>木遁·四柱家</label>
+    <description>预览并旋转6×6完整木质单人住宅，内部4×4。确认合法放置后永久生成墙、门、地板、屋顶、床、床头柜、火把和花盆，不消耗木材；取消不扣查克拉。</description>
+    <abilityClass>Ability</abilityClass>
+    <level>0</level>
+    <iconPath>UI/Abilities/Mokuton/NS_WoodHouse</iconPath>
+    <targetRequired>false</targetRequired>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <cooldownTicksRange>900</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.3</warmupTime>
+      <range>0</range>
+      <targetParams Inherit="False">
+        <canTargetSelf>true</canTargetSelf>
+        <canTargetPawns>true</canTargetPawns>
+      </targetParams>
+    </verbProperties>
+    <comps Inherit="False">
+      <li Class="NinjutsuSystem.CompProperties_MokutonArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_WoodHouses</defName>
+    <label>木遁·连柱家之术</label>
+    <description>按技能等级选择住宅模板，支持所有低等级模板。整体预览与合法性检查后一次生成，失败回滚整座建筑，不产生半座房屋。</description>
+    <abilityClass>Ability</abilityClass>
+    <level>0</level>
+    <iconPath>UI/Abilities/Mokuton/NS_WoodHouses</iconPath>
+    <targetRequired>false</targetRequired>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <cooldownTicksRange>900</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.3</warmupTime>
+      <range>0</range>
+      <targetParams Inherit="False">
+        <canTargetSelf>true</canTargetSelf>
+        <canTargetPawns>true</canTargetPawns>
+      </targetParams>
+    </verbProperties>
+    <comps Inherit="False">
+      <li Class="NinjutsuSystem.CompProperties_MokutonArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_WoodCreation</defName>
+    <label>木遁·创造之术</label>
+    <description>动态查找当前游戏和已加载Mod中木材足以制作的合法木制品。按木材用量和数量计算最大查克拉比例消耗；实际费用超过90%时拒绝，禁止用固定费用无限批量创造。</description>
+    <abilityClass>Ability</abilityClass>
+    <level>0</level>
+    <iconPath>UI/Abilities/Mokuton/NS_WoodCreation</iconPath>
+    <targetRequired>false</targetRequired>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <cooldownTicksRange>900</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.3</warmupTime>
+      <range>0</range>
+      <targetParams Inherit="False">
+        <canTargetSelf>true</canTargetSelf>
+        <canTargetPawns>true</canTargetPawns>
+      </targetParams>
+    </verbProperties>
+    <comps Inherit="False">
+      <li Class="NinjutsuSystem.CompProperties_MokutonArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_WoodForestRegeneration</defName>
+    <label>木遁·森林再生</label>
+    <description>在合法区域直接生成成熟森林。树木永久存在，可以正常砍伐获得木材；不重复叠加、不覆盖现有建筑和物品。</description>
+    <abilityClass>Ability</abilityClass>
+    <level>0</level>
+    <iconPath>UI/Abilities/Mokuton/NS_WoodForestRegeneration</iconPath>
+    <targetRequired>true</targetRequired>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <cooldownTicksRange>900</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.5</warmupTime>
+      <range>25</range>
+      <targetParams Inherit="False">
+        <canTargetSelf>true</canTargetSelf>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetLocations>true</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+    <comps Inherit="False">
+      <li Class="NinjutsuSystem.CompProperties_MokutonArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_WoodGrowth</defName>
+    <label>木遁·催生之术</label>
+    <description>促进范围内农作物、树木和其他正常植物生长。五级使符合条件的植物达到成熟，生长进度不会超过100%。</description>
+    <abilityClass>Ability</abilityClass>
+    <level>0</level>
+    <iconPath>UI/Abilities/Mokuton/NS_WoodGrowth</iconPath>
+    <targetRequired>true</targetRequired>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <cooldownTicksRange>900</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.5</warmupTime>
+      <range>25</range>
+      <targetParams Inherit="False">
+        <canTargetSelf>true</canTargetSelf>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetLocations>true</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+    <comps Inherit="False">
+      <li Class="NinjutsuSystem.CompProperties_MokutonArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_WoodBridge</defName>
+    <label>木遁·木桥之术</label>
+    <description>拖拽路线创建永久木桥。仅对原版允许架桥的地形生效，费用随实际桥面长度增加；取消不扣费，整条路线验证后才生成。</description>
+    <abilityClass>Ability</abilityClass>
+    <level>0</level>
+    <iconPath>UI/Abilities/Mokuton/NS_WoodBridge</iconPath>
+    <targetRequired>false</targetRequired>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <cooldownTicksRange>900</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.5</warmupTime>
+      <range>0</range>
+      <targetParams Inherit="False">
+        <canTargetSelf>true</canTargetSelf>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetLocations>true</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+    <comps Inherit="False">
+      <li Class="NinjutsuSystem.CompProperties_MokutonArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_WoodFence</defName>
+    <label>木遁·木栅结界</label>
+    <description>选择直线或矩形路线创建永久木墙或木栅栏。不能覆盖已有物品、建筑或小人；费用按长度计算，取消不扣费。</description>
+    <abilityClass>Ability</abilityClass>
+    <level>0</level>
+    <iconPath>UI/Abilities/Mokuton/NS_WoodFence</iconPath>
+    <targetRequired>false</targetRequired>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <cooldownTicksRange>900</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.5</warmupTime>
+      <range>0</range>
+      <targetParams Inherit="False">
+        <canTargetSelf>true</canTargetSelf>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetLocations>true</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+    <comps Inherit="False">
+      <li Class="NinjutsuSystem.CompProperties_MokutonArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_WoodRepair</defName>
+    <label>木遁·修复之术</label>
+    <description>修复范围内仍存在的受损木质建筑、家具和物品。按实际恢复耐久消耗最大查克拉的15%到50%；不修复非木材物品，不恢复已摧毁对象。</description>
+    <abilityClass>Ability</abilityClass>
+    <level>0</level>
+    <iconPath>UI/Abilities/Mokuton/NS_WoodRepair</iconPath>
+    <targetRequired>true</targetRequired>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <cooldownTicksRange>900</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.5</warmupTime>
+      <range>25</range>
+      <targetParams Inherit="False">
+        <canTargetSelf>true</canTargetSelf>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetLocations>true</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+    <comps Inherit="False">
+      <li Class="NinjutsuSystem.CompProperties_MokutonArt" />
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_WoodSense</defName>
+    <label>木遁·树根感知</label>
+    <description>建立临时根须网络，间隔感知附近单位，记录并标示部分隐身单位的位置，敌人进入时发出警报。等级提高范围、持续时间和更新频率。</description>
+    <abilityClass>Ability</abilityClass>
+    <level>0</level>
+    <iconPath>UI/Abilities/Mokuton/NS_WoodSense</iconPath>
+    <targetRequired>true</targetRequired>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <cooldownTicksRange>900</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.5</warmupTime>
+      <range>30</range>
+      <targetParams Inherit="False">
+        <canTargetSelf>true</canTargetSelf>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetLocations>true</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+    <comps Inherit="False">
+      <li Class="NinjutsuSystem.CompProperties_MokutonArt" />
+    </comps>
+  </AbilityDef>
+</Defs>

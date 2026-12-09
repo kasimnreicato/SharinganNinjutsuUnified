@@ -1,0 +1,136 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NUI_Settings>重生，到了边缘世界当上最强忍者</NUI_Settings>
+  <NUI_Chakra>查克拉</NUI_Chakra>
+  <NUI_Growth>忍术成长</NUI_Growth>
+  <NUI_Body>体术与八门</NUI_Body>
+  <NUI_Clones>影分身</NUI_Clones>
+  <NUI_Eyes>瞳术</NUI_Eyes>
+  <NUI_GlobalTrainingSpeed>修炼速度</NUI_GlobalTrainingSpeed>
+  <NUI_GlobalTrainingSpeedHelp>提高查克拉、体术和师徒修行的八维修炼收益。每日修炼额度保持不变。</NUI_GlobalTrainingSpeedHelp>
+  <NUI_DailyTrainingPoints>每日修炼点数上限（基础）</NUI_DailyTrainingPoints>
+  <NUI_DailyTrainingPointsHelp>可填 {0} 至 {1} 点，研究和特质另计。批量分配会按当前额度重排所有殖民者的修炼方案，优先分给较低的属性，今日已用点数照常计入。</NUI_DailyTrainingPointsHelp>
+  <NUI_AutoAllocateColonists>为所有殖民者自动分配修炼点数</NUI_AutoAllocateColonists>
+  <NUI_AutoAllocateResult>已重新分配 {0} 名殖民者的修炼点数。</NUI_AutoAllocateResult>
+  <NUI_AutoAllocateNoColonists>当前没有可以分配修炼点数的殖民者。</NUI_AutoAllocateNoColonists>
+  <NUI_TrainingPlanOverQuota>现有方案超出新的额度。可以减少分配或使用「自动分配」；今日已用点数会保留。</NUI_TrainingPlanOverQuota>
+  <NUI_TechniqueLearningSpeed>忍术学习速度</NUI_TechniqueLearningSpeed>
+  <NUI_GrowthHelp>学习速度影响卷轴和师徒传授忍术。熟练度成长速度影响使用忍术获得的熟练度。修炼速度影响八维修炼点数。降低释放等级可缩小忍术范围，伤害不变。</NUI_GrowthHelp>
+  <NUI_StaminaCapacity>体力上限</NUI_StaminaCapacity>
+  <NUI_StaminaRecovery>体力恢复速度</NUI_StaminaRecovery>
+  <NUI_TrainingSpeed>体术修炼倍率</NUI_TrainingSpeed>
+  <NUI_BodyTrainingSpeedHelp>影响力量、敏捷和耐力。与全局修炼速度相乘，两项设置合计最高 50 倍。</NUI_BodyTrainingSpeedHelp>
+  <NUI_EffectiveBodyTrainingSpeed>体术当前设置倍率：{0:0.00}×</NUI_EffectiveBodyTrainingSpeed>
+  <NUI_GateDrain>八门维持消耗</NUI_GateDrain>
+  <NUI_GateHelp>须先学习八门遁甲。学会后按当前体力开启，消耗门槛的25%，维持期间持续消耗；一至七门体力耗尽关闭，八门开启后不可关闭。</NUI_GateHelp>
+  <NUI_CloneReserve>本体至少保留 {0:0} 点查克拉</NUI_CloneReserve>
+  <NUI_CloneHelp>普通影分身每 30 查克拉一个，最多 5 个；多重每 20 点一个，最多 15 个。分身保护友军。再次施放解除。</NUI_CloneHelp>
+  <NUI_ResetTab>恢复当前分类的默认设置</NUI_ResetTab>
+  <NUI_Overview>概览</NUI_Overview>
+  <NUI_Natures>查克拉性质</NUI_Natures>
+  <NUI_Techniques>招式</NUI_Techniques>
+  <NUI_ChakraValue>查克拉  {0:0.#} / {1:0.#}</NUI_ChakraValue>
+  <NUI_ChakraTraining>今日查克拉修炼：{0:0.#} · 每日恢复：{1:0.#}</NUI_ChakraTraining>
+  <NUI_NaturalValue>自然能量  {0:0.#} / {1:0.#}</NUI_NaturalValue>
+  <NUI_StaminaValue>体力  {0:0.#} / {1:0.#}</NUI_StaminaValue>
+  <NUI_NoChakra>无查克拉 · 可修炼体术与八门遁甲</NUI_NoChakra>
+  <NUI_NoNature>无查克拉性质</NUI_NoNature>
+  <NUI_Skills>忍 {0}  ·  贤 {1}</NUI_Skills>
+  <NUI_LearnGrade>最高可学：{0}级忍术</NUI_LearnGrade>
+  <NUI_NextGrade>下一等级 {0}：需要忍 {1} / 贤 {2}</NUI_NextGrade>
+  <NUI_Learning>学习资格</NUI_Learning>
+  <NUI_LearningHelp>忍术看忍和贤，幻术看幻和贤。等级门槛分别为 D 0/0、C 4/2、B 8/4、A 12/7、S 16/10。五遁需要对应性质。体术按招式要求体和力或速。</NUI_LearningHelp>
+  <NUI_MainNature>主亲和：{0}</NUI_MainNature>
+  <NUI_KnownNatures>已掌握：{0}</NUI_KnownNatures>
+  <NUI_NatureHelp>先天亲和固定。选择小人，右键查克拉修炼点，可修炼其他性质或提升查克拉上限。</NUI_NatureHelp>
+  <NUI_Gates>八门遁甲</NUI_Gates>
+  <NUI_GateInactive>未开启 · 在“体术与八门”查看可开启门数</NUI_GateInactive>
+  <NUI_GateActive>当前：第{0}门 · 每秒消耗 {1:0.#} 体力</NUI_GateActive>
+  <NUI_HoverHelp>悬停查看规则与详细效果。招式页可搜索已掌握的能力。</NUI_HoverHelp>
+  <NUI_NatureTraining>修炼方向：{0}</NUI_NatureTraining>
+  <NUI_CapacityOnly>查克拉容量</NUI_CapacityOnly>
+  <NUI_Primary>主亲和</NUI_Primary>
+  <NUI_Innate>先天掌握</NUI_Innate>
+  <NUI_Acquired>后天习得</NUI_Acquired>
+  <NUI_NatureNeed>学习要求：忍 {0}</NUI_NatureNeed>
+  <NUI_Practice>性质熟练度 {0:0}%</NUI_Practice>
+  <NUI_Study>学习进度 {0:0}%</NUI_Study>
+  <NUI_NatureStats>查克拉消耗 ×{0:0.##}；威力 ×{1:0.##}</NUI_NatureStats>
+  <NUI_CounterChain>相克：火 → 风 → 雷 → 土 → 水 → 火</NUI_CounterChain>
+  <NUI_BodyTraining>今日体术训练 {0:0.#} · 方向：{1}</NUI_BodyTraining>
+  <NUI_Strength>力量</NUI_Strength>
+  <NUI_Agility>敏捷</NUI_Agility>
+  <NUI_Endurance>耐力</NUI_Endurance>
+  <NUI_BodyBonus>体术加成</NUI_BodyBonus>
+  <NUI_BodyStats>近战伤害 ×{0:0.##}  ·  攻速 ×{1:0.##}
+移速 ×{2:0.##}  ·  闪避 +{3:0.#}个百分点</NUI_BodyStats>
+  <NUI_BodyHelp>体、力、速可在体术设施修炼。点击体力条调整分配。普通近战不耗体力。</NUI_BodyHelp>
+  <NUI_Unlocked>已解锁</NUI_Unlocked>
+  <NUI_GateTable>八门 · 先学习，学会后按当前体力开门</NUI_GateTable>
+  <NUI_GateNumber>第{0}门</NUI_GateNumber>
+  <NUI_GateThreshold>需要体力 {0:0}</NUI_GateThreshold>
+  <NUI_Active>已开启</NUI_Active>
+  <NUI_Available>可开启</NUI_Available>
+  <NUI_NotEnough>体力不足</NUI_NotEnough>
+  <NUI_GateCosts>开启消耗 {0:0.#} 体力；维持每秒消耗 {1:0.#} 体力。</NUI_GateCosts>
+  <NUI_DeathGate>八门开启后不可关闭。朝孔雀、昼虎、夕象和夜凯需开启对应门。</NUI_DeathGate>
+  <NUI_Search>搜索招式…</NUI_Search>
+  <NUI_NoTechniques>没有符合条件的招式。</NUI_NoTechniques>
+  <NUI_GrowthEffect>熟练度效果：</NUI_GrowthEffect>
+  <NUI_ChargeGrowth>缩短结印时间。</NUI_ChargeGrowth>
+  <NUI_DurationGrowth>控制时长 ×{0:0.##}</NUI_DurationGrowth>
+  <NUI_HealGrowth>可治疗 {0} 处伤口</NUI_HealGrowth>
+  <NUI_SageGrowth>自然能量汲取 ×{0:0.##}</NUI_SageGrowth>
+  <NUI_DistanceGrowth>增加瞬身距离。</NUI_DistanceGrowth>
+  <NUI_AttackGrowth>增加威力、射程和效果范围；贴身招式保留近战命中。</NUI_AttackGrowth>
+  <NUI_StaminaCost>体力 {0:0.#}</NUI_StaminaCost>
+  <NUI_ChakraCost>查克拉 {0:0.#}</NUI_ChakraCost>
+  <NUI_Range>射程 {0:0.#}格</NUI_Range>
+  <NUI_Power>威力 ×{0:0.##}</NUI_Power>
+  <NUI_Charge>结印 {0:0.#}秒</NUI_Charge>
+  <NUI_Cooldown>冷却 {0:0.#}秒</NUI_Cooldown>
+  <NUI_SpecialAbility>特殊能力 · 悬停查看效果</NUI_SpecialAbility>
+  <NUI_BodyCharge>蓄力 {0:0.#}秒</NUI_BodyCharge>
+  <NUI_EyeOverlay>显示瞳术眼睛外观</NUI_EyeOverlay>
+  <NUI_EyeOverlayHelp>动态表情：在种族原有虹膜内显示瞳术图案，保留眼型、位置和眨眼。无动态表情时使用类人种族的眼睛锚点。</NUI_EyeOverlayHelp>
+  <NUI_Tactics>战术策略</NUI_Tactics>
+  <NUI_AttributeNin>忍  {0}</NUI_AttributeNin>
+  <NUI_AttributeTai>体  {0}</NUI_AttributeTai>
+  <NUI_AttributeGen>幻  {0}</NUI_AttributeGen>
+  <NUI_AttributeKen>贤  {0}</NUI_AttributeKen>
+  <NUI_AttributeRiki>力  {0}</NUI_AttributeRiki>
+  <NUI_AttributeSoku>速  {0}</NUI_AttributeSoku>
+  <NUI_AttributeSei>精  {0}</NUI_AttributeSei>
+  <NUI_AttributeIn>印  {0}</NUI_AttributeIn>
+  <NUI_AttributeGenHelp>提高基础幻术的强度和持续时间，减轻受到的幻术效果，加快幻术·解。可在查克拉修炼设施或师徒修炼中成长。</NUI_AttributeGenHelp>
+  <NUI_AttributeKenHelp>表示忍术知识和理解力。可在每日修炼中分配贤，到查克拉修炼点练习，也可随师徒修炼增长。</NUI_AttributeKenHelp>
+  <NUI_GenjutsuRequirement>需要贤 {0}、幻 {1}。当前贤 {2}、幻 {3}。</NUI_GenjutsuRequirement>
+  <NUI_NinjutsuRequirement>需要贤 {0}、忍 {1}。当前贤 {2}、忍 {3}。</NUI_NinjutsuRequirement>
+  <NUI_NatureRequirement>还需要已掌握的{0}性质。</NUI_NatureRequirement>
+  <NUI_BodyStrengthRequirement>需体 {0}、力 {1}（当前 {2:0.##}/{3:0.##}）</NUI_BodyStrengthRequirement>
+  <NUI_BodySpeedRequirement>需体 {0}、速 {1}（当前 {2:0.##}/{3:0.##}）</NUI_BodySpeedRequirement>
+  <NUI_AttributeTrainingTotal>累计修炼点 {0:0.##}（每 {1} 点折算 1 级，面板最高 {2} 级）</NUI_AttributeTrainingTotal>
+  <NUI_AttributeBeyondCap>封顶后累计修炼 +{0:0.##} 点，部分加成随修炼继续提高</NUI_AttributeBeyondCap>
+  <NUI_AttributeKnowledgeCapped>贤已满级，累计修炼停止增长</NUI_AttributeKnowledgeCapped>
+  <NUI_AttributeUnavailable>该角色无法修炼此项属性</NUI_AttributeUnavailable>
+  <NUI_AttributeCurrentEffects>当前加成</NUI_AttributeCurrentEffects>
+  <NUI_AttributeNinjutsuGeneral>适用忍术 · 威力 +{0:0.##}% · 射程 +{1:0.##}%（此项加成最高计到忍 20）</NUI_AttributeNinjutsuGeneral>
+  <NUI_AttributeNinjutsuNeutral>无属性攻击忍术额外加成 · 威力 +{0:0.##}% · 射程 +{1:0.##}%</NUI_AttributeNinjutsuNeutral>
+  <NUI_AttributeNinjutsuNature>{0}遁性质精通额外加成 · 威力 +{1:0.##}% · 射程 +{2:0.##}% · 穿甲 +{3:0.##} 个百分点</NUI_AttributeNinjutsuNature>
+  <NUI_AttributeTaijutsuEffects>体力上限 +{0:0.##} · 近战与体术伤害 +{1:0.##}%
+适用招式穿甲 +{2:0.##} 个百分点
+体力消耗 −{3:0.##}% · 体力恢复 +{4:0.##}%</NUI_AttributeTaijutsuEffects>
+  <NUI_AttributeGenjutsuEffects>基础幻术强度与持续时间 +{0:0.##}%（目标幻为 0 时）
+受到的基础幻术强度与持续时间 −{1:0.##}%
+幻术·解蓄力时间 −{2:0.##}%</NUI_AttributeGenjutsuEffects>
+  <NUI_AttributeKnowledgeEffects>忍术与幻术学习判定使用贤 {0}
+温和转移尾兽的成功率 +{1:0.##} 个百分点</NUI_AttributeKnowledgeEffects>
+  <NUI_AttributeStrengthEffects>体力上限 +{0:0.##} · 近战与体术伤害 +{1:0.##}%</NUI_AttributeStrengthEffects>
+  <NUI_AttributeSpeedEffects>体力上限 +{0:0.##}
+移速 +{1:0.##}% · 近战攻速 +{2:0.##}%</NUI_AttributeSpeedEffects>
+  <NUI_AttributeCapacityEffects>基础查克拉上限 +{0:0.##}
+适用忍术的查克拉消耗 −{1:0.##}%
+查克拉枯竭恢复 +{2:0.##}% · 透支反噬 −{3:0.##}%</NUI_AttributeCapacityEffects>
+  <NUI_AttributeSealEffects>适用术式结印时间 −{0:0.##}% · 冷却 −{1:0.##}%
+受伤打断概率 −{2:0.##}%（相对值）</NUI_AttributeSealEffects>
+</LanguageData>

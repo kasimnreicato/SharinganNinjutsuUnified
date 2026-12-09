@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
+    <defName>SC_InstallIzanagiReserveEye</defName>
+    <label>植入备用写轮眼</label>
+    <description>消耗一只三勾玉写轮眼义体和三份药品。可反复植入躯干，作为伊邪那岐的备用眼。</description>
+    <jobString>正在植入备用写轮眼。</jobString>
+    <workerClass>SharinganCybernetics.Recipe_InstallIzanagiReserveEye</workerClass>
+    <addsHediff>SC_IzanagiReserveEye</addsHediff>
+    <appliedOnFixedBodyParts><li>Torso</li></appliedOnFixedBodyParts>
+    <researchPrerequisite>SC_IzanagiCellTransplant</researchPrerequisite>
+    <workAmount>3200</workAmount>
+    <skillRequirements><Medicine>12</Medicine></skillRequirements>
+    <ingredients Inherit="False">
+      <li>
+        <filter><thingDefs>
+          <li>SC_TripleTomoeEye</li>
+        </thingDefs></filter>
+        <count>1</count>
+      </li>
+      <li><filter><categories><li>Medicine</li></categories></filter><count>3</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>SC_TripleTomoeEye</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+</Defs>

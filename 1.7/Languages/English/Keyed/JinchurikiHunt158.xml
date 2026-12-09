@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NH_HuntTitle158>Elite missing-nin raid</NH_HuntTitle158>
+  <NH_HuntText158>Two elite missing-nin with Mangekyo Sharingan and fourth-form Susanoo are assaulting the colony. They fight with jutsu and weapons.</NH_HuntText158>
+  <NH_AbductTitle158>Jinchuriki abducted</NH_AbductTitle158>
+  <NH_AbductText158>{0} has actually been carried off the map. Rescue the original host at the marked camp within ten days, measured from this moment.</NH_AbductText158>
+  <NH_RescueTitle158>Rescue the jinchuriki</NH_RescueTitle158>
+  <NH_RescueDescription158>Host {0} · {1} days left
+Visit the marked camp and right-click the host to remove their binding. If time expires, the host dies and the beast transfers to a new enemy.</NH_RescueDescription158>
+  <NH_Deadline158>Extraction deadline: {0} days</NH_Deadline158>
+  <NH_Jump158>View the holding camp</NH_Jump158>
+  <NH_Release158>Free {0}</NH_Release158>
+  <NH_RescuedTitle158>Jinchuriki rescued</NH_RescuedTitle158>
+  <NH_RescuedText158>{0} is free. The deadline has ended; the original pawn and original beast are preserved. Organize their return home.</NH_RescuedText158>
+  <NH_FailedTitle158>Rescue failed: beast taken</NH_FailedTitle158>
+  <NH_FailedText158>The deadline expired. {0} has died, and the same beast is now sealed inside {1}, an enemy vessel who can return in later raids.</NH_FailedText158>
+  <NH_ReturnTitle158>Enemy jinchuriki raid</NH_ReturnTitle158>
+  <NH_ReturnText158>{0}, the enemy vessel who took the original beast, has returned.</NH_ReturnText158>
+</LanguageData>

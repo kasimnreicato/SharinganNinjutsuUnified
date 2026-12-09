@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NAC_Sign>Sign summoning contract</NAC_Sign>
+  <NAC_NeedTamed>Requires a healthy tamed colony animal</NAC_NeedTamed>
+  <NAC_AlreadyContracted>This animal already has a contract</NAC_AlreadyContracted>
+  <NAC_NeedChakra>Requires {0} chakra</NAC_NeedChakra>
+  <NAC_NeedNinja>Requires a capable colonist with chakra</NAC_NeedNinja>
+  <NAC_Deployed>Summoned</NAC_Deployed>
+  <NAC_Recovering>Recovering · {0}h left</NAC_Recovering>
+  <NAC_Unavailable>Currently unavailable</NAC_Unavailable>
+  <NAC_NoSpace>No safe spawn position nearby</NAC_NoSpace>
+  <NAC_Ready>Ready</NAC_Ready>
+  <NAC_Release>End contract</NAC_Release>
+  <NAC_ReleaseConfirm>End the contract with {0}? The animal returns to the map and stays in the colony.</NAC_ReleaseConfirm>
+  <NAC_Help>Stores the original animal. D–SSS tiers enhance summons; summon costs are 2–20% of personal maximum chakra.</NAC_Help>
+  <NAC_Empty>No contracts. Use the button above to select a tamed colony animal.</NAC_Empty>
+  <NAC_Cost>Summon: {0} chakra</NAC_Cost>
+  <NAC_Settings166>Summoning growth</NAC_Settings166>
+  <NAC_GrowthLine>Lv.{0} · XP {1}</NAC_GrowthLine>
+  <NAC_GrowthHelp>Experience and level rules use the tier configuration. Summon cost scales with tier, not level.</NAC_GrowthHelp>
+  <NAC_DamageGrowth>Damage per level</NAC_DamageGrowth>
+  <NAC_HealthGrowth>Health per level</NAC_HealthGrowth>
+  <NAC_SpeedGrowth>Speed per level</NAC_SpeedGrowth>
+  <NAC_CostGrowth>Summon cost per level</NAC_CostGrowth>
+  <NAC_TimeExperience>XP per contracted day</NAC_TimeExperience>
+  <NAC_CombatExperience>XP per point of actual enemy damage</NAC_CombatExperience>
+  <NAC_GrowthStat>Contract growth Lv.{0}: {1}%</NAC_GrowthStat>
+  <NAC_TierGrowthLine226>Tier {0} · Lv.{1} · XP {2} · Summon {3}% max</NAC_TierGrowthLine226>
+  <NAC_TierDetails226>Tier: {0}; level: {1}
+Current damage factor: ×{2}
+Current health factor: ×{3}
+Current speed factor: ×{4}
+Summon: {5}% of the master’s personal maximum chakra
+Master: {6}
+Tier damage and size apply while summoned; tier health lasts throughout the contract. Ending a contract retains growth.</NAC_TierDetails226>
+  <NAC_TierGrowthHelp226>Max level {0}. Earn XP from contract time and combat, with a daily combat cap of {1}. D–SSS summon costs: 2/4/6/8/10/15/20%.</NAC_TierGrowthHelp226>
+</LanguageData>

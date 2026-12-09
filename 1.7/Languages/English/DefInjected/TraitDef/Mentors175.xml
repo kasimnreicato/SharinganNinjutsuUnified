@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NS_Genius175.degreeDatas.0.label>genius</NS_Genius175.degreeDatas.0.label>
+  <NS_Genius175.degreeDatas.0.description>[PAWN_nameDef] gains 50% more training and ordinary ninjutsu learning per unit of time.</NS_Genius175.degreeDatas.0.description>
+  <NS_HardWorker175.degreeDatas.0.label>diligent</NS_HardWorker175.degreeDatas.0.label>
+  <NS_HardWorker175.degreeDatas.0.description>[PAWN_nameDef] can allocate three times the daily training allowance, but must spend the time to earn it.</NS_HardWorker175.degreeDatas.0.description>
+</LanguageData>

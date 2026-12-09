@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NAC_Sign>签订通灵契约</NAC_Sign>
+  <NAC_NeedTamed>需要健康、已驯服的殖民地动物</NAC_NeedTamed>
+  <NAC_AlreadyContracted>这只动物已有契约</NAC_AlreadyContracted>
+  <NAC_NeedChakra>需要{0}点查克拉</NAC_NeedChakra>
+  <NAC_NeedNinja>需要可行动且拥有查克拉的小人</NAC_NeedNinja>
+  <NAC_Deployed>已通灵</NAC_Deployed>
+  <NAC_Recovering>休养中 · 剩余{0}小时</NAC_Recovering>
+  <NAC_Unavailable>目前无法执行</NAC_Unavailable>
+  <NAC_NoSpace>附近没有安全的出现位置</NAC_NoSpace>
+  <NAC_Ready>可通灵</NAC_Ready>
+  <NAC_Release>解除契约</NAC_Release>
+  <NAC_ReleaseConfirm>解除与{0}的契约？动物会留在地图上，仍属于殖民地。</NAC_ReleaseConfirm>
+  <NAC_Help>原动物签约入库；按D至SSS品阶强化，召唤消耗个人查克拉上限的2%至20%。</NAC_Help>
+  <NAC_Empty>尚未签订契约。点击上方按钮，选择殖民地已驯服的动物。</NAC_Empty>
+  <NAC_Cost>召唤：{0} 查克拉</NAC_Cost>
+  <NAC_Settings166>通灵养成</NAC_Settings166>
+  <NAC_GrowthLine>Lv.{0} · 经验 {1}</NAC_GrowthLine>
+  <NAC_GrowthHelp>经验与等级规则见品阶配置；召唤费用只随品阶变化，不再随等级上涨。</NAC_GrowthHelp>
+  <NAC_DamageGrowth>每级伤害增幅</NAC_DamageGrowth>
+  <NAC_HealthGrowth>每级生命增幅</NAC_HealthGrowth>
+  <NAC_SpeedGrowth>每级移速增幅</NAC_SpeedGrowth>
+  <NAC_CostGrowth>每级召唤消耗增幅</NAC_CostGrowth>
+  <NAC_TimeExperience>每个契约日的经验</NAC_TimeExperience>
+  <NAC_CombatExperience>每点实际敌方伤害的经验</NAC_CombatExperience>
+  <NAC_GrowthStat>通灵成长 Lv.{0}：{1}%</NAC_GrowthStat>
+  <NAC_TierGrowthLine226>{0}级 · Lv.{1} · 经验 {2} · 召唤 {3}%上限</NAC_TierGrowthLine226>
+  <NAC_TierDetails226>品阶：{0}；等级：{1}
+当前伤害倍率：×{2}
+当前生命倍率：×{3}
+当前移速倍率：×{4}
+召唤消耗：主人个人查克拉上限的{5}%
+主人：{6}
+伤害与体型品阶加成在通灵状态生效，生命加成覆盖整个契约期；解除契约保留成长。</NAC_TierDetails226>
+  <NAC_TierGrowthHelp226>最高 {0} 级。契约时间及战斗可获得经验，战斗经验每日上限 {1}。召唤耗量按 D–SSS 品阶为 2/4/6/8/10/15/20%。</NAC_TierGrowthHelp226>
+</LanguageData>

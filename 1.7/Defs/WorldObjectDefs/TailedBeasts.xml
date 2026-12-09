@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <WorldObjectDef ParentName="Site">
+    <defName>NS_TailedBeastSite</defName>
+    <label>尾兽领地</label>
+    <description>尾兽现身任务的独立遭遇地点。</description>
+    <worldObjectClass>NinjutsuSystem.TailedBeastSite</worldObjectClass>
+  </WorldObjectDef>
+</Defs>

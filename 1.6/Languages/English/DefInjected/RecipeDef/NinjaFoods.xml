@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NS_CookRamenMiso.label>cook Ichiraku miso chashu ramen</NS_CookRamenMiso.label>
+  <NS_CookRamenMiso.description>Cook Ichiraku miso chashu ramen using real ingredients at a fueled or electric stove.</NS_CookRamenMiso.description>
+  <NS_CookRamenMiso.jobString>Cooking Ichiraku miso chashu ramen.</NS_CookRamenMiso.jobString>
+  <NS_CookRamenTonkotsu.label>cook Ichiraku tonkotsu ramen</NS_CookRamenTonkotsu.label>
+  <NS_CookRamenTonkotsu.description>Cook Ichiraku tonkotsu ramen using real ingredients at a fueled or electric stove.</NS_CookRamenTonkotsu.description>
+  <NS_CookRamenTonkotsu.jobString>Cooking Ichiraku tonkotsu ramen.</NS_CookRamenTonkotsu.jobString>
+  <NS_CookRamenShoyu.label>cook Ichiraku shoyu chicken ramen</NS_CookRamenShoyu.label>
+  <NS_CookRamenShoyu.description>Cook Ichiraku shoyu chicken ramen using real ingredients at a fueled or electric stove.</NS_CookRamenShoyu.description>
+  <NS_CookRamenShoyu.jobString>Cooking Ichiraku shoyu chicken ramen.</NS_CookRamenShoyu.jobString>
+  <NS_CookRamenSeafood.label>cook Ichiraku shio seafood ramen</NS_CookRamenSeafood.label>
+  <NS_CookRamenSeafood.description>Cook Ichiraku shio seafood ramen using real ingredients at a fueled or electric stove.</NS_CookRamenSeafood.description>
+  <NS_CookRamenSeafood.jobString>Cooking Ichiraku shio seafood ramen.</NS_CookRamenSeafood.jobString>
+  <NS_CookDango.label>cook three-color dango</NS_CookDango.label>
+  <NS_CookDango.description>Cook three-color dango using real ingredients at a fueled or electric stove.</NS_CookDango.description>
+  <NS_CookDango.jobString>Cooking three-color dango.</NS_CookDango.jobString>
+  <NS_CookOnigiri.label>cook onigiri</NS_CookOnigiri.label>
+  <NS_CookOnigiri.description>Cook onigiri using real ingredients at a fueled or electric stove.</NS_CookOnigiri.description>
+  <NS_CookOnigiri.jobString>Cooking onigiri.</NS_CookOnigiri.jobString>
+  <NS_CookDaifuku.label>cook daifuku mochi</NS_CookDaifuku.label>
+  <NS_CookDaifuku.description>Cook daifuku mochi using real ingredients at a fueled or electric stove.</NS_CookDaifuku.description>
+  <NS_CookDaifuku.jobString>Cooking daifuku mochi.</NS_CookDaifuku.jobString>
+  <NS_CookRedBeanSoup.label>cook sweet red bean soup</NS_CookRedBeanSoup.label>
+  <NS_CookRedBeanSoup.description>Cook sweet red bean soup using real ingredients at a fueled or electric stove.</NS_CookRedBeanSoup.description>
+  <NS_CookRedBeanSoup.jobString>Cooking sweet red bean soup.</NS_CookRedBeanSoup.jobString>
+  <NS_CookRedBeanCake.label>cook red bean rice cake</NS_CookRedBeanCake.label>
+  <NS_CookRedBeanCake.description>Cook red bean rice cake using real ingredients at a fueled or electric stove.</NS_CookRedBeanCake.description>
+  <NS_CookRedBeanCake.jobString>Cooking red bean rice cake.</NS_CookRedBeanCake.jobString>
+</LanguageData>

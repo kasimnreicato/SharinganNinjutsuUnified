@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NEAI_Tab162>Battle AI</NEAI_Tab162>
+  <NEAI_Help162>Enemy ninja only. Elite raids contain two attackers, use normal combat, and never abduct pawns or create rescue quests.</NEAI_Help162>
+  <NEAI_Attack162>Use offensive jutsu</NEAI_Attack162>
+  <NEAI_Area162>Use area jutsu</NEAI_Area162>
+  <NEAI_Move162>Tactical repositioning and retreat</NEAI_Move162>
+  <NEAI_Heal162>Heal with Mystical Palm when safe</NEAI_Heal162>
+  <NEAI_Interval162>Offensive jutsu interval</NEAI_Interval162>
+  <NEAI_IntervalHelp162>0.5x more frequent; 1x default; 2x more restrained. Native ability cooldowns and chakra costs still apply.</NEAI_IntervalHelp162>
+  <NEAI_LegacyTitle162>Old hunt retired</NEAI_LegacyTitle162>
+  <NEAI_LegacyCancelled162>The old hunt has been retired. Its rescue deadline and beast extraction no longer run.</NEAI_LegacyCancelled162>
+  <NEAI_LegacyReturned162>The old hunt has been retired. {0} has returned home with the same identity, equipment and sealed beast.</NEAI_LegacyReturned162>
+</LanguageData>

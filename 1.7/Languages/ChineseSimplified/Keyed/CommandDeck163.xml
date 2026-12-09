@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NDK_Title>忍术指令栏</NDK_Title>
+  <NDK_OpenHelp>左键打开忍术指令栏；右键选择当前多选中的角色。</NDK_OpenHelp>
+  <NDK_Unavailable>当前角色或物品无法执行此操作。</NDK_Unavailable>
+  <NDK_AttackWith>使用</NDK_AttackWith>
+  <NDK_Equip>装备</NDK_Equip>
+  <NDK_Pin>固定到主指令栏</NDK_Pin>
+  <NDK_Unpin>从主指令栏取消固定</NDK_Unpin>
+  <NDK_Favorite>加入收藏</NDK_Favorite>
+  <NDK_Unfavorite>取消收藏</NDK_Unfavorite>
+  <NDK_DefaultFolder>移回默认分类</NDK_DefaultFolder>
+  <NDK_MoveTo>移入文件夹</NDK_MoveTo>
+  <NDK_SkillInfo>忍术详情</NDK_SkillInfo>
+  <NDK_TrainingLine>已学技能 {0} · 今日修炼 {1}/{2}</NDK_TrainingLine>
+  <NDK_Training>修炼分配</NDK_Training>
+  <NDK_Collapse>收起详情</NDK_Collapse>
+  <NDK_Details>修炼详情</NDK_Details>
+  <NDK_Favorites>常用</NDK_Favorites>
+  <NDK_All>全部</NDK_All>
+  <NDK_Arts>忍术</NDK_Arts>
+  <NDK_Body>体术</NDK_Body>
+  <NDK_Eyes>瞳术</NDK_Eyes>
+  <NDK_Switches>开关</NDK_Switches>
+  <NDK_Tools>装备</NDK_Tools>
+  <NDK_Summons>通灵</NDK_Summons>
+  <NDK_Organize>整理</NDK_Organize>
+  <NDK_Done>完成整理</NDK_Done>
+  <NDK_Folder>新建文件夹</NDK_Folder>
+  <NDK_RenameFolder>重命名文件夹</NDK_RenameFolder>
+  <NDK_RemoveFolder>删除文件夹（保留忍术）</NDK_RemoveFolder>
+  <NDK_Save>保存</NDK_Save>
+  <NDK_FolderInvalid>名称不能为空、超过24字，或与已有文件夹重复。</NDK_FolderInvalid>
+  <NDK_NoTools>当前没有可用的忍具或武器。</NDK_NoTools>
+  <NDK_Empty>此分类暂无技能。右键图标可收藏、固定或移入文件夹。</NDK_Empty>
+  <NDK_NoSummons>暂无契约动物。通灵契约功能尚未启用。</NDK_NoSummons>
+  <NDK_Recall>收回</NDK_Recall>
+  <NDK_Summon>通灵</NDK_Summon>
+  <NDK_Equipped>已装备</NDK_Equipped>
+  <NDK_Help>右键图标：收藏／固定／分类  ·  左键图标：使用  ·  拖动标题移动，右下角缩放</NDK_Help>
+  <NDK_DragHelp>拖动图标交换顺序，拖到文件夹标签归类；点击「完成整理」后恢复施放。</NDK_DragHelp>
+  <NDK_Categories>分类</NDK_Categories>
+  <NDK_HideCategory>隐藏此分类（保留技能）</NDK_HideCategory>
+  <NDK_RestoreCategories>恢复所有默认分类</NDK_RestoreCategories>
+  <NDK_AutoRestock>非战斗时自动补齐</NDK_AutoRestock>
+  <NDK_RestockNow>立即补给</NDK_RestockNow>
+  <NDK_LoadoutHelp>左侧是当前数量／目标数量；＋／−调整目标，按住Shift每次调整10。目标0不补充。自动补给会从地图上可拿取的库存搬入背包；征召、附近有敌人或库存不足时不会自动补给。</NDK_LoadoutHelp>
+  <NDK_NoStock>没有需要补充的可用库存，或当前无法补给。</NDK_NoStock>
+  <NDK_DefaultLevel>默认施放等级</NDK_DefaultLevel>
+</LanguageData>

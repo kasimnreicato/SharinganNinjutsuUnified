@@ -1,0 +1,76 @@
+using System;
+using System.Collections.Generic;
+using System.Diagnostics;
+using System.IO;
+using System.Linq;
+using NinjutsuSystem;
+using RimWorld;
+using UnityEngine;
+using Verse;
+
+namespace SharinganCybernetics
+{
+    public sealed class ClanCatalog195Diagnostics:MapComponent
+    {
+        bool ran;float ready=-1;int pass,fail;
+        public ClanCatalog195Diagnostics(Map map):base(map){}
+        void Check(bool b,string name){if(b){pass++;Log.Message("[ClanCatalog195] PASS "+name);}else{fail++;Log.Error("[ClanCatalog195] FAIL "+name);}}
+        public override void MapComponentUpdate()
+        {
+            if(ran||!NinjutsuSystem.NinjaLaunchArguments216.Passed("clancatalog195test")||!NinjutsuSystem.NinjaLaunchArguments216.Passed("quicktest")||!GenFilePaths.SaveDataFolderPath.Replace('\\','/').EndsWith("/clan-catalog-195-test",StringComparison.OrdinalIgnoreCase))return;
+            if(ready<0){ready=Time.realtimeSinceStartup+8;return;}if(Time.realtimeSinceStartup<ready)return;ran=true;Find.TickManager.Pause();
+            try{Run();}catch(Exception e){Check(false,e.ToString());}
+            Log.Message($"[ClanCatalog195] COMPLETE passed={pass} failed={fail}");
+        }
+        void Run()
+        {
+            foreach(var window in Find.WindowStack.Windows.OfType<Window_NinjaUpdates194>().ToList())window.Close();
+            Check(PatchStartup193.Failures==0,"both mod assemblies initialize without patch failures");
+            var scrolls=DefDatabase<ThingDef>.AllDefsListForReading.Where(d=>d.defName.StartsWith("NS_Scroll",StringComparison.Ordinal)&&TradeabilityUtility.TraderCanSell(d.tradeability)).ToList();
+            var assigned=new HashSet<ThingDef>(NinjaClanRules.All.SelectMany(ClanScrollCatalog195.Scrolls));
+            Check(scrolls.Count==57&&scrolls.All(assigned.Contains),"all 57 active scroll definitions have clan sources; missing="+string.Join(",",scrolls.Where(d=>!assigned.Contains(d)).Select(d=>d.defName)));
+            Check(!assigned.Any(d=>d.defName=="NS_ScrollSlashingDance"),"retired Slashing Dance remains excluded instead of selling an unusable scroll");
+            Check(NinjaClanRules.All.All(p=>ClanScrollCatalog195.Scrolls(p).Distinct().Count()==ClanScrollCatalog195.Scrolls(p).Count),"no duplicate scroll entries within any clan pool");
+            Check(ClanScrollCatalog195.Scrolls(NinjaClanRules.ForDef("Uzumaki")).Any(d=>d.defName=="NS_ScrollFlyingRaijin"),"Flying Raijin is now available from Uzumaki caravans");
+            Check(ClanScrollCatalog195.Scrolls(NinjaClanRules.ForDef("Senju")).Any(d=>d.defName=="NS_ScrollSageMode"),"sage-mode source remains Senju");
+            Check(scrolls.Where(d=>d.defName.Contains("Seal")||d.defName=="NS_ScrollTailedBeastRelease").All(d=>ClanScrollCatalog195.Scrolls(NinjaClanRules.ForDef("Uzumaki")).Contains(d)),"all seven sealing scrolls are in the Uzumaki pool");
+            var traders=DefDatabase<TraderKindDef>.AllDefsListForReading.Where(t=>NinjaClanRules.ForDef(t.faction?.defName)!=null).ToList();
+            Check(traders.Count>=12,"all base and hidden-branch clan trader kinds are present");
+            var seen=new HashSet<ThingDef>();var export=new List<string>{"2.0.195 氏族卷轴货池（由实机定义导出）","每种卷轴在对应商队生成时有50%概率携带1本；学习条件不变。",""};
+            Rand.PushState(195);
+            try{foreach(var trader in traders){
+                var clan=NinjaClanRules.ForDef(trader.faction.defName);var gens=trader.stockGenerators.OfType<StockGenerator_ClanScrolls195>().ToList();
+                Check(gens.Count==1&&!trader.stockGenerators.OfType<StockGenerator_SingleDef>().Any(s=>ClanScrollCatalog195.SingleDef(s)?.defName.StartsWith("NS_Scroll")==true),trader.defName+" has one authoritative scroll generator");
+                bool valid=true,labels=true;
+                for(int draw=0;draw<24;draw++)foreach(var thing in gens[0].GenerateThings(map.Tile)){
+                    valid&=assigned.Contains(thing.def)&&NinjaClanRules.IsScroll(clan,thing.def)&&trader.WillTrade(thing.def)&&thing.stackCount==1;
+                    labels&=!thing.Label.NullOrEmpty();seen.Add(thing.def);thing.Destroy(DestroyMode.Vanish);
+                }
+                Check(valid&&labels,trader.defName+" native generation produces recognized, labelled, tradeable scrolls");
+                var full=new ThingSetMaker_TraderStock().Generate(new ThingSetMakerParams{traderDef=trader,tile=map.Tile});
+                Check(full.Any(t=>t.def==RyoEconomy.Currency)&&full.Any(t=>t.def==ThingDefOf.Silver)&&full.Any(t=>assigned.Contains(t.def)),trader.defName+" actual complete stock retains scrolls and both currencies");
+                foreach(var thing in full)thing.Destroy(DestroyMode.Vanish);
+                export.Add(trader.label+"（"+trader.defName+"）");export.Add(string.Join("、",ClanScrollCatalog195.Scrolls(clan).Select(d=>d.LabelCap.ToString())));export.Add("");
+            }}finally{Rand.PopState();}
+            Check(scrolls.All(seen.Contains),"all 57 active scrolls were actually generated by live clan stock generators; missing="+string.Join(",",scrolls.Where(d=>!seen.Contains(d)).Select(d=>d.defName)));
+            File.WriteAllLines(Path.Combine(GenFilePaths.SaveDataFolderPath,"氏族卷轴货池_实机.txt"),export);
+            foreach(string id in new[]{"Orbital_Exotic","Caravan_Outlander_Exotic","Orbital_Empire"}){
+                var t=DefDatabase<TraderKindDef>.GetNamed(id);Check(t.stockGenerators.OfType<StockGenerator_SingleDef>().Any(s=>ClanScrollCatalog195.SingleDef(s)?.defName=="NS_ScrollFlyingRaijin"),id+" keeps original Flying Raijin source");
+            }
+            Check(NinjaClanService.EnsureMissingFactions(),"base and hidden clan factions initialize normally");
+            var board=(Building)ThingMaker.MakeThing(DefDatabase<ThingDef>.GetNamed("NS_BountyBoard"));board.SetFaction(Faction.OfPlayer);GenSpawn.Spawn(board,CellFinder.RandomClosewalkCellNear(map.Center,map,8),map);
+            var factions=Find.FactionManager.AllFactions.Where(NinjaClanRules.IsClanFaction).ToList();
+            var hidden=factions.First(f=>f.Hidden&&!f.defeated&&!f.HostileTo(Faction.OfPlayer));var ledger=GameComponent_NinjaBounties.Current;var progress=ledger.Progress(hidden.def.defName);progress.lowCompleted=6;progress.trust=6;
+            Check(ClanDirectory195.Cooperation(hidden,progress)==18,"hidden-clan standing is visibly derived from commission trust");
+            foreach(int rank in new[]{3,4}){var offer=new BountyOffer{clan=hidden.def.defName,rank=rank,rules=1};Check(ClanDirectory195.RankUnlocked(hidden,progress,rank)==BountyOperations.Access(ledger,board,offer,int.MaxValue,out _),"displayed rank "+rank+" unlock matches actual mission access");}
+            var visible=factions.First(f=>!f.Hidden&&!f.defeated&&!f.HostileTo(Faction.OfPlayer));int before=visible.GoodwillWith(Faction.OfPlayer);visible.TryAffectGoodwillWith(Faction.OfPlayer,10,false,false);
+            Check(ClanDirectory195.Cooperation(visible,ledger.Progress(visible.def.defName))==visible.GoodwillWith(Faction.OfPlayer)&&visible.GoodwillWith(Faction.OfPlayer)>before,"visible-clan standing reads live native goodwill");
+            var command=board.GetGizmos().OfType<Command_Action>().FirstOrDefault(c=>c.defaultLabel=="NCC_Title195".Translate().ToString());Check(command!=null,"bounty board exposes the new directory command");
+            var timer=Stopwatch.StartNew();command.action();timer.Stop();var directory=Find.WindowStack.Windows.OfType<Window_ClanDirectory195>().Single();
+            Check(directory.FactionCount==factions.Count,"real board command opens directory including hidden clans");
+            foreach(var f in factions){directory.Select(f);Check(directory.GoodsCount>=ClanScrollCatalog195.Scrolls(NinjaClanRules.ForFaction(f)).Count,"directory reads actual product pool for "+f.def.defName);}
+            directory.Select(hidden);ClanDirectory195.Open(board);Check(Find.WindowStack.Windows.OfType<Window_ClanDirectory195>().Count()==1,"repeated directory requests do not stack duplicate windows");
+            Log.Message("[ClanCatalog195] directory construction milliseconds="+timer.ElapsedMilliseconds);
+        }
+    }
+}

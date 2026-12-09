@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="ResourceBase">
+    <defName>NS_BountyCustody</defName>
+    <label>押送中的俘虏</label>
+    <description>随队押送的原目标。健康状态在押送中暂停，不会流血、饥饿或因病恶化。返回悬赏榜地图后可直接交接。此记录随携带者库存旅行；丢下后可重新拾取，也可右键解除押送。不可交易。</description>
+    <thingClass>NinjutsuSystem.BountyCustody</thingClass>
+    <category>Item</category>
+    <tickerType>Never</tickerType>
+    <stackLimit>1</stackLimit>
+    <tradeability>None</tradeability>
+    <useHitPoints>false</useHitPoints>
+    <destroyable>true</destroyable>
+    <graphicData><texPath>UI/Bounty/BountyContracts</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(0.6,0.6)</drawSize></graphicData>
+    <statBases><Mass>0</Mass><MarketValue>0</MarketValue><Flammability>0</Flammability><DeteriorationRate>0</DeteriorationRate></statBases>
+  </ThingDef>
+  <JobDef>
+    <defName>NS_BountyCapture</defName>
+    <driverClass>NinjutsuSystem.JobDriver_BountyCapture</driverClass>
+    <reportString>正在抓捕并准备随队押送。</reportString>
+    <playerInterruptible>true</playerInterruptible>
+    <checkOverrideOnDamage>Never</checkOverrideOnDamage>
+  </JobDef>
+</Defs>

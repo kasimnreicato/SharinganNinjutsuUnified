@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NS_TailedBeast_Shukaku.label>One-Tail Shukaku</NS_TailedBeast_Shukaku.label>
+  <NS_TailedBeast_Shukaku.description>One-tailed sand beast. Unique per save, found in a Tailed Beast Emergence quest. Control with Mangekyo or higher, then use Four Symbols Seal.</NS_TailedBeast_Shukaku.description>
+  <NS_TailedBeast_Shukaku.tools.0.label>tailed beast smash</NS_TailedBeast_Shukaku.tools.0.label>
+  <NS_TailedBeast_Matatabi.label>Two-Tails Matatabi</NS_TailedBeast_Matatabi.label>
+  <NS_TailedBeast_Matatabi.description>Two-tailed fire cat. Unique per save, found in a Tailed Beast Emergence quest. Control with Mangekyo or higher, then use Four Symbols Seal.</NS_TailedBeast_Matatabi.description>
+  <NS_TailedBeast_Matatabi.tools.0.label>tailed beast smash</NS_TailedBeast_Matatabi.tools.0.label>
+  <NS_TailedBeast_Isobu.label>Three-Tails Isobu</NS_TailedBeast_Isobu.label>
+  <NS_TailedBeast_Isobu.description>Three-tailed armored turtle. Unique per save, found in a Tailed Beast Emergence quest. Control with Mangekyo or higher, then use Four Symbols Seal.</NS_TailedBeast_Isobu.description>
+  <NS_TailedBeast_Isobu.tools.0.label>tailed beast smash</NS_TailedBeast_Isobu.tools.0.label>
+  <NS_TailedBeast_SonGoku.label>Four-Tails Son Goku</NS_TailedBeast_SonGoku.label>
+  <NS_TailedBeast_SonGoku.description>Four-tailed red ape. Unique per save, found in a Tailed Beast Emergence quest. Control with Mangekyo or higher, then use Four Symbols Seal.</NS_TailedBeast_SonGoku.description>
+  <NS_TailedBeast_SonGoku.tools.0.label>tailed beast smash</NS_TailedBeast_SonGoku.tools.0.label>
+  <NS_TailedBeast_Kokuo.label>Five-Tails Kokuo</NS_TailedBeast_Kokuo.label>
+  <NS_TailedBeast_Kokuo.description>Five-tailed white beast. Unique per save, found in a Tailed Beast Emergence quest. Control with Mangekyo or higher, then use Four Symbols Seal.</NS_TailedBeast_Kokuo.description>
+  <NS_TailedBeast_Kokuo.tools.0.label>tailed beast smash</NS_TailedBeast_Kokuo.tools.0.label>
+  <NS_TailedBeast_Saiken.label>Six-Tails Saiken</NS_TailedBeast_Saiken.label>
+  <NS_TailedBeast_Saiken.description>Six-tailed slug. Unique per save, found in a Tailed Beast Emergence quest. Control with Mangekyo or higher, then use Four Symbols Seal.</NS_TailedBeast_Saiken.description>
+  <NS_TailedBeast_Saiken.tools.0.label>tailed beast smash</NS_TailedBeast_Saiken.tools.0.label>
+  <NS_TailedBeast_Chomei.label>Seven-Tails Chomei</NS_TailedBeast_Chomei.label>
+  <NS_TailedBeast_Chomei.description>Seven-tailed flying beetle. Unique per save, found in a Tailed Beast Emergence quest. Control with Mangekyo or higher, then use Four Symbols Seal.</NS_TailedBeast_Chomei.description>
+  <NS_TailedBeast_Chomei.tools.0.label>tailed beast smash</NS_TailedBeast_Chomei.tools.0.label>
+  <NS_TailedBeast_Gyuki.label>Eight-Tails Gyuki</NS_TailedBeast_Gyuki.label>
+  <NS_TailedBeast_Gyuki.description>Eight-tailed horned beast. Unique per save, found in a Tailed Beast Emergence quest. Control with Mangekyo or higher, then use Four Symbols Seal.</NS_TailedBeast_Gyuki.description>
+  <NS_TailedBeast_Gyuki.tools.0.label>tailed beast smash</NS_TailedBeast_Gyuki.tools.0.label>
+  <NS_TailedBeast_Kurama.label>Nine-Tails Kurama</NS_TailedBeast_Kurama.label>
+  <NS_TailedBeast_Kurama.description>Nine-tailed fox. Unique per save, found in a Tailed Beast Emergence quest. Control with Mangekyo or higher, then use Four Symbols Seal.</NS_TailedBeast_Kurama.description>
+  <NS_TailedBeast_Kurama.tools.0.label>tailed beast smash</NS_TailedBeast_Kurama.tools.0.label>
+</LanguageData>

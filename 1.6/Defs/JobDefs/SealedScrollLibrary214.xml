@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <JobDef>
+    <defName>NS_StudySealedScroll</defName>
+    <driverClass>NinjutsuSystem.JobDriver_SealedScrollStudy214</driverClass>
+    <reportString>studying a ninjutsu scroll at TargetA.</reportString>
+    <casualInterruptible>false</casualInterruptible>
+  </JobDef>
+</Defs>

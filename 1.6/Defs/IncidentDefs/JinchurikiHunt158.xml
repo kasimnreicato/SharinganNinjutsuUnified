@@ -1,0 +1,169 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThoughtDef>
+    <defName>NS_JinchurikiBurden158</defName>
+    <workerClass>NinjutsuSystem.ThoughtWorker_JinchurikiBurden158</workerClass>
+    <stages>
+      <li>
+        <label>Burden of the beast</label>
+        <description>A great and feared will lives inside me. We have not yet earned each other's recognition.</description>
+        <baseMoodEffect>-5</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+  <ThoughtDef>
+    <defName>NS_JinchurikiDistrust158</defName>
+    <thoughtClass>Thought_SituationalSocial</thoughtClass>
+    <workerClass>NinjutsuSystem.ThoughtWorker_JinchurikiOpinion158</workerClass>
+    <stages>
+      <li>
+        <label>Burden of the beast</label>
+        <description>The beast's unaccepted will makes this host unsettling.</description>
+        <baseOpinionOffset>-15</baseOpinionOffset>
+      </li>
+    </stages>
+  </ThoughtDef>
+  <HediffDef>
+    <defName>NS_HunterBindingHediff158</defName>
+    <label>Elite ninja restraint</label>
+    <description>Nonlethal chakra binding. Repeated binding temporarily suppresses consciousness.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <initialSeverity>0.4</initialSeverity>
+    <maxSeverity>1.2</maxSeverity>
+    <stages>
+      <li>
+        <minSeverity>0</minSeverity>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <setMax>0.85</setMax>
+          </li>
+        </capMods>
+      </li>
+      <li>
+        <minSeverity>0.5</minSeverity>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <setMax>0.5</setMax>
+          </li>
+        </capMods>
+      </li>
+      <li>
+        <minSeverity>1</minSeverity>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <setMax>0.2</setMax>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>3600</disappearsAfterTicks>
+      </li>
+    </comps>
+  </HediffDef>
+  <HediffDef>
+    <defName>NS_HostageSeal158</defName>
+    <label>Captive jinchuriki seal</label>
+    <description>The abductors have bound this host. A rescuer can remove the binding at the rescue site.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <initialSeverity>1</initialSeverity>
+    <stages>
+      <li>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <setMax>0.2</setMax>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_HunterBinding158</defName>
+    <label>Elite binding genjutsu</label>
+    <description>Temporarily bind a human target without causing injury. Repeated hits can incapacitate them. Costs 35 chakra.</description>
+    <level>0</level>
+    <abilityClass>Ability</abilityClass>
+    <showPsycastEffects>false</showPsycastEffects>
+    <iconPath>UI/Abilities/WordOfTrust</iconPath>
+    <hostile>true</hostile>
+    <cooldownTicksRange>480</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>1.5</warmupTime>
+      <range>24</range>
+      <requireLineOfSight>true</requireLineOfSight>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetHumans>true</canTargetHumans>
+        <canTargetAnimals>false</canTargetAnimals>
+        <canTargetMechs>false</canTargetMechs>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_HunterBinding158" />
+    </comps>
+  </AbilityDef>
+  <JobDef>
+    <defName>NS_HunterCarryExit158</defName>
+    <driverClass>NinjutsuSystem.JobDriver_HunterCarryExit158</driverClass>
+    <reportString>carrying the jinchuriki off the map.</reportString>
+    <casualInterruptible>false</casualInterruptible>
+    <suspendable>false</suspendable>
+  </JobDef>
+  <JobDef>
+    <defName>NS_ReleaseHostage158</defName>
+    <driverClass>NinjutsuSystem.JobDriver_ReleaseHostage158</driverClass>
+    <reportString>removing the jinchuriki's binding.</reportString>
+    <casualInterruptible>false</casualInterruptible>
+  </JobDef>
+  <IncidentDef>
+    <defName>NS_JinchurikiHunters158</defName>
+    <label>Elite missing-nin raid</label>
+    <category>ThreatBig</category>
+    <workerClass>NinjutsuSystem.IncidentWorker_BeastHunters158</workerClass>
+    <targetTags>
+      <li>Map_PlayerHome</li>
+    </targetTags>
+    <baseChance>0</baseChance>
+    <letterDef>ThreatBig</letterDef>
+  </IncidentDef>
+  <WorldObjectDef ParentName="Site">
+    <defName>NS_HostageSite158</defName>
+    <label>Jinchuriki holding camp</label>
+    <description>The abducted original host is imprisoned here.</description>
+    <worldObjectClass>NinjutsuSystem.BeastRescueSite158</worldObjectClass>
+  </WorldObjectDef>
+  <SitePartDef>
+    <defName>NS_HostageCamp158</defName>
+    <label>Jinchuriki holding camp</label>
+    <description>Free the original jinchuriki before the extraction deadline.</description>
+    <workerClass>SitePartWorker</workerClass>
+    <siteTexture>World/WorldObjects/Sites/GenericSite</siteTexture>
+    <expandingIconTexture>World/WorldObjects/Expanding/Sites/ItemStash</expandingIconTexture>
+    <requiresFaction>true</requiresFaction>
+    <disallowsAutomaticDetectionTimerStart>true</disallowsAutomaticDetectionTimerStart>
+    <forceExitAndRemoveMapCountdownDurationDays>0</forceExitAndRemoveMapCountdownDurationDays>
+    <considerEnteringAsAttack>true</considerEnteringAsAttack>
+    <copyQuestName>true</copyQuestName>
+    <arrivedLetter>Find the captive host and right-click them with a colonist to remove the binding. Leaving or ignoring the camp does not pause the ten-day deadline.</arrivedLetter>
+    <arrivedLetterLabelPart>Rescue the jinchuriki</arrivedLetterLabelPart>
+    <arrivedLetterDef>NeutralEvent</arrivedLetterDef>
+  </SitePartDef>
+  <QuestScriptDef>
+    <defName>NS_HostageRescue158</defName>
+    <rootSelectionWeight>0</rootSelectionWeight>
+    <isRootSpecial>true</isRootSpecial>
+    <autoAccept>true</autoAccept>
+    <root Class="NinjutsuSystem.QuestNode_Root_Hostage158" />
+  </QuestScriptDef>
+</Defs>

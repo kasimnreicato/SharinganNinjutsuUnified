@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="utf-8"?><Defs><HediffDef><defName>SC_OcularControlRecovery</defName><label>写轮眼幻术抗性</label><description>遭受写轮眼系幻术控制后，一天内不会再次受到任何施术者的同系幻术控制。高阶瞳术能够压制低阶瞳术；轮回眼免疫写轮眼系幻术控制。</description><hediffClass>SharinganCybernetics.Hediff_OcularControlRecovery</hediffClass><isBad>false</isBad></HediffDef></Defs>

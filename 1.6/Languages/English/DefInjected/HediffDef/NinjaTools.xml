@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NS_FlashBlinded.label>flash blinded</NS_FlashBlinded.label>
+  <NS_FlashBlinded.description>Flash-induced blindness and slowing for five seconds. Mechanoids are immune.</NS_FlashBlinded.description>
+  <NS_KusanagiLaceration.label>Kusanagi laceration</NS_KusanagiLaceration.label>
+  <NS_KusanagiLaceration.description>A bleeding laceration inflicted by Kusanagi, lasting ten seconds.</NS_KusanagiLaceration.description>
+</LanguageData>

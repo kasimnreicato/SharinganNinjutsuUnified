@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NRT_Craft>Inscribe Raijin kunai</NRT_Craft>
+  <NRT_CraftHelp>After learning Flying Raijin, convert one ordinary kunai into a recoverable formula kunai.</NRT_CraftHelp>
+  <NRT_NeedKunai>An ordinary kunai is required</NRT_NeedKunai>
+  <NRT_Equip>Ready Raijin kunai</NRT_Equip>
+  <NRT_Throw>Throw Raijin kunai</NRT_Throw>
+  <NRT_ToolHelp>Ready this inventory tool, then throw it manually. Each throw uses one held kunai and leaves a recoverable teleport anchor on landing.</NRT_ToolHelp>
+  <NRT_ThrowBlocked>Requires learned Flying Raijin and a readied, carried kunai. Choose a visible standable cell within 32 tiles.</NRT_ThrowBlocked>
+  <NRT_EtchNear>Flying Raijin formulas can only be inscribed within one adjacent tile.</NRT_EtchNear>
+  <NRT_Carry>Carry Raijin kunai</NRT_Carry>
+  <NRT_Recover>Recover Raijin kunai</NRT_Recover>
+</LanguageData>

@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NT_EmptyBook>This book contains no sealed equipment.</NT_EmptyBook>
+  <NT_SealedItem>Sealed item: {0}</NT_SealedItem>
+  <NT_BookHelp>Use to release the actual sealed equipment. No space means no consumption.</NT_BookHelp>
+  <NT_NoSummonSpace>Unable to unseal. Clear a safe empty cell near the user.</NT_NoSummonSpace>
+  <NT_SealedValue>Sealed equipment value: +{0}</NT_SealedValue>
+</LanguageData>

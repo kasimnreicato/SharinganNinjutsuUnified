@@ -1,0 +1,8 @@
+<LanguageData>
+  <NSR_CommissionCapacity1.label>委托统筹 Ⅰ</NSR_CommissionCapacity1.label>
+  <NSR_CommissionCapacity1.description>可同时持有的进行中或待领奖忍者委托上限提高至 5 份。已有委托不会被取消。</NSR_CommissionCapacity1.description>
+  <NSR_CommissionCapacity2.label>委托统筹 Ⅱ</NSR_CommissionCapacity2.label>
+  <NSR_CommissionCapacity2.description>可同时持有的进行中或待领奖忍者委托上限提高至 7 份。已有委托不会被取消。</NSR_CommissionCapacity2.description>
+  <NSR_CommissionCapacity3.label>委托统筹 Ⅲ</NSR_CommissionCapacity3.label>
+  <NSR_CommissionCapacity3.description>可同时持有的进行中或待领奖忍者委托上限提高至 10 份。已有委托不会被取消。</NSR_CommissionCapacity3.description>
+</LanguageData>

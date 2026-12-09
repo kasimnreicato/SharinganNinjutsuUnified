@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <FleckDef ParentName="FleckBase_Thrown"><defName>NS_BeastRageSteam</defName><graphicData><texPath>Things/Mote/Smoke</texPath><shaderType>TransparentPostLight</shaderType><color>(0.95,0.025,0.015,0.92)</color><renderInstanced>true</renderInstanced></graphicData><altitudeLayer>MoteOverhead</altitudeLayer><fadeInTime>0.02</fadeInTime><solidTime>0.15</solidTime><fadeOutTime>0.45</fadeOutTime></FleckDef>
+  <FleckDef ParentName="FleckBase_Thrown"><defName>NS_BeastBombCharge</defName><graphicData><texPath>Things/Mote/AirPuff</texPath><shaderType>TransparentPostLight</shaderType><color>(0.15,0.015,0.23,0.95)</color><renderInstanced>true</renderInstanced></graphicData><altitudeLayer>MoteOverhead</altitudeLayer><fadeInTime>0.02</fadeInTime><solidTime>0.08</solidTime><fadeOutTime>0.18</fadeOutTime></FleckDef>
+</Defs>

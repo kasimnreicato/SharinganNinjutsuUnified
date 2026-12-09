@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NBC_Title>{0}级·{1}</NBC_Title>
+  <NBC_Supply>补给委托</NBC_Supply>
+  <NBC_Combat>叛忍悬赏</NBC_Combat>
+  <NBC_SupplyObjective>提交 {0} 个{1}。</NBC_SupplyObjective>
+  <NBC_CombatObjective>前往标记的叛忍据点，击杀登记的 {0} 名目标。</NBC_CombatObjective>
+  <NBC_Reward>报酬：{0} 两</NBC_Reward>
+  <NBC_Deadline>剩余期限：{0}</NBC_Deadline>
+  <NBC_Duration>接受后限期 {0} 天</NBC_Duration>
+  <NBC_ReturnToBoard>委托目标已完成。请回任意忍者悬赏榜领取报酬。</NBC_ReturnToBoard>
+  <NBC_KillProgress>登记目标已击杀：{0}/{1}</NBC_KillProgress>
+  <NBC_CombatRules>以实际击杀完成讨伐。忍术对本次登记且任务未过期的讨伐目标允许致死；倒地、抓捕、逃跑和失踪不算击杀。目标全部死亡后返回悬赏榜领奖，无需搬运尸体，报酬只能领取一次。</NBC_CombatRules>
+  <NBC_SupplyRules>在任意悬赏榜交付。只接受该地图内可用且未禁用的实际物资，交付后会消耗要求的数量。报酬以铜钱实物放在榜旁。</NBC_SupplyRules>
+  <NBC_NoBoard>悬赏榜不可用。</NBC_NoBoard>
+  <NBC_Used>今日该委托已被接取，放弃后也不能重接。</NBC_Used>
+  <NBC_Limit>已达到当前委托数量上限。研究“委托统筹”可提高上限。</NBC_Limit>
+  <NBC_NoColonist>该地图没有能接受委托的殖民者。</NBC_NoColonist>
+  <NBC_NoSite>附近找不到可用的叛忍据点位置，请在地表殖民地接取战斗悬赏。</NBC_NoSite>
+  <NBC_AcceptFailed>暂时无法接受该委托。</NBC_AcceptFailed>
+  <NBC_NotActive>该委托已结算、放弃或失效。</NBC_NotActive>
+  <NBC_Expired>该委托已超时。</NBC_Expired>
+  <NBC_NotFinished>尚未消灭本委托的全部登记目标。</NBC_NotFinished>
+  <NBC_MissingSupplies>该地图可用物资不足。</NBC_MissingSupplies>
+  <NBC_DeliveryFailed>榜旁没有足够的安全落地空间，未发放报酬，也未消耗物资。</NBC_DeliveryFailed>
+  <NBC_Success>悬赏榜操作已完成。</NBC_Success>
+  <NBC_Offers>浏览每日委托</NBC_Offers>
+  <NBC_OffersDesc>查看 D 至 S 级补给委托，以及 C 至 S 级战斗悬赏。全部悬赏榜共享每日委托。</NBC_OffersDesc>
+  <NBC_Contracts>在办委托</NBC_Contracts>
+  <NBC_ContractsDesc>查看进度、交货、领奖或放弃委托。</NBC_ContractsDesc>
+  <NBC_CallTraders>联络氏族商人</NBC_CallTraders>
+  <NBC_CallTradersDesc>联系各忍者氏族商队，以两购买忍术、忍具和封印武器装备的通灵书。每次收取50两；同族在同一地图有3天间隔，无法抵达时不收费。商人抵达后，派小人与其交易。</NBC_CallTradersDesc>
+  <NBC_OffersIntro>当前委托：{0}/{1}</NBC_OffersIntro>
+  <NBC_ContractsIntro>当前在办：{0}/{1}。可在任意悬赏榜交货或领取报酬。</NBC_ContractsIntro>
+  <NBC_Board>忍者悬赏榜</NBC_Board>
+  <NBC_Accept>接受委托</NBC_Accept>
+  <NBC_State_Active>进行中</NBC_State_Active>
+  <NBC_State_Ready>待领奖</NBC_State_Ready>
+  <NBC_Submit>交付物资并领取报酬</NBC_Submit>
+  <NBC_Claim>领取报酬</NBC_Claim>
+  <NBC_ViewSite>查看据点</NBC_ViewSite>
+  <NBC_Abandon>放弃委托</NBC_Abandon>
+  <NBC_AbandonConfirm>确定放弃此委托？无法领取报酬，也不能重新接受当天这份委托。正在据点中的己方人员不会被删除。</NBC_AbandonConfirm>
+  <NBC_ServiceUnavailable>氏族商人服务尚未就绪。</NBC_ServiceUnavailable>
+  <NBC_TargetName>{0}级叛忍·{1}</NBC_TargetName>
+  <NBC_State_Claimed>已领取报酬</NBC_State_Claimed>
+  <NBC_State_Failed>超时或失败</NBC_State_Failed>
+  <NBC_State_Abandoned>已放弃</NBC_State_Abandoned>
+  <NBC_Trade>与到访氏族商人交易</NBC_Trade>
+  <NBC_TradeDesc>以两向当前地图上已到访的氏族商人购买忍术卷轴。</NBC_TradeDesc>
+</LanguageData>

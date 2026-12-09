@@ -1,0 +1,346 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <PawnKindDef Name="SC_NinjaClanPawnBase" ParentName="OutlanderBase" Abstract="True">
+    <initialResistanceRange>10~17</initialResistanceRange>
+    <initialWillRange>1~3</initialWillRange>
+    <minGenerationAge>18</minGenerationAge>
+    <maxGenerationAge>55</maxGenerationAge>
+    <chemicalAddictionChance>0</chemicalAddictionChance>
+    <gearHealthRange>0.8~1</gearHealthRange>
+    <apparelMoney>180~450</apparelMoney>
+    <weaponMoney>80~250</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>MedievalMeleeBasic</li>
+      <li>MedievalMeleeAdvanced</li>
+      <li>SC_NinjaWeapon</li>
+    </weaponTags>
+  </PawnKindDef>
+  <PawnKindDef ParentName="SC_NinjaClanPawnBase">
+    <defName>SC_UchihaNinja</defName>
+    <label>宇智波忍者</label>
+    <defaultFactionDef>SC_UchihaFaction</defaultFactionDef>
+    <combatPower>180</combatPower>
+    <isFighter>true</isFighter>
+    <modExtensions>
+      <li Class="SharinganCybernetics.NinjaClanPawnExtension">
+        <clan>Uchiha</clan>
+        <rank>0</rank>
+      </li>
+    </modExtensions>
+  </PawnKindDef>
+  <PawnKindDef ParentName="SC_NinjaClanPawnBase">
+    <defName>SC_UchihaElite</defName>
+    <label>宇智波精英忍者</label>
+    <defaultFactionDef>SC_UchihaFaction</defaultFactionDef>
+    <combatPower>320</combatPower>
+    <isFighter>true</isFighter>
+    <modExtensions>
+      <li Class="SharinganCybernetics.NinjaClanPawnExtension">
+        <clan>Uchiha</clan>
+        <rank>1</rank>
+      </li>
+    </modExtensions>
+    <weaponMoney>350~1600</weaponMoney>
+  </PawnKindDef>
+  <PawnKindDef ParentName="SC_NinjaClanPawnBase">
+    <defName>SC_UchihaTrader</defName>
+    <label>宇智波卷轴商人</label>
+    <defaultFactionDef>SC_UchihaFaction</defaultFactionDef>
+    <combatPower>120</combatPower>
+    <isFighter>false</isFighter>
+    <trader>true</trader>
+    <modExtensions>
+      <li Class="SharinganCybernetics.NinjaClanPawnExtension">
+        <clan>Uchiha</clan>
+        <rank>2</rank>
+      </li>
+    </modExtensions>
+  </PawnKindDef>
+  <PawnKindDef ParentName="SC_NinjaClanPawnBase">
+    <defName>SC_UzumakiNinja</defName>
+    <label>漩涡忍者</label>
+    <defaultFactionDef>SC_UzumakiFaction</defaultFactionDef>
+    <combatPower>180</combatPower>
+    <isFighter>true</isFighter>
+    <modExtensions>
+      <li Class="SharinganCybernetics.NinjaClanPawnExtension">
+        <clan>Uzumaki</clan>
+        <rank>0</rank>
+      </li>
+    </modExtensions>
+  </PawnKindDef>
+  <PawnKindDef ParentName="SC_NinjaClanPawnBase">
+    <defName>SC_UzumakiElite</defName>
+    <label>漩涡精英忍者</label>
+    <defaultFactionDef>SC_UzumakiFaction</defaultFactionDef>
+    <combatPower>320</combatPower>
+    <isFighter>true</isFighter>
+    <modExtensions>
+      <li Class="SharinganCybernetics.NinjaClanPawnExtension">
+        <clan>Uzumaki</clan>
+        <rank>1</rank>
+      </li>
+    </modExtensions>
+    <weaponMoney>350~1600</weaponMoney>
+  </PawnKindDef>
+  <PawnKindDef ParentName="SC_NinjaClanPawnBase">
+    <defName>SC_UzumakiTrader</defName>
+    <label>漩涡卷轴商人</label>
+    <defaultFactionDef>SC_UzumakiFaction</defaultFactionDef>
+    <combatPower>120</combatPower>
+    <isFighter>false</isFighter>
+    <trader>true</trader>
+    <modExtensions>
+      <li Class="SharinganCybernetics.NinjaClanPawnExtension">
+        <clan>Uzumaki</clan>
+        <rank>2</rank>
+      </li>
+    </modExtensions>
+  </PawnKindDef>
+  <PawnKindDef ParentName="SC_NinjaClanPawnBase">
+    <defName>SC_SenjuNinja</defName>
+    <label>千手忍者</label>
+    <defaultFactionDef>SC_SenjuFaction</defaultFactionDef>
+    <combatPower>180</combatPower>
+    <isFighter>true</isFighter>
+    <modExtensions>
+      <li Class="SharinganCybernetics.NinjaClanPawnExtension">
+        <clan>Senju</clan>
+        <rank>0</rank>
+      </li>
+    </modExtensions>
+  </PawnKindDef>
+  <PawnKindDef ParentName="SC_NinjaClanPawnBase">
+    <defName>SC_SenjuElite</defName>
+    <label>千手精英忍者</label>
+    <defaultFactionDef>SC_SenjuFaction</defaultFactionDef>
+    <combatPower>320</combatPower>
+    <isFighter>true</isFighter>
+    <modExtensions>
+      <li Class="SharinganCybernetics.NinjaClanPawnExtension">
+        <clan>Senju</clan>
+        <rank>1</rank>
+      </li>
+    </modExtensions>
+    <weaponMoney>350~1600</weaponMoney>
+  </PawnKindDef>
+  <PawnKindDef ParentName="SC_NinjaClanPawnBase">
+    <defName>SC_SenjuTrader</defName>
+    <label>千手卷轴商人</label>
+    <defaultFactionDef>SC_SenjuFaction</defaultFactionDef>
+    <combatPower>120</combatPower>
+    <isFighter>false</isFighter>
+    <trader>true</trader>
+    <modExtensions>
+      <li Class="SharinganCybernetics.NinjaClanPawnExtension">
+        <clan>Senju</clan>
+        <rank>2</rank>
+      </li>
+    </modExtensions>
+  </PawnKindDef>
+  <PawnKindDef ParentName="SC_NinjaClanPawnBase">
+    <defName>SC_KamakuraNinja</defName>
+    <label>镰仓忍者</label>
+    <defaultFactionDef>SC_KamakuraFaction</defaultFactionDef>
+    <combatPower>180</combatPower>
+    <isFighter>true</isFighter>
+    <modExtensions>
+      <li Class="SharinganCybernetics.NinjaClanPawnExtension">
+        <clan>Kamakura</clan>
+        <rank>0</rank>
+      </li>
+    </modExtensions>
+  </PawnKindDef>
+  <PawnKindDef ParentName="SC_NinjaClanPawnBase">
+    <defName>SC_KamakuraElite</defName>
+    <label>镰仓精英忍者</label>
+    <defaultFactionDef>SC_KamakuraFaction</defaultFactionDef>
+    <combatPower>320</combatPower>
+    <isFighter>true</isFighter>
+    <modExtensions>
+      <li Class="SharinganCybernetics.NinjaClanPawnExtension">
+        <clan>Kamakura</clan>
+        <rank>1</rank>
+      </li>
+    </modExtensions>
+    <weaponMoney>350~1600</weaponMoney>
+  </PawnKindDef>
+  <PawnKindDef ParentName="SC_NinjaClanPawnBase">
+    <defName>SC_KamakuraTrader</defName>
+    <label>镰仓商人</label>
+    <defaultFactionDef>SC_KamakuraFaction</defaultFactionDef>
+    <combatPower>120</combatPower>
+    <isFighter>false</isFighter>
+    <trader>true</trader>
+    <modExtensions>
+      <li Class="SharinganCybernetics.NinjaClanPawnExtension">
+        <clan>Kamakura</clan>
+        <rank>2</rank>
+      </li>
+    </modExtensions>
+  </PawnKindDef>
+  <PawnKindDef ParentName="SC_NinjaClanPawnBase">
+    <defName>SC_ShiomiNinja</defName>
+    <label>汐见忍者</label>
+    <defaultFactionDef>SC_ShiomiFaction</defaultFactionDef>
+    <combatPower>180</combatPower>
+    <isFighter>true</isFighter>
+    <modExtensions>
+      <li Class="SharinganCybernetics.NinjaClanPawnExtension">
+        <clan>Shiomi</clan>
+        <rank>0</rank>
+      </li>
+    </modExtensions>
+  </PawnKindDef>
+  <PawnKindDef ParentName="SC_NinjaClanPawnBase">
+    <defName>SC_ShiomiElite</defName>
+    <label>汐见精英忍者</label>
+    <defaultFactionDef>SC_ShiomiFaction</defaultFactionDef>
+    <combatPower>320</combatPower>
+    <isFighter>true</isFighter>
+    <modExtensions>
+      <li Class="SharinganCybernetics.NinjaClanPawnExtension">
+        <clan>Shiomi</clan>
+        <rank>1</rank>
+      </li>
+    </modExtensions>
+    <weaponMoney>350~1600</weaponMoney>
+  </PawnKindDef>
+  <PawnKindDef ParentName="SC_NinjaClanPawnBase">
+    <defName>SC_ShiomiTrader</defName>
+    <label>汐见商人</label>
+    <defaultFactionDef>SC_ShiomiFaction</defaultFactionDef>
+    <combatPower>120</combatPower>
+    <isFighter>false</isFighter>
+    <trader>true</trader>
+    <modExtensions>
+      <li Class="SharinganCybernetics.NinjaClanPawnExtension">
+        <clan>Shiomi</clan>
+        <rank>2</rank>
+      </li>
+    </modExtensions>
+  </PawnKindDef>
+  <PawnKindDef ParentName="SC_NinjaClanPawnBase">
+    <defName>SC_TsubakiNinja</defName>
+    <label>椿忍者</label>
+    <defaultFactionDef>SC_TsubakiFaction</defaultFactionDef>
+    <combatPower>180</combatPower>
+    <isFighter>true</isFighter>
+    <modExtensions>
+      <li Class="SharinganCybernetics.NinjaClanPawnExtension">
+        <clan>Tsubaki</clan>
+        <rank>0</rank>
+      </li>
+    </modExtensions>
+  </PawnKindDef>
+  <PawnKindDef ParentName="SC_NinjaClanPawnBase">
+    <defName>SC_TsubakiElite</defName>
+    <label>椿精英忍者</label>
+    <defaultFactionDef>SC_TsubakiFaction</defaultFactionDef>
+    <combatPower>320</combatPower>
+    <isFighter>true</isFighter>
+    <modExtensions>
+      <li Class="SharinganCybernetics.NinjaClanPawnExtension">
+        <clan>Tsubaki</clan>
+        <rank>1</rank>
+      </li>
+    </modExtensions>
+    <weaponMoney>350~1600</weaponMoney>
+  </PawnKindDef>
+  <PawnKindDef ParentName="SC_NinjaClanPawnBase">
+    <defName>SC_TsubakiTrader</defName>
+    <label>椿商人</label>
+    <defaultFactionDef>SC_TsubakiFaction</defaultFactionDef>
+    <combatPower>120</combatPower>
+    <isFighter>false</isFighter>
+    <trader>true</trader>
+    <modExtensions>
+      <li Class="SharinganCybernetics.NinjaClanPawnExtension">
+        <clan>Tsubaki</clan>
+        <rank>2</rank>
+      </li>
+    </modExtensions>
+  </PawnKindDef>
+  <PawnKindDef ParentName="SC_NinjaClanPawnBase">
+    <defName>SC_KazamakiNinja</defName>
+    <label>风卷忍者</label>
+    <defaultFactionDef>SC_KazamakiFaction</defaultFactionDef>
+    <combatPower>180</combatPower>
+    <isFighter>true</isFighter>
+    <modExtensions>
+      <li Class="SharinganCybernetics.NinjaClanPawnExtension">
+        <clan>Kazamaki</clan>
+        <rank>0</rank>
+      </li>
+    </modExtensions>
+  </PawnKindDef>
+  <PawnKindDef ParentName="SC_NinjaClanPawnBase">
+    <defName>SC_KazamakiElite</defName>
+    <label>风卷精英忍者</label>
+    <defaultFactionDef>SC_KazamakiFaction</defaultFactionDef>
+    <combatPower>320</combatPower>
+    <isFighter>true</isFighter>
+    <modExtensions>
+      <li Class="SharinganCybernetics.NinjaClanPawnExtension">
+        <clan>Kazamaki</clan>
+        <rank>1</rank>
+      </li>
+    </modExtensions>
+    <weaponMoney>350~1600</weaponMoney>
+  </PawnKindDef>
+  <PawnKindDef ParentName="SC_NinjaClanPawnBase">
+    <defName>SC_KazamakiTrader</defName>
+    <label>风卷商人</label>
+    <defaultFactionDef>SC_KazamakiFaction</defaultFactionDef>
+    <combatPower>120</combatPower>
+    <isFighter>false</isFighter>
+    <trader>true</trader>
+    <modExtensions>
+      <li Class="SharinganCybernetics.NinjaClanPawnExtension">
+        <clan>Kazamaki</clan>
+        <rank>2</rank>
+      </li>
+    </modExtensions>
+  </PawnKindDef>
+  <PawnKindDef ParentName="SC_NinjaClanPawnBase">
+    <defName>SC_ToishiNinja</defName>
+    <label>砥石忍者</label>
+    <defaultFactionDef>SC_ToishiFaction</defaultFactionDef>
+    <combatPower>180</combatPower>
+    <isFighter>true</isFighter>
+    <modExtensions>
+      <li Class="SharinganCybernetics.NinjaClanPawnExtension">
+        <clan>Toishi</clan>
+        <rank>0</rank>
+      </li>
+    </modExtensions>
+  </PawnKindDef>
+  <PawnKindDef ParentName="SC_NinjaClanPawnBase">
+    <defName>SC_ToishiElite</defName>
+    <label>砥石精英忍者</label>
+    <defaultFactionDef>SC_ToishiFaction</defaultFactionDef>
+    <combatPower>320</combatPower>
+    <isFighter>true</isFighter>
+    <modExtensions>
+      <li Class="SharinganCybernetics.NinjaClanPawnExtension">
+        <clan>Toishi</clan>
+        <rank>1</rank>
+      </li>
+    </modExtensions>
+    <weaponMoney>350~1600</weaponMoney>
+  </PawnKindDef>
+  <PawnKindDef ParentName="SC_NinjaClanPawnBase">
+    <defName>SC_ToishiTrader</defName>
+    <label>砥石商人</label>
+    <defaultFactionDef>SC_ToishiFaction</defaultFactionDef>
+    <combatPower>120</combatPower>
+    <isFighter>false</isFighter>
+    <trader>true</trader>
+    <modExtensions>
+      <li Class="SharinganCybernetics.NinjaClanPawnExtension">
+        <clan>Toishi</clan>
+        <rank>2</rank>
+      </li>
+    </modExtensions>
+  </PawnKindDef>
+</Defs>

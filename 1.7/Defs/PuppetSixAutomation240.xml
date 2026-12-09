@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThinkTreeDef>
+    <defName>NS_PuppetSixThink240</defName>
+    <thinkRoot Class="ThinkNode_Priority">
+      <subNodes>
+        <li Class="ThinkNode_QueuedJob" />
+        <li Class="NinjutsuSystem.PuppetSixCombat240" />
+        <li Class="NinjutsuSystem.JobGiver_PuppetSixWork240"><emergency>true</emergency></li>
+        <li Class="NinjutsuSystem.JobGiver_PuppetSixWork240" />
+        <li Class="NinjutsuSystem.JobGiver_PuppetPatrol228" />
+      </subNodes>
+    </thinkRoot>
+  </ThinkTreeDef>
+</Defs>

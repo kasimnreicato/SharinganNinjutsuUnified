@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <WorkTypeDef>
+    <defName>NS_NinjaTraining</defName>
+    <label>忍者修炼</label>
+    <labelShort>修炼</labelShort>
+    <pawnLabel>修炼者</pawnLabel>
+    <gerundLabel>修炼</gerundLabel>
+    <verb>修炼</verb>
+    <description>按日程和每日分配修炼，可在封印之书旁研习五遁。无查克拉也可练体术。</description>
+    <naturalPriority>90</naturalPriority>
+    <alwaysStartActive>true</alwaysStartActive>
+    <relevantSkills>
+
+      <li>Melee</li>
+    </relevantSkills>
+  </WorkTypeDef>
+  <WorkGiverDef>
+    <defName>NS_ChakraTrainingWork</defName>
+    <label>查克拉修炼</label>
+    <giverClass>NinjutsuSystem.WorkGiver_ChakraTraining</giverClass>
+    <workType>NS_NinjaTraining</workType>
+    <priorityInType>100</priorityInType>
+    <verb>凝练查克拉</verb>
+    <gerund>凝练查克拉</gerund>
+    <requiredCapacities>
+      <li>Moving</li>
+    </requiredCapacities>
+    <canBeDoneByMechs>false</canBeDoneByMechs>
+    <directOrderable>false</directOrderable>
+  </WorkGiverDef>
+  <WorkGiverDef>
+    <defName>NS_TaijutsuTrainingWork</defName>
+    <label>体术修炼</label>
+    <giverClass>NinjutsuSystem.WorkGiver_TaijutsuTraining</giverClass>
+    <workType>NS_NinjaTraining</workType>
+    <priorityInType>90</priorityInType>
+    <verb>练习体术</verb>
+    <gerund>练习体术</gerund>
+    <requiredCapacities>
+      <li>Moving</li>
+    </requiredCapacities>
+    <canBeDoneByMechs>false</canBeDoneByMechs>
+    <directOrderable>false</directOrderable>
+  </WorkGiverDef>
+</Defs>

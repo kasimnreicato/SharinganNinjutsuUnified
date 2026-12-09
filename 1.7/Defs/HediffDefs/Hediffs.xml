@@ -1,0 +1,459 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <HediffDef>
+    <defName>SC_OcularPowerReserve</defName>
+    <label>瞳力储备</label>
+    <description>写轮眼体系独立储存的瞳力。施展本 Mod 瞳术时优先消耗瞳力，不足部分才消耗原版精神力。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <comps>
+      <li Class="SharinganCybernetics.HediffCompProperties_OcularPower" />
+    </comps>
+  </HediffDef>
+  <HediffDef Name="SC_SharinganHediffBase" ParentName="AddedBodyPartBase" Abstract="True">
+    <defaultLabelColor>(0.95,0.12,0.12)</defaultLabelColor>
+    <spawnThingOnRemoved>SC_SingleTomoeEye</spawnThingOnRemoved>
+  </HediffDef>
+  <HediffDef>
+    <defName>SC_HashiramaCellsHediff</defName>
+    <label>柱间细胞</label>
+    <description>柱间细胞：最大查克拉提高70%，恢复提高50%，自然伤口愈合提高200%。高活性细胞持续修复组织，逐渐再生缺失肢体；保留原有80%伤害抵抗。水与土属性加上本植入物共同解锁木遁，同一身体只能植入一份。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="SharinganCybernetics.HediffCompProperties_HashiramaRegeneration" />
+    </comps>
+    <stages>
+      <li>
+        <statFactors>
+          <IncomingDamageFactor>0.2</IncomingDamageFactor>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+  <HediffDef ParentName="SC_SharinganHediffBase">
+    <defName>SC_SingleTomoeHediff</defName>
+    <label>single-tomoe sharingan</label>
+    <description>An ocular implant that enhances perception, learning and prediction.</description>
+    <spawnThingOnRemoved>SC_SingleTomoeEye</spawnThingOnRemoved>
+    <comps Inherit="False">
+      <li Class="SharinganCybernetics.HediffCompProperties_SharinganEvolution">
+        <threshold>2</threshold>
+      </li>
+    </comps>
+    <addedPartProps>
+      <solid>true</solid>
+      <partEfficiency>1.25</partEfficiency>
+      <betterThanNatural>true</betterThanNatural>
+    </addedPartProps>
+    <renderNodeProperties>
+      <li Class="PawnRenderNodeProperties_Eye">
+        <workerClass>SharinganCybernetics.PawnRenderNodeWorker_SharinganEye</workerClass>
+        <texPath>Things/Pawn/EyeOverlays/SingleTomoe</texPath>
+        <parentTagDef>Head</parentTagDef>
+        <drawSize>0.06</drawSize>
+        <drawData>
+          <defaultData>
+            <layer>56</layer>
+            <offset>(0, 0, -0.25)</offset>
+          </defaultData>
+          <dataWest>
+            <flip>true</flip>
+          </dataWest>
+        </drawData>
+      </li>
+    </renderNodeProperties>
+    <stages Inherit="False">
+      <li>
+        <capMods>
+          <li>
+            <capacity>Sight</capacity>
+            <postFactor>1.12</postFactor>
+          </li>
+          <li>
+            <capacity>Consciousness</capacity>
+            <offset>0.03</offset>
+          </li>
+          <li>
+            <capacity>Manipulation</capacity>
+            <offset>0.02</offset>
+          </li>
+        </capMods>
+        <statOffsets>
+          <ShootingAccuracyPawn>2</ShootingAccuracyPawn>
+          <MeleeHitChance>0.06</MeleeHitChance>
+          <MeleeDodgeChance>0.04</MeleeDodgeChance>
+          <PsychicEntropyMax>8</PsychicEntropyMax>
+        </statOffsets>
+        <statFactors>
+          <AimingDelayFactor>0.90</AimingDelayFactor>
+          <GlobalLearningFactor>1.10</GlobalLearningFactor>
+          <ResearchSpeed>1.08</ResearchSpeed>
+          <MedicalTendQuality>1.05</MedicalTendQuality>
+          <HuntingStealth>1.08</HuntingStealth>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+  <HediffDef ParentName="SC_SharinganHediffBase">
+    <defName>SC_DoubleTomoeHediff</defName>
+    <label>double-tomoe sharingan</label>
+    <description>A dual-loop ocular processor that predicts motion and accelerates cognition.</description>
+    <spawnThingOnRemoved>SC_DoubleTomoeEye</spawnThingOnRemoved>
+    <comps Inherit="False">
+      <li Class="SharinganCybernetics.HediffCompProperties_SharinganEvolution">
+        <threshold>12</threshold>
+      </li>
+    </comps>
+    <addedPartProps>
+      <solid>true</solid>
+      <partEfficiency>1.50</partEfficiency>
+      <betterThanNatural>true</betterThanNatural>
+    </addedPartProps>
+    <renderNodeProperties>
+      <li Class="PawnRenderNodeProperties_Eye">
+        <workerClass>SharinganCybernetics.PawnRenderNodeWorker_SharinganEye</workerClass>
+        <texPath>Things/Pawn/EyeOverlays/DoubleTomoe</texPath>
+        <parentTagDef>Head</parentTagDef>
+        <drawSize>0.06</drawSize>
+        <drawData>
+          <defaultData>
+            <layer>56</layer>
+            <offset>(0, 0, -0.25)</offset>
+          </defaultData>
+          <dataWest>
+            <flip>true</flip>
+          </dataWest>
+        </drawData>
+      </li>
+    </renderNodeProperties>
+    <stages Inherit="False">
+      <li>
+        <capMods>
+          <li>
+            <capacity>Sight</capacity>
+            <postFactor>1.25</postFactor>
+          </li>
+          <li>
+            <capacity>Consciousness</capacity>
+            <offset>0.06</offset>
+          </li>
+          <li>
+            <capacity>Manipulation</capacity>
+            <offset>0.04</offset>
+          </li>
+        </capMods>
+        <statOffsets>
+          <ShootingAccuracyPawn>4</ShootingAccuracyPawn>
+          <MeleeHitChance>0.12</MeleeHitChance>
+          <MeleeDodgeChance>0.08</MeleeDodgeChance>
+          <PsychicEntropyMax>16</PsychicEntropyMax>
+        </statOffsets>
+        <statFactors>
+          <AimingDelayFactor>0.80</AimingDelayFactor>
+          <GlobalLearningFactor>1.20</GlobalLearningFactor>
+          <ResearchSpeed>1.16</ResearchSpeed>
+          <MedicalTendQuality>1.10</MedicalTendQuality>
+          <MedicalSurgerySuccessChance>1.08</MedicalSurgerySuccessChance>
+          <HuntingStealth>1.16</HuntingStealth>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+  <HediffDef ParentName="SC_SharinganHediffBase">
+    <defName>SC_TripleTomoeHediff</defName>
+    <label>triple-tomoe sharingan</label>
+    <description>A mature prediction engine that grants overwhelming visual and tactical awareness.</description>
+    <spawnThingOnRemoved>SC_TripleTomoeEye</spawnThingOnRemoved>
+    <comps>
+      <li Class="SharinganCybernetics.HediffCompProperties_SharinganEvolution">
+        <threshold>24</threshold>
+      </li>
+    </comps>
+    <addedPartProps>
+      <solid>true</solid>
+      <partEfficiency>1.80</partEfficiency>
+      <betterThanNatural>true</betterThanNatural>
+    </addedPartProps>
+    <renderNodeProperties>
+      <li Class="PawnRenderNodeProperties_Eye">
+        <workerClass>SharinganCybernetics.PawnRenderNodeWorker_SharinganEye</workerClass>
+        <texPath>Things/Pawn/EyeOverlays/TripleTomoe</texPath>
+        <parentTagDef>Head</parentTagDef>
+        <drawSize>0.06</drawSize>
+        <drawData>
+          <defaultData>
+            <layer>56</layer>
+            <offset>(0, 0, -0.25)</offset>
+          </defaultData>
+          <dataWest>
+            <flip>true</flip>
+          </dataWest>
+        </drawData>
+      </li>
+    </renderNodeProperties>
+    <stages Inherit="False">
+      <li>
+        <capMods>
+          <li>
+            <capacity>Sight</capacity>
+            <postFactor>1.40</postFactor>
+          </li>
+          <li>
+            <capacity>Consciousness</capacity>
+            <offset>0.10</offset>
+          </li>
+          <li>
+            <capacity>Manipulation</capacity>
+            <offset>0.07</offset>
+          </li>
+          <li>
+            <capacity>Moving</capacity>
+            <offset>0.04</offset>
+          </li>
+        </capMods>
+        <statOffsets>
+          <ShootingAccuracyPawn>6</ShootingAccuracyPawn>
+          <MeleeHitChance>0.20</MeleeHitChance>
+          <MeleeDodgeChance>0.14</MeleeDodgeChance>
+          <PsychicEntropyMax>30</PsychicEntropyMax>
+        </statOffsets>
+        <statFactors>
+          <AimingDelayFactor>0.68</AimingDelayFactor>
+          <GlobalLearningFactor>1.35</GlobalLearningFactor>
+          <ResearchSpeed>1.28</ResearchSpeed>
+          <MedicalTendQuality>1.18</MedicalTendQuality>
+          <MedicalSurgerySuccessChance>1.15</MedicalSurgerySuccessChance>
+          <HuntingStealth>1.25</HuntingStealth>
+          <WorkSpeedGlobal>1.10</WorkSpeedGlobal>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+  <HediffDef ParentName="SC_SharinganHediffBase">
+    <defName>SC_MangekyoHediff</defName>
+    <label>mangekyo sharingan</label>
+    <description>A transcendent ocular processor that turns perception into near-instant tactical prediction.</description>
+    <spawnThingOnRemoved>SC_MangekyoEye</spawnThingOnRemoved>
+    <comps Inherit="False">
+      <li Class="SharinganCybernetics.HediffCompProperties_SharinganAbilities" />
+      <li Class="SharinganCybernetics.HediffCompProperties_MangekyoTechnique" />
+      <li Class="SharinganCybernetics.HediffCompProperties_SharinganEvolution">
+        <threshold>60</threshold>
+      </li>
+    </comps>
+    <addedPartProps>
+      <solid>true</solid>
+      <partEfficiency>2.20</partEfficiency>
+      <betterThanNatural>true</betterThanNatural>
+    </addedPartProps>
+    <renderNodeProperties>
+      <li Class="PawnRenderNodeProperties_Eye">
+        <workerClass>SharinganCybernetics.PawnRenderNodeWorker_SharinganEye</workerClass>
+        <texPath>Things/Pawn/EyeOverlays/Mangekyo</texPath>
+        <parentTagDef>Head</parentTagDef>
+        <drawSize>0.06</drawSize>
+        <drawData>
+          <defaultData>
+            <layer>56</layer>
+            <offset>(0, 0, -0.25)</offset>
+          </defaultData>
+          <dataWest>
+            <flip>true</flip>
+          </dataWest>
+        </drawData>
+      </li>
+    </renderNodeProperties>
+    <stages Inherit="False">
+      <li>
+        <painFactor>0.75</painFactor>
+        <capMods>
+          <li>
+            <capacity>Sight</capacity>
+            <postFactor>1.60</postFactor>
+          </li>
+          <li>
+            <capacity>Consciousness</capacity>
+            <offset>0.15</offset>
+          </li>
+          <li>
+            <capacity>Manipulation</capacity>
+            <offset>0.12</offset>
+          </li>
+          <li>
+            <capacity>Moving</capacity>
+            <offset>0.08</offset>
+          </li>
+        </capMods>
+        <statOffsets>
+          <ShootingAccuracyPawn>9</ShootingAccuracyPawn>
+          <MeleeHitChance>0.30</MeleeHitChance>
+          <MeleeDodgeChance>0.22</MeleeDodgeChance>
+          <PsychicEntropyMax>45</PsychicEntropyMax>
+        </statOffsets>
+        <statFactors>
+          <AimingDelayFactor>0.52</AimingDelayFactor>
+          <GlobalLearningFactor>1.60</GlobalLearningFactor>
+          <ResearchSpeed>1.50</ResearchSpeed>
+          <MedicalTendQuality>1.30</MedicalTendQuality>
+          <MedicalSurgerySuccessChance>1.25</MedicalSurgerySuccessChance>
+          <HuntingStealth>1.40</HuntingStealth>
+          <WorkSpeedGlobal>1.20</WorkSpeedGlobal>
+          <MentalBreakThreshold>0.85</MentalBreakThreshold>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+  <HediffDef ParentName="SC_SharinganHediffBase">
+    <defName>SC_EternalMangekyoHediff</defName>
+    <label>eternal mangekyo sharingan</label>
+    <description>A self-correcting ocular supercomputer. Its user sees, learns and reacts at an almost impossible level.</description>
+    <spawnThingOnRemoved>SC_EternalMangekyoEye</spawnThingOnRemoved>
+    <comps Inherit="False">
+      <li Class="SharinganCybernetics.HediffCompProperties_SharinganAbilities" />
+      <li Class="SharinganCybernetics.HediffCompProperties_MangekyoTechnique" />
+    </comps>
+    <addedPartProps>
+      <solid>true</solid>
+      <partEfficiency>3.00</partEfficiency>
+      <betterThanNatural>true</betterThanNatural>
+    </addedPartProps>
+    <renderNodeProperties>
+      <li Class="PawnRenderNodeProperties_Eye">
+        <workerClass>SharinganCybernetics.PawnRenderNodeWorker_SharinganEye</workerClass>
+        <texPath>Things/Pawn/EyeOverlays/EternalMangekyo</texPath>
+        <parentTagDef>Head</parentTagDef>
+        <drawSize>0.06</drawSize>
+        <drawData>
+          <defaultData>
+            <layer>56</layer>
+            <offset>(0, 0, -0.25)</offset>
+          </defaultData>
+          <dataWest>
+            <flip>true</flip>
+          </dataWest>
+        </drawData>
+      </li>
+    </renderNodeProperties>
+    <stages Inherit="False">
+      <li>
+        <painFactor>0.50</painFactor>
+        <capMods>
+          <li>
+            <capacity>Sight</capacity>
+            <postFactor>2.00</postFactor>
+          </li>
+          <li>
+            <capacity>Consciousness</capacity>
+            <offset>0.25</offset>
+          </li>
+          <li>
+            <capacity>Manipulation</capacity>
+            <offset>0.20</offset>
+          </li>
+          <li>
+            <capacity>Moving</capacity>
+            <offset>0.15</offset>
+          </li>
+        </capMods>
+        <statOffsets>
+          <ShootingAccuracyPawn>14</ShootingAccuracyPawn>
+          <MeleeHitChance>0.45</MeleeHitChance>
+          <MeleeDodgeChance>0.35</MeleeDodgeChance>
+          <PsychicEntropyMax>70</PsychicEntropyMax>
+        </statOffsets>
+        <statFactors>
+          <AimingDelayFactor>0.35</AimingDelayFactor>
+          <GlobalLearningFactor>2.00</GlobalLearningFactor>
+          <ResearchSpeed>1.85</ResearchSpeed>
+          <MedicalTendQuality>1.50</MedicalTendQuality>
+          <MedicalSurgerySuccessChance>1.40</MedicalSurgerySuccessChance>
+          <HuntingStealth>1.65</HuntingStealth>
+          <WorkSpeedGlobal>1.35</WorkSpeedGlobal>
+          <MentalBreakThreshold>0.70</MentalBreakThreshold>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+  <HediffDef ParentName="SC_SharinganHediffBase">
+    <defName>SC_RinneganHediff</defName>
+    <label>轮回眼</label>
+    <description>掌控斥力、引力、空间与生死的最高阶瞳术义体，几乎强化使用者的一切能力。</description>
+    <spawnThingOnRemoved>SC_RinneganEye</spawnThingOnRemoved>
+    <comps Inherit="False">
+      <li Class="SharinganCybernetics.HediffCompProperties_SharinganAbilities" />
+      <li Class="SharinganCybernetics.HediffCompProperties_Rinnegan" />
+    </comps>
+    <addedPartProps>
+      <solid>true</solid>
+      <partEfficiency>4.00</partEfficiency>
+      <betterThanNatural>true</betterThanNatural>
+    </addedPartProps>
+    <renderNodeProperties>
+      <li Class="PawnRenderNodeProperties_Eye">
+        <workerClass>SharinganCybernetics.PawnRenderNodeWorker_SharinganEye</workerClass>
+        <texPath>Things/Pawn/EyeOverlays/Rinnegan</texPath>
+        <parentTagDef>Head</parentTagDef>
+        <drawSize>0.06</drawSize>
+        <drawData>
+          <defaultData>
+            <layer>56</layer>
+            <offset>(0, 0, -0.25)</offset>
+          </defaultData>
+          <dataWest>
+            <flip>true</flip>
+          </dataWest>
+        </drawData>
+      </li>
+    </renderNodeProperties>
+    <stages Inherit="False">
+      <li>
+        <painFactor>0.20</painFactor>
+        <capMods>
+          <li>
+            <capacity>Sight</capacity>
+            <postFactor>3.00</postFactor>
+          </li>
+          <li>
+            <capacity>Consciousness</capacity>
+            <offset>0.45</offset>
+          </li>
+          <li>
+            <capacity>Manipulation</capacity>
+            <offset>0.40</offset>
+          </li>
+          <li>
+            <capacity>Moving</capacity>
+            <offset>0.35</offset>
+          </li>
+          <li>
+            <capacity>Hearing</capacity>
+            <offset>0.20</offset>
+          </li>
+        </capMods>
+        <statOffsets>
+          <ShootingAccuracyPawn>24</ShootingAccuracyPawn>
+          <MeleeHitChance>0.80</MeleeHitChance>
+          <MeleeDodgeChance>0.85</MeleeDodgeChance>
+          <PsychicEntropyMax>150</PsychicEntropyMax>
+          <MoveSpeed>1.2</MoveSpeed>
+          <SocialImpact>0.5</SocialImpact>
+        </statOffsets>
+        <statFactors>
+          <AimingDelayFactor>0.18</AimingDelayFactor>
+          <GlobalLearningFactor>3.00</GlobalLearningFactor>
+          <ResearchSpeed>2.50</ResearchSpeed>
+          <MedicalTendQuality>2.00</MedicalTendQuality>
+          <MedicalSurgerySuccessChance>1.80</MedicalSurgerySuccessChance>
+          <HuntingStealth>2.00</HuntingStealth>
+          <WorkSpeedGlobal>1.80</WorkSpeedGlobal>
+          <MentalBreakThreshold>0.45</MentalBreakThreshold>
+          <PsychicSensitivity>2.00</PsychicSensitivity>
+          <ImmunityGainSpeed>1.50</ImmunityGainSpeed>
+          <TradePriceImprovement>1.35</TradePriceImprovement>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+</Defs>

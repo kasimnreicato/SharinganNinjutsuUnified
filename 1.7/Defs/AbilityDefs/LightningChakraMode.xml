@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_LightningChakraMode</defName>
+    <label>雷遁查克拉模式（A级）</label>
+    <description>将雷属性查克拉包裹全身。伤害先经过护甲削减，剩余伤害再由查克拉护盾吸收；查克拉耗尽时自动解除。开启耗 10 查克拉，维持期间持续消耗查克拉。再次点击可主动关闭。关闭后的基础冷却为10秒，冷却结束后可再次开启。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/LightningChakraMode</iconPath>
+    <targetRequired>false</targetRequired>
+    <cooldownTicksRange>600</cooldownTicksRange>
+    <hostile>false</hostile>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.8</warmupTime>
+      <range>0</range>
+      <targetParams><canTargetSelf>true</canTargetSelf></targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_LightningChakraMode">
+        <activeHediff>NS_LightningChakraModeActive</activeHediff>
+        <activationCost>10</activationCost>
+      </li>
+    </comps>
+  </AbilityDef>
+</Defs>

@@ -1,0 +1,565 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <TraderKindDef>
+    <defName>SC_HyugaTraderKind</defName>
+    <label>日向商队</label>
+    <faction>SC_HyugaFaction</faction>
+    <commonality>1</commonality>
+    <stockGenerators>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollBodyFlicker</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollWindBreakthrough</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>NS_ScrollMysticalPalm</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="SharinganCybernetics.StockGenerator_NinjaMerchandise">
+        <clan>Hyuga</clan>
+      </li>
+    </stockGenerators>
+  </TraderKindDef>
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>NS_HyugaByakugan</defName>
+    <label>日向血统</label>
+    <labelShortAdj>日向</labelShortAdj>
+    <description>可遗传的日向血统。满 6 岁时，在完好的原生眼睛上觉醒白眼，最多两只。与宇智波、漩涡、千手血统互斥，同一人只能生效一种忍者血统。</description>
+    <geneClass>SharinganCybernetics.Gene_Byakugan</geneClass>
+    <displayCategory>NS_NinjaBloodlines</displayCategory>
+    <displayOrderInCategory>30</displayOrderInCategory>
+    <iconPath>Things/Items/ByakuganEye</iconPath>
+    <minAgeActive>6</minAgeActive>
+    <biostatCpx>3</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <selectionWeight>0.12</selectionWeight>
+    <marketValueFactor>1.4</marketValueFactor>
+    <passOnDirectly>true</passOnDirectly>
+    <exclusionTags>
+      <li>NS_NinjaClanBloodline</li>
+    </exclusionTags>
+  </GeneDef>
+  <HediffDef ParentName="AddedBodyPartBase">
+    <defName>SC_ByakuganHediff</defName>
+    <label>白眼</label>
+    <description>日向一族的眼睛。该眼的部位效率为140%，并解锁白眼体术路线。</description>
+    <defaultLabelColor>(0.85,0.80,1)</defaultLabelColor>
+    <spawnThingOnRemoved>SC_ByakuganEye</spawnThingOnRemoved>
+    <addedPartProps>
+      <solid>true</solid>
+      <partEfficiency>1.4</partEfficiency>
+      <betterThanNatural>true</betterThanNatural>
+    </addedPartProps>
+    <comps>
+      <li Class="SharinganCybernetics.HediffCompProperties_Byakugan" />
+    </comps>
+    <renderNodeProperties>
+      <li Class="PawnRenderNodeProperties_Eye">
+        <workerClass>SharinganCybernetics.PawnRenderNodeWorker_SharinganEye</workerClass>
+        <texPath>Things/Pawn/EyeOverlays/Byakugan</texPath>
+        <parentTagDef>Head</parentTagDef>
+        <drawSize>0.06</drawSize>
+        <drawData>
+          <defaultData>
+            <layer>56</layer>
+            <offset>(0,0,-0.25)</offset>
+          </defaultData>
+          <dataWest>
+            <flip>true</flip>
+          </dataWest>
+        </drawData>
+      </li>
+    </renderNodeProperties>
+  </HediffDef>
+  <ThingDef ParentName="SC_SharinganBase">
+    <defName>SC_ByakuganEye</defName>
+    <label>白眼义体</label>
+    <description>研究白眼移植后，从日向族人身上摘取。每件对应一只眼睛。</description>
+    <stackLimit>1</stackLimit>
+    <tradeability>None</tradeability>
+    <graphicData>
+      <texPath>Things/Items/ByakuganEye</texPath>
+    </graphicData>
+    <statBases>
+      <MarketValue>2200</MarketValue>
+    </statBases>
+  </ThingDef>
+  <ResearchProjectDef>
+    <defName>NSR_Byakugan</defName>
+    <label>白眼移植</label>
+    <description>解锁从日向族人身上摘取天生白眼，以及移植白眼的手术。</description>
+    <baseCost>1500</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>NS_NinjaScience</tab>
+    <researchViewX>7</researchViewX>
+    <researchViewY>3.6</researchViewY>
+    <prerequisites>
+      <li>NSR_Medical1</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <RecipeDef ParentName="SC_InstallEyeBase">
+    <defName>SC_InstallByakugan</defName>
+    <label>移植白眼</label>
+    <description>将一只白眼移植到指定眼窝。</description>
+    <jobString>正在移植白眼。</jobString>
+    <workerClass>SharinganCybernetics.Recipe_InstallByakugan</workerClass>
+    <addsHediff>SC_ByakuganHediff</addsHediff>
+    <researchPrerequisite>NSR_Byakugan</researchPrerequisite>
+    <workAmount>2800</workAmount>
+    <skillRequirements>
+      <Medicine>8</Medicine>
+    </skillRequirements>
+    <ingredients Inherit="False">
+      <li>
+        <filter>
+          <thingDefs>
+            <li>SC_ByakuganEye</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter>
+          <categories>
+            <li>Medicine</li>
+          </categories>
+        </filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+  </RecipeDef>
+  <FleckDef>
+    <defName>SC_ByakuganContact</defName>
+    <fleckSystemClass>FleckSystemStatic</fleckSystemClass>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <graphicData>
+      <texPath>Things/Mote/ByakuganContact</texPath>
+      <graphicClass>Graphic_Fleck</graphicClass>
+      <shaderType>TransparentPostLight</shaderType>
+    </graphicData>
+    <fadeInTime>0.06</fadeInTime>
+    <solidTime>2.5</solidTime>
+    <fadeOutTime>0.6</fadeOutTime>
+  </FleckDef>
+  <AbilityDef>
+    <defName>SC_ByakuganMode</defName>
+    <label>白眼模式</label>
+    <description>单眼近战伤害 +30%、移速 +20%、攻击间隔 −20%，标记半径 24 格；双眼为 +50%、+30%、−30% 和 36 格。对自己标记的敌人额外造成 50% 伤害；朝向任一标记敌人时，移速和攻速再提高 20%。标记敌人射来的子弹类飞行物可额外闪避，概率为体、速、力平均等级 ÷ 20 × 70%，最高 70%。开眼耗 20 查克拉，维持每秒 2 点，再用关闭。</description>
+    <iconPath>UI/Abilities/Hyuga/Mode</iconPath>
+    <targetRequired>false</targetRequired>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+    <cooldownTicksRange>60</cooldownTicksRange>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <warmupTime>0.1</warmupTime>
+      <range>0</range>
+      <requireLineOfSight>false</requireLineOfSight>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetHumans>true</canTargetHumans>
+        <canTargetMechs>true</canTargetMechs>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="SharinganCybernetics.CompProperties_HyugaMove">
+        <move>Mode</move>
+      </li>
+    </comps>
+  </AbilityDef>
+  <AbilityDef>
+    <defName>SC_HyugaEightTrigramsPalm</defName>
+    <label>柔拳法·八卦六十四掌</label>
+    <description>六段依次实际击出 2、2、4、8、16、32 掌，共 64 次独立掌击。段内掌速逐段提升，后段最快每秒 30 掌。每掌均有交替出拳、前冲查克拉、接触与点穴声；一段打足掌数后击退最多 2 格、同速追上，再停顿 0.7 秒进入下一段。整套基础伤害约 12，每掌的小数伤害累积后再造成身体伤害，避免最低伤害逐掌叠加。每次命中刷新 1.2 秒定身，禁用查克拉并暂停恢复 30 秒，近身连击期间压制目标攻击。可点选远处可达敌人，自动接近后施放。消耗查克拉 / 体力 25 / 22。</description>
+    <iconPath>UI/Abilities/Hyuga/Palm</iconPath>
+    <targetRequired>true</targetRequired>
+    <hostile>true</hostile>
+    <casterMustBeCapableOfViolence>true</casterMustBeCapableOfViolence>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+    <cooldownTicksRange>480</cooldownTicksRange>
+    <verbProperties>
+      <verbClass>SharinganCybernetics.Verb_HyugaApproach</verbClass>
+      <warmupTime>0.1</warmupTime>
+      <range>1.9</range>
+      <requireLineOfSight>true</requireLineOfSight>
+      <targetParams>
+        <canTargetSelf>false</canTargetSelf>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetHumans>true</canTargetHumans>
+        <canTargetMechs>true</canTargetMechs>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="SharinganCybernetics.CompProperties_HyugaMove">
+        <move>Palm</move>
+      </li>
+    </comps>
+  </AbilityDef>
+  <AbilityDef>
+    <defName>SC_HyugaAirPalm</defName>
+    <label>八卦空掌·崩天击</label>
+    <description>向 10 格内可见目标打出飞行空掌，基础伤害 28，击退最多 3 格。可点选更远处可达敌人，自动进入射程后施放。耗 20 查克拉、18 体力。 蓝色流体查克拉气从掌前直飞目标，命中后收缩钻入目标体内并消散。</description>
+    <iconPath>UI/Abilities/Hyuga/AirPalm</iconPath>
+    <targetRequired>true</targetRequired>
+    <hostile>true</hostile>
+    <casterMustBeCapableOfViolence>true</casterMustBeCapableOfViolence>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+    <cooldownTicksRange>330</cooldownTicksRange>
+    <verbProperties>
+      <verbClass>SharinganCybernetics.Verb_HyugaApproach</verbClass>
+      <warmupTime>0.1</warmupTime>
+      <range>10</range>
+      <requireLineOfSight>true</requireLineOfSight>
+      <targetParams>
+        <canTargetSelf>false</canTargetSelf>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetHumans>true</canTargetHumans>
+        <canTargetMechs>true</canTargetMechs>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="SharinganCybernetics.CompProperties_HyugaMove">
+        <move>AirPalm</move>
+      </li>
+    </comps>
+  </AbilityDef>
+  <AbilityDef>
+    <defName>SC_HyugaTwinLions</defName>
+    <label>柔步双狮拳</label>
+    <description>强化自身 12 秒，近战伤害 +35%。普通近战命中完全封印目标查克拉 15 秒。耗 28 查克拉、26 体力。</description>
+    <iconPath>UI/Abilities/Hyuga/TwinLions</iconPath>
+    <targetRequired>false</targetRequired>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>true</casterMustBeCapableOfViolence>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+    <cooldownTicksRange>900</cooldownTicksRange>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <warmupTime>0.1</warmupTime>
+      <range>0</range>
+      <requireLineOfSight>false</requireLineOfSight>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetHumans>true</canTargetHumans>
+        <canTargetMechs>true</canTargetMechs>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="SharinganCybernetics.CompProperties_HyugaMove">
+        <move>TwinLions</move>
+      </li>
+    </comps>
+  </AbilityDef>
+  <AbilityDef>
+    <defName>SC_HyugaRotation</defName>
+    <label>八卦掌·回天</label>
+    <description>原地高速旋转 3 秒，反弹射入 2.8 格范围内的投射物及直接远程伤害，持续将近身敌人推开最多 2 格。耗 35 查克拉、28 体力。</description>
+    <iconPath>UI/Abilities/Hyuga/Rotation</iconPath>
+    <targetRequired>false</targetRequired>
+    <hostile>true</hostile>
+    <casterMustBeCapableOfViolence>true</casterMustBeCapableOfViolence>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+    <cooldownTicksRange>720</cooldownTicksRange>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <warmupTime>0.1</warmupTime>
+      <range>0</range>
+      <requireLineOfSight>false</requireLineOfSight>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetHumans>true</canTargetHumans>
+        <canTargetMechs>true</canTargetMechs>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="SharinganCybernetics.CompProperties_HyugaMove">
+        <move>Rotation</move>
+      </li>
+    </comps>
+  </AbilityDef>
+  <AbilityDef>
+    <defName>SC_Hyuga128Palms</defName>
+    <label>八卦一百二十八掌</label>
+    <description>七段依次实际击出 2、2、4、8、16、32、64 掌，共 128 次独立掌击。段内掌速逐段提升，后段最快每秒 30 掌。每掌均有交替出拳、前冲查克拉、接触与点穴声；一段打足掌数后击退最多 2 格、同速追上，再停顿 0.5 秒进入下一段。整套基础伤害约 16，每掌的小数伤害累积后再造成身体伤害，避免最低伤害逐掌叠加。每次命中刷新 1.2 秒定身，禁用查克拉并暂停恢复 60 秒，近身连击期间压制目标攻击。可点选远处可达敌人，自动接近后施放。消耗查克拉 / 体力 50 / 44。</description>
+    <iconPath>UI/Abilities/Hyuga/OneHundredTwentyEight</iconPath>
+    <targetRequired>true</targetRequired>
+    <hostile>true</hostile>
+    <casterMustBeCapableOfViolence>true</casterMustBeCapableOfViolence>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+    <cooldownTicksRange>960</cooldownTicksRange>
+    <verbProperties>
+      <verbClass>SharinganCybernetics.Verb_HyugaApproach</verbClass>
+      <warmupTime>0.25</warmupTime>
+      <range>1.9</range>
+      <requireLineOfSight>true</requireLineOfSight>
+      <targetParams>
+        <canTargetSelf>false</canTargetSelf>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetHumans>true</canTargetHumans>
+        <canTargetMechs>true</canTargetMechs>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="SharinganCybernetics.CompProperties_HyugaMove">
+        <move>OneHundredTwentyEight</move>
+      </li>
+    </comps>
+  </AbilityDef>
+  <HediffDef>
+    <defName>SC_ByakuganModeActive</defName>
+    <label>白眼模式</label>
+    <description>单眼近战伤害 +30%、移速 +20%、攻击间隔 −20%，标记半径 24 格；双眼为 +50%、+30%、−30% 和 36 格。对自己标记的敌人额外造成 50% 伤害；朝向任一标记敌人时，移速和攻速再提高 20%。标记敌人射来的子弹类飞行物可额外闪避，概率为体、速、力平均等级 ÷ 20 × 70%，最高 70%。开眼耗 20 查克拉，维持每秒 2 点，再用关闭。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>2</maxSeverity>
+    <comps>
+      <li Class="SharinganCybernetics.HediffCompProperties_ByakuganMode" />
+    </comps>
+    <stages>
+      <li>
+        <statFactors>
+          <MeleeDamageFactor>1.30</MeleeDamageFactor>
+          <MoveSpeed>1.20</MoveSpeed>
+          <MeleeCooldownFactor>0.80</MeleeCooldownFactor>
+        </statFactors>
+      </li>
+      <li>
+        <minSeverity>2</minSeverity>
+        <statFactors>
+          <MeleeDamageFactor>1.50</MeleeDamageFactor>
+          <MoveSpeed>1.30</MoveSpeed>
+          <MeleeCooldownFactor>0.70</MeleeCooldownFactor>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+  <HediffDef>
+    <defName>SC_HyugaSealedPoints</defName>
+    <label>柔拳封穴</label>
+    <description>查克拉无法使用，也停止自然恢复，直到封穴解除。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <initialSeverity>1</initialSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>1</disappearsAfterTicks>
+      </li>
+    </comps>
+  </HediffDef>
+  <HediffDef>
+    <defName>SC_HyugaRotationGuard</defName>
+    <label>回天护体</label>
+    <description>高速旋转，持续击退敌人并反弹远程攻击。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <comps>
+      <li Class="SharinganCybernetics.HediffCompProperties_HyugaRotation" />
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>180</disappearsAfterTicks>
+      </li>
+    </comps>
+  </HediffDef>
+  <HediffDef>
+    <defName>SC_HyugaPalmChain</defName>
+    <label>柔拳连击</label>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <comps>
+      <li Class="SharinganCybernetics.HediffCompProperties_HyugaChain" />
+    </comps>
+  <description>正在以柔拳连续点穴，逐段击退并追击目标。</description></HediffDef>
+  <FactionDef ParentName="SC_NinjaClanFactionBase">
+    <defName>SC_HyugaFaction</defName>
+    <royalTitleTags MayRequire="Ludeon.RimWorld.Royalty">
+      <li>NS_ClanRank</li>
+    </royalTitleTags>
+    <royalTitleInheritanceWorkerClass MayRequire="Ludeon.RimWorld.Royalty">RoyalTitleInheritanceWorker</royalTitleInheritanceWorkerClass>
+    <royalTitleInheritanceRelations MayRequire="Ludeon.RimWorld.Royalty" />
+    <royalFavorLabel MayRequire="Ludeon.RimWorld.Royalty">荣誉</royalFavorLabel>
+    <royalFavorIconPath MayRequire="Ludeon.RimWorld.Royalty">UI/Icons/RoyalFavor</royalFavorIconPath>
+    <label>日向一族</label>
+    <fixedName>日向一族</fixedName>
+    <description>以白眼闻名的忍族。与其交易可获得忍具，完成氏族委托可获得荣誉。</description>
+    <basicMemberKind>SC_HyugaNinja</basicMemberKind>
+    <configurationListOrderPriority>72</configurationListOrderPriority>
+    <fixedLeaderKinds>
+      <li>SC_HyugaElite</li>
+    </fixedLeaderKinds>
+    <colorSpectrum Inherit="False">
+      <li>(0.39,0.45,0.70)</li>
+      <li>(0.65,0.64,0.87)</li>
+    </colorSpectrum>
+    <caravanTraderKinds Inherit="False">
+      <li>SC_HyugaTraderKind</li>
+    </caravanTraderKinds>
+    <visitorTraderKinds Inherit="False">
+      <li>SC_HyugaTraderKind</li>
+    </visitorTraderKinds>
+    <baseTraderKinds Inherit="False">
+      <li>SC_HyugaTraderKind</li>
+    </baseTraderKinds>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <SC_HyugaNinja>8</SC_HyugaNinja>
+          <SC_HyugaElite>2</SC_HyugaElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <SC_HyugaNinja>8</SC_HyugaNinja>
+          <SC_HyugaElite>2</SC_HyugaElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <SC_HyugaNinja>8</SC_HyugaNinja>
+          <SC_HyugaElite>2</SC_HyugaElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <SC_HyugaTrader>1</SC_HyugaTrader>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <SC_HyugaNinja>8</SC_HyugaNinja>
+          <SC_HyugaElite>2</SC_HyugaElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <modExtensions>
+      <li Class="SharinganCybernetics.NinjaClanFactionExtension">
+        <clan>Hyuga</clan>
+      </li>
+    </modExtensions>
+    <requiredCountAtGameStart>1</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>1</startingCountAtWorldCreation>
+  </FactionDef>
+  <PawnKindDef ParentName="SC_NinjaClanPawnBase">
+    <defName>SC_HyugaNinja</defName>
+    <label>日向忍者</label>
+    <defaultFactionDef>SC_HyugaFaction</defaultFactionDef>
+    <combatPower>180</combatPower>
+    <isFighter>true</isFighter>
+    <modExtensions>
+      <li Class="SharinganCybernetics.NinjaClanPawnExtension">
+        <clan>Hyuga</clan>
+        <rank>0</rank>
+      </li>
+    </modExtensions>
+  </PawnKindDef>
+  <PawnKindDef ParentName="SC_NinjaClanPawnBase">
+    <defName>SC_HyugaElite</defName>
+    <label>日向精英忍者</label>
+    <defaultFactionDef>SC_HyugaFaction</defaultFactionDef>
+    <combatPower>320</combatPower>
+    <isFighter>true</isFighter>
+    <modExtensions>
+      <li Class="SharinganCybernetics.NinjaClanPawnExtension">
+        <clan>Hyuga</clan>
+        <rank>1</rank>
+      </li>
+    </modExtensions>
+    <weaponMoney>350~1600</weaponMoney>
+  </PawnKindDef>
+  <PawnKindDef ParentName="SC_NinjaClanPawnBase">
+    <defName>SC_HyugaTrader</defName>
+    <label>日向商人</label>
+    <defaultFactionDef>SC_HyugaFaction</defaultFactionDef>
+    <combatPower>120</combatPower>
+    <isFighter>false</isFighter>
+    <trader>true</trader>
+    <modExtensions>
+      <li Class="SharinganCybernetics.NinjaClanPawnExtension">
+        <clan>Hyuga</clan>
+        <rank>2</rank>
+      </li>
+    </modExtensions>
+  </PawnKindDef>
+  <RecipeDef ParentName="SurgeryFlesh">
+    <defName>SC_HarvestByakugan</defName>
+    <label>摘取白眼</label>
+    <description>摘取日向族人天生的白眼。</description>
+    <jobString>正在摘取白眼。</jobString>
+    <workerClass>SharinganCybernetics.Recipe_HarvestByakugan</workerClass>
+    <researchPrerequisite>NSR_Byakugan</researchPrerequisite>
+    <recipeUsers><li>Human</li></recipeUsers>
+    <workAmount>2000</workAmount>
+    <surgerySuccessChanceFactor>1.2</surgerySuccessChanceFactor>
+    <developmentalStageFilter>Child, Adult</developmentalStageFilter>
+    <skillRequirements><Medicine>8</Medicine></skillRequirements>
+    <ingredients>
+      <li><filter><categories><li>Medicine</li></categories></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><categories><li>Medicine</li></categories></fixedIngredientFilter>
+  </RecipeDef>
+  <JobDef>
+    <defName>SC_HyugaPursuit</defName>
+    <driverClass>SharinganCybernetics.JobDriver_HyugaPursuit</driverClass>
+    <reportString>正在追击 TargetA 并施展柔拳。</reportString>
+  </JobDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>SC_HyugaAirPalmProjectile</defName>
+    <label>八卦空掌</label>
+    <thingClass>SharinganCybernetics.Projectile_HyugaAirPalm</thingClass>
+    <graphicData>
+      <texPath>Things/Mote/ByakuganContact</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Blunt</damageDef>
+      <damageAmountBase>28</damageAmountBase>
+      <armorPenetrationBase>0.22</armorPenetrationBase>
+      <speed>24</speed>
+    </projectile>
+  </ThingDef>
+  <HediffDef>
+    <defName>SC_HyugaTwinLionsActive</defName>
+    <label>柔步双狮拳</label>
+    <description>近战伤害增加 35%，普通近战命中会完全封印目标查克拉。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="SharinganCybernetics.HediffCompProperties_HyugaLions" />
+      <li Class="HediffCompProperties_Disappears"><disappearsAfterTicks>720</disappearsAfterTicks></li>
+    </comps>
+    <stages><li><statFactors><MeleeDamageFactor>1.35</MeleeDamageFactor></statFactors></li></stages>
+  </HediffDef>
+  <HediffDef><defName>SC_HyugaPinnedPoints</defName><label>柔拳封穴·定身</label>
+    <description>穴位受封，短暂无法自主移动。外力击退仍然生效。</description>
+    <hediffClass>HediffWithComps</hediffClass><isBad>true</isBad><initialSeverity>1</initialSeverity>
+    <comps><li Class="HediffCompProperties_Disappears"><disappearsAfterTicks>72</disappearsAfterTicks></li></comps>
+  </HediffDef>
+<DamageDef><defName>SC_HyugaPressurePoint</defName><label>柔拳点穴</label>
+<workerClass>SharinganCybernetics.DamageWorker_HyugaPressurePoint</workerClass><externalViolence>true</externalViolence><armorCategory>Blunt</armorCategory></DamageDef>
+</Defs>

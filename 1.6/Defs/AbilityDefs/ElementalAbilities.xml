@@ -1,0 +1,158 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_WaterWall</defName>
+    <label>水遁·水阵壁</label>
+    <description>在目标位置升起朝向施术者的水阵壁，持续15秒，宽度随忍术成长提高。水墙熄灭接触的普通火焰，按施放时的查克拉强度与火遁较量：挡住较弱火遁，遇到足够强的火遁会被蒸发。雷遁可沿水墙传导。耗 35 查克拉。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/Waterskip</iconPath>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>18.9</range>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_ElementalNinjutsu">
+        <chakraCost>35</chakraCost>
+        <kind>waterWall</kind>
+      </li>
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_WaterShockwave</defName>
+    <label>水遁·水冲波</label>
+    <description>结印后以自身为中心掀起向四周逐圈扩散的大范围水浪，冲击并推开敌人、施加潮湿、熄灭普通火焰，并将沿途地面暂时变为浅水。约6小时后，地形会从中心向外逐圈恢复为原始状态。耗 70 查克拉。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/Waterskip</iconPath>
+    <targetRequired>false</targetRequired>
+    <hostile>true</hostile>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>0</range>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_ElementalNinjutsu">
+        <chakraCost>70</chakraCost>
+        <kind>waterShockwave</kind>
+      </li>
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_Swamp</defName>
+    <label>土遁·黄泉沼</label>
+    <description>在目标位置制造持续30秒的泥沼，范围内单位会被严重减速。消耗45点查克拉。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/Swamp</iconPath>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>20.9</range>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_ElementalNinjutsu">
+        <chakraCost>45</chakraCost>
+        <kind>swamp</kind>
+      </li>
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_WindBreakthrough</defName>
+    <label>风遁·大突破</label>
+    <description>向前方释放可见的锥形风压，射程与覆盖宽度均为原先两倍，伤害并击退范围内目标；遇到火焰时会增强火势并向周围扩散。消耗25点查克拉。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/WindPressure</iconPath>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>37.8</range>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetPawns>true</canTargetPawns>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_ElementalNinjutsu">
+        <chakraCost>25</chakraCost>
+        <kind>wind</kind>
+      </li>
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_Chidori</defName>
+    <label>雷遁·千鸟</label>
+    <description>锁定一个具体目标并凝聚雷属性查克拉，随后持续追踪其当前位置高速冲锋，贴身造成高穿透切割伤害。耗 50 查克拉。 可为使用电池组件的储能建筑充电，每次施术最多充入600 Wd，多块电池共享这次电量；对充电目标不造成伤害或EMP。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/Chidori</iconPath>
+    <hostile>true</hostile>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>1.8</warmupTime>
+      <range>16.9</range>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetBuildings>true</canTargetBuildings>
+        <canTargetItems>true</canTargetItems>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_ElementalNinjutsu">
+        <chakraCost>50</chakraCost>
+        <kind>chidori</kind>
+      </li>
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_GroundLightning</defName>
+    <label>雷遁·地走</label>
+    <description>雷电沿地面命中目标后，最多再跳 5 个目标。对水属性额外伤害。可为电池充电，每次最多 600 Wd，多个电池平分。耗 40 查克拉。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/GroundLightning</iconPath>
+    <hostile>true</hostile>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>1</warmupTime>
+      <range>18.9</range>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetBuildings>true</canTargetBuildings>
+        <canTargetItems>true</canTargetItems>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_ElementalNinjutsu">
+        <chakraCost>40</chakraCost>
+        <kind>groundLightning</kind>
+      </li>
+    </comps>
+  </AbilityDef>
+</Defs>

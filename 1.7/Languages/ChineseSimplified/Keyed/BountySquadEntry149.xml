@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NBC_UnknownMember149>未知人员</NBC_UnknownMember149>
+  <NBC_EntryNoRoster149>任务未登记执行人员，无法进入。</NBC_EntryNoRoster149>
+  <NBC_EntryRoster149>任务人员须与接取时一致：{0}。</NBC_EntryRoster149>
+  <NBC_EntryMissing149>缺少：{0}</NBC_EntryMissing149>
+  <NBC_EntryExtra149>未登记：{0}</NBC_EntryExtra149>
+  <NBC_EntryUnknown149>无法找到任务记录，暂不能进入。</NBC_EntryUnknown149>
+  <NBC_EntryWorldFallback149>人员与任务名单不符，已在世界地图组成远行队，人员和物资保留。</NBC_EntryWorldFallback149>
+  <NBC_EntryAssigned149>指定人员：{0}</NBC_EntryAssigned149>
+</LanguageData>

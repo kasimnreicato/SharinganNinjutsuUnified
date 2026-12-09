@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NBC_AwayGatherObjective>Select colonists to gather off-map for {0} days after everyone leaves. They return automatically with the mission rewards.</NBC_AwayGatherObjective>
+  <NBC_AwayDeliveryObjective>Select colonists to carry the required supplies off-map for {0} days, then return automatically. Supplies leave at departure; cancellation returns undelivered cargo.</NBC_AwayDeliveryObjective>
+  <NBC_IndividualEvaluation>Score: {0}</NBC_IndividualEvaluation>
+  <NBC_EvaluationValues>
+Seals: {0}
+Chakra: {1}
+Ninjutsu: {2}
+Strength: {3}
+Speed: {4}
+Taijutsu: {5}
+Genjutsu: {6}
+Knowledge: {7}</NBC_EvaluationValues>
+  <NBC_EvaluationPreview>Required {0} · team {1}
+Net pay {2} ryo{4} · Ninjutsu training +{3} each</NBC_EvaluationPreview>
+  <NBC_EvaluationRules>Colonist scores add together. Missions save requirements in D0–20, C20–40, B40–60, A60–90 and S100–400 ranges. Low scores still allow participation, with proportionally reduced cash and materials.</NBC_EvaluationRules>
+  <NBC_EvaluationResult>Ability score on acceptance: {0}/100; current settlement score: {1}/100.</NBC_EvaluationResult>
+  <NBC_AwayList>Off-map duty for {0} days, followed by automatic return. Choose colonists on acceptance.</NBC_AwayList>
+  <NBC_ViewOffer>View mission</NBC_ViewOffer>
+  <NT_CurrencyExchange>Fixed bidirectional exchange: 5 silver ↔ 9 copper (1 silver = 1.8 copper). Select silver in lots of 5; arrows change 5 at a time. Negotiation and trade margins do not change this rate.</NT_CurrencyExchange>
+  <NS_ScrollManualOnly>Ninjutsu scrolls require a player-issued right-click study order and cannot be read autonomously for recreation.</NS_ScrollManualOnly>
+  <NS_ScrollAlreadyLearned>This ninjutsu is already learned</NS_ScrollAlreadyLearned>
+  <NS_ScrollStudy>Study ninjutsu scroll: {0}</NS_ScrollStudy>
+  <NS_ScrollRules>Study by right-click order or at the scroll library. Ninjutsu and genjutsu pair their own attribute with Knowledge. Taijutsu pairs Taijutsu with Strength or Speed. Elemental arts also require the matching chakra nature.</NS_ScrollRules>
+  <SC_EyeRequired142>Requires the corresponding eye or bloodline capability; a trainer cannot replace it.</SC_EyeRequired142>
+  <NS_ScrollLearningTitle>Learning requirements ({0}-rank scroll)</NS_ScrollLearningTitle>
+  <NS_ScrollAttributeRequired>{0} level {1} required</NS_ScrollAttributeRequired>
+  <NS_ScrollAttributeMissing>{0} level {1} required · current level {2:0.##} · short by {3:0.##} levels</NS_ScrollAttributeMissing>
+  <NS_ScrollAttributeMet>{0} level {1} required · current level {2:0.##} · met</NS_ScrollAttributeMet>
+  <NS_ScrollUzumakiDiscount>Uzumaki bloodline requires Ninjutsu {0} and Knowledge {1} for this seal</NS_ScrollUzumakiDiscount>
+  <NS_ScrollChakraRequired>Requires a chakra network</NS_ScrollChakraRequired>
+  <NS_ScrollChakraMet>Chakra network · present</NS_ScrollChakraMet>
+  <NS_ScrollChakraMissing>Missing chakra network</NS_ScrollChakraMissing>
+  <NS_ScrollNatureRequired>Requires {0} chakra nature</NS_ScrollNatureRequired>
+  <NS_ScrollNatureMissing>Missing {0} chakra nature</NS_ScrollNatureMissing>
+  <NS_ScrollNatureMet>{0} chakra nature · known</NS_ScrollNatureMet>
+  <NS_ScrollReaderProgress>Study progress {0:P0}</NS_ScrollReaderProgress>
+  <NS_ScrollViewLearning>View learning requirements: {0}</NS_ScrollViewLearning>
+  <NS_WoodReleaseCostUnavailable>Wood Clone requires sufficient chakra, psyfocus and neural heat capacity.</NS_WoodReleaseCostUnavailable>
+  <NS_RankedScrollName>{0}-rank scroll: {1}</NS_RankedScrollName>
+</LanguageData>

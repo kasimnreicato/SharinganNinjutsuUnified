@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NS_ContractSummon166.label>summoned animal</NS_ContractSummon166.label>
+  <NS_ContractSummon166.description>Tier-based damage, health and map scale while summoned. Lethal damage recalls the original animal for one day of recovery.</NS_ContractSummon166.description>
+  <NS_ContractGrowth166.label>contract growth</NS_ContractGrowth166.label>
+  <NS_ContractGrowth166.description>Stores tier, level, experience and master. Contract time, real hits and kills grant experience. Summon cost depends on tier percentage, not level.</NS_ContractGrowth166.description>
+</LanguageData>

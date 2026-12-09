@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>SC_TengaiShinsei</defName><label>天碍震星</label>
+    <description>召唤巨型陨石，碾压落点 24 格并在 50 格内击退。可能波及友军。耗 120 查克拉和 120 瞳力。倒地、死亡或失去轮回眼会中断。</description>
+    <level>0</level><iconPath>UI/Abilities/Rinnegan</iconPath>
+    <cooldownTicksRange>18000</cooldownTicksRange>
+    <statBases><Ability_EntropyGain>0</Ability_EntropyGain><Ability_PsyfocusCost>0</Ability_PsyfocusCost></statBases>
+    <verbProperties>
+      <warmupTime>3</warmupTime><range>69.9</range><requireLineOfSight>false</requireLineOfSight>
+      <targetParams><canTargetLocations>true</canTargetLocations><canTargetPawns>true</canTargetPawns><canTargetAnimals>true</canTargetAnimals><canTargetMechs>true</canTargetMechs><canTargetBuildings>true</canTargetBuildings></targetParams>
+    </verbProperties>
+    <comps><li Class="SharinganCybernetics.CompProperties_TengaiShinsei" /></comps>
+  </AbilityDef>
+</Defs>

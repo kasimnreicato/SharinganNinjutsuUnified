@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NS_SoldierPillAftereffectsMood.stages.0.description>My mind will not stop. I cannot sleep, and everything annoys me.</NS_SoldierPillAftereffectsMood.stages.0.description>
+  <NS_SoldierPillAftereffectsMood.stages.0.label>Soldier pill withdrawal: restless</NS_SoldierPillAftereffectsMood.stages.0.label>
+  <NS_SoldierPillAftereffectsMood.stages.1.description>I am intensely irritable and slow to react. Everything I see and hear feels blurred.</NS_SoldierPillAftereffectsMood.stages.1.description>
+  <NS_SoldierPillAftereffectsMood.stages.1.label>Soldier pill withdrawal: neurological disruption</NS_SoldierPillAftereffectsMood.stages.1.label>
+  <NS_SoldierPillAftereffectsMood.stages.2.description>My senses are fading. My body cannot withstand the soldier pill backlash.</NS_SoldierPillAftereffectsMood.stages.2.description>
+  <NS_SoldierPillAftereffectsMood.stages.2.label>Soldier pill withdrawal: near collapse</NS_SoldierPillAftereffectsMood.stages.2.label>
+</LanguageData>

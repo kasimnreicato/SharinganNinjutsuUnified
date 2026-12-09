@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NBG_Awakened>{0}'s Uchiha bloodline has awakened the Sharingan.</NBG_Awakened>
+  <NBF_AwakenedByakugan>{0}'s bloodline has awakened the Byakugan.</NBF_AwakenedByakugan>
+  <NBF_AwakenedTwinEyes>{0}'s fused bloodline has awakened heterochromatic Sharingan and Byakugan eyes!</NBF_AwakenedTwinEyes>
+  <NBF_UnknownParent>Unknown</NBF_UnknownParent>
+  <NBF_FusionLetterTitle>Bloodline fusion: {0}</NBF_FusionLetterTitle>
+  <NBF_FusionLetterBody>At birth, {0} fused the shinobi bloodlines of {1} and {2}, awakening the rare {3}!\n\nAs the child grows (awakening ocular powers at age 6 when applicable), this new lineage will surpass any single clan.</NBF_FusionLetterBody>
+  <NBF_OtsutsukiLetterTitle>Ultimate atavism: {0}</NBF_OtsutsukiLetterTitle>
+  <NBF_OtsutsukiLetterBody>A miracle has occurred! {0} converged ancient shinobi lineages from {1} and {2}, triggering the legendary {3}!\n\nBorn with twin dojutsu, sage vitality and innate Wood Release potential, this child is destined to shake the Rim.</NBF_OtsutsukiLetterBody>
+  <NBF_SettingsTab>Bloodline fusion</NBF_SettingsTab>
+  <NBF_SettingsHeader>Bloodline fusion and multi-generation atavism (Biotech)</NBF_SettingsHeader>
+  <NBF_SettingsSummary>When parents carrying different ninja bloodlines (including recessive carriers) have children via Biotech, newborns can awaken a fused bloodline, and converging three lineages across generations can trigger Otsutsuki atavism.</NBF_SettingsSummary>
+  <NBF_Tier2Chance>Tier-2 pairwise fusion chance: {0}%</NBF_Tier2Chance>
+  <NBF_Tier3Chance>Tier-3 Otsutsuki atavism chance: {0}%</NBF_Tier3Chance>
+  <NBF_KeepRecessive>Preserve recessive carrier gene when fusion does not trigger</NBF_KeepRecessive>
+  <NBF_KeepRecessiveHelp>When enabled, a newborn who does not fuse may still carry a zero-metabolism recessive gene from the other parent, enabling cross-generation fusion and Otsutsuki atavism.</NBF_KeepRecessiveHelp>
+  <NBF_RecipeOverview>Fusion recipes:\n• Uchiha + Senju -> Six Paths Lineage (Sharingan, Hashirama compat, Rinnegan path, healing)\n• Senju + Uzumaki -> Forest-Vortex Sage Body (Innate Wood Release, massive chakra &amp; sage intake, regrowth)\n• Uchiha + Uzumaki -> Crimson Seal Vessel (Halved Mangekyo strain, sealing affinity, bijuu suppression)\n• Hyuga + Uchiha -> Yin-Yang Twin Dojutsu (Heterochromatic Sharingan + Byakugan at age 6)\n• Hyuga + Uzumaki -> Pure Eye Lineage (Extended Byakugan, half cost, pierces Hidden Mist &amp; stealth)\n• Hyuga + Senju -> Sage Body Byakugan (High Gentle Fist damage, lower Eight Gates drain, healing)\n• Uchiha + Hyuga + (Senju or Uzumaki) across generations -> Otsutsuki Atavism (Tier-3)</NBF_RecipeOverview>
+</LanguageData>

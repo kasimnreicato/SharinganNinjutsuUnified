@@ -1,0 +1,319 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef Name="NS_TailedBeastBase" ParentName="AnimalThingBase" Abstract="True">
+    <tradeability>None</tradeability>
+    <statBases>
+      <Wildness>1</Wildness>
+      <MarketValue>30000</MarketValue>
+      <Mass>6000</Mass>
+      <LeatherAmount>0</LeatherAmount>
+      <MeatAmount>0</MeatAmount>
+      <ToxicResistance>1</ToxicResistance>
+      <ToxicEnvironmentResistance>1</ToxicEnvironmentResistance>
+      <ComfyTemperatureMin>-100</ComfyTemperatureMin>
+      <ComfyTemperatureMax>200</ComfyTemperatureMax>
+      <ArmorRating_Sharp>0.65</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.45</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.8</ArmorRating_Heat>
+      <Flammability>0.05</Flammability>
+    </statBases>
+    <race>
+      <hasGenders>false</hasGenders>
+      <predator>false</predator>
+      <herdAnimal>false</herdAnimal>
+      <baseHungerRate>0</baseHungerRate>
+      <foodType>OmnivoreAnimal</foodType>
+      <lifeExpectancy>10000</lifeExpectancy>
+      <trainability>Advanced</trainability>
+      <manhunterOnDamageChance>1</manhunterOnDamageChance>
+      <manhunterOnTameFailChance>1</manhunterOnTameFailChance>
+      <meatMarketValue>0</meatMarketValue>
+      <hediffGiverSets Inherit="False" />
+      <lifeStageAges>
+        <li>
+          <def>AnimalAdult</def>
+          <minAge>0</minAge>
+        </li>
+      </lifeStageAges>
+      <renderTree>NS_TailedBeastStill</renderTree>
+    </race>
+    <tools>
+      <li>
+        <label>尾兽重击</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>70</power>
+        <cooldownTime>2.5</cooldownTime>
+      </li>
+    </tools>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_TailedBeastBody" />
+      <li Class="NinjutsuSystem.CompProperties_TailedBeastCombat" />
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="NS_TailedBeastBase">
+    <defName>NS_TailedBeast_Shukaku</defName>
+    <label>一尾·守鹤</label>
+    <description>一尾沙兽。由「尾兽现身」任务出现，每档唯一。用万花筒及以上写轮眼控制后施四象封印。</description>
+    <statBases>
+      <MoveSpeed>10</MoveSpeed>
+    </statBases>
+    <race>
+      <body>NS_TailedBeast_Shukaku_Body</body>
+      <baseBodySize>9</baseBodySize>
+      <baseHealthScale>180</baseHealthScale>
+    </race>
+    <modExtensions>
+      <li Class="NinjutsuSystem.TailedBeastDefExtension">
+        <tails>1</tails>
+      </li>
+    </modExtensions>
+    <tools Inherit="False">
+      <li>
+        <label>尾兽重击</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>75</power>
+        <armorPenetration>0.65</armorPenetration>
+        <cooldownTime>2.2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="NS_TailedBeastBase">
+    <defName>NS_TailedBeast_Matatabi</defName>
+    <label>二尾·又旅</label>
+    <description>双尾火猫。由「尾兽现身」任务出现，每档唯一。以万花筒及以上控制后施四象封印。</description>
+    <statBases>
+      <MoveSpeed>13</MoveSpeed>
+      <ArmorRating_Heat>2</ArmorRating_Heat>
+    </statBases>
+    <race>
+      <body>NS_TailedBeast_Matatabi_Body</body>
+      <baseBodySize>8</baseBodySize>
+      <baseHealthScale>200</baseHealthScale>
+    </race>
+    <modExtensions>
+      <li Class="NinjutsuSystem.TailedBeastDefExtension">
+        <tails>2</tails>
+      </li>
+    </modExtensions>
+    <tools Inherit="False">
+      <li>
+        <label>尾兽重击</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>70</power>
+        <armorPenetration>0.65</armorPenetration>
+        <cooldownTime>2.2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="NS_TailedBeastBase">
+    <defName>NS_TailedBeast_Isobu</defName>
+    <label>三尾·矶抚</label>
+    <description>三尾甲龟。由「尾兽现身」任务出现，每档唯一。以万花筒及以上控制后施四象封印。</description>
+    <statBases>
+      <MoveSpeed>9.5</MoveSpeed>
+      <ArmorRating_Sharp>0.9</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.75</ArmorRating_Blunt>
+    </statBases>
+    <race>
+      <body>NS_TailedBeast_Isobu_Body</body>
+      <baseBodySize>14</baseBodySize>
+      <baseHealthScale>220</baseHealthScale>
+    </race>
+    <modExtensions>
+      <li Class="NinjutsuSystem.TailedBeastDefExtension">
+        <tails>3</tails>
+      </li>
+    </modExtensions>
+    <tools Inherit="False">
+      <li>
+        <label>尾兽重击</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>95</power>
+        <armorPenetration>0.65</armorPenetration>
+        <cooldownTime>2.2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="NS_TailedBeastBase">
+    <defName>NS_TailedBeast_SonGoku</defName>
+    <label>四尾·孙悟空</label>
+    <description>四尾赤猿。由「尾兽现身」任务出现，每档唯一。以万花筒及以上控制后施四象封印。</description>
+    <statBases>
+      <MoveSpeed>11</MoveSpeed>
+    </statBases>
+    <race>
+      <body>NS_TailedBeast_SonGoku_Body</body>
+      <baseBodySize>12</baseBodySize>
+      <baseHealthScale>240</baseHealthScale>
+    </race>
+    <modExtensions>
+      <li Class="NinjutsuSystem.TailedBeastDefExtension">
+        <tails>4</tails>
+      </li>
+    </modExtensions>
+    <tools Inherit="False">
+      <li>
+        <label>尾兽重击</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>105</power>
+        <armorPenetration>0.65</armorPenetration>
+        <cooldownTime>2.2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="NS_TailedBeastBase">
+    <defName>NS_TailedBeast_Kokuo</defName>
+    <label>五尾·穆王</label>
+    <description>五尾白兽。由「尾兽现身」任务出现，每档唯一。以万花筒及以上控制后施四象封印。</description>
+    <statBases>
+      <MoveSpeed>12.5</MoveSpeed>
+    </statBases>
+    <race>
+      <body>NS_TailedBeast_Kokuo_Body</body>
+      <baseBodySize>11</baseBodySize>
+      <baseHealthScale>260</baseHealthScale>
+    </race>
+    <modExtensions>
+      <li Class="NinjutsuSystem.TailedBeastDefExtension">
+        <tails>5</tails>
+      </li>
+    </modExtensions>
+    <tools Inherit="False">
+      <li>
+        <label>尾兽重击</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>95</power>
+        <armorPenetration>0.65</armorPenetration>
+        <cooldownTime>2.2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="NS_TailedBeastBase">
+    <defName>NS_TailedBeast_Saiken</defName>
+    <label>六尾·犀犬</label>
+    <description>六尾蛞蝓。由「尾兽现身」任务出现，每档唯一。以万花筒及以上控制后施四象封印。</description>
+    <statBases>
+      <MoveSpeed>9</MoveSpeed>
+    </statBases>
+    <race>
+      <body>NS_TailedBeast_Saiken_Body</body>
+      <baseBodySize>12</baseBodySize>
+      <baseHealthScale>280</baseHealthScale>
+    </race>
+    <modExtensions>
+      <li Class="NinjutsuSystem.TailedBeastDefExtension">
+        <tails>6</tails>
+      </li>
+    </modExtensions>
+    <tools Inherit="False">
+      <li>
+        <label>尾兽重击</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>85</power>
+        <armorPenetration>0.65</armorPenetration>
+        <cooldownTime>2.2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="NS_TailedBeastBase">
+    <defName>NS_TailedBeast_Chomei</defName>
+    <label>七尾·重明</label>
+    <description>七尾飞甲虫。由「尾兽现身」任务出现，每档唯一。以万花筒及以上控制后施四象封印。</description>
+    <statBases>
+      <MoveSpeed>13</MoveSpeed>
+    </statBases>
+    <race>
+      <body>NS_TailedBeast_Chomei_Body</body>
+      <baseBodySize>9</baseBodySize>
+      <baseHealthScale>300</baseHealthScale>
+    </race>
+    <modExtensions>
+      <li Class="NinjutsuSystem.TailedBeastDefExtension">
+        <tails>7</tails>
+      </li>
+    </modExtensions>
+    <tools Inherit="False">
+      <li>
+        <label>尾兽重击</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>80</power>
+        <armorPenetration>0.65</armorPenetration>
+        <cooldownTime>2.2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="NS_TailedBeastBase">
+    <defName>NS_TailedBeast_Gyuki</defName>
+    <label>八尾·牛鬼</label>
+    <description>八尾牛角巨兽。由「尾兽现身」任务出现，每档唯一。以万花筒及以上控制后施四象封印。</description>
+    <statBases>
+      <MoveSpeed>10.5</MoveSpeed>
+    </statBases>
+    <race>
+      <body>NS_TailedBeast_Gyuki_Body</body>
+      <baseBodySize>15</baseBodySize>
+      <baseHealthScale>320</baseHealthScale>
+    </race>
+    <modExtensions>
+      <li Class="NinjutsuSystem.TailedBeastDefExtension">
+        <tails>8</tails>
+      </li>
+    </modExtensions>
+    <tools Inherit="False">
+      <li>
+        <label>尾兽重击</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>115</power>
+        <armorPenetration>0.65</armorPenetration>
+        <cooldownTime>2.2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="NS_TailedBeastBase">
+    <defName>NS_TailedBeast_Kurama</defName>
+    <label>九尾·九喇嘛</label>
+    <description>九尾妖狐。由「尾兽现身」任务出现，每档唯一。以万花筒及以上控制后施四象封印。</description>
+    <statBases>
+      <MoveSpeed>12</MoveSpeed>
+    </statBases>
+    <race>
+      <body>NS_TailedBeast_Kurama_Body</body>
+      <baseBodySize>16</baseBodySize>
+      <baseHealthScale>340</baseHealthScale>
+    </race>
+    <modExtensions>
+      <li Class="NinjutsuSystem.TailedBeastDefExtension">
+        <tails>9</tails>
+      </li>
+    </modExtensions>
+    <tools Inherit="False">
+      <li>
+        <label>尾兽重击</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>130</power>
+        <armorPenetration>0.65</armorPenetration>
+        <cooldownTime>2.2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+</Defs>

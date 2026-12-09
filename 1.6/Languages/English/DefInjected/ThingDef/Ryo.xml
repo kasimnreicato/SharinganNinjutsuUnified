@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SC_Ryo.label>ryo</SC_Ryo.label>
+  <SC_Ryo.description>Copper currency for bounties and ninja clans. Maximum stack 2,000. Five stages: 1 coin; 2-199 pile; 200-599 several piles; 600-1399 purse; 1400-2000 chest. Ninja clan merchants use the vanilla trade window with physical ryo. Other merchants keep their normal currency.</SC_Ryo.description>
+</LanguageData>

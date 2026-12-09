@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NS_GenjutsuInvalidTarget>目标不符合幻术条件，或没有可解除的基础幻术。</NS_GenjutsuInvalidTarget>
+  <NS_GenjutsuNoRetreat>目标附近没有可撤退的路线。</NS_GenjutsuNoRetreat>
+</LanguageData>

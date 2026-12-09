@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NAC_Title>Drafted auto-casting (manual orders take priority)</NAC_Title>
+  <NAC_PawnNinjutsu>Original: automatically use ninjutsu</NAC_PawnNinjutsu>
+  <NAC_PawnTaijutsu>Original: automatically use taijutsu</NAC_PawnTaijutsu>
+  <NAC_ShadowNinjutsu>Shadow and water clones: automatically use ninjutsu</NAC_ShadowNinjutsu>
+  <NAC_ShadowTaijutsu>Shadow and water clones: automatically use taijutsu</NAC_ShadowTaijutsu>
+  <NAC_WoodNinjutsu>Wood clones: automatically use ninjutsu</NAC_WoodNinjutsu>
+  <NAC_WoodTaijutsu>Wood clones: automatically use taijutsu</NAC_WoodTaijutsu>
+  <NAC_DefaultOffHelp>All options are off by default. Enabling an option allows the corresponding pawns to cast, move and pursue enemies using their tactics. Opening Eight Gates requires manually selecting a gate.</NAC_DefaultOffHelp>
+  <NAC_EnabledStatus>Automatic combat enabled when drafted; individual techniques still follow their casting switches.</NAC_EnabledStatus>
+  <NAC_DisabledStatus>Automatic combat is off. Enable it in Mod settings &gt; Growth.</NAC_DisabledStatus>
+</LanguageData>

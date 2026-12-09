@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThoughtDef>
+    <defName>NS_ForeignSharingan214</defName>
+    <workerClass>NinjutsuSystem.ThoughtWorker_ForeignSharingan214</workerClass>
+    <validWhileDespawned>true</validWhileDespawned>
+    <stages>
+      <li>
+        <label>foreign Sharingan strain</label>
+        <description>These foreign eyes constantly tax my body and chakra.</description>
+        <baseMoodEffect>-5</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+</Defs>

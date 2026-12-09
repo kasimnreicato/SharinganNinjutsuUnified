@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NS_NinjaBountyPeaceful.label>contract work site</NS_NinjaBountyPeaceful.label>
+  <NS_NinjaBountyPeaceful.description>A peaceful gathering or off-site labor contract.</NS_NinjaBountyPeaceful.description>
+  <NS_NinjaBountyPeaceful.arrivedLetter>Your registered squad arrived. Harvest the marked mature berry bushes or right-click the work shelter, as specified in the contract. No contract enemies are present.</NS_NinjaBountyPeaceful.arrivedLetter>
+  <NS_NinjaBountyPeaceful.arrivedLetterLabelPart>contract site</NS_NinjaBountyPeaceful.arrivedLetterLabelPart>
+</LanguageData>

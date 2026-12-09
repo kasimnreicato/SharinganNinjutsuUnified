@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <HediffDef>
+    <defName>NS_EightGatesTraining</defName>
+    <hediffClass>NinjutsuSystem.Hediff_EightGatesTraining</hediffClass>
+    <label>八门修炼记录</label>
+    <description>永久保存八门解锁、朝孔雀和昼虎的累计修炼、本次开门次数及静养期限。此记录独立于查克拉和当前开门状态。</description>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <tendable>false</tendable>
+    <comps><li Class="NinjutsuSystem.HediffCompProperties_EightGatesTraining" /></comps>
+  </HediffDef>
+</Defs>

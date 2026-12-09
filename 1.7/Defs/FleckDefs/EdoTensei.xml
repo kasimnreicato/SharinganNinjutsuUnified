@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- 秽土尘屑：躯干剥落、崩解与重塑的主体粒子。 -->
+  <FleckDef ParentName="FleckBase_Thrown">
+    <defName>NS_EdoDust</defName>
+    <graphicData>
+      <texPath>Things/Mote/DustPuff</texPath>
+      <shaderType>TransparentPostLight</shaderType>
+      <renderInstanced>true</renderInstanced>
+    </graphicData>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <fadeInTime>0.05</fadeInTime>
+    <solidTime>0.28</solidTime>
+    <fadeOutTime>0.42</fadeOutTime>
+  </FleckDef>
+
+  <!-- 骨灰：更亮更小，用于现身聚形与崩解时残留的细屑。 -->
+  <FleckDef ParentName="FleckBase_Thrown">
+    <defName>NS_EdoAsh</defName>
+    <graphicData>
+      <texPath>Things/Mote/DustDissolve</texPath>
+      <shaderType>TransparentPostLight</shaderType>
+      <renderInstanced>true</renderInstanced>
+    </graphicData>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <fadeInTime>0.04</fadeInTime>
+    <solidTime>0.34</solidTime>
+    <fadeOutTime>0.55</fadeOutTime>
+  </FleckDef>
+
+  <!-- 失控黑气：深色必须使用 TransparentPostLight，MoteGlow 的加法混合会把黑色提亮成灰。 -->
+  <FleckDef ParentName="FleckBase_Thrown">
+    <defName>NS_EdoDarkAura</defName>
+    <graphicData>
+      <texPath>Things/Mote/Smoke</texPath>
+      <shaderType>TransparentPostLight</shaderType>
+      <renderInstanced>true</renderInstanced>
+    </graphicData>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <fadeInTime>0.12</fadeInTime>
+    <solidTime>0.40</solidTime>
+    <fadeOutTime>0.80</fadeOutTime>
+  </FleckDef>
+</Defs>

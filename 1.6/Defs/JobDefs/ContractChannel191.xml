@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <JobDef><defName>NS_SummonAnimal191</defName><driverClass>NinjutsuSystem.JobDriver_SummonAnimal191</driverClass><reportString>channeling a summoning jutsu.</reportString><allowOpportunisticPrefix>false</allowOpportunisticPrefix></JobDef>
+  <NinjutsuSystem.NinjutsuAudioDef><defName>StageAudio_Contract_Sign191</defName><ability>Contract_Sign191</ability><enabled>true</enabled><manual>true</manual><seal>User173_Contract_Summon_seal</seal></NinjutsuSystem.NinjutsuAudioDef>
+  <NinjutsuSystem.NinjutsuAudioDef><defName>StageAudio_Contract_Summon191</defName><ability>Contract_Summon191</ability><enabled>true</enabled><manual>true</manual><seal>User173_Contract_Summon_seal</seal></NinjutsuSystem.NinjutsuAudioDef>
+</Defs>

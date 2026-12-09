@@ -1,0 +1,881 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <FactionDef Name="SC_NinjaClanFactionBase" ParentName="OutlanderFactionBase" Abstract="True">
+    <humanlikeFaction>true</humanlikeFaction>
+    <canSiege>false</canSiege>
+    <canStageAttacks>true</canStageAttacks>
+    <permanentEnemy>false</permanentEnemy>
+    <naturalEnemy>false</naturalEnemy>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <maxCountAtGameStart>1</maxCountAtGameStart>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>0.1</settlementGenerationWeight>
+    <techLevel>Industrial</techLevel>
+    <pawnSingular>忍者</pawnSingular>
+    <pawnsPlural>忍者</pawnsPlural>
+    <leaderTitle>族长</leaderTitle>
+    <colorSpectrum Inherit="False" />
+    <maxPawnCostPerTotalPointsCurve Inherit="False">
+      <points>
+        <li>(0,180)</li>
+        <li>(200,180)</li>
+        <li>(1000,320)</li>
+        <li>(100000,10000)</li>
+      </points>
+    </maxPawnCostPerTotalPointsCurve>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <Baseliner MayRequire="Ludeon.RimWorld.Biotech">1</Baseliner>
+      </xenotypeChances>
+    </xenotypeSet>
+    <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+  </FactionDef>
+  <FactionDef ParentName="SC_NinjaClanFactionBase">
+    <defName>SC_UchihaFaction</defName>
+    <royalTitleTags MayRequire="Ludeon.RimWorld.Royalty"><li>NS_ClanRank</li></royalTitleTags>
+    <royalTitleInheritanceWorkerClass MayRequire="Ludeon.RimWorld.Royalty">RoyalTitleInheritanceWorker</royalTitleInheritanceWorkerClass>
+    <royalTitleInheritanceRelations MayRequire="Ludeon.RimWorld.Royalty" />
+    <royalFavorLabel MayRequire="Ludeon.RimWorld.Royalty">荣誉</royalFavorLabel>
+    <royalFavorIconPath MayRequire="Ludeon.RimWorld.Royalty">UI/Icons/RoyalFavor</royalFavorIconPath>
+    <label>宇智波一族</label>
+    <fixedName>宇智波一族</fixedName>
+    <description>宇智波忍族的聚落与商队。族人传承自己的忍术，商人出售本族卷轴，以两结算。可在悬赏榜召集商队。</description>
+    <basicMemberKind>SC_UchihaNinja</basicMemberKind>
+    <configurationListOrderPriority>75</configurationListOrderPriority>
+    <fixedLeaderKinds>
+      <li>SC_UchihaElite</li>
+    </fixedLeaderKinds>
+    <colorSpectrum Inherit="False">
+      <li>(0.65,0.12,0.17)</li>
+      <li>(0.85,0.20,0.26)</li>
+    </colorSpectrum>
+    <caravanTraderKinds Inherit="False">
+      <li>SC_UchihaTraderKind</li>
+    </caravanTraderKinds>
+    <visitorTraderKinds Inherit="False">
+      <li>SC_UchihaTraderKind</li>
+    </visitorTraderKinds>
+    <baseTraderKinds Inherit="False">
+      <li>SC_UchihaTraderKind</li>
+    </baseTraderKinds>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <SC_UchihaNinja>8</SC_UchihaNinja>
+          <SC_UchihaElite>2</SC_UchihaElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <SC_UchihaNinja>8</SC_UchihaNinja>
+          <SC_UchihaElite>2</SC_UchihaElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <SC_UchihaNinja>8</SC_UchihaNinja>
+          <SC_UchihaElite>2</SC_UchihaElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <SC_UchihaTrader>1</SC_UchihaTrader>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <SC_UchihaNinja>8</SC_UchihaNinja>
+          <SC_UchihaElite>2</SC_UchihaElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <modExtensions>
+      <li Class="SharinganCybernetics.NinjaClanFactionExtension">
+        <clan>Uchiha</clan>
+      </li>
+    </modExtensions>
+    <requiredCountAtGameStart>1</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>1</startingCountAtWorldCreation>
+  </FactionDef>
+  <FactionDef ParentName="SC_NinjaClanFactionBase">
+    <defName>SC_UzumakiFaction</defName>
+    <royalTitleTags MayRequire="Ludeon.RimWorld.Royalty"><li>NS_ClanRank</li></royalTitleTags>
+    <royalTitleInheritanceWorkerClass MayRequire="Ludeon.RimWorld.Royalty">RoyalTitleInheritanceWorker</royalTitleInheritanceWorkerClass>
+    <royalTitleInheritanceRelations MayRequire="Ludeon.RimWorld.Royalty" />
+    <royalFavorLabel MayRequire="Ludeon.RimWorld.Royalty">荣誉</royalFavorLabel>
+    <royalFavorIconPath MayRequire="Ludeon.RimWorld.Royalty">UI/Icons/RoyalFavor</royalFavorIconPath>
+    <label>漩涡一族</label>
+    <fixedName>漩涡一族</fixedName>
+    <description>漩涡忍族的聚落与商队。族人传承自己的忍术，商人出售本族卷轴，以两结算。可在悬赏榜召集商队。</description>
+    <basicMemberKind>SC_UzumakiNinja</basicMemberKind>
+    <configurationListOrderPriority>76</configurationListOrderPriority>
+    <fixedLeaderKinds>
+      <li>SC_UzumakiElite</li>
+    </fixedLeaderKinds>
+    <colorSpectrum Inherit="False">
+      <li>(0.85,0.35,0.15)</li>
+      <li>(1,0.5,0.25)</li>
+    </colorSpectrum>
+    <caravanTraderKinds Inherit="False">
+      <li>SC_UzumakiTraderKind</li>
+    </caravanTraderKinds>
+    <visitorTraderKinds Inherit="False">
+      <li>SC_UzumakiTraderKind</li>
+    </visitorTraderKinds>
+    <baseTraderKinds Inherit="False">
+      <li>SC_UzumakiTraderKind</li>
+    </baseTraderKinds>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <SC_UzumakiNinja>8</SC_UzumakiNinja>
+          <SC_UzumakiElite>2</SC_UzumakiElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <SC_UzumakiNinja>8</SC_UzumakiNinja>
+          <SC_UzumakiElite>2</SC_UzumakiElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <SC_UzumakiNinja>8</SC_UzumakiNinja>
+          <SC_UzumakiElite>2</SC_UzumakiElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <SC_UzumakiTrader>1</SC_UzumakiTrader>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <SC_UzumakiNinja>8</SC_UzumakiNinja>
+          <SC_UzumakiElite>2</SC_UzumakiElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <modExtensions>
+      <li Class="SharinganCybernetics.NinjaClanFactionExtension">
+        <clan>Uzumaki</clan>
+      </li>
+    </modExtensions>
+    <requiredCountAtGameStart>1</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>1</startingCountAtWorldCreation>
+  </FactionDef>
+  <FactionDef ParentName="SC_NinjaClanFactionBase">
+    <defName>SC_SenjuFaction</defName>
+    <royalTitleTags MayRequire="Ludeon.RimWorld.Royalty"><li>NS_ClanRank</li></royalTitleTags>
+    <royalTitleInheritanceWorkerClass MayRequire="Ludeon.RimWorld.Royalty">RoyalTitleInheritanceWorker</royalTitleInheritanceWorkerClass>
+    <royalTitleInheritanceRelations MayRequire="Ludeon.RimWorld.Royalty" />
+    <royalFavorLabel MayRequire="Ludeon.RimWorld.Royalty">荣誉</royalFavorLabel>
+    <royalFavorIconPath MayRequire="Ludeon.RimWorld.Royalty">UI/Icons/RoyalFavor</royalFavorIconPath>
+    <label>千手一族</label>
+    <fixedName>千手一族</fixedName>
+    <description>千手忍族的聚落与商队。族人传承自己的忍术，商人出售本族卷轴，以两结算。可在悬赏榜召集商队。</description>
+    <basicMemberKind>SC_SenjuNinja</basicMemberKind>
+    <configurationListOrderPriority>77</configurationListOrderPriority>
+    <fixedLeaderKinds>
+      <li>SC_SenjuElite</li>
+    </fixedLeaderKinds>
+    <colorSpectrum Inherit="False">
+      <li>(0.18,0.58,0.33)</li>
+      <li>(0.3,0.75,0.45)</li>
+    </colorSpectrum>
+    <caravanTraderKinds Inherit="False">
+      <li>SC_SenjuTraderKind</li>
+    </caravanTraderKinds>
+    <visitorTraderKinds Inherit="False">
+      <li>SC_SenjuTraderKind</li>
+    </visitorTraderKinds>
+    <baseTraderKinds Inherit="False">
+      <li>SC_SenjuTraderKind</li>
+    </baseTraderKinds>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <SC_SenjuNinja>8</SC_SenjuNinja>
+          <SC_SenjuElite>2</SC_SenjuElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <SC_SenjuNinja>8</SC_SenjuNinja>
+          <SC_SenjuElite>2</SC_SenjuElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <SC_SenjuNinja>8</SC_SenjuNinja>
+          <SC_SenjuElite>2</SC_SenjuElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <SC_SenjuTrader>1</SC_SenjuTrader>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <SC_SenjuNinja>8</SC_SenjuNinja>
+          <SC_SenjuElite>2</SC_SenjuElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <modExtensions>
+      <li Class="SharinganCybernetics.NinjaClanFactionExtension">
+        <clan>Senju</clan>
+      </li>
+    </modExtensions>
+    <requiredCountAtGameStart>1</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>1</startingCountAtWorldCreation>
+  </FactionDef>
+  <FactionDef ParentName="SC_NinjaClanFactionBase">
+    <defName>SC_KamakuraFaction</defName>
+    <label>镰仓一族</label>
+    <fixedName>镰仓一族</fixedName>
+    <description>镰仓一族的聚落、忍者与商队。以两交易，有各自的忍术、忍具与封印武器装备的通灵书。</description>
+    <basicMemberKind>SC_KamakuraNinja</basicMemberKind>
+    <configurationListOrderPriority>77</configurationListOrderPriority>
+    <fixedLeaderKinds>
+      <li>SC_KamakuraElite</li>
+    </fixedLeaderKinds>
+    <colorSpectrum Inherit="False">
+      <li>(0.4,0.45,0.5)</li>
+    </colorSpectrum>
+    <caravanTraderKinds Inherit="False">
+      <li>SC_KamakuraTraderKind</li>
+    </caravanTraderKinds>
+    <visitorTraderKinds Inherit="False">
+      <li>SC_KamakuraTraderKind</li>
+    </visitorTraderKinds>
+    <baseTraderKinds Inherit="False">
+      <li>SC_KamakuraTraderKind</li>
+    </baseTraderKinds>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <SC_KamakuraNinja>8</SC_KamakuraNinja>
+          <SC_KamakuraElite>2</SC_KamakuraElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <SC_KamakuraNinja>8</SC_KamakuraNinja>
+          <SC_KamakuraElite>2</SC_KamakuraElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <SC_KamakuraNinja>8</SC_KamakuraNinja>
+          <SC_KamakuraElite>2</SC_KamakuraElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <SC_KamakuraTrader>1</SC_KamakuraTrader>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <SC_KamakuraNinja>8</SC_KamakuraNinja>
+          <SC_KamakuraElite>2</SC_KamakuraElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <modExtensions>
+      <li Class="SharinganCybernetics.NinjaClanFactionExtension">
+        <clan>Kamakura</clan>
+      </li>
+    </modExtensions>
+    <hidden>true</hidden>
+    <displayInFactionSelection>false</displayInFactionSelection>
+    <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>0</settlementGenerationWeight>
+    <requiredCountAtGameStart>1</requiredCountAtGameStart>
+  </FactionDef>
+  <FactionDef ParentName="SC_NinjaClanFactionBase">
+    <defName>SC_ShiomiFaction</defName>
+    <label>汐见一族</label>
+    <fixedName>汐见一族</fixedName>
+    <description>汐见一族的聚落、忍者与商队。以两交易，有各自的忍术、忍具与封印武器装备的通灵书。</description>
+    <basicMemberKind>SC_ShiomiNinja</basicMemberKind>
+    <configurationListOrderPriority>77</configurationListOrderPriority>
+    <fixedLeaderKinds>
+      <li>SC_ShiomiElite</li>
+    </fixedLeaderKinds>
+    <colorSpectrum Inherit="False">
+      <li>(0.15,0.5,0.8)</li>
+    </colorSpectrum>
+    <caravanTraderKinds Inherit="False">
+      <li>SC_ShiomiTraderKind</li>
+    </caravanTraderKinds>
+    <visitorTraderKinds Inherit="False">
+      <li>SC_ShiomiTraderKind</li>
+    </visitorTraderKinds>
+    <baseTraderKinds Inherit="False">
+      <li>SC_ShiomiTraderKind</li>
+    </baseTraderKinds>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <SC_ShiomiNinja>8</SC_ShiomiNinja>
+          <SC_ShiomiElite>2</SC_ShiomiElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <SC_ShiomiNinja>8</SC_ShiomiNinja>
+          <SC_ShiomiElite>2</SC_ShiomiElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <SC_ShiomiNinja>8</SC_ShiomiNinja>
+          <SC_ShiomiElite>2</SC_ShiomiElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <SC_ShiomiTrader>1</SC_ShiomiTrader>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <SC_ShiomiNinja>8</SC_ShiomiNinja>
+          <SC_ShiomiElite>2</SC_ShiomiElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <modExtensions>
+      <li Class="SharinganCybernetics.NinjaClanFactionExtension">
+        <clan>Shiomi</clan>
+      </li>
+    </modExtensions>
+    <hidden>true</hidden>
+    <displayInFactionSelection>false</displayInFactionSelection>
+    <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>0</settlementGenerationWeight>
+    <requiredCountAtGameStart>1</requiredCountAtGameStart>
+  </FactionDef>
+  <FactionDef ParentName="SC_NinjaClanFactionBase">
+    <defName>SC_TsubakiFaction</defName>
+    <label>椿一族</label>
+    <fixedName>椿一族</fixedName>
+    <description>椿一族的聚落、忍者与商队。以两交易，有各自的忍术、忍具与封印武器装备的通灵书。</description>
+    <basicMemberKind>SC_TsubakiNinja</basicMemberKind>
+    <configurationListOrderPriority>77</configurationListOrderPriority>
+    <fixedLeaderKinds>
+      <li>SC_TsubakiElite</li>
+    </fixedLeaderKinds>
+    <colorSpectrum Inherit="False">
+      <li>(0.5,0.75,0.4)</li>
+    </colorSpectrum>
+    <caravanTraderKinds Inherit="False">
+      <li>SC_TsubakiTraderKind</li>
+    </caravanTraderKinds>
+    <visitorTraderKinds Inherit="False">
+      <li>SC_TsubakiTraderKind</li>
+    </visitorTraderKinds>
+    <baseTraderKinds Inherit="False">
+      <li>SC_TsubakiTraderKind</li>
+    </baseTraderKinds>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <SC_TsubakiNinja>8</SC_TsubakiNinja>
+          <SC_TsubakiElite>2</SC_TsubakiElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <SC_TsubakiNinja>8</SC_TsubakiNinja>
+          <SC_TsubakiElite>2</SC_TsubakiElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <SC_TsubakiNinja>8</SC_TsubakiNinja>
+          <SC_TsubakiElite>2</SC_TsubakiElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <SC_TsubakiTrader>1</SC_TsubakiTrader>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <SC_TsubakiNinja>8</SC_TsubakiNinja>
+          <SC_TsubakiElite>2</SC_TsubakiElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <modExtensions>
+      <li Class="SharinganCybernetics.NinjaClanFactionExtension">
+        <clan>Tsubaki</clan>
+      </li>
+    </modExtensions>
+    <hidden>true</hidden>
+    <displayInFactionSelection>false</displayInFactionSelection>
+    <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>0</settlementGenerationWeight>
+    <requiredCountAtGameStart>1</requiredCountAtGameStart>
+  </FactionDef>
+  <FactionDef ParentName="SC_NinjaClanFactionBase">
+    <defName>SC_KazamakiFaction</defName>
+    <label>风卷一族</label>
+    <fixedName>风卷一族</fixedName>
+    <description>风卷一族的聚落、忍者与商队。以两交易，有各自的忍术、忍具与封印武器装备的通灵书。</description>
+    <basicMemberKind>SC_KazamakiNinja</basicMemberKind>
+    <configurationListOrderPriority>77</configurationListOrderPriority>
+    <fixedLeaderKinds>
+      <li>SC_KazamakiElite</li>
+    </fixedLeaderKinds>
+    <colorSpectrum Inherit="False">
+      <li>(0.6,0.75,0.6)</li>
+    </colorSpectrum>
+    <caravanTraderKinds Inherit="False">
+      <li>SC_KazamakiTraderKind</li>
+    </caravanTraderKinds>
+    <visitorTraderKinds Inherit="False">
+      <li>SC_KazamakiTraderKind</li>
+    </visitorTraderKinds>
+    <baseTraderKinds Inherit="False">
+      <li>SC_KazamakiTraderKind</li>
+    </baseTraderKinds>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <SC_KazamakiNinja>8</SC_KazamakiNinja>
+          <SC_KazamakiElite>2</SC_KazamakiElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <SC_KazamakiNinja>8</SC_KazamakiNinja>
+          <SC_KazamakiElite>2</SC_KazamakiElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <SC_KazamakiNinja>8</SC_KazamakiNinja>
+          <SC_KazamakiElite>2</SC_KazamakiElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <SC_KazamakiTrader>1</SC_KazamakiTrader>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <SC_KazamakiNinja>8</SC_KazamakiNinja>
+          <SC_KazamakiElite>2</SC_KazamakiElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <modExtensions>
+      <li Class="SharinganCybernetics.NinjaClanFactionExtension">
+        <clan>Kazamaki</clan>
+      </li>
+    </modExtensions>
+    <hidden>true</hidden>
+    <displayInFactionSelection>false</displayInFactionSelection>
+    <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>0</settlementGenerationWeight>
+    <requiredCountAtGameStart>1</requiredCountAtGameStart>
+  </FactionDef>
+  <FactionDef ParentName="SC_NinjaClanFactionBase">
+    <defName>SC_ToishiFaction</defName>
+    <label>砥石一族</label>
+    <fixedName>砥石一族</fixedName>
+    <description>砥石一族的聚落、忍者与商队。以两交易，有各自的忍术、忍具与封印武器装备的通灵书。</description>
+    <basicMemberKind>SC_ToishiNinja</basicMemberKind>
+    <configurationListOrderPriority>77</configurationListOrderPriority>
+    <fixedLeaderKinds>
+      <li>SC_ToishiElite</li>
+    </fixedLeaderKinds>
+    <colorSpectrum Inherit="False">
+      <li>(0.6,0.45,0.25)</li>
+    </colorSpectrum>
+    <caravanTraderKinds Inherit="False">
+      <li>SC_ToishiTraderKind</li>
+    </caravanTraderKinds>
+    <visitorTraderKinds Inherit="False">
+      <li>SC_ToishiTraderKind</li>
+    </visitorTraderKinds>
+    <baseTraderKinds Inherit="False">
+      <li>SC_ToishiTraderKind</li>
+    </baseTraderKinds>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <SC_ToishiNinja>8</SC_ToishiNinja>
+          <SC_ToishiElite>2</SC_ToishiElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <SC_ToishiNinja>8</SC_ToishiNinja>
+          <SC_ToishiElite>2</SC_ToishiElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <SC_ToishiNinja>8</SC_ToishiNinja>
+          <SC_ToishiElite>2</SC_ToishiElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <SC_ToishiTrader>1</SC_ToishiTrader>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <SC_ToishiNinja>8</SC_ToishiNinja>
+          <SC_ToishiElite>2</SC_ToishiElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <modExtensions>
+      <li Class="SharinganCybernetics.NinjaClanFactionExtension">
+        <clan>Toishi</clan>
+      </li>
+    </modExtensions>
+    <hidden>true</hidden>
+    <displayInFactionSelection>false</displayInFactionSelection>
+    <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>0</settlementGenerationWeight>
+    <requiredCountAtGameStart>1</requiredCountAtGameStart>
+  </FactionDef>
+  <FactionDef ParentName="SC_NinjaClanFactionBase">
+    <defName>SC_UchihaEmberFaction</defName>
+    <label>宇智波·焰羽部族</label>
+    <fixedName>宇智波·焰羽部族</fixedName>
+    <description>政治上独立的忍者派系。血统与忍术传承属于宇智波氏族，外交关系独立。可建立外交并召集商队。</description>
+    <basicMemberKind>SC_UchihaNinja</basicMemberKind>
+    <configurationListOrderPriority>75</configurationListOrderPriority>
+    <fixedLeaderKinds>
+      <li>SC_UchihaElite</li>
+    </fixedLeaderKinds>
+    <colorSpectrum Inherit="False">
+      <li>(0.65,0.12,0.17)</li>
+      <li>(0.85,0.20,0.26)</li>
+    </colorSpectrum>
+    <caravanTraderKinds Inherit="False">
+      <li>SC_UchihaEmberTraderKind</li>
+    </caravanTraderKinds>
+    <visitorTraderKinds Inherit="False">
+      <li>SC_UchihaEmberTraderKind</li>
+    </visitorTraderKinds>
+    <baseTraderKinds Inherit="False">
+      <li>SC_UchihaEmberTraderKind</li>
+    </baseTraderKinds>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <SC_UchihaNinja>8</SC_UchihaNinja>
+          <SC_UchihaElite>2</SC_UchihaElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <SC_UchihaNinja>8</SC_UchihaNinja>
+          <SC_UchihaElite>2</SC_UchihaElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <SC_UchihaNinja>8</SC_UchihaNinja>
+          <SC_UchihaElite>2</SC_UchihaElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <SC_UchihaTrader>1</SC_UchihaTrader>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <SC_UchihaNinja>8</SC_UchihaNinja>
+          <SC_UchihaElite>2</SC_UchihaElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <modExtensions>
+      <li Class="SharinganCybernetics.NinjaClanFactionExtension">
+        <clan>Uchiha</clan>
+        <renegade>false</renegade>
+      </li>
+    </modExtensions>
+    <naturalEnemy>false</naturalEnemy>
+    <hidden>true</hidden>
+    <displayInFactionSelection>false</displayInFactionSelection>
+    <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>0</settlementGenerationWeight>
+    <requiredCountAtGameStart>1</requiredCountAtGameStart>
+  </FactionDef>
+  <FactionDef ParentName="SC_NinjaClanFactionBase">
+    <defName>SC_UchihaRenegadeFaction</defName>
+    <label>宇智波·赤月叛忍</label>
+    <fixedName>宇智波·赤月叛忍</fixedName>
+    <description>政治上独立的忍者派系。血统与忍术传承属于宇智波氏族，外交关系独立。叛忍集团，起始敌对。</description>
+    <basicMemberKind>SC_UchihaNinja</basicMemberKind>
+    <configurationListOrderPriority>75</configurationListOrderPriority>
+    <fixedLeaderKinds>
+      <li>SC_UchihaElite</li>
+    </fixedLeaderKinds>
+    <colorSpectrum Inherit="False">
+      <li>(0.65,0.12,0.17)</li>
+      <li>(0.85,0.20,0.26)</li>
+    </colorSpectrum>
+    <caravanTraderKinds Inherit="False">
+      <li>SC_UchihaRenegadeTraderKind</li>
+    </caravanTraderKinds>
+    <visitorTraderKinds Inherit="False">
+      <li>SC_UchihaRenegadeTraderKind</li>
+    </visitorTraderKinds>
+    <baseTraderKinds Inherit="False">
+      <li>SC_UchihaRenegadeTraderKind</li>
+    </baseTraderKinds>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <SC_UchihaNinja>8</SC_UchihaNinja>
+          <SC_UchihaElite>2</SC_UchihaElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <SC_UchihaNinja>8</SC_UchihaNinja>
+          <SC_UchihaElite>2</SC_UchihaElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <SC_UchihaNinja>8</SC_UchihaNinja>
+          <SC_UchihaElite>2</SC_UchihaElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <SC_UchihaTrader>1</SC_UchihaTrader>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <SC_UchihaNinja>8</SC_UchihaNinja>
+          <SC_UchihaElite>2</SC_UchihaElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <modExtensions>
+      <li Class="SharinganCybernetics.NinjaClanFactionExtension">
+        <clan>Uchiha</clan>
+        <renegade>true</renegade>
+      </li>
+    </modExtensions>
+    <naturalEnemy>true</naturalEnemy>
+    <hidden>true</hidden>
+    <displayInFactionSelection>false</displayInFactionSelection>
+    <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>0</settlementGenerationWeight>
+    <requiredCountAtGameStart>1</requiredCountAtGameStart>
+  </FactionDef>
+  <FactionDef ParentName="SC_NinjaClanFactionBase">
+    <defName>SC_UzumakiTideFaction</defName>
+    <label>漩涡·涡潮遗族</label>
+    <fixedName>漩涡·涡潮遗族</fixedName>
+    <description>政治上独立的忍者派系。血统与忍术传承属于漩涡氏族，外交关系独立。可建立外交并召集商队。</description>
+    <basicMemberKind>SC_UzumakiNinja</basicMemberKind>
+    <configurationListOrderPriority>76</configurationListOrderPriority>
+    <fixedLeaderKinds>
+      <li>SC_UzumakiElite</li>
+    </fixedLeaderKinds>
+    <colorSpectrum Inherit="False">
+      <li>(0.85,0.35,0.15)</li>
+      <li>(1,0.5,0.25)</li>
+    </colorSpectrum>
+    <caravanTraderKinds Inherit="False">
+      <li>SC_UzumakiTideTraderKind</li>
+    </caravanTraderKinds>
+    <visitorTraderKinds Inherit="False">
+      <li>SC_UzumakiTideTraderKind</li>
+    </visitorTraderKinds>
+    <baseTraderKinds Inherit="False">
+      <li>SC_UzumakiTideTraderKind</li>
+    </baseTraderKinds>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <SC_UzumakiNinja>8</SC_UzumakiNinja>
+          <SC_UzumakiElite>2</SC_UzumakiElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <SC_UzumakiNinja>8</SC_UzumakiNinja>
+          <SC_UzumakiElite>2</SC_UzumakiElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <SC_UzumakiNinja>8</SC_UzumakiNinja>
+          <SC_UzumakiElite>2</SC_UzumakiElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <SC_UzumakiTrader>1</SC_UzumakiTrader>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <SC_UzumakiNinja>8</SC_UzumakiNinja>
+          <SC_UzumakiElite>2</SC_UzumakiElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <modExtensions>
+      <li Class="SharinganCybernetics.NinjaClanFactionExtension">
+        <clan>Uzumaki</clan>
+        <renegade>false</renegade>
+      </li>
+    </modExtensions>
+    <naturalEnemy>false</naturalEnemy>
+    <hidden>true</hidden>
+    <displayInFactionSelection>false</displayInFactionSelection>
+    <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>0</settlementGenerationWeight>
+    <requiredCountAtGameStart>1</requiredCountAtGameStart>
+  </FactionDef>
+  <FactionDef ParentName="SC_NinjaClanFactionBase">
+    <defName>SC_KazamakiRenegadeFaction</defName>
+    <label>风卷·裂风叛忍</label>
+    <fixedName>风卷·裂风叛忍</fixedName>
+    <description>政治上独立的忍者派系。血统与忍术传承属于风卷氏族，外交关系独立。叛忍集团，起始敌对。</description>
+    <basicMemberKind>SC_KazamakiNinja</basicMemberKind>
+    <configurationListOrderPriority>77</configurationListOrderPriority>
+    <fixedLeaderKinds>
+      <li>SC_KazamakiElite</li>
+    </fixedLeaderKinds>
+    <colorSpectrum Inherit="False">
+      <li>(0.6,0.75,0.6)</li>
+    </colorSpectrum>
+    <caravanTraderKinds Inherit="False">
+      <li>SC_KazamakiRenegadeTraderKind</li>
+    </caravanTraderKinds>
+    <visitorTraderKinds Inherit="False">
+      <li>SC_KazamakiRenegadeTraderKind</li>
+    </visitorTraderKinds>
+    <baseTraderKinds Inherit="False">
+      <li>SC_KazamakiRenegadeTraderKind</li>
+    </baseTraderKinds>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <SC_KazamakiNinja>8</SC_KazamakiNinja>
+          <SC_KazamakiElite>2</SC_KazamakiElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <SC_KazamakiNinja>8</SC_KazamakiNinja>
+          <SC_KazamakiElite>2</SC_KazamakiElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <SC_KazamakiNinja>8</SC_KazamakiNinja>
+          <SC_KazamakiElite>2</SC_KazamakiElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <SC_KazamakiTrader>1</SC_KazamakiTrader>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <SC_KazamakiNinja>8</SC_KazamakiNinja>
+          <SC_KazamakiElite>2</SC_KazamakiElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <modExtensions>
+      <li Class="SharinganCybernetics.NinjaClanFactionExtension">
+        <clan>Kazamaki</clan>
+        <renegade>true</renegade>
+      </li>
+    </modExtensions>
+    <naturalEnemy>true</naturalEnemy>
+    <hidden>true</hidden>
+    <displayInFactionSelection>false</displayInFactionSelection>
+    <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>0</settlementGenerationWeight>
+    <requiredCountAtGameStart>1</requiredCountAtGameStart>
+  </FactionDef>
+</Defs>

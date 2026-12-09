@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SC_SettingsCategory>重生，到了边缘世界当上最强忍者</SC_SettingsCategory>
+  <SC_SettingsDrawEyeOverlays>在原版人类身上显示写轮眼贴图</SC_SettingsDrawEyeOverlays>
+  <SC_SettingsDrawEyeOverlaysTip>使用面部美化或脸部重绘 Mod 时可关闭。关闭后义体属性、进化与主动能力仍然完整生效。</SC_SettingsDrawEyeOverlaysTip>
+  <SC_SettingsRareRaiders>允许极低概率的敌对袭击者携带写轮眼</SC_SettingsRareRaiders>
+  <SC_SettingsRareRaidersTip>默认每名敌对人类约 0.15%，其中万花筒更加稀有。</SC_SettingsRareRaidersTip>
+  <SC_SettingsRareRaiderChance>携眼袭击者概率：{0}%</SC_SettingsRareRaiderChance>
+  <SC_SettingsAutoRinnegan>柱间细胞自动促使永恒万花筒觉醒轮回眼</SC_SettingsAutoRinnegan>
+  <SC_SettingsKillEvolution>允许通过击杀一路进化写轮眼</SC_SettingsKillEvolution>
+  <SC_SettingsKillEvolutionTip>启用击杀进化。升二勾玉、三勾玉、万花筒、永恒万花筒分别需 2、12、24、60 次有效击杀。双眼共享进度，关闭后保留。</SC_SettingsKillEvolutionTip>
+  <SC_SettingsHashiramaHealing>柱间细胞每秒治疗量：{0}</SC_SettingsHashiramaHealing>
+  <SC_SettingsSusanooShield>须佐能乎护盾倍率：{0}×</SC_SettingsSusanooShield>
+  <SC_SettingsSusanooDamage>须佐能乎近战附伤倍率：{0}×</SC_SettingsSusanooDamage>
+  <SC_RinneganOrigin>原持有者：{0}</SC_RinneganOrigin>
+  <SC_RinneganEyeSide>眼位：{0}</SC_RinneganEyeSide>
+  <SC_RinneganInheritedArts>继承瞳术：{0}</SC_RinneganInheritedArts>
+  <SC_RinneganSpecialAbility>特殊能力：{0}</SC_RinneganSpecialAbility>
+  <SC_RinneganNoInheritedArts>无继承万花筒瞳术</SC_RinneganNoInheritedArts>
+  <SC_NoRecord>无记录</SC_NoRecord>
+  <SC_Unknown>未知</SC_Unknown>
+  <SC_LeftEye>左眼</SC_LeftEye>
+  <SC_RightEye>右眼</SC_RightEye>
+  <SC_AmenotejikaraName>天手力</SC_AmenotejikaraName>
+  <SC_TechniqueKotoamatsukami>别天神</SC_TechniqueKotoamatsukami>
+  <SC_TechniqueTsukuyomi>月读</SC_TechniqueTsukuyomi>
+  <SC_TechniqueKamui>神威</SC_TechniqueKamui>
+  <SC_TechniqueAmaterasu>天照</SC_TechniqueAmaterasu>
+  <SC_TechniqueIzanagi>伊邪那岐</SC_TechniqueIzanagi>
+  <SC_OcularPowerInspect>当前瞳力：{0}/{1}\n恢复速度：{2}/天\n优先代替瞳术的精神力消耗</SC_OcularPowerInspect>
+  <SC_NotEnoughOcularOrPsyfocus>瞳力与精神力不足。</SC_NotEnoughOcularOrPsyfocus>
+  <SC_NotEnoughChakra>查克拉不足，需要 {0} 点查克拉。</SC_NotEnoughChakra>
+  <SC_OcularPower>瞳力</SC_OcularPower>
+  <SC_RinneganWrongSide>植入失败：该轮回眼来自“{0}”，必须植入同侧眼窝。</SC_RinneganWrongSide>
+  <SC_SusanooComplete>完全体</SC_SusanooComplete>
+  <SC_SusanooHalf>半身</SC_SusanooHalf>
+  <SC_SusanooRibcage>初生骨架</SC_SusanooRibcage>
+  <SC_SusanooProgressComplete>须佐能乎：完全体</SC_SusanooProgressComplete>
+  <SC_SusanooProgress>须佐能乎：{0}（已成长 {1} 天，距离下一阶段 {2} 天）</SC_SusanooProgress>
+  <SC_HashiramaRegrewPart>{0}的柱间细胞再生了{1}。</SC_HashiramaRegrewPart>
+  <SC_HashiramaInspect>每秒治疗：{0}\n缺失部位再生：每天尝试 1 次</SC_HashiramaInspect>
+  <SC_HashiramaImplanted>{0}已成功植入柱间细胞。</SC_HashiramaImplanted>
+  <SC_DonorInfoNone>供体信息：未记录</SC_DonorInfoNone>
+  <SC_DonorInfo>供体：{0}\n来源：{1}\n瞳术：{2}</SC_DonorInfo>
+  <SC_UnknownEyeSide>未知眼位</SC_UnknownEyeSide>
+  <SC_MangekyoInspect>瞳术：{0}\n来源：{1}</SC_MangekyoInspect>
+  <SC_NotAwakened>尚未觉醒</SC_NotAwakened>
+  <SC_VisionStrain>视力负担：{0}/10</SC_VisionStrain>
+  <SC_MangekyoAwakenedTechnique>{0}的万花筒觉醒了瞳术：{1}。</SC_MangekyoAwakenedTechnique>
+  <SC_MangekyoBlinded>{0}的一只万花筒写轮眼因过度使用而彻底失明。</SC_MangekyoBlinded>
+  <SC_IzanagiTriggered>{0}的伊邪那岐自动发动，将死亡改写为幻象。</SC_IzanagiTriggered>
+  <SC_KotoBothRecovering>两只万花筒写轮眼都仍在恢复别天神。</SC_KotoBothRecovering>
+  <SC_KotoConverted>{0}被别天神永久改写意志，已加入殖民地。</SC_KotoConverted>
+  <SC_TsukuyomiImmune>{0}几乎没有精神敏感性，免疫了月读。</SC_TsukuyomiImmune>
+  <SC_TsukuyomiBreak>{0}被月读拖入精神世界，陷入{1}。</SC_TsukuyomiBreak>
+  <SC_TsukuyomiResisted>{0}抵抗了月读的精神崩溃效果。</SC_TsukuyomiResisted>
+  <SC_KamuiTorn>{0}遭到神威空间撕裂。</SC_KamuiTorn>
+  <SC_KamuiStored>{0}已被收纳进神威异空间。</SC_KamuiStored>
+  <SC_AmaterasuIgnited>{0}被永不熄灭的天照黑炎点燃。</SC_AmaterasuIgnited>
+  <SC_SusanooShieldInspect>{0} 护盾 {1}/{2}</SC_SusanooShieldInspect>
+  <SC_SusanooShieldBroken>{0}的须佐能乎护盾已经破碎。</SC_SusanooShieldBroken>
+  <SC_SusanooDismissed>{0}解除了须佐能乎。</SC_SusanooDismissed>
+  <SC_RinneganAwakenedLabel>轮回眼觉醒</SC_RinneganAwakenedLabel>
+  <SC_RinneganAwakenedText>{0}体内的柱间细胞与永恒万花筒产生共鸣，眼瞳已经觉醒为轮回眼。</SC_RinneganAwakenedText>
+  <SC_RinneganNeedsHashirama>轮回眼觉醒失败：必须先植入柱间细胞。</SC_RinneganNeedsHashirama>
+  <SC_NotEnoughPsyfocusOrHeat>精神力或心灵熵容量不足。</SC_NotEnoughPsyfocusOrHeat>
+  <SC_ShinraTenseiCast>{0}释放了神罗天征。</SC_ShinraTenseiCast>
+  <SC_SelectGravityDestination>请选择引力终点B：可选择自身、其他目标、物体或墙壁。</SC_SelectGravityDestination>
+  <SC_BanshoCollision>{0}被万象天引撞向{1}，受到{2}点撞击伤害。</SC_BanshoCollision>
+  <SC_SelectSwapSecondTarget>请选择要与第一个目标互换位置的第二个目标；选择施术者即可进行自身互换。</SC_SelectSwapSecondTarget>
+  <SC_ChibakuSmall>小型地爆天星（半径16）</SC_ChibakuSmall>
+  <SC_ChibakuLarge>大型地爆天星（半径24）</SC_ChibakuLarge>
+  <SC_ChibakuHuge>超大型地爆天星（半径32）</SC_ChibakuHuge>
+  <SC_ChibakuInspect>引力范围：{0}\n吸附物质：{1}\n永久封印：{2}名敌人</SC_ChibakuInspect>
+  <SC_ReleaseChibakuSeal>取消地爆天星封印</SC_ReleaseChibakuSeal>
+  <SC_ReleaseChibakuSealDesc>释放核心内所有被封印者，并解除这个引力核心。</SC_ReleaseChibakuSealDesc>
+  <SC_ChibakuReleased>地爆天星封印已解除，释放了{0}名目标。</SC_ChibakuReleased>
+  <SC_NoHumanCorpses>范围内没有可复活的人类尸体。</SC_NoHumanCorpses>
+  <SC_ReviveOption>复活{0}人（精神力{1}，心灵熵{2}）</SC_ReviveOption>
+  <SC_RinneRebirthRevived>轮回天生之术复活了{0}人。</SC_RinneRebirthRevived>
+  <SC_EvolutionProgress>进化进度：{0}/{1}</SC_EvolutionProgress>
+  <SC_HypnosisControlledMessage>{0}已被催眠眼控制。</SC_HypnosisControlledMessage>
+  <SC_SharinganEvolutionLabel>写轮眼进化</SC_SharinganEvolutionLabel>
+  <SC_SharinganEvolutionText>{0}经历了{1}，其写轮眼进化为“{2}”。</SC_SharinganEvolutionText>
+  <SC_ReasonNearDeath>一次濒临死亡的重创</SC_ReasonNearDeath>
+  <SC_ReasonCompanionHurt>亲密同伴遭受重创的刺激</SC_ReasonCompanionHurt>
+  <SC_ReasonKilledEnemy>击杀强敌的磨炼</SC_ReasonKilledEnemy>
+  <SC_ReasonIntenseBattle>激烈战斗的磨炼</SC_ReasonIntenseBattle>
+  <SC_ReasonLovedOneDeath>挚爱之人{0}的死亡</SC_ReasonLovedOneDeath>
+  <SC_MangekyoWrongSide>植入失败：这只是从“{0}”取下的万花筒，必须植入同一侧眼窝。</SC_MangekyoWrongSide>
+  <SC_FusionNeedsDonorRecord>融合失败：必须使用带有供体记录的血亲万花筒写轮眼。</SC_FusionNeedsDonorRecord>
+  <SC_FusionWrongSide>融合失败：供体眼来自“{0}”，必须植入同一侧眼窝。</SC_FusionWrongSide>
+  <SC_FusionNeedsBloodRelative>永恒万花筒升级失败：融合素材必须是从该角色血亲身上取下的万花筒写轮眼。</SC_FusionNeedsBloodRelative>
+  <SC_EternalMangekyoLabel>永恒万花筒写轮眼</SC_EternalMangekyoLabel>
+  <SC_EternalMangekyoText>{0}将自身与血亲的万花筒瞳力融为一体，双眼进化为永恒万花筒写轮眼。</SC_EternalMangekyoText>
+  <SC_EvolutionKillEnabled>已开启击杀进化：击杀不同阵营目标计1次。影分身和木分身的击杀归本体；同阶段双眼共享进度。</SC_EvolutionKillEnabled>
+  <SC_EvolutionSingleRule>好感≥80的角色在20格内受到重伤（生命值≤70%或现有伤势累计≥20）时，双眼直接进化为二勾玉。</SC_EvolutionSingleRule>
+  <SC_EvolutionDoubleRule>好感≥80的角色在20格内倒地时，双眼直接进化为三勾玉。</SC_EvolutionDoubleRule>
+  <SC_EvolutionTripleRule>自身倒地、进入精神异常状态，或被心灵休克枪击中时，觉醒万花筒。</SC_EvolutionTripleRule>
+  <SC_EvolutionMangekyoRule>永恒万花筒仍需自身万花筒与血亲来源的万花筒融合。</SC_EvolutionMangekyoRule>
+  <SC_EvolutionEyeCreditRule>双眼共用击杀池：每次有效击杀只计一次，同阶段双眼同时获得进度并升级；不同阶段各按对应门槛晋升。</SC_EvolutionEyeCreditRule>
+  <SC_TsukuyomiFailed>未能对{0}施加月读状态。</SC_TsukuyomiFailed>
+  <SC_EvolutionSharedProgress231>共享击杀进度：{0}/{1}</SC_EvolutionSharedProgress231>
+</LanguageData>

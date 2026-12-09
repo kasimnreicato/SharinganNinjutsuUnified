@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NSBS_WrongForm>需要进入这招对应的尾兽形态。</NSBS_WrongForm>
+  <NSBS_Cooling>这招还在冷却中。</NSBS_Cooling>
+  <NSBS_NotEnough>人柱力或尾兽的查克拉不足。</NSBS_NotEnough>
+  <NSBS_InvalidTarget>无法对这个目标施术。</NSBS_InvalidTarget>
+  <NSBS_Numbers>查克拉消耗（双方各扣）：{0}。冷却：{1} 秒。</NSBS_Numbers>
+  <NSBS_Range>范围：{0} 格。</NSBS_Range>
+  <NSBS_SupportCost>35＋实际补给量，补给上限 150</NSBS_SupportCost>
+  <NSBS_Cloak1>砂铠护身</NSBS_Cloak1>
+  <NSBS_Cloak1Help>砂粒聚成能吸收 110 点伤害的砂铠，最多持续 6 秒。</NSBS_Cloak1Help>
+  <NSBS_Cloak2>蓝焰猫爪</NSBS_Cloak2>
+  <NSBS_Cloak2Help>用三道流动的蓝焰扫向前方。对敌人合计造成 36 点火焰伤害，随后每秒灼烧 6 点，持续 3 秒。</NSBS_Cloak2Help>
+  <NSBS_Cloak3>水镜诱影</NSBS_Cloak3>
+  <NSBS_Cloak3Help>在身侧凝出持续 4 秒的水镜。水镜引开一发原本会命中自己的普通弹丸，然后碎裂。</NSBS_Cloak3Help>
+  <NSBS_Cloak4>熔甲反震</NSBS_Cloak4>
+  <NSBS_Cloak4Help>熔岩覆体 6 秒。被近战打中时向攻击者反震 25 点火焰伤害，最多 3 次。</NSBS_Cloak4Help>
+  <NSBS_Cloak5>蒸汽爆步</NSBS_Cloak5>
+  <NSBS_Cloak5Help>喷出蒸汽，沿可通行地面快速横移或贴近敌人。</NSBS_Cloak5Help>
+  <NSBS_Cloak6>溶酸点射</NSBS_Cloak6>
+  <NSBS_Cloak6Help>酸泡命中造成 24 点伤害，并使目标的锐器和钝器护甲各降低 25 个百分点，持续 6 秒。</NSBS_Cloak6Help>
+  <NSBS_Cloak7>振翅跃进</NSBS_Cloak7>
+  <NSBS_Cloak7Help>张开短暂的查克拉翅膀，跃过栅栏、沙袋等低矮障碍，落到可站立的空格。</NSBS_Cloak7Help>
+  <NSBS_Cloak8>触腕救援</NSBS_Cloak8>
+  <NSBS_Cloak8Help>用查克拉触腕把一名友军拉回身边的安全空格。可以选中倒地友军。</NSBS_Cloak8Help>
+  <NSBS_Cloak9>查克拉护持</NSBS_Cloak9>
+  <NSBS_Cloak9Help>输送金色查克拉，补充最多 150 点，并给队友提供 90 点护盾，持续 6 秒。查克拉已满时仍可获得护盾。</NSBS_Cloak9Help>
+  <NSBS_Beast1>砂缚封印</NSBS_Beast1>
+  <NSBS_Beast1Help>砂流卷向半径 8 格内的敌人。敌人定身 8 秒，前 5 秒无法施放查克拉忍术。</NSBS_Beast1Help>
+  <NSBS_Beast2>蓝焰吐息</NSBS_Beast2>
+  <NSBS_Beast2Help>向 24 格内喷出 85° 扇形蓝焰。扫中敌人造成 145 点火焰伤害，之后每秒灼烧 22 点，持续 6 秒。</NSBS_Beast2Help>
+  <NSBS_Beast3>甲壳水盾</NSBS_Beast3>
+  <NSBS_Beast3Help>朝指定方向撑开 160° 的水盾，可吸收 850 点弹丸伤害，最多持续 10 秒。水盾结束时释放最远 10 格的水浪，造成 110 点钝击并击退最多 6 格。</NSBS_Beast3Help>
+  <NSBS_Beast4>熔遁·熔岩喷涌</NSBS_Beast4>
+  <NSBS_Beast4Help>预警 0.8 秒后，半径 8 格内喷出熔岩并造成 225 点伤害。熔岩持续 10 秒，敌人每秒受到 26 点伤害，移速降至 45%。</NSBS_Beast4Help>
+  <NSBS_Beast5>沸遁冲锋</NSBS_Beast5>
+  <NSBS_Beast5Help>沿可通行路线冲撞 36 格内的敌人，造成 245 点钝击并眩晕 3 秒。目标周围 6 格内其他敌人受到 120 点钝击并被推开最多 5 格。</NSBS_Beast5Help>
+  <NSBS_Beast6>腐蚀泡沫</NSBS_Beast6>
+  <NSBS_Beast6Help>在半径 8 格内留下 12 秒腐蚀区。敌人每秒受到 22 点伤害，锐器和钝器护甲各降低 60 个百分点。墙体伤害遵守模组设置。</NSBS_Beast6Help>
+  <NSBS_Beast7>鳞粉风弹</NSBS_Beast7>
+  <NSBS_Beast7Help>风弹直击造成 190 点伤害，散成半径 9 格、持续 10 秒的鳞粉云。云内单位的射击命中率降至原来的 35%。</NSBS_Beast7Help>
+  <NSBS_Beast8>墨缚分身</NSBS_Beast8>
+  <NSBS_Beast8Help>召出吸引火力的墨分身，耐久 550，最多存在 12 秒。消散时，半径 7 格内敌人的移速降低 80%，持续 8 秒。</NSBS_Beast8Help>
+  <NSBS_Beast9>查克拉巨爪</NSBS_Beast9>
+  <NSBS_Beast9Help>金色巨爪造成 330 点钝击，击退目标最多 10 格。落点周围 5 格内其他敌人受到 155 点冲击伤害，并被推开最多 5 格。</NSBS_Beast9Help>
+</LanguageData>

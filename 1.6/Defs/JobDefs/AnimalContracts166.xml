@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <JobDef>
+    <defName>NS_SignAnimalContract166</defName>
+    <driverClass>NinjutsuSystem.JobDriver_SignAnimalContract166</driverClass>
+    <reportString>signing a summoning contract.</reportString>
+    <allowOpportunisticPrefix>false</allowOpportunisticPrefix>
+  </JobDef>
+  <HediffDef>
+    <defName>NS_ContractSummon166</defName>
+    <label>通灵兽</label>
+    <description>契约召唤状态：按品阶获得伤害、生命与体型加成。致命伤时保留真实动物并召回，休养一天后可以再次召唤。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <preventsDeath>true</preventsDeath>
+  </HediffDef>
+  <HediffDef>
+    <defName>NS_ContractGrowth166</defName>
+    <label>通灵养成</label>
+    <description>保存通灵兽的品阶、等级、经验和主人。契约时长、实战命中与击杀获得经验，提高伤害、生命与移速。召唤费用仅按品阶百分比计算。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_ContractGrowth166" />
+    </comps>
+  </HediffDef>
+</Defs>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs><NinjutsuSystem.NinjaUpdateDef194><defName>NS_Update215</defName><version>2.0.215</version><sections><li>
+<title>忍术新视觉特效</title><body>火、水、风遁流体特效已内置，无需独立视觉框架模组。在设置第一页使用“忍术新视觉特效开关”，修改后显示“重启生效”。关闭后重启恢复原有效果。支持流畅、普通、极致三档动画质量；水火接触产生蒸汽，风按强弱吹灭火、推动水或被压制；螺旋手里剑持续产生向心风压。修复清除水流后残留的隐藏水属性导致风火误出蒸汽的问题。</body>
+<titleEnglish>Integrated ninjutsu visuals</titleEnglish><bodyEnglish>Fluid fire, water and wind effects are now built into the main mod. Change the New ninjutsu visual effects toggle on the first settings page and restart the game to apply it. Disabling restores the original effects after restart. Includes three visual quality levels, elemental collisions and inward Rasenshuriken pressure. Fixes phantom steam from stale water fields.</bodyEnglish>
+</li></sections></NinjutsuSystem.NinjaUpdateDef194></Defs>

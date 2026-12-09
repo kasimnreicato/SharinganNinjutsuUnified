@@ -1,0 +1,238 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_ShadowClone</defName>
+    <label>影分身之术（B级）</label>
+    <description>保留本体至少 50 查克拉，余量每 30 点召唤 1 个分身，最多 5 个。分身继承忍术与体术。手动解除返还剩余能量，致命伤消散不返还。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/SkipChaosMass</iconPath>
+    <targetRequired>false</targetRequired>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>0</range>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_AdvancedNinjutsu">
+        <chakraCost>0</chakraCost>
+        <kind>clone</kind>
+      </li>
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_Rasengan</defName>
+    <label>螺旋丸（A级）</label>
+    <description>可在移动中结印凝聚旋转的螺旋丸，跟随角色移动。下一次成功近战命中提高80%普攻伤害，并释放冲击伤害，命中后球体消失。伤害命中附带轻微冲击波、约1格击退与0.75秒眩晕。基础耗 35 查克拉；熟练度达到大成后自动解锁大玉螺旋丸。</description>
+    <level>0</level>
+    <iconPath>Things/Abilities/RasenganOrb</iconPath>
+    <targetRequired>false</targetRequired>
+    <hostile>false</hostile>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>1.6</warmupTime>
+      <range>0</range>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_AdvancedNinjutsu">
+        <chakraCost>35</chakraCost>
+        <kind>rasengan</kind>
+      </li>
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_PhoenixFire</defName>
+    <label>火遁·凤仙火之术</label>
+    <description>结印约2秒后连续吐出至少十枚小型火球，集中打击目标区域，每枚落点造成小范围火焰伤害。消耗25点查克拉。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/PhoenixFire</iconPath>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>24.9</range>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetPawns>true</canTargetPawns>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_AdvancedNinjutsu">
+        <chakraCost>25</chakraCost>
+        <kind>phoenix</kind>
+      </li>
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_GreatFireAnnihilation</defName>
+    <label>火遁·豪火灭却</label>
+    <description>喷出宽度惊人的超大范围火焰洪流，覆盖并点燃前方大片区域。消耗65点查克拉。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/FireBurst</iconPath>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>3</warmupTime>
+      <range>30.9</range>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetPawns>true</canTargetPawns>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_AdvancedNinjutsu">
+        <chakraCost>65</chakraCost>
+        <kind>greatFire</kind>
+      </li>
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_EarthWall</defName>
+    <label>土遁·土流壁</label>
+    <description>在指定位置从中间向两端升起宽阔的月牙形实体土墙，两端向施术者收拢。墙身随等级加宽加厚。消耗30点查克拉。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/AcidSpray</iconPath>
+    <hostile>false</hostile>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>1.8</warmupTime>
+      <range>15.9</range>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_AdvancedNinjutsu">
+        <chakraCost>30</chakraCost>
+        <kind>earthWall</kind>
+      </li>
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_EarthBullet</defName>
+    <label>土遁·土流弹</label>
+    <description>连射岩弹，落地造成小范围钝击。每枚基础范围伤害 5，破甲 25%。耗 25 查克拉。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/PiercingSpine</iconPath>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>1.6</warmupTime>
+      <range>25.9</range>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetBuildings>true</canTargetBuildings>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_AdvancedNinjutsu">
+        <chakraCost>25</chakraCost>
+        <kind>earthBullet</kind>
+      </li>
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_Rasenshuriken</defName>
+    <label>风遁·螺旋手里剑</label>
+    <description>选择一个地面位置后原地凝聚4秒，凝聚期间显示螺旋手里剑贴图。普通状态下完成后高速冲向选定位置并贴身释放；仙人模式下自动转化为仙法·风遁螺旋手里剑，直接投向最初选定的位置，不会追踪移动目标。到达点位后生成持续5秒的切割领域。耗 80 查克拉。</description>
+    <level>0</level>
+    <iconPath>Things/Projectiles/RasenshurikenFlight</iconPath>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>18.9</range>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetPawns>false</canTargetPawns>
+        <canTargetBuildings>false</canTargetBuildings>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_AdvancedNinjutsu">
+        <chakraCost>80</chakraCost>
+        <kind>rasenshuriken</kind>
+      </li>
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_MultiShadowClone</defName>
+    <label>多重影分身之术（A级）</label>
+    <description>保留本体至少 50 查克拉，余量每 20 点召唤 1 个分身，最多 15 个。分身继承忍术与体术。手动解除返还剩余能量，致命伤消散不返还。</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/SkipChaosMass</iconPath>
+    <targetRequired>false</targetRequired>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.1</warmupTime>
+      <range>0</range>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_AdvancedNinjutsu">
+        <chakraCost>0</chakraCost>
+        <kind>multiClone</kind>
+      </li>
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="PsycastBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_OdamaRasengan</defName>
+    <label>大玉螺旋丸（A级）</label>
+    <description>螺旋丸大成后解锁。可边走边凝聚，下一次近战命中造成强化普攻和范围冲击，附带击退与眩晕。基础耗 70 查克拉。</description>
+    <level>0</level>
+    <iconPath>Things/Abilities/OdamaRasenganOrb</iconPath>
+    <targetRequired>false</targetRequired>
+    <hostile>false</hostile>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>1.6</warmupTime>
+      <range>0</range>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+      </targetParams>
+      <verbClass>Verb_CastAbility</verbClass>
+    </verbProperties>
+    <comps>
+      <li Class="NinjutsuSystem.CompProperties_AdvancedNinjutsu">
+        <chakraCost>70</chakraCost>
+        <kind>odamaRasengan</kind>
+      </li>
+    </comps>
+    <abilityClass>Ability</abilityClass>
+  </AbilityDef>
+</Defs>

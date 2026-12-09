@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NG_FirstDay.label>Your first day</NG_FirstDay.label>
+  <NG_FirstDay.description>Welcome to Reborn in RimWorld: Rise of the Strongest Shinobi.
+
+Select a colonist and open Ninja Information to check chakra, affinities, techniques and attributes. Research Ninja basic training and build the chakra and taijutsu facilities. Allocate some Ninjutsu, Knowledge and Energy to your first caster, then find an introductory scroll they can study.
+
+Colonists without chakra can still train in taijutsu.</NG_FirstDay.description>
+  <NG_Information.label>Ninja Information and the command deck</NG_Information.label>
+  <NG_Information.description>Hover over an attribute for its current bonus and lifetime training. Check the nature and technique pages for affinities and learned abilities. Use filters or search in the command deck, and right-click icons to favorite, pin, or categorize them. Check the selected recipients before issuing a group command.</NG_Information.description>
+  <NG_Origins.label>Scenarios, storytellers, and bloodlines</NG_Origins.label>
+  <NG_Origins.description>Browse Origins for the mod's scenarios, storytellers, traits, and genes. Scenarios change the starting crew and supplies, storytellers alter event pacing, and genes and traits shape long-term progression. Use the pawn's information panel to see what a colonist actually starts with.
+
+With Biotech, select Uchiha, Uzumaki, Senju or Hyuga Clan in the starting xenotype picker. Only one ninja bloodline can be active. Conflicting genes retained in an older pawn are suppressed. Already awakened or transplanted eyes remain physical organs.</NG_Origins.description>
+  <NG_BloodlineFusion.label>Bloodline fusion and Otsutsuki atavism</NG_BloodlineFusion.label>
+  <NG_BloodlineFusion.description>With Biotech, when parents carrying different ninja bloodlines (Uchiha, Uzumaki, Senju, Hyuga) have children, the newborn may awaken a Tier-2 fused bloodline:
+• Uchiha + Senju -> Six Paths Lineage (Sharingan at age 6, Hashirama compatibility, Rinnegan path from Eternal Mangekyo)
+• Senju + Uzumaki -> Forest-Vortex Sage Body (Innate Wood Release, massive chakra and sage intake, limb regrowth)
+• Uchiha + Uzumaki -> Crimson Seal Vessel (Halved Mangekyo strain, sealing affinity, bijuu suppression)
+• Hyuga + Uchiha -> Yin-Yang Twin Dojutsu (Heterochromatic Sharingan + Byakugan at age 6)
+• Hyuga + Uzumaki -> Pure Eye Lineage (Extended Byakugan, half-cost Gentle Fist, pierces Hidden Mist and stealth)
+• Hyuga + Senju -> Sage Body Byakugan (High Gentle Fist damage, lower Eight Gates drain, healing)
+
+Even when fusion does not trigger, a child may retain a zero-metabolism recessive carrier gene from the other parent. When Uchiha, Hyuga, and Senju or Uzumaki lineages converge across generations, offspring can awaken the Tier-3 Otsutsuki Atavism bloodline.
+
+Fusion chances and recessive carrier retention can be adjusted in the Bloodline fusion tab of mod settings.</NG_BloodlineFusion.description>
+  <NG_FindContent.label>Look up a technique or recipe</NG_FindContent.label>
+  <NG_FindContent.description>Choose Abilities for effects, Scrolls for ranks and learning requirements, and Research or Recipes and operations for unlocks and crafting. Open the guide from a pawn to see what that pawn still needs. Follow related entries or open the native information card for additional game data.</NG_FindContent.description>
+</LanguageData>

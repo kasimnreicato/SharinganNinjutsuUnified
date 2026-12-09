@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NS_FourSymbolsSealed.label>四象封印</NS_FourSymbolsSealed.label>
+  <NS_FourSymbolsSealed.description>可保有查克拉被压制至上限的35%。</NS_FourSymbolsSealed.description>
+  <NS_EightTrigramsSealed.label>八卦封印</NS_EightTrigramsSealed.label>
+  <NS_EightTrigramsSealed.description>查克拉被压制至10%；忍术和瞳术被封锁，体术仍可使用。</NS_EightTrigramsSealed.description>
+  <NS_FiveElementsSealed.label>五行封印</NS_FiveElementsSealed.label>
+  <NS_FiveElementsSealed.description>查克拉循环被扰乱，忍术和瞳术无法施放；普通攻击和体术仍可使用。</NS_FiveElementsSealed.description>
+  <NS_ContractSealed.label>契约封印</NS_ContractSealed.label>
+  <NS_ContractSealed.description>分身契约被切断，暂时无法重新召唤影分身、水分身和木分身。</NS_ContractSealed.description>
+  <NS_ReaperSoulSealed.label>尸鬼封尽·灵魂封印</NS_ReaperSoulSealed.label>
+  <NS_ReaperSoulSealed.description>灵魂被尸鬼封尽封印，解封前无法复活。</NS_ReaperSoulSealed.description>
+</LanguageData>

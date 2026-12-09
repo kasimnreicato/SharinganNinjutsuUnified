@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="NS_AdvancedScrollBase">
+    <defName>NS_ScrollEightGates</defName>
+    <label>卷轴：八门遁甲</label>
+    <statBases><MarketValue>5000</MarketValue></statBases>
+    <generateCommonality>0.004</generateCommonality>
+    <comps><li Class="CompProperties_Book"><doers><li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu"><abilityDef>NS_EightGates</abilityDef><learningRequired>12000</learningRequired></li></doers></li></comps>
+  </ThingDef>
+</Defs>

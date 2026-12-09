@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SC_ClanCallUnavailable>这里无法召集该族商队：需要友好的现存氏族、可入场的地表与安全通道。</SC_ClanCallUnavailable>
+  <SC_ClanCallCooldown>该族商队还需 {0} 天才能再次召集。</SC_ClanCallCooldown>
+  <SC_ClanNotEnoughRyo>附近可用的两不足，需要 {0} 两。</SC_ClanNotEnoughRyo>
+  <SC_ClanCallSuccess>{0}商队已到场，召集花费50两。</SC_ClanCallSuccess>
+  <SC_ClanNoTraders>本地图还没有可交易的氏族商人。请先召集商队并等候到场。</SC_ClanNoTraders>
+  <SC_ClanTradeTitle>忍族商人 · {0}</SC_ClanTradeTitle>
+  <SC_ClanRyoBalance>本地图可用：{0} 两</SC_ClanRyoBalance>
+  <SC_ClanTradeHelp>购买忍术、忍具、原版物资或通灵书；可输入购买数量。使用当前地图可用的铜钱付款，通灵书显示实际封印物品。</SC_ClanTradeHelp>
+  <SC_ClanTraderUnavailable>商人暂时无法交易，可能已经离开、敌对或失去行动能力。</SC_ClanTraderUnavailable>
+  <SC_ClanSoldOut>这支商队的卷轴已经售罄。</SC_ClanSoldOut>
+  <SC_ClanPrice>{0} 两</SC_ClanPrice>
+  <SC_ClanBuy>购买一个</SC_ClanBuy>
+  <SC_ClanNoDeliveryCell>附近没有可达的安全空位，未扣费。</SC_ClanNoDeliveryCell>
+  <SC_ClanWorldTrade>忍族卷轴使用两结算。请在殖民地悬赏榜召集该族商队，并与到场商人交易。</SC_ClanWorldTrade>
+</LanguageData>

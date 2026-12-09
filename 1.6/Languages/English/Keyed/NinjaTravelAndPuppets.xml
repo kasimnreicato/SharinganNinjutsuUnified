@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NS_AutoFlickerOn>Enable automatic Body Flicker travel</NS_AutoFlickerOn>
+  <NS_AutoFlickerOff>Disable automatic Body Flicker travel</NS_AutoFlickerOff>
+  <NS_AutoFlickerHelp>While undrafted, blink ahead along the current route to a safe, visible cell. Requires more than half chakra and retains at least half after casting.</NS_AutoFlickerHelp>
+  <NS_FlickerVisibleLanding>Body Flicker requires an open landing cell in direct line of sight.</NS_FlickerVisibleLanding>
+  <SC_KotoNeedsEye>No usable eye carries Kotoamatsukami.</SC_KotoNeedsEye>
+  <SC_KotoRecovery>Kotoamatsukami will recover in {0:0.##} days.</SC_KotoRecovery>
+  <SC_KamuiNoComms>Communications are unavailable in the Kamui dimension. Use a comms console on a regular map.</SC_KamuiNoComms>
+  <NBC_RefreshPaid>Refresh · {0} ryō</NBC_RefreshPaid>
+  <NBC_RefreshPaidHelp>Replace available bounty offers. Accepted contracts stay active.</NBC_RefreshPaidHelp>
+  <NBC_RefreshFunds>Not enough ryō to refresh the bounty board.</NBC_RefreshFunds>
+</LanguageData>

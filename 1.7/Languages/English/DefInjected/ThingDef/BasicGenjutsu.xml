@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NS_ScrollGenjutsuFear.label>scroll: Genjutsu: Fear</NS_ScrollGenjutsuFear.label>
+  <NS_ScrollGenjutsuFear.description>Makes a hostile humanoid retreat from the caster for up to 5 seconds. Costs 18 chakra. Grade C. Right-click to study. Consumed on successful learning.</NS_ScrollGenjutsuFear.description>
+  <NS_ScrollGenjutsuBlur.label>scroll: Genjutsu: Blurred Aim</NS_ScrollGenjutsuBlur.label>
+  <NS_ScrollGenjutsuBlur.description>Reduces a hostile humanoid’s shooting accuracy for 8 seconds. Costs 16 chakra. Grade C. Right-click to study. Consumed on successful learning.</NS_ScrollGenjutsuBlur.description>
+  <NS_ScrollGenjutsuRelease.label>scroll: Genjutsu: Release</NS_ScrollGenjutsuRelease.label>
+  <NS_ScrollGenjutsuRelease.description>Clears Fear and Blurred Aim from the caster or a member of the same faction. Costs 12 chakra. Grade C. Right-click to study. Consumed on successful learning.</NS_ScrollGenjutsuRelease.description>
+</LanguageData>

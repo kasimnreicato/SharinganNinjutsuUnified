@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NS_ScrollReaperDeathSeal.label>Scroll: Reaper Death Seal</NS_ScrollReaperDeathSeal.label>
+  <NS_ScrollReaperDeathSeal.description>Downs the target by default. With nonlethal jutsu disabled, it kills both and seals their souls until released. Manual cast by the original caster only. Costs 150 chakra.</NS_ScrollReaperDeathSeal.description>
+  <NS_ScrollReaperDeathSealRelease.label>Scroll: Reaper Death Seal: Release</NS_ScrollReaperDeathSealRelease.label>
+  <NS_ScrollReaperDeathSealRelease.description>Releases every recorded Reaper Death Seal in this game, allowing later resurrection without reviving anyone directly. Costs the caster their life. Original bodies and manual casting only. Costs 120 chakra.</NS_ScrollReaperDeathSealRelease.description>
+  <NS_ScrollFourSymbolsSeal.label>Scroll: Four Symbols Seal</NS_ScrollFourSymbolsSeal.label>
+  <NS_ScrollFourSymbolsSeal.description>Seal a beast controlled by Mangekyo into a non-clone allied human within 6 cells. On ninja, caps chakra at 35% for 2.4 game hours. Repeat to upgrade to Eight Trigrams. Costs 50 chakra.</NS_ScrollFourSymbolsSeal.description>
+  <NS_ScrollEightTrigramsSeal.label>Scroll: Eight Trigrams Seal</NS_ScrollEightTrigramsSeal.label>
+  <NS_ScrollEightTrigramsSeal.description>Limits chakra to 10% of capacity, blocks ninjutsu and ocular techniques, and dispels prepared Rasengan and chakra enhancements for 6 in-game hours. Physical attacks and taijutsu remain available. Manual casting. Costs 70 chakra.</NS_ScrollEightTrigramsSeal.description>
+  <NS_ScrollTailedBeastRelease.label>Scroll: Tailed Beast Extraction Seal</NS_ScrollTailedBeastRelease.label>
+  <NS_ScrollTailedBeastRelease.description>Break a jinchuriki's seal and release the tailed beast. Manual cast, costs 100 chakra.</NS_ScrollTailedBeastRelease.description>
+  <NS_ScrollFiveElementsSeal.label>Scroll: Five Elements Seal</NS_ScrollFiveElementsSeal.label>
+  <NS_ScrollFiveElementsSeal.description>Disrupts chakra flow, interrupts casting, blocks ninjutsu and ocular techniques, and dispels chakra enhancements for 6 in-game hours. Physical attacks and taijutsu remain available. Manual casting. Costs 60 chakra.</NS_ScrollFiveElementsSeal.description>
+  <NS_ScrollContractSeal.label>Scroll: Contract Seal</NS_ScrollContractSeal.label>
+  <NS_ScrollContractSeal.description>Severs clone contracts, dispelling existing shadow, water and wood clones and preventing resummoning for 12 in-game hours. Casting on a clone traces the contract to its original body. Manual casting. Costs 45 chakra.</NS_ScrollContractSeal.description>
+</LanguageData>

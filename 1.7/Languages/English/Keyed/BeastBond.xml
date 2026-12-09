@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NBB_Melee>Beast melee attack</NBB_Melee>
+  <NBB_BorrowInMode>Beast chakra borrowing is automatic while a mode is active. Use Deactivate chakra mode to turn it off.</NBB_BorrowInMode>
+  <NBB_Status>{0:0.0} days together · Trust {1:0.0}/100 · {2} talks · {3}</NBB_Status>
+  <NBB_Untrusted>Not yet accepted</NBB_Untrusted>
+  <NBB_RecognitionName>Initial recognition</NBB_RecognitionName>
+  <NBB_BondName>Bond established</NBB_BondName>
+  <NBB_ProgressHelp>Recognition takes 15 days, 35 trust and 10 talks. Full bond takes 45 days, 90 trust and 30 talks. Talks last about one game hour and are available daily.</NBB_ProgressHelp>
+  <NBB_CycleRule>Recognized reserves recharge once depleted. Borrowing and active forms pause recovery, which resumes at half speed until full.</NBB_CycleRule>
+  <NBB_Recharging>Beast chakra is recharging. Borrowing and early forms require a full reserve.</NBB_Recharging>
+  <NBB_ModeStats>Melee/Taijutsu ×{0:0.00} · Jutsu ×{1:0.00} · Move ×{2:0.00} · {3:0.0} chakra/s each</NBB_ModeStats>
+  <NBB_Talk>Communicate with beast</NBB_Talk>
+  <NBB_Progress>Beast trust and bond</NBB_Progress>
+  <NBB_KuramaMode>Nine-Tails Chakra Mode</NBB_KuramaMode>
+  <NBB_ChakraMode>Beast Chakra Mode</NBB_ChakraMode>
+  <NBB_BeastMode>Tailed Beast Mode: cloak</NBB_BeastMode>
+  <NBB_Cloak>Toggle beast cloak</NBB_Cloak>
+  <NBB_Transform>Manifest beast: full transformation</NBB_Transform>
+  <NBB_Return>Return to human form</NBB_Return>
+  <NBB_Stop>Deactivate chakra mode</NBB_Stop>
+  <NBB_TalkUnavailable>Requires undrafted, awake, no rampage or mental state, mode off, and a day since the previous talk.</NBB_TalkUnavailable>
+  <NBB_EarlyLocked>Requires initial recognition, usable reserve and a capable host. Early mode cannot start while its reserve recharges.</NBB_EarlyLocked>
+  <NBB_AdvancedLocked>Requires an established bond, beast chakra and a capable host.</NBB_AdvancedLocked>
+  <NBB_RequireBeast>Activate advanced Tailed Beast Mode first.</NBB_RequireBeast>
+  <NBB_RequireMode>Requires Nine-Tails Chakra Mode or Tailed Beast Mode.</NBB_RequireMode>
+  <NBB_BombLocked>Establish a bond and activate Tailed Beast Mode to use voluntary Beast Balls.</NBB_BombLocked>
+  <NBB_Recognition>After living together, {0} gained initial recognition from {1}. Chakra Mode unlocked.</NBB_Recognition>
+  <NBB_Bonded>{0} and {1} established a bond. Beast Mode (cloak) and full manifestation unlocked.</NBB_Bonded>
+  <NBB_TalkDone>Communication with {0} finished. Trust increased to {1:0.0}/100.</NBB_TalkDone>
+  <NBB_Exhausted>Insufficient personal or beast chakra. The mode has ended.</NBB_Exhausted>
+  <NBB_Transforming>Chakra transformation in progress; wait or deactivate the mode.</NBB_Transforming>
+  <NBB_SupportLocked>Unlock Nine-Tails Chakra Mode first; support is unavailable during transformation.</NBB_SupportLocked>
+  <NBB_FormsHelp>Chakra mode and cloak take 6 s to enter. Full manifestation or returning to human form takes 5 s. The cloak and full form absorb damage with beast chakra.</NBB_FormsHelp>
+
+  <NBB_NextRecognition>Recognition requires 15 days, 35 trust and 10 talks.</NBB_NextRecognition>
+  <NBB_NextBond>Full bond requires 45 days, 90 trust and 30 talks.</NBB_NextBond>
+</LanguageData>

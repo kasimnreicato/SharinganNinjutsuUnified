@@ -1,0 +1,771 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingCategoryDef>
+    <defName>NS_Ratkin_Apparel198</defName>
+    <label>Ratkin ninja apparel</label>
+    <parent>Apparel</parent>
+  </ThingCategoryDef>
+  <ThingDef ParentName="NS_NinjaHeadband_Base198" MayRequire="Solaris.RatkinRaceMod">
+    <defName>NS_Ratkin_NinjaHeadband</defName>
+    <label>Ratkin ninja forehead protector</label>
+    <description>Independently fitted Ratkin apparel. Retains the original equipment effects and crafting requirements. For Ratkin wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Ratkin_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Ratkin/NinjaHeadband/NinjaHeadband</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_NinjaHeadband</baseApparel>
+        <fitRace>Ratkin</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="NS_FieldCloak_Base198" MayRequire="Solaris.RatkinRaceMod">
+    <defName>NS_Ratkin_FieldCloak</defName>
+    <label>Ratkin field cloak</label>
+    <description>Independently fitted Ratkin apparel. Retains the original equipment effects and crafting requirements. For Ratkin wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Ratkin_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Ratkin/FieldCloak/FieldCloak</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_FieldCloak</baseApparel>
+        <fitRace>Ratkin</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="NS_CasualWear_Base198" MayRequire="Solaris.RatkinRaceMod">
+    <defName>NS_Ratkin_CasualWear</defName>
+    <label>Ratkin ninja casual wear</label>
+    <description>Independently fitted Ratkin apparel. Retains the original equipment effects and crafting requirements. For Ratkin wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Ratkin_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Ratkin/CasualWear/CasualWear</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_CasualWear</baseApparel>
+        <fitRace>Ratkin</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="NS_TrainingWear_Base198" MayRequire="Solaris.RatkinRaceMod">
+    <defName>NS_Ratkin_TrainingWear</defName>
+    <label>Ratkin ninja training wear</label>
+    <description>Independently fitted Ratkin apparel. Retains the original equipment effects and crafting requirements. For Ratkin wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Ratkin_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Ratkin/TrainingWear/TrainingWear</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_TrainingWear</baseApparel>
+        <fitRace>Ratkin</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="NS_WeightedWear_Base198" MayRequire="Solaris.RatkinRaceMod">
+    <defName>NS_Ratkin_WeightedWear</defName>
+    <label>Ratkin weighted training wear</label>
+    <description>Independently fitted Ratkin apparel. Retains the original equipment effects and crafting requirements. For Ratkin wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Ratkin_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Ratkin/WeightedWear/WeightedWear</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_WeightedWear</baseApparel>
+        <fitRace>Ratkin</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="NS_TacticalVest_Base198" MayRequire="Solaris.RatkinRaceMod">
+    <defName>NS_Ratkin_TacticalVest</defName>
+    <label>Ratkin ninja tactical vest</label>
+    <description>Independently fitted Ratkin apparel. Retains the original equipment effects and crafting requirements. For Ratkin wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Ratkin_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Ratkin/TacticalVest/TacticalVest</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_TacticalVest</baseApparel>
+        <fitRace>Ratkin</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScoutWear_Base198" MayRequire="Solaris.RatkinRaceMod">
+    <defName>NS_Ratkin_ScoutWear</defName>
+    <label>Ratkin ninja scout suit</label>
+    <description>Independently fitted Ratkin apparel. Retains the original equipment effects and crafting requirements. For Ratkin wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Ratkin_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Ratkin/ScoutWear/ScoutWear</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_ScoutWear</baseApparel>
+        <fitRace>Ratkin</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="NS_MedicWear_Base198" MayRequire="Solaris.RatkinRaceMod">
+    <defName>NS_Ratkin_MedicWear</defName>
+    <label>Ratkin medical ninja uniform</label>
+    <description>Independently fitted Ratkin apparel. Retains the original equipment effects and crafting requirements. For Ratkin wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Ratkin_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Ratkin/MedicWear/MedicWear</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_MedicWear</baseApparel>
+        <fitRace>Ratkin</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="NS_AnbuWear_Base198" MayRequire="Solaris.RatkinRaceMod">
+    <defName>NS_Ratkin_AnbuWear</defName>
+    <label>Ratkin ANBU combat suit</label>
+    <description>Independently fitted Ratkin apparel. Retains the original equipment effects and crafting requirements. For Ratkin wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Ratkin_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Ratkin/AnbuWear/AnbuWear</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_AnbuWear</baseApparel>
+        <fitRace>Ratkin</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="NS_ClanRobe_Base198" MayRequire="Solaris.RatkinRaceMod">
+    <defName>NS_Ratkin_ClanRobe</defName>
+    <label>Ratkin ninja clan robe</label>
+    <description>Independently fitted Ratkin apparel. Retains the original equipment effects and crafting requirements. For Ratkin wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Ratkin_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Ratkin/ClanRobe/ClanRobe</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_ClanRobe</baseApparel>
+        <fitRace>Ratkin</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="NS_RogueRobe_Base198" MayRequire="Solaris.RatkinRaceMod">
+    <defName>NS_Ratkin_RogueRobe</defName>
+    <label>Ratkin rogue ninja robe</label>
+    <description>Independently fitted Ratkin apparel. Retains the original equipment effects and crafting requirements. For Ratkin wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Ratkin_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Ratkin/RogueRobe/RogueRobe</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_RogueRobe</baseApparel>
+        <fitRace>Ratkin</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingCategoryDef>
+    <defName>NS_Kiiro_Apparel198</defName>
+    <label>Kiiro ninja apparel</label>
+    <parent>Apparel</parent>
+  </ThingCategoryDef>
+  <ThingDef ParentName="NS_NinjaHeadband_Base198" MayRequire="Ancot.KiiroRace">
+    <defName>NS_Kiiro_NinjaHeadband</defName>
+    <label>Kiiro ninja forehead protector</label>
+    <description>Independently fitted Kiiro apparel. Retains the original equipment effects and crafting requirements. For Kiiro wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Kiiro_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Kiiro/NinjaHeadband/NinjaHeadband</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_NinjaHeadband</baseApparel>
+        <fitRace>Kiiro_Race</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="NS_FieldCloak_Base198" MayRequire="Ancot.KiiroRace">
+    <defName>NS_Kiiro_FieldCloak</defName>
+    <label>Kiiro field cloak</label>
+    <description>Independently fitted Kiiro apparel. Retains the original equipment effects and crafting requirements. For Kiiro wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Kiiro_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Kiiro/FieldCloak/FieldCloak</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_FieldCloak</baseApparel>
+        <fitRace>Kiiro_Race</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="NS_CasualWear_Base198" MayRequire="Ancot.KiiroRace">
+    <defName>NS_Kiiro_CasualWear</defName>
+    <label>Kiiro ninja casual wear</label>
+    <description>Independently fitted Kiiro apparel. Retains the original equipment effects and crafting requirements. For Kiiro wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Kiiro_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Kiiro/CasualWear/CasualWear</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_CasualWear</baseApparel>
+        <fitRace>Kiiro_Race</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="NS_TrainingWear_Base198" MayRequire="Ancot.KiiroRace">
+    <defName>NS_Kiiro_TrainingWear</defName>
+    <label>Kiiro ninja training wear</label>
+    <description>Independently fitted Kiiro apparel. Retains the original equipment effects and crafting requirements. For Kiiro wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Kiiro_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Kiiro/TrainingWear/TrainingWear</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_TrainingWear</baseApparel>
+        <fitRace>Kiiro_Race</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="NS_WeightedWear_Base198" MayRequire="Ancot.KiiroRace">
+    <defName>NS_Kiiro_WeightedWear</defName>
+    <label>Kiiro weighted training wear</label>
+    <description>Independently fitted Kiiro apparel. Retains the original equipment effects and crafting requirements. For Kiiro wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Kiiro_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Kiiro/WeightedWear/WeightedWear</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_WeightedWear</baseApparel>
+        <fitRace>Kiiro_Race</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="NS_TacticalVest_Base198" MayRequire="Ancot.KiiroRace">
+    <defName>NS_Kiiro_TacticalVest</defName>
+    <label>Kiiro ninja tactical vest</label>
+    <description>Independently fitted Kiiro apparel. Retains the original equipment effects and crafting requirements. For Kiiro wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Kiiro_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Kiiro/TacticalVest/TacticalVest</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_TacticalVest</baseApparel>
+        <fitRace>Kiiro_Race</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScoutWear_Base198" MayRequire="Ancot.KiiroRace">
+    <defName>NS_Kiiro_ScoutWear</defName>
+    <label>Kiiro ninja scout suit</label>
+    <description>Independently fitted Kiiro apparel. Retains the original equipment effects and crafting requirements. For Kiiro wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Kiiro_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Kiiro/ScoutWear/ScoutWear</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_ScoutWear</baseApparel>
+        <fitRace>Kiiro_Race</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="NS_MedicWear_Base198" MayRequire="Ancot.KiiroRace">
+    <defName>NS_Kiiro_MedicWear</defName>
+    <label>Kiiro medical ninja uniform</label>
+    <description>Independently fitted Kiiro apparel. Retains the original equipment effects and crafting requirements. For Kiiro wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Kiiro_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Kiiro/MedicWear/MedicWear</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_MedicWear</baseApparel>
+        <fitRace>Kiiro_Race</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="NS_AnbuWear_Base198" MayRequire="Ancot.KiiroRace">
+    <defName>NS_Kiiro_AnbuWear</defName>
+    <label>Kiiro ANBU combat suit</label>
+    <description>Independently fitted Kiiro apparel. Retains the original equipment effects and crafting requirements. For Kiiro wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Kiiro_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Kiiro/AnbuWear/AnbuWear</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_AnbuWear</baseApparel>
+        <fitRace>Kiiro_Race</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="NS_ClanRobe_Base198" MayRequire="Ancot.KiiroRace">
+    <defName>NS_Kiiro_ClanRobe</defName>
+    <label>Kiiro ninja clan robe</label>
+    <description>Independently fitted Kiiro apparel. Retains the original equipment effects and crafting requirements. For Kiiro wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Kiiro_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Kiiro/ClanRobe/ClanRobe</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_ClanRobe</baseApparel>
+        <fitRace>Kiiro_Race</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="NS_RogueRobe_Base198" MayRequire="Ancot.KiiroRace">
+    <defName>NS_Kiiro_RogueRobe</defName>
+    <label>Kiiro rogue ninja robe</label>
+    <description>Independently fitted Kiiro apparel. Retains the original equipment effects and crafting requirements. For Kiiro wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Kiiro_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Kiiro/RogueRobe/RogueRobe</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_RogueRobe</baseApparel>
+        <fitRace>Kiiro_Race</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingCategoryDef>
+    <defName>NS_Axolotl_Apparel198</defName>
+    <label>MoeLotl ninja apparel</label>
+    <parent>Apparel</parent>
+  </ThingCategoryDef>
+  <ThingDef ParentName="NS_NinjaHeadband_Base198" MayRequire="HenTaiLoliTeam.Axolotl">
+    <defName>NS_Axolotl_NinjaHeadband</defName>
+    <label>MoeLotl ninja forehead protector</label>
+    <description>Independently fitted MoeLotl apparel. Retains the original equipment effects and crafting requirements. For MoeLotl wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Axolotl_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Axolotl/NinjaHeadband/NinjaHeadband</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_NinjaHeadband</baseApparel>
+        <fitRace>Axolotl</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="NS_FieldCloak_Base198" MayRequire="HenTaiLoliTeam.Axolotl">
+    <defName>NS_Axolotl_FieldCloak</defName>
+    <label>MoeLotl field cloak</label>
+    <description>Independently fitted MoeLotl apparel. Retains the original equipment effects and crafting requirements. For MoeLotl wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Axolotl_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Axolotl/FieldCloak/FieldCloak</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_FieldCloak</baseApparel>
+        <fitRace>Axolotl</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="NS_CasualWear_Base198" MayRequire="HenTaiLoliTeam.Axolotl">
+    <defName>NS_Axolotl_CasualWear</defName>
+    <label>MoeLotl ninja casual wear</label>
+    <description>Independently fitted MoeLotl apparel. Retains the original equipment effects and crafting requirements. For MoeLotl wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Axolotl_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Axolotl/CasualWear/CasualWear</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_CasualWear</baseApparel>
+        <fitRace>Axolotl</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="NS_TrainingWear_Base198" MayRequire="HenTaiLoliTeam.Axolotl">
+    <defName>NS_Axolotl_TrainingWear</defName>
+    <label>MoeLotl ninja training wear</label>
+    <description>Independently fitted MoeLotl apparel. Retains the original equipment effects and crafting requirements. For MoeLotl wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Axolotl_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Axolotl/TrainingWear/TrainingWear</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_TrainingWear</baseApparel>
+        <fitRace>Axolotl</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="NS_WeightedWear_Base198" MayRequire="HenTaiLoliTeam.Axolotl">
+    <defName>NS_Axolotl_WeightedWear</defName>
+    <label>MoeLotl weighted training wear</label>
+    <description>Independently fitted MoeLotl apparel. Retains the original equipment effects and crafting requirements. For MoeLotl wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Axolotl_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Axolotl/WeightedWear/WeightedWear</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_WeightedWear</baseApparel>
+        <fitRace>Axolotl</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="NS_TacticalVest_Base198" MayRequire="HenTaiLoliTeam.Axolotl">
+    <defName>NS_Axolotl_TacticalVest</defName>
+    <label>MoeLotl ninja tactical vest</label>
+    <description>Independently fitted MoeLotl apparel. Retains the original equipment effects and crafting requirements. For MoeLotl wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Axolotl_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Axolotl/TacticalVest/TacticalVest</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_TacticalVest</baseApparel>
+        <fitRace>Axolotl</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScoutWear_Base198" MayRequire="HenTaiLoliTeam.Axolotl">
+    <defName>NS_Axolotl_ScoutWear</defName>
+    <label>MoeLotl ninja scout suit</label>
+    <description>Independently fitted MoeLotl apparel. Retains the original equipment effects and crafting requirements. For MoeLotl wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Axolotl_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Axolotl/ScoutWear/ScoutWear</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_ScoutWear</baseApparel>
+        <fitRace>Axolotl</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="NS_MedicWear_Base198" MayRequire="HenTaiLoliTeam.Axolotl">
+    <defName>NS_Axolotl_MedicWear</defName>
+    <label>MoeLotl medical ninja uniform</label>
+    <description>Independently fitted MoeLotl apparel. Retains the original equipment effects and crafting requirements. For MoeLotl wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Axolotl_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Axolotl/MedicWear/MedicWear</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_MedicWear</baseApparel>
+        <fitRace>Axolotl</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="NS_AnbuWear_Base198" MayRequire="HenTaiLoliTeam.Axolotl">
+    <defName>NS_Axolotl_AnbuWear</defName>
+    <label>MoeLotl ANBU combat suit</label>
+    <description>Independently fitted MoeLotl apparel. Retains the original equipment effects and crafting requirements. For MoeLotl wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Axolotl_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Axolotl/AnbuWear/AnbuWear</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_AnbuWear</baseApparel>
+        <fitRace>Axolotl</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="NS_ClanRobe_Base198" MayRequire="HenTaiLoliTeam.Axolotl">
+    <defName>NS_Axolotl_ClanRobe</defName>
+    <label>MoeLotl ninja clan robe</label>
+    <description>Independently fitted MoeLotl apparel. Retains the original equipment effects and crafting requirements. For MoeLotl wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Axolotl_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Axolotl/ClanRobe/ClanRobe</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_ClanRobe</baseApparel>
+        <fitRace>Axolotl</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="NS_RogueRobe_Base198" MayRequire="HenTaiLoliTeam.Axolotl">
+    <defName>NS_Axolotl_RogueRobe</defName>
+    <label>MoeLotl rogue ninja robe</label>
+    <description>Independently fitted MoeLotl apparel. Retains the original equipment effects and crafting requirements. For MoeLotl wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Axolotl_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Axolotl/RogueRobe/RogueRobe</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_RogueRobe</baseApparel>
+        <fitRace>Axolotl</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingCategoryDef>
+    <defName>NS_Wolfein_Apparel198</defName>
+    <label>Wolfein ninja apparel</label>
+    <parent>Apparel</parent>
+  </ThingCategoryDef>
+  <ThingDef ParentName="NS_NinjaHeadband_Base198" MayRequire="MelonDove.WolfeinRace">
+    <defName>NS_Wolfein_NinjaHeadband</defName>
+    <label>Wolfein ninja forehead protector</label>
+    <description>Independently fitted Wolfein apparel. Retains the original equipment effects and crafting requirements. For Wolfein wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Wolfein_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Wolfein/NinjaHeadband/NinjaHeadband</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_NinjaHeadband</baseApparel>
+        <fitRace>Wolfein_Race</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="NS_FieldCloak_Base198" MayRequire="MelonDove.WolfeinRace">
+    <defName>NS_Wolfein_FieldCloak</defName>
+    <label>Wolfein field cloak</label>
+    <description>Independently fitted Wolfein apparel. Retains the original equipment effects and crafting requirements. For Wolfein wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Wolfein_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Wolfein/FieldCloak/FieldCloak</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_FieldCloak</baseApparel>
+        <fitRace>Wolfein_Race</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="NS_CasualWear_Base198" MayRequire="MelonDove.WolfeinRace">
+    <defName>NS_Wolfein_CasualWear</defName>
+    <label>Wolfein ninja casual wear</label>
+    <description>Independently fitted Wolfein apparel. Retains the original equipment effects and crafting requirements. For Wolfein wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Wolfein_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Wolfein/CasualWear/CasualWear</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_CasualWear</baseApparel>
+        <fitRace>Wolfein_Race</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="NS_TrainingWear_Base198" MayRequire="MelonDove.WolfeinRace">
+    <defName>NS_Wolfein_TrainingWear</defName>
+    <label>Wolfein ninja training wear</label>
+    <description>Independently fitted Wolfein apparel. Retains the original equipment effects and crafting requirements. For Wolfein wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Wolfein_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Wolfein/TrainingWear/TrainingWear</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_TrainingWear</baseApparel>
+        <fitRace>Wolfein_Race</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="NS_WeightedWear_Base198" MayRequire="MelonDove.WolfeinRace">
+    <defName>NS_Wolfein_WeightedWear</defName>
+    <label>Wolfein weighted training wear</label>
+    <description>Independently fitted Wolfein apparel. Retains the original equipment effects and crafting requirements. For Wolfein wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Wolfein_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Wolfein/WeightedWear/WeightedWear</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_WeightedWear</baseApparel>
+        <fitRace>Wolfein_Race</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="NS_TacticalVest_Base198" MayRequire="MelonDove.WolfeinRace">
+    <defName>NS_Wolfein_TacticalVest</defName>
+    <label>Wolfein ninja tactical vest</label>
+    <description>Independently fitted Wolfein apparel. Retains the original equipment effects and crafting requirements. For Wolfein wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Wolfein_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Wolfein/TacticalVest/TacticalVest</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_TacticalVest</baseApparel>
+        <fitRace>Wolfein_Race</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScoutWear_Base198" MayRequire="MelonDove.WolfeinRace">
+    <defName>NS_Wolfein_ScoutWear</defName>
+    <label>Wolfein ninja scout suit</label>
+    <description>Independently fitted Wolfein apparel. Retains the original equipment effects and crafting requirements. For Wolfein wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Wolfein_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Wolfein/ScoutWear/ScoutWear</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_ScoutWear</baseApparel>
+        <fitRace>Wolfein_Race</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="NS_MedicWear_Base198" MayRequire="MelonDove.WolfeinRace">
+    <defName>NS_Wolfein_MedicWear</defName>
+    <label>Wolfein medical ninja uniform</label>
+    <description>Independently fitted Wolfein apparel. Retains the original equipment effects and crafting requirements. For Wolfein wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Wolfein_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Wolfein/MedicWear/MedicWear</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_MedicWear</baseApparel>
+        <fitRace>Wolfein_Race</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="NS_AnbuWear_Base198" MayRequire="MelonDove.WolfeinRace">
+    <defName>NS_Wolfein_AnbuWear</defName>
+    <label>Wolfein ANBU combat suit</label>
+    <description>Independently fitted Wolfein apparel. Retains the original equipment effects and crafting requirements. For Wolfein wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Wolfein_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Wolfein/AnbuWear/AnbuWear</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_AnbuWear</baseApparel>
+        <fitRace>Wolfein_Race</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="NS_ClanRobe_Base198" MayRequire="MelonDove.WolfeinRace">
+    <defName>NS_Wolfein_ClanRobe</defName>
+    <label>Wolfein ninja clan robe</label>
+    <description>Independently fitted Wolfein apparel. Retains the original equipment effects and crafting requirements. For Wolfein wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Wolfein_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Wolfein/ClanRobe/ClanRobe</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_ClanRobe</baseApparel>
+        <fitRace>Wolfein_Race</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="NS_RogueRobe_Base198" MayRequire="MelonDove.WolfeinRace">
+    <defName>NS_Wolfein_RogueRobe</defName>
+    <label>Wolfein rogue ninja robe</label>
+    <description>Independently fitted Wolfein apparel. Retains the original equipment effects and crafting requirements. For Wolfein wearers.</description>
+    <thingCategories Inherit="False">
+      <li>NS_Wolfein_Apparel198</li>
+    </thingCategories>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Race198/Wolfein/RogueRobe/RogueRobe</wornGraphicPath>
+    </apparel>
+    <modExtensions Inherit="False">
+      <li Class="NinjutsuSystem.EverydayGearExtension192">
+        <baseApparel>NS_RogueRobe</baseApparel>
+        <fitRace>Wolfein_Race</fitRace>
+      </li>
+    </modExtensions>
+  </ThingDef>
+</Defs>

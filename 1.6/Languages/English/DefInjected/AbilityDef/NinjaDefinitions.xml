@@ -1,0 +1,173 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NS_BodyFlicker.description>Move instantly to a selected location within sight. Base cost: 15 chakra.</NS_BodyFlicker.description>
+  <NS_BodyFlicker.label>Body Flicker</NS_BodyFlicker.label>
+  <NS_Chidori.description>Lock onto a physical target and gather a visible lightning blade, then dash toward its current position for armor-piercing cutting damage. Base chakra cost: 50. Can charge energy storage using the battery component. Each cast supplies up to 600 Wd in total, shared across batteries, without damaging or EMP-disabling them. Thunderfall techniques do not charge batteries.</NS_Chidori.description>
+  <NS_Chidori.label>Lightning Release: Chidori</NS_Chidori.label>
+  <NS_EarthBoulder.description>Drop a boulder for area blunt damage, with higher damage against structures and turrets. Costs 80 chakra.</NS_EarthBoulder.description>
+  <NS_EarthBoulder.label>Earth Release: Earth Boulder</NS_EarthBoulder.label>
+  <NS_EarthBullet.description>Fire a volley of rocks that deal splash blunt damage. Each rock has 5 base splash damage and 25% armor penetration. Costs 25 chakra.</NS_EarthBullet.description>
+  <NS_EarthBullet.label>Earth Release: Earth Flow Bullets</NS_EarthBullet.label>
+  <NS_EarthFist.description>Reinforce the arms for 30 s, improving armor and melee blunt damage. Can strike walls for extra damage. Costs 30 chakra.</NS_EarthFist.description>
+  <NS_EarthFist.label>Earth Release: Earth Fist</NS_EarthFist.label>
+  <NS_EarthFlowSurge.description>Send a short wave of rock ahead, dealing blunt damage and knocking enemies into the air. Targets are stunned for two seconds on landing. Mountain or rocky ground reduces cost by 20%. Base cost 30 chakra; C-rank. No psylink requirement.</NS_EarthFlowSurge.description>
+  <NS_EarthFlowSurge.label>Earth Release: Earth Flow Surge</NS_EarthFlowSurge.label>
+  <NS_EarthPrisonArt.description>Restrain one target for 12 seconds, preventing movement and casting while dealing blunt damage each second. Intense Fire Release can break the prison. Base cost 45 chakra; B-rank. No psylink requirement.</NS_EarthPrisonArt.description>
+  <NS_EarthPrisonArt.label>Earth Release: Earth Prison</NS_EarthPrisonArt.label>
+  <NS_EarthWall.description>Raise a broad crescent-shaped earth wall from the center outward, with its wings curving toward the caster. Higher cast levels increase its width and thickness. Base chakra cost: 30.</NS_EarthWall.description>
+  <NS_EarthWall.label>Earth Release: Earth Flow Wall</NS_EarthWall.label>
+  <NS_EightGates.description>Study its scroll to unlock the gates. Gates 1–8 require 40, 80, 140, 220, 320, 440, 1000 and 1300 stamina. Opening spends 25% of the threshold and upkeep spends 1/40 per second. The Death Gate cannot be closed.</NS_EightGates.description>
+  <NS_EightGates.label>Eight Gates</NS_EightGates.label>
+  <NS_FalseDarkness.description>Strike a cone ahead with multiple lightning bolts, paralyzing targets. Steel and metal floors extend the shock chain. Base cost 55 chakra; A-rank. No psylink requirement.</NS_FalseDarkness.description>
+  <NS_FalseDarkness.label>Lightning Release: False Darkness</NS_FalseDarkness.label>
+  <NS_FireAnnihilationStrike.description>Enhance melee for 30 seconds. Hits and nearby combat targets within three cells trigger small flames that stack burning damage. Base cost 25 chakra; C-rank. No psylink requirement.</NS_FireAnnihilationStrike.description>
+  <NS_FireAnnihilationStrike.label>Fire Release: Great Fire Annihilation Strike</NS_FireAnnihilationStrike.label>
+  <NS_FireDragonClaw.description>Enhance melee for 30 seconds. The next hit triggers a radius-three flame burst that burns creatures other than the caster. Base cost 30 chakra; C-rank. No psylink requirement.</NS_FireDragonClaw.description>
+  <NS_FireDragonClaw.label>Fire Release: Fire Dragon Claw</NS_FireDragonClaw.label>
+  <NS_FireDragonFlame.description>A long, straight flame attack penetrates creatures and obstacles, igniting flammable material and leaving vanilla fire that burns and spreads normally. Base cost 70 chakra; A-rank. No psylink requirement.</NS_FireDragonFlame.description>
+  <NS_FireDragonFlame.label>Fire Release: Fire Dragon Flame Bullet</NS_FireDragonFlame.label>
+  <NS_FlameBullet.description>Fire a fast, powerful flame shot that pierces the first creature and ignites a broad impact area. Base cost 40 chakra; B-rank. No psylink requirement.</NS_FlameBullet.description>
+  <NS_FlameBullet.label>Fire Release: Flame Bullet</NS_FlameBullet.label>
+  <NS_FourPillarBind.description>Create four temporary lightning fences around the target, restraining enemies within three cells with shocks, paralysis and chakra drain. Base cost 55 chakra; B-rank. No psylink requirement.</NS_FourPillarBind.description>
+  <NS_FourPillarBind.label>Lightning Release: Four-Pillar Bind</NS_FourPillarBind.label>
+  <NS_GreatFireAnnihilation.description>Breathe a broad, long-range flame front that damages and ignites the area ahead. Base chakra cost: 65.</NS_GreatFireAnnihilation.description>
+  <NS_GreatFireAnnihilation.label>Fire Release: Great Fire Annihilation</NS_GreatFireAnnihilation.label>
+  <NS_GreatFireDestruction.description>Ignite a large distant fire field with spreading vanilla flames. Rain weakens the initial damage and radius; water techniques can extinguish remaining fire. Base cost 90 chakra; S-rank. No psylink requirement. Base fire-field radius is 5 cells before growth and rain modifiers.</NS_GreatFireDestruction.description>
+  <NS_GreatFireDestruction.label>Fire Release: Great Fire Destruction</NS_GreatFireDestruction.label>
+  <NS_GreatFireball.description>Fire a growing fireball and ignite its landing area. At about 100 maximum chakra and Novice mastery: reach 10 cells, ground fire diameter 5. At about 1000 and Mastered: reach 55, ground fire diameter 20. The visible ball also grows. Base cost: 30 chakra.</NS_GreatFireball.description>
+  <NS_GreatFireball.label>Fire Release: Great Fireball</NS_GreatFireball.label>
+  <NS_GreatVacuumBullet.description>Send a large pressure ball toward the target, sweeping creatures, corpses and loose items toward its destination. Bursts into area pressure damage on arrival. Base cost 65 chakra; A-rank. Learn from a scroll with Ninjutsu 12 and Knowledge 7.</NS_GreatVacuumBullet.description>
+  <NS_GreatVacuumBullet.label>Wind Release: Great Vacuum Bullet</NS_GreatVacuumBullet.label>
+  <NS_GreatWaterfall.description>A massive water front injures enemies and pushes small creatures away. River and swamp terrain halves chakra cost and increases area. Base cost 80 chakra; A-rank. No psylink requirement.</NS_GreatWaterfall.description>
+  <NS_GreatWaterfall.label>Water Release: Great Waterfall</NS_GreatWaterfall.label>
+  <NS_GroundLightning.description>Send lightning along the ground, chaining to up to five more targets. Bonus damage to Water affinity. Can charge batteries for up to 600 Wd shared across targets. Costs 40 chakra.</NS_GroundLightning.description>
+  <NS_GroundLightning.label>Lightning Release: Ground Lightning</NS_GroundLightning.label>
+  <NS_Kirin.description>Strike a distant area with a massive lightning burst. Rain boosts damage by 50% and effect radius by 20%, with additional follow-up strikes; metal buildings and floors conduct chains, and mechanoids briefly shut down. Base cost 100 chakra; S-rank. No psylink requirement. The main strike delivers up to three hits against living and mechanoid targets for 152 total base damage; follow-up bolts deal 24 base damage each.</NS_Kirin.description>
+  <NS_Kirin.label>Lightning Release: Kirin</NS_Kirin.label>
+  <NS_LightningChakraMode.description>Wrap the body in lightning chakra. Armor applies first, then remaining damage drains the chakra shield. Ends automatically when chakra runs out. Activation costs 10 chakra and upkeep continuously drains chakra. Click again to end it. Closing starts a base 10-second cooldown; the mode can be enabled again afterward.</NS_LightningChakraMode.description>
+  <NS_LightningChakraMode.label>Lightning Chakra Mode (A-rank)</NS_LightningChakraMode.label>
+  <NS_LightningFangs.description>Enhance melee for 30 seconds with lightning damage, paralysis and medium-range conductive slashes. Base cost 40 chakra; B-rank. No psylink requirement.</NS_LightningFangs.description>
+  <NS_LightningFangs.label>Lightning Release: Lightning Fangs</NS_LightningFangs.label>
+  <NS_LightningPulse.description>Fire a fast lightning orb. Mechanoid targets suffer circuit shutdown, briefly preventing movement and attacks. Base cost 40 chakra; B-rank. No psylink requirement. Can charge energy storage using the battery component. Each cast supplies up to 600 Wd in total, shared across batteries, without damaging or EMP-disabling them. Thunderfall techniques do not charge batteries.</NS_LightningPulse.description>
+  <NS_LightningPulse.label>Lightning Release: Pulse Bullet</NS_LightningPulse.label>
+  <NS_MultiShadowClone.description>Reserve at least 50 chakra, then summon one clone per 20 remaining, up to 15. Clones inherit jutsu and Taijutsu. Manual dismissal returns remaining energy. Fatal damage forfeits it.</NS_MultiShadowClone.description>
+  <NS_MultiShadowClone.label>Multi Shadow Clone (A-rank)</NS_MultiShadowClone.label>
+  <NS_MysticalPalm.description>Focus chakra in the palm to heal the target's worst non-permanent injuries. The five mastery stages treat up to 1/2/3/4/5 wounds. Base cost: 25 chakra. Also dispels active Amaterasu flames from the patient.</NS_MysticalPalm.description>
+  <NS_MysticalPalm.label>Mystical Palm</NS_MysticalPalm.label>
+  <NS_PhoenixFire.description>Form seals for about two seconds, then fire ten small fireballs toward the target area. Each deals small-area burning damage. Base chakra cost: 25.</NS_PhoenixFire.description>
+  <NS_PhoenixFire.label>Fire Release: Phoenix Flower</NS_PhoenixFire.label>
+  <NS_Raikiri.description>Dash to the target, dealing armor-piercing damage and paralysis. Double damage against mechanoids. Base cost 60 chakra; A-rank. No psylink requirement. Can charge energy storage using the battery component. Each cast supplies up to 600 Wd in total, shared across batteries, without damaging or EMP-disabling them. Thunderfall techniques do not charge batteries.</NS_Raikiri.description>
+  <NS_Raikiri.label>Lightning Release: Lightning Cutter</NS_Raikiri.label>
+  <NS_Rasengan.description>Can be formed while moving. After hand seals, a rotating Rasengan follows the caster. The next successful melee hit gains 80% attack damage and an impact strike, consuming the orb. A damaging impact knocks the target back about one cell and stuns it for 0.75 seconds, with a small visual shockwave. Base chakra cost: 35. Mastering Rasengan automatically unlocks Odama Rasengan.</NS_Rasengan.description>
+  <NS_Rasengan.label>Rasengan (A-rank)</NS_Rasengan.label>
+  <NS_Rasenshuriken.description>Choose a ground location and gather energy for four seconds. Normally dash to the selected point to release it; Sage Mode throws it instead. It does not track moving targets. Creates a five-second cutting field at the impact. Base chakra cost: 80.</NS_Rasenshuriken.description>
+  <NS_Rasenshuriken.label>Wind Release: Rasenshuriken</NS_Rasenshuriken.label>
+  <NS_SageMode.description>Stand still to draw natural energy. Click again or fill the reserve to enter Sage Mode, boosting senses, Taijutsu, jutsu and recovery. Movement interrupts charging. Click while active to exit.</NS_SageMode.description>
+  <NS_SageMode.label>Sage Mode</NS_SageMode.label>
+  <NS_ShadowClone.description>Reserve at least 50 chakra, then summon one clone per 30 remaining, up to 5. Clones inherit jutsu and Taijutsu. Manual dismissal returns remaining energy. Fatal damage forfeits it.</NS_ShadowClone.description>
+  <NS_ShadowClone.label>Shadow Clone (B-rank)</NS_ShadowClone.label>
+  <NS_SlashingDance.description>Release wind blades in a six-cell radius, with 30% armor penetration, bleeding, and removal of enemy flame buffs and small elemental barriers. Base cost 30 chakra; C-rank. No psylink requirement.</NS_SlashingDance.description>
+  <NS_SlashingDance.label>Wind Release: Slashing Dance</NS_SlashingDance.label>
+  <NS_Swamp.description>Create a swamp at the target for 30 seconds, greatly slowing units inside. Base chakra cost: 45.</NS_Swamp.description>
+  <NS_Swamp.label>Earth Release: Swamp of the Underworld</NS_Swamp.label>
+  <NS_Transformation.description>Copy a person or animal within 40 cells, including through walls. After about 1.5 seconds of seals, its faction treats you as an ally and clears old attack locks. Attacks already emitted still resolve. Attacking reveals you. Base cost: 10 chakra.</NS_Transformation.description>
+  <NS_Transformation.label>Transformation (D-rank)</NS_Transformation.label>
+  <NS_VacuumBullets.description>Fire six fast, high-pressure air shots, about one cell wide, at random points within two cells of the target. Cuts creatures, trees, rocks and walls along the path. Intact solid walls block the shots.</NS_VacuumBullets.description>
+  <NS_VacuumBullets.label>Wind Release: Vacuum Bullets</NS_VacuumBullets.label>
+  <NS_WaterBullet.description>Fire a fast, long-range high-pressure water shot that deals heavy blunt damage, removes elemental burns and soaks the target. Base cost: 40 chakra.</NS_WaterBullet.description>
+  <NS_WaterBullet.label>Water Release: Water Bullet</NS_WaterBullet.label>
+  <NS_WaterCuttingWave.description>Cut a nearby target with a thin high-pressure jet, dealing piercing damage and heavy bleeding while removing all elemental burns. Base cost 30 chakra; B-rank. No psylink requirement.</NS_WaterCuttingWave.description>
+  <NS_WaterCuttingWave.label>Water Release: Water Severing Wave</NS_WaterCuttingWave.label>
+  <NS_WaterPrisonArt.description>Trap one target for ten seconds, preventing movement, attacks and seals while dealing suffocation damage. Lightning breaks through with an extra shock. Base cost 45 chakra; B-rank. No psylink requirement.</NS_WaterPrisonArt.description>
+  <NS_WaterPrisonArt.label>Water Release: Water Prison</NS_WaterPrisonArt.label>
+  <NS_WaterShockwave.description>Send a large radial water wave outward, injuring and pushing enemies, soaking targets and extinguishing ordinary fires. Temporarily turns crossed ground into shallow water, which reverts after about six hours. Base chakra cost: 70.</NS_WaterShockwave.description>
+  <NS_WaterShockwave.label>Water Release: Water Shockwave</NS_WaterShockwave.label>
+  <NS_WaterVortex.description>Create a three-cell-radius water field that follows the caster, halves enemy speed, removes fire and burns, and halves Fire Release damage inside. Base cost 40 chakra; B-rank. No psylink requirement.</NS_WaterVortex.description>
+  <NS_WaterVortex.label>Water Release: Water Vortex</NS_WaterVortex.label>
+  <NS_WaterWalking.description>Permanent passive. Attach chakra to the feet to ignore water movement penalties and cross shallow and other passable water terrain.</NS_WaterWalking.description>
+  <NS_WaterWalking.label>Water Walking (D-rank)</NS_WaterWalking.label>
+  <NS_WaterWall.description>Raise a water barrier facing the caster for 15 seconds. Its width grows with the technique. It extinguishes ordinary flames on contact and contests Fire Release using chakra strength captured at casting: weaker fire is stopped, while sufficiently strong fire evaporates the wall. Lightning conducts along the barrier. Costs 35 chakra.</NS_WaterWall.description>
+  <NS_WaterWall.label>Water Release: Water Formation Wall</NS_WaterWall.label>
+  <NS_WaterWildWave.description>Spray a broad cone of water, soaking targets, extinguishing crossed fires and intercepting equally strong or weaker Great Fireballs. Base cost 45 chakra; B-rank. No psylink requirement.</NS_WaterWildWave.description>
+  <NS_WaterWildWave.label>Water Release: Wild Water Wave</NS_WaterWildWave.label>
+  <NS_WindBlades.description>Fire fast, thin blades, favoring highly armored enemies in the selected area. Base cost 40 chakra; B-rank. No psylink requirement.</NS_WindBlades.description>
+  <NS_WindBlades.label>Wind Release: Wind Blades</NS_WindBlades.label>
+  <NS_WindBreakthrough.description>Release a spreading cone of visible wind pressure, injuring and repelling targets. Wind passing over fire strengthens it and encourages spreading. Base chakra cost: 25.</NS_WindBreakthrough.description>
+  <NS_WindBreakthrough.label>Wind Release: Great Breakthrough</NS_WindBreakthrough.label>
+  <NS_WindHandBlade.description>Enhance melee for 30 seconds with wind cuts, 50% armor penetration and heavy bleeding. Base cost 25 chakra; C-rank. No psylink requirement.</NS_WindHandBlade.description>
+  <NS_WindHandBlade.label>Wind Release: Wind Hand Blade</NS_WindHandBlade.label>
+  <SC_Amaterasu.description>Ignite the target with black flames that deal 4% of maximum durability per second without spreading to the surroundings. Shinra Tensei and Super Shinra Tensei can disperse the flames. Mystical Palm can cleanse an affected pawn. Cast Amaterasu on the same target again to extinguish its black flames.</SC_Amaterasu.description>
+  <SC_Amaterasu.label>Amaterasu</SC_Amaterasu.label>
+  <SC_Amenotejikara.description>Instantly exchange two pawns or objects. Available only to a Rinnegan awakened from Eternal Mangekyo that inherited Amaterasu.</SC_Amenotejikara.description>
+  <SC_Amenotejikara.label>Amenotejikara</SC_Amenotejikara.label>
+  <SC_Asakujaku.description>Sixth Gate ultimate. Fire ten volleys of ten flame shots, each causing a small explosion and igniting the ground.  No accumulated unlock requirement, per-session use limit or recovery period. Requires the corresponding active gate.</SC_Asakujaku.description>
+  <SC_Asakujaku.label>Asakujaku</SC_Asakujaku.label>
+  <SC_BanshoTenin.description>Choose target A, then destination B. Pull A toward B, which may be the caster, another target, an object or a wall. Wall collisions cause damage.</SC_BanshoTenin.description>
+  <SC_BanshoTenin.label>Bansho Ten'in</SC_BanshoTenin.label>
+  <SC_ChibakuTensei.description>Launch a gravity core that pulls in enemies and surface objects within 16, 24 or 32 cells. Forms a sphere in about 20 s. Releasing it crushes the area and frees the absorbed targets.</SC_ChibakuTensei.description>
+  <SC_ChibakuTensei.label>Chibaku Tensei</SC_ChibakuTensei.label>
+  <SC_DustReleaseGenkai.description>Retained only for legacy saves; automatically removed from pawns after loading.</SC_DustReleaseGenkai.description>
+  <SC_DustReleaseGenkai.label>Removed Dust Release technique</SC_DustReleaseGenkai.label>
+  <SC_DustReleaseKengai.description>Retained only for legacy saves; automatically removed from pawns after loading.</SC_DustReleaseKengai.description>
+  <SC_DustReleaseKengai.label>Removed Dust Release technique</SC_DustReleaseKengai.label>
+  <SC_FlyingRaijinBlink.description>Blink instantly to a shared allied Flying Raijin mark. No cooldown. Can be used while casting another jutsu.</SC_FlyingRaijinBlink.description>
+  <SC_FlyingRaijinBlink.label>Flying Raijin: Blink</SC_FlyingRaijinBlink.label>
+  <SC_FlyingRaijinMark.description>Select reachable ground or a creature, even outside touch range. The caster walks adjacent before inscribing the permanent formula. Trained Flying Raijin users in the same faction share coordinate and living-target marks.</SC_FlyingRaijinMark.description>
+  <SC_FlyingRaijinMark.label>Flying Raijin: touch inscription</SC_FlyingRaijinMark.label>
+  <SC_Hirudora.description>Seventh Gate ultimate. A compressed air wave and heavy dust push forward, moving creatures along its path. The impact explodes and spreads pressure damage behind the target.  No accumulated unlock requirement, per-session use limit or recovery period. Requires the corresponding active gate.</SC_Hirudora.description>
+  <SC_Hirudora.label>Hirudora</SC_Hirudora.label>
+  <SC_HypnosisEye.description>Alter an enemy's judgment with the three-tomoe Sharingan, temporarily making them join your side under player control. Their original faction returns when the effect ends. Tailed beasts require a Mangekyo Sharingan or higher and are controlled for 100 seconds. Tailed beasts require a Mangekyo Sharingan or higher and are controlled for 100 seconds. Using this harmful ability on a friendly or neutral faction member or its animals applies a base penalty of 75 goodwill to the original faction before control takes effect; native diplomatic modifiers apply.</SC_HypnosisEye.description>
+  <SC_HypnosisEye.label>Hypnosis Eye</SC_HypnosisEye.label>
+  <SC_HypnosisEyeDual.description>Both eyes apply stronger hypnosis, temporarily controlling the enemy for longer. Their original faction returns afterward. Tailed beasts require a Mangekyo Sharingan or higher and are controlled for 100 seconds. Tailed beasts require a Mangekyo Sharingan or higher and are controlled for 100 seconds. Using this harmful ability on a friendly or neutral faction member or its animals applies a base penalty of 75 goodwill to the original faction before control takes effect; native diplomatic modifiers apply.</SC_HypnosisEyeDual.description>
+  <SC_HypnosisEyeDual.label>Dual-Eye Hypnosis Eye</SC_HypnosisEyeDual.label>
+  <SC_InsightMode.description>Use the three-tomoe Sharingan to greatly improve aiming, accuracy, dodging and movement for a short time. Two mature eyes strengthen the effect.</SC_InsightMode.description>
+  <SC_InsightMode.label>Insight Mode</SC_InsightMode.label>
+  <SC_InsightModeDual.description>Two mature Sharingan eyes work together for stronger, longer combat prediction.</SC_InsightModeDual.description>
+  <SC_InsightModeDual.label>Dual-Eye Insight Mode</SC_InsightModeDual.label>
+  <SC_Izanagi.description>With a usable eye that has awakened Izanagi, death can automatically trigger resurrection at the configured chance. A successful resurrection consumes a reserve eye first or permanently blinds the eye that provided Izanagi.</SC_Izanagi.description>
+  <SC_Izanagi.label>Izanagi</SC_Izanagi.label>
+  <SC_KamuiIntangibility.description>Become intangible and immune to direct damage for up to five minutes at normal game speed. You can end the effect early. Maintaining it consumes 10 ocular energy per in-game hour and ends when the reserve is depleted. Each activation strains Mangekyo vision.</SC_KamuiIntangibility.description>
+  <SC_KamuiIntangibility.label>Kamui: Intangibility</SC_KamuiIntangibility.label>
+  <SC_KamuiRelease.description>Bring absorbed inhabitants and items back to this map. Voluntary visitors and later constructions are excluded. Cannot release inside the dimension.</SC_KamuiRelease.description>
+  <SC_KamuiRelease.label>Kamui: Release</SC_KamuiRelease.label>
+  <SC_KamuiTransport.description>Target yourself to enter or leave Kamui. Target a creature, corpse or item to send it in or out separately. The exit is near your entry point. Successfully abducting a friendly or neutral faction member or caravan animal counts as an attack on its original faction, at a base goodwill cost of 75.</SC_KamuiTransport.description>
+  <SC_KamuiTransport.label>Kamui: Transport</SC_KamuiTransport.label>
+  <SC_KamuiWarp.description>Distort a distant creature's space, inflicting severe tearing damage that bypasses most armor. Using this against a friendly or neutral faction member or animal counts as a hostile attack, with normal damage-based goodwill loss.</SC_KamuiWarp.description>
+  <SC_KamuiWarp.label>Kamui: Spatial Warp</SC_KamuiWarp.label>
+  <SC_Kotoamatsukami.description>Permanently recruit an enemy. Each eye with Kotoamatsukami has a separate ten-day cooldown. Controls tailed beasts for 100 s. Using this harmful ability on a friendly or neutral faction member or its animals applies a base penalty of 75 goodwill to the original faction before control takes effect; native diplomatic modifiers apply.</SC_Kotoamatsukami.description>
+  <SC_Kotoamatsukami.label>Kotoamatsukami</SC_Kotoamatsukami.label>
+  <SC_NightGuy.description>Death Gate finisher. Charge for about 3 s and rush in red steam. The impact sends a shockwave up to 20 cells, strongest at the center. Severely injures both legs.</SC_NightGuy.description>
+  <SC_NightGuy.label>Night Guy</SC_NightGuy.label>
+  <SC_NingendoSoulExtract.description>Steal XP from a nearby target's best skill or down them. Soul extraction becomes lethal with nonlethal jutsu disabled. Mechs are immune.</SC_NingendoSoulExtract.description>
+  <SC_NingendoSoulExtract.label>Human Path: Soul Extraction</SC_NingendoSoulExtract.label>
+  <SC_RinneTensei.description>Resurrect dead humans around the chosen location. Costs scale with the number revived; resurrecting 20 at once kills the caster.</SC_RinneTensei.description>
+  <SC_RinneTensei.label>Rinne Rebirth</SC_RinneTensei.label>
+  <SC_Sekizo.description>Death Gate technique. Reposition and fire five air strikes at one-second intervals, with damage increasing each hit.</SC_Sekizo.description>
+  <SC_Sekizo.label>Sekizo</SC_Sekizo.label>
+  <SC_SharinganGenjutsu.description>Disrupt the target's mind through eye contact, briefly preventing action. Two mature Sharingan eyes strengthen the effect. Tailed beasts require a Mangekyo Sharingan or higher and are controlled for 100 seconds. Tailed beasts require a Mangekyo Sharingan or higher and are controlled for 100 seconds. Using this harmful ability on a friendly or neutral faction member or its animals applies a base penalty of 15 goodwill to the original faction before control takes effect; native diplomatic modifiers apply.</SC_SharinganGenjutsu.description>
+  <SC_SharinganGenjutsu.label>Sharingan Genjutsu</SC_SharinganGenjutsu.label>
+  <SC_SharinganGenjutsuDual.description>Both Sharingan eyes suppress the target's consciousness for a longer mental stun. Tailed beasts require a Mangekyo Sharingan or higher and are controlled for 100 seconds. Tailed beasts require a Mangekyo Sharingan or higher and are controlled for 100 seconds. Using this harmful ability on a friendly or neutral faction member or its animals applies a base penalty of 15 goodwill to the original faction before control takes effect; native diplomatic modifiers apply.</SC_SharinganGenjutsuDual.description>
+  <SC_SharinganGenjutsuDual.label>Dual-Eye Sharingan Genjutsu</SC_SharinganGenjutsuDual.label>
+  <SC_ShriRaGuard.description>When a hostile projectile or melee attack is about to land, automatically release a radius-4.5 repulsion burst. Each burst protects against further projectiles and hostile melee for 1.5 seconds, sharing a five-second cooldown. Mere proximity does not trigger it.</SC_ShriRaGuard.description>
+  <SC_ShriRaGuard.label>Shinra Tensei: Automatic Defense</SC_ShriRaGuard.label>
+  <SC_ShriRaTensei.description>Release an expanding repulsion wave from the caster's position at the moment of casting. Attack travel distance is doubled from 24 to 48 cells, with twice the wave width, repelling enemies, items and projectiles along the path. Beyond the attack edge, the visible shockwave continues approximately 24 more cells, slowing and fading over 1.5 seconds. No psyfocus or neural heat cost.</SC_ShriRaTensei.description>
+  <SC_ShriRaTensei.label>Shinra Tensei</SC_ShriRaTensei.label>
+  <SC_SuperShinraTensei.description>Chant in place for ten seconds, then unleash an enormous radial repulsion wave. Full strength within 50 cells, fading out to 60. Destroys most constructed buildings, injures and repels creatures, and raises heavy dust. Movement, being downed or losing the Rinnegan interrupts the chant.</SC_SuperShinraTensei.description>
+  <SC_SuperShinraTensei.label>Super Shinra Tensei</SC_SuperShinraTensei.label>
+  <SC_Susanoo.description>Violet fire wraps the caster, expands into the selected Susanoo silhouette, then resolves into its solid form. Each form has its own 2.5–4.5 second animation; earlier forms are not replayed. Six stages unlock at days 0/2/10/16/23/30 after awakening. Switching never repairs shield damage.</SC_Susanoo.description>
+  <SC_Susanoo.label>Susanoo</SC_Susanoo.label>
+  <SC_TengaiShinsei.description>Summon a meteor that crushes a 24-cell radius and knocks back within 50 cells. Can hit allies. Costs 120 chakra and 120 ocular power. Downing, death or loss of the Rinnegan interrupts it.</SC_TengaiShinsei.description>
+  <SC_TengaiShinsei.label>Tengai Shinsei</SC_TengaiShinsei.label>
+  <SC_Tsukuyomi.description>Cause a mental break, collapse or slowdown based on psychic sensitivity. Mangekyo or higher controls tailed beasts for 100 s. Using this harmful ability on a friendly or neutral faction member or its animals applies a base penalty of 75 goodwill to the original faction before control takes effect; native diplomatic modifiers apply.</SC_Tsukuyomi.description>
+  <SC_Tsukuyomi.label>Tsukuyomi</SC_Tsukuyomi.label>
+  <SC_WoodClone.description>Costs 20% of maximum chakra per clone, reduced by technique level. Copies appearance, work skills and permitted jutsu. Player wood clones can socialize and work when enabled in settings. They cannot enter romantic relationships, marry, or reproduce. Each clone has its own durability and duration.</SC_WoodClone.description>
+  <SC_WoodClone.label>Wood Release: Wood Clone</SC_WoodClone.label>
+  <SC_WoodReleaseForest.description>Costs 50% of maximum chakra, reduced by technique level. Grows real trees on suitable clear soil and creates a root control area. Cannot overwrite existing buildings or important items.</SC_WoodReleaseForest.description>
+  <SC_WoodReleaseForest.label>Wood Release: Deep Forest Emergence</SC_WoodReleaseForest.label>
+  <NS_OdamaRasengan.label>Odama Rasengan (A-rank)</NS_OdamaRasengan.label>
+  <NS_OdamaRasengan.description>Unlocks at Rasengan mastery. Charge while moving. The next melee hit gains attack damage and an area burst with knockback and stun. Base cost 70 chakra.</NS_OdamaRasengan.description>
+  <SC_KamuiTravel.label>Kamui: Dimensional Travel</SC_KamuiTravel.label>
+  <SC_KamuiTravel.description>Teleport yourself into a persistent 60x60 Kamui dimension. Cast again to return to your entry location, or another surviving normal map if the original is gone. Only Kamui users can travel themselves. Inhabitants continue living and fighting, but cannot leave via map edges or caravans.</SC_KamuiTravel.description>
+  <SC_KamuiPortal.label>Kamui: Portal</SC_KamuiPortal.label>
+  <SC_KamuiPortal.description>Choose a clear tile within 24.9 cells to place a two-way portal. Outside placement connects to the friendly Kamui arrival; inside placement connects to the remembered return position. Close an active pair directly in Mangekyo &gt; Kamui. Colonists can walk through. Each pair costs about 100 ocular power per game day.</SC_KamuiPortal.description>
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NS_EdoTenseiMarker.label>Reanimated</NS_EdoTenseiMarker.label>
+  <NS_EdoTenseiMarker.description>An immortal reanimated body with non-depleting chakra costs and reconstruction after lethal damage. Control requires the caster capacity to be strictly higher than the original revived target capacity; otherwise it leaves the player faction. Losing the caster does not delete this body.</NS_EdoTenseiMarker.description>
+  <NS_EdoTenseiOutOfControl.label>Lost control</NS_EdoTenseiOutOfControl.label>
+  <NS_EdoTenseiOutOfControl.description>An uncontrolled immortal reanimation outside the player faction.</NS_EdoTenseiOutOfControl.description>
+  <NS_EdoTenseiSlumber.label>Lying in the coffin</NS_EdoTenseiSlumber.label>
+  <NS_EdoTenseiSlumber.description>The reanimated body lies inside the wooden coffin, not yet awake. Its consciousness is suppressed to a very low level, so it cannot act and is not treated as an ordinary casualty. This state ends automatically when the coffin opens.</NS_EdoTenseiSlumber.description>
+</LanguageData>

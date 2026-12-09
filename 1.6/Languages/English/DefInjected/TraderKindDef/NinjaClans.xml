@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SC_UchihaTraderKind.label>Uchiha clan caravan</SC_UchihaTraderKind.label>
+  <SC_UzumakiTraderKind.label>Uzumaki clan caravan</SC_UzumakiTraderKind.label>
+  <SC_SenjuTraderKind.label>Senju clan caravan</SC_SenjuTraderKind.label>
+  <SC_KamakuraTraderKind.label>Kamakura clan caravan</SC_KamakuraTraderKind.label>
+  <SC_ShiomiTraderKind.label>Shiomi clan caravan</SC_ShiomiTraderKind.label>
+  <SC_TsubakiTraderKind.label>Tsubaki clan caravan</SC_TsubakiTraderKind.label>
+  <SC_KazamakiTraderKind.label>Kazamaki clan caravan</SC_KazamakiTraderKind.label>
+  <SC_ToishiTraderKind.label>Toishi clan caravan</SC_ToishiTraderKind.label>
+  <SC_UchihaEmberTraderKind.label>Uchiha Ember Tribe caravan</SC_UchihaEmberTraderKind.label>
+  <SC_UchihaRenegadeTraderKind.label>Uchiha Red Moon Renegades caravan</SC_UchihaRenegadeTraderKind.label>
+  <SC_UzumakiTideTraderKind.label>Uzumaki Tide Remnants caravan</SC_UzumakiTideTraderKind.label>
+  <SC_KazamakiRenegadeTraderKind.label>Kazamaki Riven Wind Renegades caravan</SC_KazamakiRenegadeTraderKind.label>
+</LanguageData>

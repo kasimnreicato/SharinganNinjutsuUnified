@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <FleckDef ParentName="FleckBase_Thrown">
+    <defName>NS_BeastSignatureSteamVapor</defName>
+    <graphicData>
+      <graphicClass>Graphic_Fleck</graphicClass>
+      <texPath>Things/Mote/Smoke</texPath>
+      <shaderType>TransparentPostLight</shaderType>
+      <color>(0.91, 0.94, 0.96, 0.92)</color>
+      <renderInstanced>true</renderInstanced>
+    </graphicData>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <fadeInTime>0.03</fadeInTime>
+    <solidTime>0.07</solidTime>
+    <fadeOutTime>0.72</fadeOutTime>
+    <growthRate>1.7</growthRate>
+  </FleckDef>
+</Defs>

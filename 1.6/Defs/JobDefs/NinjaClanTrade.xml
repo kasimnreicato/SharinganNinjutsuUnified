@@ -1,0 +1,2 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs><JobDef><defName>SC_TradeWithNinjaClan</defName><driverClass>SharinganCybernetics.JobDriver_TradeWithNinjaClan</driverClass><reportString>正在与忍者商队交易。</reportString><playerInterruptible>true</playerInterruptible></JobDef></Defs>

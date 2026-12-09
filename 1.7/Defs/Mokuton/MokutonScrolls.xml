@@ -1,0 +1,411 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="NS_ScrollBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_Scroll_SC_WoodReleaseForest</defName>
+    <label>卷轴：木遁·树界降诞</label>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>SC_WoodReleaseForest</abilityDef>
+            <learningRequired>9000</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>2800</MarketValue>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_Scroll_SC_WoodClone</defName>
+    <label>卷轴：木遁·木分身之术</label>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>SC_WoodClone</abilityDef>
+            <learningRequired>9000</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>2800</MarketValue>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_Scroll_NS_WoodDomeWall</defName>
+    <label>卷轴：木遁·木锭壁</label>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_WoodDomeWall</abilityDef>
+            <learningRequired>5000</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>1600</MarketValue>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_Scroll_NS_WoodGreatForest</defName>
+    <label>卷轴：木遁·大树林之术</label>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_WoodGreatForest</abilityDef>
+            <learningRequired>5000</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>1500</MarketValue>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_Scroll_NS_WoodSilentBind</defName>
+    <label>卷轴：木遁·默杀缚之术</label>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_WoodSilentBind</abilityDef>
+            <learningRequired>3500</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>950</MarketValue>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_Scroll_NS_WoodCutting</defName>
+    <label>卷轴：木遁·扦插之术</label>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_WoodCutting</abilityDef>
+            <learningRequired>5000</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>1600</MarketValue>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_Scroll_NS_WoodCage</defName>
+    <label>卷轴：木遁·四柱牢之术</label>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_WoodCage</abilityDef>
+            <learningRequired>5000</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>1500</MarketValue>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_Scroll_NS_WoodBurial</defName>
+    <label>卷轴：木遁·树缚永葬</label>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_WoodBurial</abilityDef>
+            <learningRequired>9000</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>2500</MarketValue>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_Scroll_NS_WoodHands</defName>
+    <label>卷轴：木遁·皆布袋之术</label>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_WoodHands</abilityDef>
+            <learningRequired>9000</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>2600</MarketValue>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_Scroll_NS_WoodMaskShield</defName>
+    <label>卷轴：木遁·榜排之术</label>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_WoodMaskShield</abilityDef>
+            <learningRequired>9000</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>2500</MarketValue>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_Scroll_NS_WoodFlowerForest</defName>
+    <label>卷轴：木遁·花树界降诞</label>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_WoodFlowerForest</abilityDef>
+            <learningRequired>14000</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>4800</MarketValue>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_Scroll_NS_WoodDragon</defName>
+    <label>卷轴：木遁·木龙之术</label>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_WoodDragon</abilityDef>
+            <learningRequired>9000</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>3000</MarketValue>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_Scroll_NS_WoodGolem</defName>
+    <label>卷轴：木遁·木人之术</label>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_WoodGolem</abilityDef>
+            <learningRequired>14000</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>5200</MarketValue>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_Scroll_NS_WoodBuddha</defName>
+    <label>卷轴：仙法·木遁·真数千手</label>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_WoodBuddha</abilityDef>
+            <learningRequired>14000</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>6500</MarketValue>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_Scroll_NS_WoodBeastSuppression</defName>
+    <label>卷轴：火影式耳顺术·廓庵入鄽垂手</label>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_WoodBeastSuppression</abilityDef>
+            <learningRequired>9000</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>3000</MarketValue>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_Scroll_NS_WoodHouse</defName>
+    <label>卷轴：木遁·四柱家</label>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_WoodHouse</abilityDef>
+            <learningRequired>5000</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>1400</MarketValue>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_Scroll_NS_WoodHouses</defName>
+    <label>卷轴：木遁·连柱家之术</label>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_WoodHouses</abilityDef>
+            <learningRequired>9000</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>2400</MarketValue>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_Scroll_NS_WoodCreation</defName>
+    <label>卷轴：木遁·创造之术</label>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_WoodCreation</abilityDef>
+            <learningRequired>5000</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>1400</MarketValue>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_Scroll_NS_WoodForestRegeneration</defName>
+    <label>卷轴：木遁·森林再生</label>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_WoodForestRegeneration</abilityDef>
+            <learningRequired>5000</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>1400</MarketValue>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_Scroll_NS_WoodGrowth</defName>
+    <label>卷轴：木遁·催生之术</label>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_WoodGrowth</abilityDef>
+            <learningRequired>5000</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>1400</MarketValue>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_Scroll_NS_WoodBridge</defName>
+    <label>卷轴：木遁·木桥之术</label>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_WoodBridge</abilityDef>
+            <learningRequired>5000</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>1350</MarketValue>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_Scroll_NS_WoodFence</defName>
+    <label>卷轴：木遁·木栅结界</label>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_WoodFence</abilityDef>
+            <learningRequired>5000</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>1450</MarketValue>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_Scroll_NS_WoodRepair</defName>
+    <label>卷轴：木遁·修复之术</label>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_WoodRepair</abilityDef>
+            <learningRequired>5000</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>1450</MarketValue>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="NS_ScrollBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>NS_Scroll_NS_WoodSense</defName>
+    <label>卷轴：木遁·树根感知</label>
+    <comps>
+      <li Class="CompProperties_Book">
+        <doers>
+          <li Class="NinjutsuSystem.BookOutcomeProperties_LearnNinjutsu">
+            <abilityDef>NS_WoodSense</abilityDef>
+            <learningRequired>5000</learningRequired>
+          </li>
+        </doers>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>1500</MarketValue>
+    </statBases>
+  </ThingDef>
+</Defs>

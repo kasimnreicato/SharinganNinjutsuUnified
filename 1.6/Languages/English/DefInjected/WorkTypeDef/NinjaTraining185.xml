@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NS_NinjaTraining.label>ninja training</NS_NinjaTraining.label>
+  <NS_NinjaTraining.labelShort>Train</NS_NinjaTraining.labelShort>
+  <NS_NinjaTraining.pawnLabel>trainee</NS_NinjaTraining.pawnLabel>
+  <NS_NinjaTraining.gerundLabel>training</NS_NinjaTraining.gerundLabel>
+  <NS_NinjaTraining.verb>train</NS_NinjaTraining.verb>
+  <NS_NinjaTraining.description>Train according to the schedule and daily allocation. Study elemental jutsu at the Sealed Scroll Library. Taijutsu requires no chakra.</NS_NinjaTraining.description>
+</LanguageData>

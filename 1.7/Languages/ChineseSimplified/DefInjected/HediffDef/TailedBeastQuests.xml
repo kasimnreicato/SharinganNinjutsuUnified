@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NS_TailedBeastControlled.label>尾兽幻术控制</NS_TailedBeastControlled.label>
+  <NS_TailedBeastHost.label>人柱力·尾兽封印</NS_TailedBeastHost.label>
+  <NS_TailedBeastControlled.description>尾兽暂时受到瞳术幻术控制，服从施术者一方。控制结束后会解除幻术；封印前需要维持控制。</NS_TailedBeastControlled.description>
+</LanguageData>

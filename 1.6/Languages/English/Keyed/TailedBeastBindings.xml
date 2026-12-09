@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NBH_SelectBinding>Switch tailed beast (current: {0})</NBH_SelectBinding>
+  <NBH_SelectBindingHelp>Sealed beasts share chakra and the chakra cloak. Select a beast to develop its bond, use its signature techniques, or fully transform into it.</NBH_SelectBindingHelp>
+  <NBH_BindingOption>{0}   {1}</NBH_BindingOption>
+  <NBH_CurrentBinding>✓ {0}</NBH_CurrentBinding>
+  <NBH_CannotSwitch>Exit full transformation and wait for any transformation, casting, communion, or transfer to finish before switching.</NBH_CannotSwitch>
+  <NBH_PersonalBinding>{0} (Naruto's own)</NBH_PersonalBinding>
+  <NBH_WorldBinding>{0} (world beast)</NBH_WorldBinding>
+  <NBH_AllBindings>Sealed beasts: {0}</NBH_AllBindings>
+</LanguageData>

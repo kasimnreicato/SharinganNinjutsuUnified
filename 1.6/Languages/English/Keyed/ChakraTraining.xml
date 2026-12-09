@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NCT_Title>Chakra training</NCT_Title>
+  <NCT_Seals>Hand-seal control</NCT_Seals>
+  <NCT_Capacity>Ninjutsu control</NCT_Capacity>
+  <NCT_Nature>Nature mastery</NCT_Nature>
+  <NCT_BudgetDone>No allocated points remain for this branch today</NCT_BudgetDone>
+  <NCT_MainPractice>Primary nature practice</NCT_MainPractice>
+  <NCT_Directions>Eight branches share the daily training budget.</NCT_Directions>
+  <NCT_Values>Seals {0:0.#} · Control {1:0.#} · Nature {2:0.#}</NCT_Values>
+  <NCT_SealStats>Warmup −{0:0.#}% · Cooldown −{1:0.#}% · Damage interruption chance −{2:0.#}%</NCT_SealStats>
+  <NCT_CapacityStats>Trained capacity +{0:0.#} · Cost −{1:0.#}% · Exhaustion recovery ×{2:0.##}</NCT_CapacityStats>
+  <NCT_NatureStats>Primary {0}: damage +{1:0.#}% · Range +{2:0.#}% · Armor penetration +{3:0.#} pp</NCT_NatureStats>
+  <NCT_SealsHelp>In reduces warmup, cooldown and interruption. At 2,000 training points, mastered C-or-lower jutsu with up to 1 s base warmup cast instantly. At 3,000, mastered A/S jutsu resist ordinary hit interruption.</NCT_SealsHelp>
+  <NCT_CapacityHelp>Each point adds one maximum chakra and gradually reduces ninjutsu costs and overdraw exhaustion severity. Exhaustion fades faster after chakra recovers above 10%. Bonuses have diminishing returns.</NCT_CapacityHelp>
+  <NCT_NatureHelp>Improves ninjutsu power and range. Known natures also gain elemental pressure, penetration, counters, and some effect durations. Learning a nature uses the Ninjutsu allocation.</NCT_NatureHelp>
+  <NCT_Help>Ninjutsu, Taijutsu, Genjutsu, Knowledge, Strength, Speed, Chakra, and Seals each track their own progress and share the daily training budget.</NCT_Help>
+  <NCT_Reservoir>Chakra {0:0.#}/{1:0.#} · Recovery {2:0.#}/day</NCT_Reservoir>
+  <NCT_BatteryCharge>+{0:0} Wd</NCT_BatteryCharge>
+
+  <NCT_LegacyCapacity>Inherited chakra capacity +{0:0.#}</NCT_LegacyCapacity>
+</LanguageData>

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NS_NinjaBountyCamp.label>ninja contract site</NS_NinjaBountyCamp.label>
+  <NS_NinjaBountyCamp.description>The field site for this contract.</NS_NinjaBountyCamp.description>
+  <NS_NinjaBountyCamp.arrivedLetter>Check the contract objective. Gather marked bushes, work at the shelter, escort or rescue to the extraction marker, or defeat the registered enemies. High-rank contracts require two registered ninja on initial arrival.</NS_NinjaBountyCamp.arrivedLetter>
+  <NS_NinjaBountyCamp.arrivedLetterLabelPart>contract site</NS_NinjaBountyCamp.arrivedLetterLabelPart>
+</LanguageData>

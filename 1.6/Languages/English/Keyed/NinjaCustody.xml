@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NBC_CaptureCarry>Capture into inventory: {0}</NBC_CaptureCarry>
+  <NBC_ReleaseCustody>Unpack nearby (remains a prisoner)</NBC_ReleaseCustody>
+  <NBC_EmptyCustody>No captive.</NBC_EmptyCustody>
+  <NBC_CustodyHelp>Carried prisoner: {0}. Use Unpack carried prisoner to deliver to a prison bed or place nearby for normal prisoner interactions. Health changes are suspended while stored.</NBC_CustodyHelp>
+  <NN_Nonlethal>Nonlethal ninjutsu against organic targets (off by default)</NN_Nonlethal>
+  <NN_NonlethalHelp>Enable recoverable impact damage against organic targets for captures. Mechanical targets take normal damage to their parts. Registered elimination targets remain vulnerable before the contract expires.</NN_NonlethalHelp>
+  <NBC_PlaceCustody>Unpack and deliver to prison bed: {0}</NBC_PlaceCustody>
+  <NBC_PlaceCustodyCommand>Unpack carried prisoner</NBC_PlaceCustodyCommand>
+  <NBC_PlaceCustodyDesc>Choose a carried prisoner and deliver them to a prison bed or place them nearby. Placing nearby requires no bed and preserves the original pawn, injuries, relationships and prisoner status.</NBC_PlaceCustodyDesc>
+  <NBC_NoPrisonBed>An available, reachable prison bed is required. The captive remains safely stored.</NBC_NoPrisonBed>
+<NBC_CaptureToBed182>Capture and deliver to prison bed: {0}</NBC_CaptureToBed182><NBC_CannotCaptureToBed182>Cannot capture to prison bed</NBC_CannotCaptureToBed182><NBC_UnpackNamed182>Unpack nearby: {0} (remains a prisoner)</NBC_UnpackNamed182></LanguageData>

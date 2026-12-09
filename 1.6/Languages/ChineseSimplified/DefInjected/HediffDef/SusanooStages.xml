@@ -1,0 +1,14 @@
+<LanguageData>
+  <SC_SusanooRibsActive.label>须佐能乎·始形态</SC_SusanooRibsActive.label>
+  <SC_SusanooRibsActive.description>肋骨与巨臂构成的局部查克拉防护，身体仍留有大幅空隙。护盾容量360；近战距离4格；斩击基础伤害下限35，建筑伤害另乘2。命中约0.2秒后附加60度长扇形伤害，存活敌人击退至多1格。待机空手，攻击时短暂显现并挥动查克拉刀。</SC_SusanooRibsActive.description>
+  <SC_SusanooActive.label>须佐能乎·第一形态</SC_SusanooActive.label>
+  <SC_SusanooActive.description>骷髅包裹上身，空手巨臂用于格斗与防护，脚下仍有空隙。护盾容量600；近战距离6格；斩击基础伤害下限65，建筑伤害另乘3。命中约0.2秒后附加60度长扇形伤害，存活敌人击退至多1格。待机空手，攻击时短暂显现并挥动查克拉刀。</SC_SusanooActive.description>
+  <SC_SusanooHalfActive.label>须佐能乎·第二形态</SC_SusanooHalfActive.label>
+  <SC_SusanooHalfActive.description>经络血肉覆盖骨架，外裹查克拉衣，双臂保持空手格斗姿态。护盾容量1200；近战距离8格；斩击基础伤害下限110，建筑伤害另乘4。命中约0.2秒后附加60度长扇形伤害，存活敌人击退至多2格。待机空手，攻击时短暂显现并挥动查克拉刀。</SC_SusanooHalfActive.description>
+  <SC_SusanooArmorActive.label>须佐能乎·第三形态</SC_SusanooArmorActive.label>
+  <SC_SusanooArmorActive.description>乌天狗盔甲覆盖半身，厚重肩甲与面具强化防御。护盾容量1600；近战距离10格；斩击基础伤害下限180，建筑伤害另乘5。命中约0.2秒后附加60度长扇形伤害，存活敌人击退至多2格。待机空手，攻击时短暂显现并挥动查克拉刀。</SC_SusanooArmorActive.description>
+  <SC_SusanooLeggedActive.label>须佐能乎·第四形态（全身盔甲）</SC_SusanooLeggedActive.label>
+  <SC_SusanooLeggedActive.description>乌天狗须佐，护盾 2000，近战 14 格。斩击基础伤害至少 280，对建筑 ×6，附带扇形剑气和击退。</SC_SusanooLeggedActive.description>
+  <SC_SusanooCompleteActive.label>须佐能乎·完全体</SC_SusanooCompleteActive.label>
+  <SC_SusanooCompleteActive.description>完整的乌天狗武神，披甲、空手并展开双翼，施术者位于额部。护盾容量2400；近战距离16格；斩击基础伤害下限420，建筑伤害另乘8。命中约0.2秒后附加60度长扇形伤害，存活敌人击退至多4格。待机空手，攻击时短暂显现并挥动查克拉刀。</SC_SusanooCompleteActive.description>
+</LanguageData>

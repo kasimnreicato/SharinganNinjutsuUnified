@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NS_BountyWorkStation.label>contract work shelter</NS_BountyWorkStation.label>
+  <NS_BountyWorkStation.description>A work point at an off-site labor contract. Right-click with a registered squad member to work.</NS_BountyWorkStation.description>
+  <NS_BountyExtraction.label>contract extraction point</NS_BountyExtraction.label>
+  <NS_BountyExtraction.description>Escort or carry protected personnel here with a registered squad member. They return to the issuing faction after extraction.</NS_BountyExtraction.description>
+</LanguageData>

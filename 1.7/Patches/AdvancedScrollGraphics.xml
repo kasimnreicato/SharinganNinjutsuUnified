@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Include every scroll, including future additions. Supply only missing graphics. -->
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[starts-with(defName, 'NS_Scroll')]/comps/li[@Class='CompProperties_Book' and not(openGraphic)]</xpath>
+        <match Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[starts-with(defName, 'NS_Scroll')]/comps/li[@Class='CompProperties_Book' and not(openGraphic)]</xpath>
+          <value><openGraphic><texPath>Things/Item/Book/Schematic/Schematic_Open</texPath><graphicClass>Graphic_Multi</graphicClass><drawSize>0.7</drawSize></openGraphic></value>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[starts-with(defName, 'NS_Scroll')]/comps/li[@Class='CompProperties_Book' and not(verticalGraphic)]</xpath>
+        <match Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[starts-with(defName, 'NS_Scroll')]/comps/li[@Class='CompProperties_Book' and not(verticalGraphic)]</xpath>
+          <value><verticalGraphic><texPath>Things/Item/Book/Schematic/Schematic_Vertical</texPath><graphicClass>Graphic_Multi</graphicClass></verticalGraphic></value>
+        </match>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

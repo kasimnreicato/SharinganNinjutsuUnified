@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NS_ScrollEdoTensei.label>卷轴：秽土转生</NS_ScrollEdoTensei.label>
+  <NS_ScrollEdoTensei.description>用人形遗体和祭品复活死者。可直接复活，也可准备棺材后召唤。耗 150 查克拉。</NS_ScrollEdoTensei.description>
+  <NS_EdoCoffin.label>秽土木棺</NS_EdoCoffin.label>
+  <NS_EdoCoffin.description>仪式完成后升起的木棺。内部保存着秽土体；升起完成后选中棺材，点击“打开棺材”让其现身。封闭棺材及内部秽土体会随存档保存。</NS_EdoCoffin.description>
+  <NS_EdoRitualAnchor.label>秽土准备</NS_EdoRitualAnchor.label>
+  <NS_EdoRitualAnchor.description>准备中的术式。</NS_EdoRitualAnchor.description>
+</LanguageData>
