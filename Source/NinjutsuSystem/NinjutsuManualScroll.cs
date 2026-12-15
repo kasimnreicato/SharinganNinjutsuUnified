@@ -27,7 +27,7 @@ namespace NinjutsuSystem
         public static bool CanStudy(Book book,Pawn pawn,out string reason)
         {
             reason=null;var outcome=Outcome(book);
-            if(pawn?.IsColonistPlayerControlled!=true||outcome==null){reason="NS_ScrollManualOnly".Translate();return false;}
+            if(pawn?.IsColonistPlayerControlled!=true||CloneTacticsPolicy.IsClone(pawn)||outcome==null){reason="NS_ScrollManualOnly".Translate();return false;}
             if(!BookUtility.CanReadBook(book,pawn,out reason))return false;
             if(!NinjaRankUtility.CanLearn(pawn,outcome.Props.abilityDef,out reason))return false;
             var def=DefDatabase<AbilityDef>.GetNamedSilentFail(outcome.Props.abilityDef);

@@ -94,8 +94,9 @@ namespace SharinganCybernetics
 
         internal static bool TryAwakenAll(Pawn pawn)
         {
+            if (Scribe.mode != LoadSaveMode.Inactive) return false;
             if (SharinganModEntry.Settings?.enableAutomaticRinnegan == false) return false;
-            if (!HasHashiramaPower(pawn))
+            if (pawn?.health?.hediffSet == null || pawn.Dead || !HasHashiramaPower(pawn))
                 return false;
 
             List<Hediff> eligibleEyes = pawn.health.hediffSet.hediffs
@@ -104,10 +105,13 @@ namespace SharinganCybernetics
             if (eligibleEyes.Count == 0) return false;
 
             HediffDef rinneganDef = DefDatabase<HediffDef>.GetNamed("SC_RinneganHediff");
+            int evolvedCount = 0;
             foreach (Hediff eye in eligibleEyes)
             {
-                EvolveEye(pawn, eye, rinneganDef);
+                if (EvolveEye(pawn, eye, rinneganDef))
+                    evolvedCount++;
             }
+            if (evolvedCount == 0) return false;
             pawn.Drawer?.renderer?.SetAllGraphicsDirty();
             SharinganAbilityUtility.Sync(pawn);
             Find.LetterStack.ReceiveLetter(NinjutsuSystem.NinjaLocalization.T("NAR_55213D0DE8DB"),
@@ -116,8 +120,11 @@ namespace SharinganCybernetics
             return true;
         }
 
-        internal static void EvolveEye(Pawn pawn, Hediff oldEye, HediffDef rinneganDef)
+        internal static bool EvolveEye(Pawn pawn, Hediff oldEye, HediffDef rinneganDef)
         {
+            if (pawn?.health?.hediffSet == null || oldEye?.Part == null || rinneganDef == null ||
+                !pawn.health.hediffSet.hediffs.Contains(oldEye))
+                return false;
             HediffComp_MangekyoTechnique source = oldEye.TryGetComp<HediffComp_MangekyoTechnique>();
             List<Thing> transfer = source?.TakeKamuiContents() ?? new List<Thing>();
             try
@@ -132,10 +139,11 @@ namespace SharinganCybernetics
                 SharinganAbilityUtility.SuppressCloneSetup = true;
                 try { rinnegan = pawn.health.AddHediff(rinneganDef, part); }
                 finally { SharinganAbilityUtility.SuppressCloneSetup = oldSuppression; }
-                HediffComp_Rinnegan destination = rinnegan.TryGetComp<HediffComp_Rinnegan>();
+                HediffComp_Rinnegan destination = rinnegan?.TryGetComp<HediffComp_Rinnegan>();
                 if (destination == null) throw new InvalidOperationException(NinjutsuSystem.NinjaLocalization.T("NAR_399EE9148812"));
                 destination.InitializeFrom(source);
                 destination.ReceiveKamuiContents(transfer);
+                return pawn.health.hediffSet.hediffs.Contains(rinnegan);
             }
             catch
             {

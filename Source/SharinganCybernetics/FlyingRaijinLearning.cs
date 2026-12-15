@@ -14,10 +14,15 @@ namespace SharinganCybernetics
         public const float Required = 12000f;
         private static readonly string[] Pair = { Record, Blink };
         public static bool IsAbility(string name) => name == Record || name == Blink;
-        public static bool Learned(Pawn pawn) => ChakraUtility.Comp(CloneTacticsPolicy.Source(pawn)??pawn)?.Progress(Record) >= Required;
+        public static bool Learned(Pawn pawn)
+        {
+            Pawn source = CloneTacticsPolicy.Source(pawn);
+            return (source != null && (ChakraUtility.Comp(source)?.Progress(Record) ?? 0f) >= Required) ||
+                   (ChakraUtility.Comp(pawn)?.Progress(Record) ?? 0f) >= Required;
+        }
         public static bool CanUse(Pawn pawn, out string reason)
         {
-            if (pawn?.RaceProps?.Humanlike != true || ChakraAffinityUtility.Get(pawn)?.noChakra != false || ChakraUtility.Comp(pawn) == null)
+            if (pawn?.RaceProps?.Humanlike != true || ChakraAffinityUtility.Get(pawn)?.HasNoChakra != false || ChakraUtility.Comp(pawn) == null)
             { reason = NinjutsuSystem.NinjaLocalization.T("NAR_4766C12224BA"); return false; }
             if (!Learned(pawn))
             { reason = NinjutsuSystem.NinjaLocalization.T("NAR_FEEA088AFC1B"); return false; }

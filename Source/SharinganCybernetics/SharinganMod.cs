@@ -107,8 +107,10 @@ namespace SharinganCybernetics
         public override void CompPostPostAdd(DamageInfo? dinfo)
         {
             base.CompPostPostAdd(dinfo);
-            if (RinneganAwakening.EligibleEye(parent) && RinneganAwakening.HasHashiramaPower(parent.pawn))
-                RinneganAwakening.TryAwakenAll(parent.pawn);
+            // Do NOT call RinneganAwakening.TryAwakenAll here: Hediff_AddedPart.PostAdd runs
+            // pawn.health.RestorePart(Part, this, false) right after CompPostPostAdd, which
+            // would immediately wipe out a newly created SC_RinneganHediff on the same eye
+            // and would also fire before callers copy inherited Mangekyo techniques.
             SharinganAbilityUtility.Sync(parent.pawn);
         }
 
@@ -734,6 +736,7 @@ namespace SharinganCybernetics
                 installedComp?.InitializeImplantedTechnique();
             (donor as CompHarvestedEye)?.Restore(installedComp);
             EternalMangekyoFusion.TryFuse(pawn);
+            RinneganAwakening.TryAwakenAll(pawn);
         }
     }
 
@@ -847,6 +850,7 @@ namespace SharinganCybernetics
             eternal?.TryGetComp<HediffComp_MangekyoTechnique>()
                 ?.SetInheritedTechniques(ownTechnique, donorTechnique, inheritedIzanagi);
             eternal?.TryGetComp<HediffComp_MangekyoTechnique>()?.InheritGrowthClock(growthAwakened);
+            RinneganAwakening.TryAwakenAll(pawn);
         }
     }
 
